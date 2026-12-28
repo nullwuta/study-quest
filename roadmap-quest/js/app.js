@@ -483,10 +483,13 @@
     $("#ring-sub").textContent = `${done} de ${total} aulas da trilha`;
     const ringHint = $("#ring-hint");
     if (ringHint) {
+      ringHint.hidden = !optional.total;
       ringHint.textContent = optional.total
-        ? `Faculdade ${optional.done} de ${optional.total} · ~${hStudied}h de ${hTotal}h`
-        : `~${hStudied}h de ${hTotal}h`;
+        ? `Faculdade ${optional.done} de ${optional.total}`
+        : "";
     }
+    const ringHours = $("#ring-hours");
+    if (ringHours) ringHours.textContent = `~${hStudied}h estudadas de ${hTotal}h`;
 
     const lv = G().levelForXp(p.xp);
     const next = G().nextLevel(p.xp);

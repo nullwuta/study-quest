@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/app.css?v=20261228b" />
+  <link rel="stylesheet" href="css/app.css?v=20261228c" />
 </head>
 <body>
   <a class="skip-link" href="#view-jornada">Ir para o conteúdo</a>
@@ -98,36 +98,41 @@
         <div class="study-grid">
           <aside class="rail" aria-label="Seu progresso">
             <p class="rail-kicker" id="rail-kicker">Seu progresso · 1 XP = 1 min</p>
-            <div class="rail-top">
-              <div class="ring-wrap" title="Aulas da trilha obrigatória com quiz certo">
-                <div class="ring" id="progress-ring" style="--p:0">
-                  <div class="ring-inner">
-                    <strong id="ring-pct">0%</strong>
-                    <span id="ring-sub">0 aulas</span>
-                    <span class="ring-hint" id="ring-hint">0h de ~0h</span>
+            <div class="rail-board">
+              <div class="rail-progress" title="Aulas da trilha obrigatória com quiz certo">
+                <div class="ring-wrap">
+                  <div class="ring" id="progress-ring" style="--p:0">
+                    <div class="ring-inner">
+                      <strong id="ring-pct">0%</strong>
+                    </div>
                   </div>
+                </div>
+                <div class="rail-progress-copy">
+                  <strong id="ring-sub">0 de 0 aulas da trilha</strong>
+                  <span id="ring-hint">Faculdade 0 de 0</span>
+                  <span id="ring-hours">~0h de 0h</span>
                 </div>
               </div>
-              <div class="rail-top-side">
-                <div class="level-box" title="Nível sobe com XP total; gastar na loja não rebaixa">
-                  <div class="lvl-label">Nível</div>
+              <div class="level-box" title="Nível sobe com XP total; gastar na loja não rebaixa">
+                <div class="lvl-label">Nível</div>
+                <div class="level-row">
                   <div class="lvl" id="level-name">Estagiário</div>
                   <div class="xp-line" id="level-xp">0 XP</div>
-                  <div class="mini-bar"><i id="level-fill" style="width:0%"></i></div>
                 </div>
-                <div class="stats">
-                  <div class="stat" title="XP livre para gastar na Loja">
-                    <label>Saldo XP</label><strong id="stat-saldo">0</strong>
-                  </div>
-                  <div class="stat" id="stat-streak-wrap" title="Dias seguidos estudando">
-                    <label>Sequência</label><strong id="stat-streak">0d</strong>
-                  </div>
-                  <div class="stat" title="Minutos estudados hoje (aulas + Foco)">
-                    <label>Hoje</label><strong id="stat-hoje">0<span class="stat-unit">min</span></strong>
-                  </div>
-                  <div class="stat" title="Minutos desta semana (seg → hoje)">
-                    <label>Semana</label><strong id="stat-semana">0<span class="stat-unit">min</span></strong>
-                  </div>
+                <div class="mini-bar"><i id="level-fill" style="width:0%"></i></div>
+              </div>
+              <div class="stats">
+                <div class="stat" title="XP livre para gastar na Loja">
+                  <label>Saldo XP</label><strong id="stat-saldo">0</strong>
+                </div>
+                <div class="stat" id="stat-streak-wrap" title="Dias seguidos estudando">
+                  <label>Sequência</label><strong id="stat-streak">0d</strong>
+                </div>
+                <div class="stat" title="Minutos estudados hoje (aulas + Foco)">
+                  <label>Hoje</label><strong id="stat-hoje">0<span class="stat-unit">min</span></strong>
+                </div>
+                <div class="stat" title="Minutos desta semana (seg → hoje)">
+                  <label>Semana</label><strong id="stat-semana">0<span class="stat-unit">min</span></strong>
                 </div>
               </div>
             </div>
@@ -367,17 +372,17 @@
 
   <script src="https://accounts.google.com/gsi/client" async defer></script>
   <script src="https://apis.google.com/js/api.js" async defer></script>
-  <script src="config.js?v=20261228b"></script>
-  <script src="js/gamification.js?v=20261228b"></script>
-  <script src="js/projects.js?v=20261228b"></script>
-  <script src="js/gates.js?v=20261228b"></script>
-  <script src="js/progress-io.js?v=20261228b"></script>
-  <script src="js/catalog-ui.js?v=20261228b"></script>
-  <script src="js/quiz-ui.js?v=20261228b"></script>
-  <script src="js/roadmap-sync.js?v=20261228b"></script>
-  <script src="js/studies.js?v=20261228b"></script>
-  <script src="js/roadmap.js?v=20261228b"></script>
-  <script src="js/drive.js?v=20261228b"></script>
-  <script src="js/app.js?v=20261228b"></script>
+  <script src="config.js?v=20261228c"></script>
+  <script src="js/gamification.js?v=20261228c"></script>
+  <script src="js/projects.js?v=20261228c"></script>
+  <script src="js/gates.js?v=20261228c"></script>
+  <script src="js/progress-io.js?v=20261228c"></script>
+  <script src="js/catalog-ui.js?v=20261228c"></script>
+  <script src="js/quiz-ui.js?v=20261228c"></script>
+  <script src="js/roadmap-sync.js?v=20261228c"></script>
+  <script src="js/studies.js?v=20261228c"></script>
+  <script src="js/roadmap.js?v=20261228c"></script>
+  <script src="js/drive.js?v=20261228c"></script>
+  <script src="js/app.js?v=20261228c"></script>
 </body>
 </html>
