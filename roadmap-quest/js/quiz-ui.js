@@ -23,6 +23,7 @@
         id: l.id,
         title: l.title,
         topicTitle: l.topicTitle,
+        topicId: l.topicId,
         q: bank[l.id],
         already: true
       }));
@@ -33,10 +34,16 @@
     const items = availableQuizItems();
     const lead = $("#quiz-lead");
     if (lead) {
-      lead.textContent = items.length
-        ? `Revisão de ${items.length} aula(s) com o quiz do gate já certo. Errar aqui não trava a trilha.`
-        : "Acerte o quiz da aula na jornada para liberar a revisão.";
+      if (!items.length) {
+        lead.textContent = "Acerte o quiz da aula na jornada para liberar a revisão.";
+      } else if (state.quizPrioritize) {
+        lead.textContent = `Revisão de ${items.length} aula(s). Prioridade: erros recentes, depois o mesmo bloco. Errar aqui não trava a trilha.`;
+      } else {
+        lead.textContent = `Revisão de ${items.length} aula(s) com o quiz do gate já certo. Errar aqui não trava a trilha.`;
+      }
     }
+    const prioritize = $("#quiz-prioritize");
+    if (prioritize) prioritize.checked = !!state.quizPrioritize;
     const stats = $("#quiz-stats");
     if (stats) {
       stats.innerHTML = `

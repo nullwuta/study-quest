@@ -29,7 +29,8 @@
       answered: false,
       picked: null,
       awardedIds: new Set()
-    }
+    },
+    quizPrioritize: false
   };
 
   function toast(msg) {
@@ -2185,6 +2186,7 @@
         id: l.id,
         title: l.title,
         topicTitle: l.topicTitle,
+        topicId: l.topicId,
         q: bank[l.id],
         already: true
       }));
@@ -2193,9 +2195,13 @@
   function renderQuizHome() {
     if (window.SQQuizUI && SQQuizUI.renderQuizHome) return SQQuizUI.renderQuizHome();
     const items = availableQuizItems();
-    $("#quiz-lead").textContent = items.length
-      ? `Revisão de ${items.length} aula(s) com o quiz do gate já certo. Errar aqui não trava a trilha.`
-      : "Acerte o quiz da aula na jornada para liberar a revisão.";
+    $("#quiz-lead").textContent = !items.length
+      ? "Acerte o quiz da aula na jornada para liberar a revisão."
+      : state.quizPrioritize
+        ? `Revisão de ${items.length} aula(s). Prioridade: erros recentes, depois o mesmo bloco. Errar aqui não trava a trilha.`
+        : `Revisão de ${items.length} aula(s) com o quiz do gate já certo. Errar aqui não trava a trilha.`;
+    const prioritize = $("#quiz-prioritize");
+    if (prioritize) prioritize.checked = !!state.quizPrioritize;
     $("#quiz-stats").innerHTML = `
       <div class="chip">Disponíveis <strong>${items.length}</strong></div>
       <div class="chip">Quiz XP <strong>${fmt(state.progress.quizXp || 0)}</strong></div>`;
@@ -2214,8 +2220,10 @@
       toast("Acerte o quiz da aula na jornada para liberar a revisão");
       return;
     }
-    // shuffle
-    pool = pool.slice().sort(() => Math.random() - 0.5);
+    const order = window.SQQuizPriority && SQQuizPriority.prioritizeReview;
+    pool = order
+      ? order(pool, state.progress.quizAnswered || {}, { prioritize: !!state.quizPrioritize })
+      : pool.slice().sort(() => Math.random() - 0.5);
     state.quiz = {
       queue: pool,
       index: 0,
@@ -2323,15 +2331,18 @@
       state.progress.quizAnswered[item.id] = {
         ...(state.progress.quizAnswered[item.id] || {}),
         correct: true,
+        reviewWrong: false,
         at: new Date().toISOString(),
         v: quizBankVersion()
       };
     } else if (!ok) {
       const prev = state.progress.quizAnswered[item.id] || {};
+      const now = new Date().toISOString();
       state.progress.quizAnswered[item.id] = {
         ...prev,
-        at: new Date().toISOString(),
+        at: now,
         reviewWrong: true,
+        reviewWrongAt: now,
         // Revisão não derruba o gate já passado.
         correct: !!(prev.correct || prev.gatePassed),
         gatePassed: !!(prev.gatePassed || prev.correct),
@@ -2435,6 +2446,7 @@
         }
       }
       state.progress = G().rollDay(progress || G().defaultProgress());
+      state.quizPrioritize = !!state.progress.quizPrioritize;
       if (window.SQStudies) {
         SQStudies.migrate(state.progress);
         if (state.progress.activeStudyId !== state.studyId) {
@@ -2637,6 +2649,15 @@
       });
       $("#quiz-start").addEventListener("click", () => startQuiz(false));
       $("#quiz-reset").addEventListener("click", () => startQuiz(true));
+      const quizPrioritize = $("#quiz-prioritize");
+      if (quizPrioritize) {
+        quizPrioritize.addEventListener("change", () => {
+          state.quizPrioritize = !!quizPrioritize.checked;
+          state.progress.quizPrioritize = state.quizPrioritize;
+          persist();
+          renderQuizHome();
+        });
+      }
 
       const syncToggle = $("#sync-toggle");
       if (syncToggle) {

@@ -68,6 +68,7 @@ Gameficação/
 | `js/studies.js` | Registro de estudos e fatia de progresso de cada trilha |
 | `js/projects.js` | Validação dos desafios |
 | `js/quiz-ui.js` | Aba de revisão |
+| `js/quiz-priority.js` | Ordem opcional da revisão |
 | `js/catalog-ui.js` | Catálogo oficial |
 | `js/roadmap-sync.js` | Cliente da ponte com o roadmap.sh |
 | `js/drive.js` | Cópia opcional no Google Drive |
@@ -146,7 +147,7 @@ Trilha 0 completa
 - **Concluir** marca Done e pede o quiz da aula.
 - **Pular** não dá XP e não libera a próxima aula.
 - O quiz da aula usa um caso novo. O quiz do bloco tem perguntas próprias.
-- A aba **Quiz** revisa aulas cujo quiz do gate já foi acertado. Errar na revisão não trava a trilha.
+- A aba **Quiz** revisa aulas cujo quiz do gate já foi acertado. Errar na revisão não trava a trilha. **Priorizar revisão** é opcional e só muda a ordem dessa aba: erro recente primeiro, depois o mesmo bloco.
 - O anel de progresso conta aulas obrigatórias concluídas e com o quiz da aula certo.
 - A Grade conta a aula do mesmo jeito: Done e quiz da aula certo.
 
@@ -353,6 +354,7 @@ cd roadmap-quest
 py -3 -c "import json; json.load(open('data/si-quizzes.json', encoding='utf-8')); json.load(open('data/si-topics.json', encoding='utf-8')); json.load(open('data/projects.json', encoding='utf-8')); print('json ok')"
 py -3 sync\audit_rules.py
 py -3 sync\audit_lesson_copy.py
+node --test tests
 ```
 
 `audit_rules.py` confere índice de resposta, cenário, banco revisado, unlock, desafios e `officialLinks` ou `officialLinksPending`. Ele grava `data/audit-report.json`. `audit_lesson_copy.py` confere molde e texto das aulas cobertas pelo pacote de copy.

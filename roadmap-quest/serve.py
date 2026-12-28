@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_PORT = 8765
-ASSET_V = "20261228d"
+ASSET_V = "20261228e"
 sys.path.insert(0, str(ROOT / "sync"))
 
 _BLOCKED_NAMES = {

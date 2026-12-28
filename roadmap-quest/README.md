@@ -41,7 +41,7 @@ py -3 sync\ingest_study.py --url "https://roadmap.sh/ai/roadmap/SEU-SLUG" --titl
 4. **Done** → XP = minutos · em seguida **quiz da aula** (obrigatório para liberar a próxima).
 5. Fim do módulo → **quiz do bloco** (3 perguntas, gabaritar).
 6. Fim da seção → **Desafio** · +120 XP · libera a próxima seção. O desafio passa quando todos os campos estão certos.
-7. **Quiz** (aba) — revisão das aulas cujo quiz do gate já foi acertado. Errar na revisão não rebloqueia a trilha.
+7. **Quiz** (aba) — revisão das aulas cujo quiz do gate já foi acertado. Errar na revisão não rebloqueia a trilha. **Priorizar revisão** é opcional: coloca primeiro o erro recente e depois o mesmo bloco.
 8. **Grade** — checklist da faculdade. Só conta aula de SI que cobre a disciplina. O que a trilha não ensina aparece como lacuna.
 9. **Loja** — saldo, descanso/escudo, backup JSON, Drive opcional e conexão roadmap.sh.
 10. **Pular** não libera a próxima aula.
@@ -74,6 +74,12 @@ py -3 sync\build_projects.py
 ```
 
 `curate_lessons.py` não é o caminho para aprofundar a SI: aula sem `textCurated` volta ao molde. O boot avisa se o script estiver mais novo e não recura a SI já gravada. A barra de revisão está em `LESSON-QUALITY.md`.
+
+Testes leves de unlock e XP, sem navegador e sem `localStorage`:
+
+```powershell
+node --test tests
+```
 
 Sync da árvore roadmap.sh:
 
@@ -116,8 +122,10 @@ O Study Quest pode espelhar **Done** na sua conta do [roadmap.sh](https://roadma
 | `data/si-topics.json` | Aulas da SI, da ponte Grok e das seções locais |
 | `data/si-quizzes.json` | Quiz da aula com caso novo e quiz do bloco com perguntas próprias |
 | `js/gates.js` | Regras de unlock (Done → quiz → bloco → desafio) |
+| `tests/` | Testes de unlock e XP, sem `localStorage` |
 | `js/catalog-ui.js` | UI do catálogo |
 | `js/quiz-ui.js` | Aba Quiz (revisão) |
+| `js/quiz-priority.js` | Ordem opcional da revisão |
 | `js/progress-io.js` | Export / import do progresso |
 | `data/projects.json` | Desafios da trilha, com validação oculta |
 | `sync/build_projects.py` | Regenera os desafios |
