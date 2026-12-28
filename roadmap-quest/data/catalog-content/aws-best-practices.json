@@ -1,0 +1,3138 @@
+{
+  "slug": "aws-best-practices",
+  "title": "AWS Best Practices",
+  "type": "best-practice",
+  "order": [
+    "CcD4V1c4sbtjqJ7FUqlq7",
+    "G6vfVR8072jUWyGSK5d22",
+    "HSYnv9vG_NWq-3GLKGkUF",
+    "ddnekDut-fXbs8e3DrKWF",
+    "K3ghlATLR1Ws5-edrAtpn",
+    "-o9B0Ka-G6Ph0Tu2pb8Yu",
+    "Kp-d1-r3JdNxNCvAw7yLb",
+    "x76sb9Qvycx7ZCjzzyjHZ",
+    "2LpL7g_fNBjsJUMKaqndh",
+    "PoS3PKlFHrUB7UaSmVF6F",
+    "_03UVbcu4zD8ApEBzNy3q",
+    "oSA-vIqy3Jp1PrOjEUKid",
+    "kyVW_c2vQMrxreyeSPx-z",
+    "njMvOZXhj-PB5fm3yiGzo",
+    "mwqY8GV3-SoznDOmBSlFX",
+    "rpWO0xRU1v4h7-fW0265l",
+    "3vpbWmtL4XgB1K4_d4hkb",
+    "NqRpbFgJy76SGrjVLP9nj",
+    "HYtu-fW4GaaDVhibp3jBf",
+    "PLsgUfDXrC2TxNdbdemTr",
+    "F68U6qGmVAs5HO08MJgmc",
+    "lm5yykUcEbN7rD7bUD8sM",
+    "I4LdivqXB1lsG02lSk1_C",
+    "33U0KU8QIpwMnOOUpSbRn",
+    "WIPJ5A12xDIgjt-aXGyxB",
+    "1CJGFdhIs-iK7njGtpmxn",
+    "qOq7-5IgSPxkGGG33Ms7K",
+    "vfhXk4S1b09lnZ9JOsDpF",
+    "UzVOyi0eO4nBolEYaLAqa",
+    "FQxoWh31xbskxOJSf7DYR",
+    "t1_PrPhqMCoks5t5cjYbg",
+    "NoLAp2YmnZIaG34T5e_6K",
+    "-y1wgzW2VXta-MkIXLeNW",
+    "X5azAepYUaMNQBN_43bL0",
+    "nU-5BKfsI3pj32boxfYb7",
+    "vvN8YoAteDUpiBv7ZgDtl",
+    "HIw7J6HwZTQ4ar6ErJNgm",
+    "m61GctazBT8fTLht_6O-W",
+    "TRyUluezqO9kn9DRdY-hw",
+    "mz28gFinMI28ThmztnFHT",
+    "nT4TshryX4vGc2gl5Zfx3",
+    "flVr901p1fE3m0vzcJ4KT",
+    "rThIl_LJWF_L_m0hVkETF",
+    "MyuPXDi47Q8ad5-sufbj2",
+    "SMrjL7AZ4ulRjUppdMDzU",
+    "ybb5R4DNp_3kz5LNf3cj8",
+    "lBfSQSjZ_nAJpw4T2ILGH",
+    "VZ_KuNU_3qpDfT-2-KSuz",
+    "4rhjWqQZUDCT3u0lHe2MS",
+    "cTgCx2m28TlUc_z9NF-K1",
+    "ceLSXaSMyYOA7slNWTecs",
+    "zzwur1KJIQaDBAapkhcNF",
+    "t4y48MENBbYcP841NCe0l",
+    "QEiUHvHB0BbRHkCR08bhb",
+    "PgPMZUf_cFUgVB9K6n52N",
+    "Faps_tsM5N_1h1uBtpkX0",
+    "5Ll7o3Im53PGk4kDwGmNy",
+    "pg2DwhyswIKd6jFhhnnQZ",
+    "sQuGmHIH55LGGhNOM977E",
+    "uclRazte14EkVuOZvN52x",
+    "LoJICWHoV34_98EHXijDu",
+    "_SkFwb857XN2uWJyyZdou",
+    "427EO5liwm_ry8KACh85_",
+    "HeCNj_8vAKvpoSfvBGMyw",
+    "ktE5s3PFLceCs_PxKcT2h"
+  ],
+  "nodes": {
+    "CcD4V1c4sbtjqJ7FUqlq7": {
+      "title": "Security",
+      "kind": "checklist-group",
+      "summary": "“Security” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Security” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Security”",
+        "Nomear o risco se “Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Security” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Security” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Security”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Security”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Security” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "G6vfVR8072jUWyGSK5d22": {
+      "title": "Prefer EC2 roles over app level IAM account",
+      "kind": "checklist",
+      "summary": "“Prefer EC2 roles over app level IAM account” (grupo: Security) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Prefer EC2 roles over app level IAM account” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Prefer EC2 roles over app level IAM account”",
+        "Nomear o risco se “Prefer EC2 roles over app level IAM account” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Prefer EC2 roles over app level IAM account” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Prefer EC2 roles over app level IAM account” no grupo “Security” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Prefer EC2 roles over app level IAM account” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Prefer EC2 roles over app level IAM account” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Prefer EC2 roles over app level IAM account” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Prefer EC2 roles over app level IAM account”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Prefer EC2 roles over app level IAM account”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HSYnv9vG_NWq-3GLKGkUF": {
+      "title": "Assign permissions to groups, not users",
+      "kind": "checklist",
+      "summary": "“Assign permissions to groups, not users” (grupo: Security) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Assign permissions to groups, not users” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Assign permissions to groups, not users”",
+        "Nomear o risco se “Assign permissions to groups, not users” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Assign permissions to groups, not users” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Assign permissions to groups, not users” no grupo “Security” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Assign permissions to groups, not users” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Assign permissions to groups, not users”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Assign permissions to groups, not users”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap aws-best-practices, “Assign permissions to groups, not users” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Assign permissions to groups, not users”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Assign permissions to groups, not users”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ddnekDut-fXbs8e3DrKWF": {
+      "title": "Set up automated security auditing",
+      "kind": "checklist",
+      "summary": "“Set up automated security auditing” (grupo: Security) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set up automated security auditing” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Set up automated security auditing”",
+        "Nomear o risco se “Set up automated security auditing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set up automated security auditing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set up automated security auditing” no grupo “Security” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Set up automated security auditing” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Set up automated security auditing”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Set up automated security auditing”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Set up automated security auditing” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set up automated security auditing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set up automated security auditing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "K3ghlATLR1Ws5-edrAtpn": {
+      "title": "Use CloudTrail to keep an audit log",
+      "kind": "checklist",
+      "summary": "“Use CloudTrail to keep an audit log” (grupo: Security) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use CloudTrail to keep an audit log” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use CloudTrail to keep an audit log”",
+        "Nomear o risco se “Use CloudTrail to keep an audit log” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use CloudTrail to keep an audit log” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use CloudTrail to keep an audit log” no grupo “Security” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use CloudTrail to keep an audit log”?",
+        "options": [
+          "Marcar Done em “Use CloudTrail to keep an audit log” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use CloudTrail to keep an audit log” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use CloudTrail to keep an audit log”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Use CloudTrail to keep an audit log” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use CloudTrail to keep an audit log”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use CloudTrail to keep an audit log”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-o9B0Ka-G6Ph0Tu2pb8Yu": {
+      "title": "Apply least-privilege permissions",
+      "kind": "checklist",
+      "summary": "“Apply least-privilege permissions” (grupo: Security) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Apply least-privilege permissions” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Apply least-privilege permissions”",
+        "Nomear o risco se “Apply least-privilege permissions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Apply least-privilege permissions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Apply least-privilege permissions” no grupo “Security” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Apply least-privilege permissions” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Apply least-privilege permissions” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Apply least-privilege permissions” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Apply least-privilege permissions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Apply least-privilege permissions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Kp-d1-r3JdNxNCvAw7yLb": {
+      "title": "Development",
+      "kind": "checklist-group",
+      "summary": "“Development” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Development” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Development”",
+        "Nomear o risco se “Development” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Development” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Development” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Development” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Development”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Development”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Development” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Development”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Development”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "x76sb9Qvycx7ZCjzzyjHZ": {
+      "title": "Do not store application state on servers",
+      "kind": "checklist",
+      "summary": "“Do not store application state on servers” (grupo: Development) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Do not store application state on servers” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Do not store application state on servers”",
+        "Nomear o risco se “Do not store application state on servers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Do not store application state on servers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Do not store application state on servers” no grupo “Development” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Do not store application state on servers”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Do not store application state on servers”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Do not store application state on servers” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Do not store application state on servers” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Do not store application state on servers” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Do not store application state on servers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Do not store application state on servers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2LpL7g_fNBjsJUMKaqndh": {
+      "title": "Store extra information in your logs",
+      "kind": "checklist",
+      "summary": "“Store extra information in your logs” (grupo: Development) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Store extra information in your logs” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Store extra information in your logs”",
+        "Nomear o risco se “Store extra information in your logs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Store extra information in your logs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Store extra information in your logs” no grupo “Development” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Store extra information in your logs”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Store extra information in your logs”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Store extra information in your logs” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Store extra information in your logs” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Store extra information in your logs” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Store extra information in your logs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Store extra information in your logs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PoS3PKlFHrUB7UaSmVF6F": {
+      "title": "If you need to interact with AWS, use the official SDK",
+      "kind": "checklist",
+      "summary": "“If you need to interact with AWS, use the official SDK” (grupo: Development) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “If you need to interact with AWS, use the official SDK” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “If you need to interact with AWS, use the official SDK”",
+        "Nomear o risco se “If you need to interact with AWS, use the official SDK” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “If you need to interact with AWS, use the official SDK” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “If you need to interact with AWS, use the official SDK” no grupo “Development” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “If you need to interact with AWS, use the official SDK”?",
+        "options": [
+          "Definir critério de pronto e aplicar “If you need to interact with AWS, use the official SDK” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “If you need to interact with AWS, use the official SDK”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “If you need to interact with AWS, use the official SDK” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“If you need to interact with AWS, use the official SDK” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “If you need to interact with AWS, use the official SDK”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “If you need to interact with AWS, use the official SDK”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "_03UVbcu4zD8ApEBzNy3q": {
+      "title": "Have tools to view application logs",
+      "kind": "checklist",
+      "summary": "“Have tools to view application logs” (grupo: Development) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Have tools to view application logs” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Have tools to view application logs”",
+        "Nomear o risco se “Have tools to view application logs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Have tools to view application logs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Have tools to view application logs” no grupo “Development” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Have tools to view application logs” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Have tools to view application logs” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Have tools to view application logs” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Have tools to view application logs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Have tools to view application logs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "oSA-vIqy3Jp1PrOjEUKid": {
+      "title": "Operations",
+      "kind": "checklist-group",
+      "summary": "“Operations” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Operations” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Operations”",
+        "Nomear o risco se “Operations” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Operations” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Operations” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Operations” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Operations” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Operations”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Operations”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kyVW_c2vQMrxreyeSPx-z": {
+      "title": "Disable SSH access to all servers (Optional)",
+      "kind": "checklist",
+      "summary": "“Disable SSH access to all servers (Optional)” (grupo: Operations) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Disable SSH access to all servers (Optional)” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Disable SSH access to all servers (Optional)”",
+        "Nomear o risco se “Disable SSH access to all servers (Optional)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Disable SSH access to all servers (Optional)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Disable SSH access to all servers (Optional)” no grupo “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Disable SSH access to all servers (Optional)” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Disable SSH access to all servers (Optional)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Disable SSH access to all servers (Optional)”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap aws-best-practices, “Disable SSH access to all servers (Optional)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Disable SSH access to all servers (Optional)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Disable SSH access to all servers (Optional)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "njMvOZXhj-PB5fm3yiGzo": {
+      "title": "Care about services as a whole instead of servers",
+      "kind": "checklist",
+      "summary": "“Care about services as a whole instead of servers” (grupo: Operations) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Care about services as a whole instead of servers” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Care about services as a whole instead of servers”",
+        "Nomear o risco se “Care about services as a whole instead of servers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Care about services as a whole instead of servers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Care about services as a whole instead of servers” no grupo “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Care about services as a whole instead of servers”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Care about services as a whole instead of servers” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Care about services as a whole instead of servers” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Care about services as a whole instead of servers”"
+        ],
+        "answer": 2,
+        "explain": "“Care about services as a whole instead of servers” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Care about services as a whole instead of servers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Care about services as a whole instead of servers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mwqY8GV3-SoznDOmBSlFX": {
+      "title": "Don't give servers static/elastic IPs",
+      "kind": "checklist",
+      "summary": "“Don't give servers static/elastic IPs” (grupo: Operations) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Don't give servers static/elastic IPs” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Don't give servers static/elastic IPs”",
+        "Nomear o risco se “Don't give servers static/elastic IPs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Don't give servers static/elastic IPs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Don't give servers static/elastic IPs” no grupo “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Don't give servers static/elastic IPs”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Don't give servers static/elastic IPs” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Don't give servers static/elastic IPs”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Don't give servers static/elastic IPs” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Don't give servers static/elastic IPs” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Don't give servers static/elastic IPs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Don't give servers static/elastic IPs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rpWO0xRU1v4h7-fW0265l": {
+      "title": "Automate everything",
+      "kind": "checklist",
+      "summary": "“Automate everything” (grupo: Operations) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Automate everything” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Automate everything”",
+        "Nomear o risco se “Automate everything” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Automate everything” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Automate everything” no grupo “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Automate everything” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Automate everything”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Automate everything”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Automate everything” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Automate everything”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Automate everything”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "3vpbWmtL4XgB1K4_d4hkb": {
+      "title": "Everyone gets an IAM account. Never login to the master",
+      "kind": "checklist",
+      "summary": "“Everyone gets an IAM account. Never login to the master” (grupo: Operations) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Everyone gets an IAM account. Never login to the master” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Everyone gets an IAM account. Never login to the master”",
+        "Nomear o risco se “Everyone gets an IAM account. Never login to the master” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Everyone gets an IAM account. Never login to the master” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Everyone gets an IAM account. Never login to the master” no grupo “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Everyone gets an IAM account. Never login to the master” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Everyone gets an IAM account. Never login to the master”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Everyone gets an IAM account. Never login to the master”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Everyone gets an IAM account. Never login to the master” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Everyone gets an IAM account. Never login to the master”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Everyone gets an IAM account. Never login to the master”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NqRpbFgJy76SGrjVLP9nj": {
+      "title": "Get your alerts to become notifications",
+      "kind": "checklist",
+      "summary": "“Get your alerts to become notifications” (grupo: Operations) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Get your alerts to become notifications” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Get your alerts to become notifications”",
+        "Nomear o risco se “Get your alerts to become notifications” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Get your alerts to become notifications” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Get your alerts to become notifications” no grupo “Operations” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Get your alerts to become notifications” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Get your alerts to become notifications” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Get your alerts to become notifications” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Get your alerts to become notifications”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Get your alerts to become notifications”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HYtu-fW4GaaDVhibp3jBf": {
+      "title": "Billing",
+      "kind": "checklist-group",
+      "summary": "“Billing” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Billing” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Billing”",
+        "Nomear o risco se “Billing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Billing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Billing” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Billing” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Billing” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Billing” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Billing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Billing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PLsgUfDXrC2TxNdbdemTr": {
+      "title": "Set up granular billing alerts",
+      "kind": "checklist",
+      "summary": "“Set up granular billing alerts” (grupo: Billing) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set up granular billing alerts” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Set up granular billing alerts”",
+        "Nomear o risco se “Set up granular billing alerts” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set up granular billing alerts” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set up granular billing alerts” no grupo “Billing” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Set up granular billing alerts” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Set up granular billing alerts” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Set up granular billing alerts” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set up granular billing alerts”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set up granular billing alerts”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "F68U6qGmVAs5HO08MJgmc": {
+      "title": "S3",
+      "kind": "checklist-group",
+      "summary": "“S3” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “S3” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “S3”",
+        "Nomear o risco se “S3” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “S3” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “S3” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “S3” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “S3” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “S3” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “S3”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “S3”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "lm5yykUcEbN7rD7bUD8sM": {
+      "title": "Use \"-\" instead of \".\" in bucket names for SSL",
+      "kind": "checklist",
+      "summary": "“Use \"-\" instead of \".\" in bucket names for SSL” (grupo: S3) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use \"-\" instead of \".\" in bucket names for SSL” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use \"-\" instead of \".\" in bucket names for SSL”",
+        "Nomear o risco se “Use \"-\" instead of \".\" in bucket names for SSL” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use \"-\" instead of \".\" in bucket names for SSL” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use \"-\" instead of \".\" in bucket names for SSL” no grupo “S3” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use \"-\" instead of \".\" in bucket names for SSL”?",
+        "options": [
+          "Marcar Done em “Use \"-\" instead of \".\" in bucket names for SSL” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use \"-\" instead of \".\" in bucket names for SSL” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use \"-\" instead of \".\" in bucket names for SSL”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Use \"-\" instead of \".\" in bucket names for SSL” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use \"-\" instead of \".\" in bucket names for SSL”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use \"-\" instead of \".\" in bucket names for SSL”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "I4LdivqXB1lsG02lSk1_C": {
+      "title": "Avoid filesystem mounts (FUSE, etc)",
+      "kind": "checklist",
+      "summary": "“Avoid filesystem mounts (FUSE, etc)” (grupo: S3) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid filesystem mounts (FUSE, etc)” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid filesystem mounts (FUSE, etc)”",
+        "Nomear o risco se “Avoid filesystem mounts (FUSE, etc)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid filesystem mounts (FUSE, etc)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid filesystem mounts (FUSE, etc)” no grupo “S3” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid filesystem mounts (FUSE, etc)” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Avoid filesystem mounts (FUSE, etc)” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Avoid filesystem mounts (FUSE, etc)” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid filesystem mounts (FUSE, etc)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid filesystem mounts (FUSE, etc)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "33U0KU8QIpwMnOOUpSbRn": {
+      "title": "Having CloudFront in front of S3 is optional (but it can help)",
+      "kind": "checklist",
+      "summary": "“Having CloudFront in front of S3 is optional (but it can help)” (grupo: S3) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Having CloudFront in front of S3 is optional (but it can help)” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Having CloudFront in front of S3 is optional (but it can help)”",
+        "Nomear o risco se “Having CloudFront in front of S3 is optional (but it can help)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Having CloudFront in front of S3 is optional (but it can help)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Having CloudFront in front of S3 is optional (but it can help)” no grupo “S3” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Having CloudFront in front of S3 is optional (but it can help)” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Having CloudFront in front of S3 is optional (but it can help)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Having CloudFront in front of S3 is optional (but it can help)”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap aws-best-practices, “Having CloudFront in front of S3 is optional (but it can help)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Having CloudFront in front of S3 is optional (but it can help)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Having CloudFront in front of S3 is optional (but it can help)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "WIPJ5A12xDIgjt-aXGyxB": {
+      "title": "Use random strings at the start of your keys",
+      "kind": "checklist",
+      "summary": "“Use random strings at the start of your keys” (grupo: S3) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use random strings at the start of your keys” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use random strings at the start of your keys”",
+        "Nomear o risco se “Use random strings at the start of your keys” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use random strings at the start of your keys” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use random strings at the start of your keys” no grupo “S3” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use random strings at the start of your keys”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Use random strings at the start of your keys”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use random strings at the start of your keys” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use random strings at the start of your keys” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Use random strings at the start of your keys” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use random strings at the start of your keys”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use random strings at the start of your keys”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "1CJGFdhIs-iK7njGtpmxn": {
+      "title": "EC2 / VPC",
+      "kind": "checklist-group",
+      "summary": "“EC2 / VPC” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “EC2 / VPC” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “EC2 / VPC”",
+        "Nomear o risco se “EC2 / VPC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “EC2 / VPC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “EC2 / VPC”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “EC2 / VPC”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “EC2 / VPC” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “EC2 / VPC” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“EC2 / VPC” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “EC2 / VPC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “EC2 / VPC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "qOq7-5IgSPxkGGG33Ms7K": {
+      "title": "Assign tags to everything",
+      "kind": "checklist",
+      "summary": "“Assign tags to everything” (grupo: EC2 / VPC) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Assign tags to everything” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Assign tags to everything”",
+        "Nomear o risco se “Assign tags to everything” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Assign tags to everything” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Assign tags to everything” no grupo “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Assign tags to everything” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Assign tags to everything”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Assign tags to everything”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Assign tags to everything” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Assign tags to everything”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Assign tags to everything”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vfhXk4S1b09lnZ9JOsDpF": {
+      "title": "Use termination protection for non-auto-scaling instances",
+      "kind": "checklist",
+      "summary": "“Use termination protection for non-auto-scaling instances” (grupo: EC2 / VPC) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use termination protection for non-auto-scaling instances” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use termination protection for non-auto-scaling instances”",
+        "Nomear o risco se “Use termination protection for non-auto-scaling instances” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use termination protection for non-auto-scaling instances” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use termination protection for non-auto-scaling instances” no grupo “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use termination protection for non-auto-scaling instances” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use termination protection for non-auto-scaling instances” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Use termination protection for non-auto-scaling instances” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use termination protection for non-auto-scaling instances”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use termination protection for non-auto-scaling instances”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "UzVOyi0eO4nBolEYaLAqa": {
+      "title": "Use a VPC",
+      "kind": "checklist",
+      "summary": "“Use a VPC” (grupo: EC2 / VPC) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use a VPC” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use a VPC”",
+        "Nomear o risco se “Use a VPC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use a VPC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use a VPC” no grupo “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use a VPC” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use a VPC” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Use a VPC” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use a VPC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use a VPC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "FQxoWh31xbskxOJSf7DYR": {
+      "title": "Use reserved instances to save big $$$",
+      "kind": "checklist",
+      "summary": "“Use reserved instances to save big $$$” (grupo: EC2 / VPC) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use reserved instances to save big $$$” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use reserved instances to save big $$$”",
+        "Nomear o risco se “Use reserved instances to save big $$$” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use reserved instances to save big $$$” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use reserved instances to save big $$$” no grupo “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use reserved instances to save big $$$” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Use reserved instances to save big $$$”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use reserved instances to save big $$$”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Use reserved instances to save big $$$” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use reserved instances to save big $$$”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use reserved instances to save big $$$”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "t1_PrPhqMCoks5t5cjYbg": {
+      "title": "Lock down your security groups",
+      "kind": "checklist",
+      "summary": "“Lock down your security groups” (grupo: EC2 / VPC) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Lock down your security groups” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Lock down your security groups”",
+        "Nomear o risco se “Lock down your security groups” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Lock down your security groups” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Lock down your security groups” no grupo “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Lock down your security groups” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Lock down your security groups” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Lock down your security groups” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Lock down your security groups”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Lock down your security groups”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NoLAp2YmnZIaG34T5e_6K": {
+      "title": "Don't keep unassociated Elastic IPs",
+      "kind": "checklist",
+      "summary": "“Don't keep unassociated Elastic IPs” (grupo: EC2 / VPC) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Don't keep unassociated Elastic IPs” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Don't keep unassociated Elastic IPs”",
+        "Nomear o risco se “Don't keep unassociated Elastic IPs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Don't keep unassociated Elastic IPs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Don't keep unassociated Elastic IPs” no grupo “EC2 / VPC” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Don't keep unassociated Elastic IPs” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Don't keep unassociated Elastic IPs” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Don't keep unassociated Elastic IPs” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Don't keep unassociated Elastic IPs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Don't keep unassociated Elastic IPs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-y1wgzW2VXta-MkIXLeNW": {
+      "title": "ELB",
+      "kind": "checklist-group",
+      "summary": "“ELB” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “ELB” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “ELB”",
+        "Nomear o risco se “ELB” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “ELB” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “ELB” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “ELB”?",
+        "options": [
+          "Marcar Done em “ELB” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “ELB” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “ELB”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“ELB” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “ELB”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “ELB”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "X5azAepYUaMNQBN_43bL0": {
+      "title": "Terminate SSL on the load balancer",
+      "kind": "checklist",
+      "summary": "“Terminate SSL on the load balancer” (grupo: ELB) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Terminate SSL on the load balancer” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Terminate SSL on the load balancer”",
+        "Nomear o risco se “Terminate SSL on the load balancer” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Terminate SSL on the load balancer” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Terminate SSL on the load balancer” no grupo “ELB” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Terminate SSL on the load balancer” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Terminate SSL on the load balancer”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Terminate SSL on the load balancer”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Terminate SSL on the load balancer” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Terminate SSL on the load balancer”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Terminate SSL on the load balancer”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "nU-5BKfsI3pj32boxfYb7": {
+      "title": "Pre-warm your ELBs if you're expecting heavy traffic",
+      "kind": "checklist",
+      "summary": "“Pre-warm your ELBs if you're expecting heavy traffic” (grupo: ELB) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Pre-warm your ELBs if you're expecting heavy traffic” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Pre-warm your ELBs if you're expecting heavy traffic”",
+        "Nomear o risco se “Pre-warm your ELBs if you're expecting heavy traffic” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Pre-warm your ELBs if you're expecting heavy traffic” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Pre-warm your ELBs if you're expecting heavy traffic” no grupo “ELB” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Pre-warm your ELBs if you're expecting heavy traffic”?",
+        "options": [
+          "Marcar Done em “Pre-warm your ELBs if you're expecting heavy traffic” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Pre-warm your ELBs if you're expecting heavy traffic” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Pre-warm your ELBs if you're expecting heavy traffic”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Pre-warm your ELBs if you're expecting heavy traffic” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Pre-warm your ELBs if you're expecting heavy traffic”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Pre-warm your ELBs if you're expecting heavy traffic”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vvN8YoAteDUpiBv7ZgDtl": {
+      "title": "RDS",
+      "kind": "checklist-group",
+      "summary": "“RDS” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “RDS” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “RDS”",
+        "Nomear o risco se “RDS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “RDS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “RDS” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “RDS” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “RDS”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “RDS”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap aws-best-practices, “RDS” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “RDS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “RDS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HIw7J6HwZTQ4ar6ErJNgm": {
+      "title": "Set up event subscriptions for failover",
+      "kind": "checklist",
+      "summary": "“Set up event subscriptions for failover” (grupo: RDS) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set up event subscriptions for failover” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Set up event subscriptions for failover”",
+        "Nomear o risco se “Set up event subscriptions for failover” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set up event subscriptions for failover” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set up event subscriptions for failover” no grupo “RDS” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Set up event subscriptions for failover” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Set up event subscriptions for failover”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Set up event subscriptions for failover”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Set up event subscriptions for failover” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set up event subscriptions for failover”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set up event subscriptions for failover”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "m61GctazBT8fTLht_6O-W": {
+      "title": "Elasticache",
+      "kind": "checklist-group",
+      "summary": "“Elasticache” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Elasticache” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Elasticache”",
+        "Nomear o risco se “Elasticache” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Elasticache” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Elasticache” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Elasticache” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Elasticache” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Elasticache” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Elasticache”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Elasticache”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "TRyUluezqO9kn9DRdY-hw": {
+      "title": "Use configuration endpoints over individual endpoints",
+      "kind": "checklist",
+      "summary": "“Use configuration endpoints over individual endpoints” (grupo: Elasticache) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use configuration endpoints over individual endpoints” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use configuration endpoints over individual endpoints”",
+        "Nomear o risco se “Use configuration endpoints over individual endpoints” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use configuration endpoints over individual endpoints” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use configuration endpoints over individual endpoints” no grupo “Elasticache” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use configuration endpoints over individual endpoints”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use configuration endpoints over individual endpoints” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use configuration endpoints over individual endpoints” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use configuration endpoints over individual endpoints”"
+        ],
+        "answer": 2,
+        "explain": "“Use configuration endpoints over individual endpoints” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use configuration endpoints over individual endpoints”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use configuration endpoints over individual endpoints”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mz28gFinMI28ThmztnFHT": {
+      "title": "Autoscaling",
+      "kind": "checklist-group",
+      "summary": "“Autoscaling” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Autoscaling” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Autoscaling”",
+        "Nomear o risco se “Autoscaling” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Autoscaling” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Autoscaling” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Autoscaling” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Autoscaling” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Autoscaling” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Autoscaling”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Autoscaling”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "nT4TshryX4vGc2gl5Zfx3": {
+      "title": "Scale down on INSUFFICIENT_DATA as well as ALARM",
+      "kind": "checklist",
+      "summary": "“Scale down on INSUFFICIENT_DATA as well as ALARM” (grupo: Autoscaling) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Scale down on INSUFFICIENT_DATA as well as ALARM” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Scale down on INSUFFICIENT_DATA as well as ALARM”",
+        "Nomear o risco se “Scale down on INSUFFICIENT_DATA as well as ALARM” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Scale down on INSUFFICIENT_DATA as well as ALARM” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Scale down on INSUFFICIENT_DATA as well as ALARM” no grupo “Autoscaling” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Scale down on INSUFFICIENT_DATA as well as ALARM” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Scale down on INSUFFICIENT_DATA as well as ALARM”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Scale down on INSUFFICIENT_DATA as well as ALARM”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap aws-best-practices, “Scale down on INSUFFICIENT_DATA as well as ALARM” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Scale down on INSUFFICIENT_DATA as well as ALARM”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Scale down on INSUFFICIENT_DATA as well as ALARM”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "flVr901p1fE3m0vzcJ4KT": {
+      "title": "Use ELB health check instead of EC2 health checks",
+      "kind": "checklist",
+      "summary": "“Use ELB health check instead of EC2 health checks” (grupo: Autoscaling) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use ELB health check instead of EC2 health checks” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use ELB health check instead of EC2 health checks”",
+        "Nomear o risco se “Use ELB health check instead of EC2 health checks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use ELB health check instead of EC2 health checks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use ELB health check instead of EC2 health checks” no grupo “Autoscaling” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use ELB health check instead of EC2 health checks”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Use ELB health check instead of EC2 health checks” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use ELB health check instead of EC2 health checks”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use ELB health check instead of EC2 health checks” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Use ELB health check instead of EC2 health checks” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use ELB health check instead of EC2 health checks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use ELB health check instead of EC2 health checks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rThIl_LJWF_L_m0hVkETF": {
+      "title": "Only use the availability zones (AZs) your ELB is configured for",
+      "kind": "checklist",
+      "summary": "“Only use the availability zones (AZs) your ELB is configured for” (grupo: Autoscaling) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Only use the availability zones (AZs) your ELB is configured for” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Only use the availability zones (AZs) your ELB is configured for”",
+        "Nomear o risco se “Only use the availability zones (AZs) your ELB is configured for” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Only use the availability zones (AZs) your ELB is configured for” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Only use the availability zones (AZs) your ELB is configured for” no grupo “Autoscaling” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Only use the availability zones (AZs) your ELB is configured for” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Only use the availability zones (AZs) your ELB is configured for” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Only use the availability zones (AZs) your ELB is configured for” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Only use the availability zones (AZs) your ELB is configured for”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Only use the availability zones (AZs) your ELB is configured for”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "MyuPXDi47Q8ad5-sufbj2": {
+      "title": "Avoid multiple scaling triggers on the same group",
+      "kind": "checklist",
+      "summary": "“Avoid multiple scaling triggers on the same group” (grupo: Autoscaling) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid multiple scaling triggers on the same group” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid multiple scaling triggers on the same group”",
+        "Nomear o risco se “Avoid multiple scaling triggers on the same group” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid multiple scaling triggers on the same group” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid multiple scaling triggers on the same group” no grupo “Autoscaling” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid multiple scaling triggers on the same group” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Avoid multiple scaling triggers on the same group” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Avoid multiple scaling triggers on the same group” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid multiple scaling triggers on the same group”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid multiple scaling triggers on the same group”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "SMrjL7AZ4ulRjUppdMDzU": {
+      "title": "Route53",
+      "kind": "checklist-group",
+      "summary": "“Route53” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Route53” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Route53”",
+        "Nomear o risco se “Route53” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Route53” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Route53” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Route53” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Route53”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Route53”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Route53” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Route53”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Route53”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ybb5R4DNp_3kz5LNf3cj8": {
+      "title": "Use ALIAS records",
+      "kind": "checklist",
+      "summary": "“Use ALIAS records” (grupo: Route53) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use ALIAS records” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use ALIAS records”",
+        "Nomear o risco se “Use ALIAS records” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use ALIAS records” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use ALIAS records” no grupo “Route53” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use ALIAS records”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use ALIAS records” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use ALIAS records” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use ALIAS records”"
+        ],
+        "answer": 2,
+        "explain": "“Use ALIAS records” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use ALIAS records”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use ALIAS records”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "lBfSQSjZ_nAJpw4T2ILGH": {
+      "title": "Elastic MapReduce",
+      "kind": "checklist-group",
+      "summary": "“Elastic MapReduce” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Elastic MapReduce” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Elastic MapReduce”",
+        "Nomear o risco se “Elastic MapReduce” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Elastic MapReduce” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Elastic MapReduce” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Elastic MapReduce” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Elastic MapReduce”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Elastic MapReduce”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Elastic MapReduce” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Elastic MapReduce”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Elastic MapReduce”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "VZ_KuNU_3qpDfT-2-KSuz": {
+      "title": "Specify a directory on S3 for Hive results",
+      "kind": "checklist",
+      "summary": "“Specify a directory on S3 for Hive results” (grupo: Elastic MapReduce) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Specify a directory on S3 for Hive results” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Specify a directory on S3 for Hive results”",
+        "Nomear o risco se “Specify a directory on S3 for Hive results” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Specify a directory on S3 for Hive results” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Specify a directory on S3 for Hive results” no grupo “Elastic MapReduce” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Specify a directory on S3 for Hive results”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Specify a directory on S3 for Hive results” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Specify a directory on S3 for Hive results”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Specify a directory on S3 for Hive results” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Specify a directory on S3 for Hive results” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Specify a directory on S3 for Hive results”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Specify a directory on S3 for Hive results”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4rhjWqQZUDCT3u0lHe2MS": {
+      "title": "CloudWatch",
+      "kind": "checklist-group",
+      "summary": "“CloudWatch” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “CloudWatch” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “CloudWatch”",
+        "Nomear o risco se “CloudWatch” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “CloudWatch” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “CloudWatch” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “CloudWatch”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “CloudWatch” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “CloudWatch” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “CloudWatch”"
+        ],
+        "answer": 2,
+        "explain": "“CloudWatch” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “CloudWatch”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “CloudWatch”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "cTgCx2m28TlUc_z9NF-K1": {
+      "title": "Use CLI tools",
+      "kind": "checklist",
+      "summary": "“Use CLI tools” (grupo: CloudWatch) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use CLI tools” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use CLI tools”",
+        "Nomear o risco se “Use CLI tools” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use CLI tools” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use CLI tools” no grupo “CloudWatch” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use CLI tools” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use CLI tools” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Use CLI tools” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use CLI tools”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use CLI tools”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ceLSXaSMyYOA7slNWTecs": {
+      "title": "Use the free metrics",
+      "kind": "checklist",
+      "summary": "“Use the free metrics” (grupo: CloudWatch) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use the free metrics” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use the free metrics”",
+        "Nomear o risco se “Use the free metrics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use the free metrics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use the free metrics” no grupo “CloudWatch” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use the free metrics” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Use the free metrics” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Use the free metrics” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use the free metrics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use the free metrics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "zzwur1KJIQaDBAapkhcNF": {
+      "title": "Use the custom metrics",
+      "kind": "checklist",
+      "summary": "“Use the custom metrics” (grupo: CloudWatch) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use the custom metrics” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use the custom metrics”",
+        "Nomear o risco se “Use the custom metrics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use the custom metrics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use the custom metrics” no grupo “CloudWatch” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use the custom metrics” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use the custom metrics” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Use the custom metrics” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use the custom metrics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use the custom metrics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "t4y48MENBbYcP841NCe0l": {
+      "title": "Use detailed monitoring",
+      "kind": "checklist",
+      "summary": "“Use detailed monitoring” (grupo: CloudWatch) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use detailed monitoring” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use detailed monitoring”",
+        "Nomear o risco se “Use detailed monitoring” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use detailed monitoring” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use detailed monitoring” no grupo “CloudWatch” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use detailed monitoring” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Use detailed monitoring” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Use detailed monitoring” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use detailed monitoring”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use detailed monitoring”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "QEiUHvHB0BbRHkCR08bhb": {
+      "title": "IAM",
+      "kind": "checklist-group",
+      "summary": "“IAM” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “IAM” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “IAM”",
+        "Nomear o risco se “IAM” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “IAM” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “IAM” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “IAM” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “IAM”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “IAM”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap aws-best-practices, “IAM” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “IAM”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “IAM”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PgPMZUf_cFUgVB9K6n52N": {
+      "title": "Use IAM roles",
+      "kind": "checklist",
+      "summary": "“Use IAM roles” (grupo: IAM) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use IAM roles” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use IAM roles”",
+        "Nomear o risco se “Use IAM roles” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use IAM roles” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use IAM roles” no grupo “IAM” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use IAM roles”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use IAM roles” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use IAM roles” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use IAM roles”"
+        ],
+        "answer": 2,
+        "explain": "“Use IAM roles” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use IAM roles”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use IAM roles”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Faps_tsM5N_1h1uBtpkX0": {
+      "title": "Use multiple API keys for different purposes",
+      "kind": "checklist",
+      "summary": "“Use multiple API keys for different purposes” (grupo: IAM) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use multiple API keys for different purposes” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use multiple API keys for different purposes”",
+        "Nomear o risco se “Use multiple API keys for different purposes” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use multiple API keys for different purposes” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use multiple API keys for different purposes” no grupo “IAM” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use multiple API keys for different purposes” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use multiple API keys for different purposes” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Use multiple API keys for different purposes” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use multiple API keys for different purposes”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use multiple API keys for different purposes”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5Ll7o3Im53PGk4kDwGmNy": {
+      "title": "Use multi-factor auth for IAM users",
+      "kind": "checklist",
+      "summary": "“Use multi-factor auth for IAM users” (grupo: IAM) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use multi-factor auth for IAM users” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use multi-factor auth for IAM users”",
+        "Nomear o risco se “Use multi-factor auth for IAM users” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use multi-factor auth for IAM users” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use multi-factor auth for IAM users” no grupo “IAM” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use multi-factor auth for IAM users” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use multi-factor auth for IAM users” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Use multi-factor auth for IAM users” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use multi-factor auth for IAM users”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use multi-factor auth for IAM users”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "pg2DwhyswIKd6jFhhnnQZ": {
+      "title": "Miscellaneous",
+      "kind": "checklist-group",
+      "summary": "“Miscellaneous” no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Miscellaneous” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Miscellaneous”",
+        "Nomear o risco se “Miscellaneous” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Miscellaneous” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Miscellaneous” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Miscellaneous”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Miscellaneous”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Miscellaneous” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Miscellaneous”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Miscellaneous”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "sQuGmHIH55LGGhNOM977E": {
+      "title": "Scale horizontally",
+      "kind": "checklist",
+      "summary": "“Scale horizontally” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Scale horizontally” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Scale horizontally”",
+        "Nomear o risco se “Scale horizontally” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Scale horizontally” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Scale horizontally” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Scale horizontally”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Scale horizontally” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Scale horizontally”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Scale horizontally” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Scale horizontally” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Scale horizontally”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Scale horizontally”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uclRazte14EkVuOZvN52x": {
+      "title": "Your application may require changes to work on AWS",
+      "kind": "checklist",
+      "summary": "“Your application may require changes to work on AWS” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Your application may require changes to work on AWS” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Your application may require changes to work on AWS”",
+        "Nomear o risco se “Your application may require changes to work on AWS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Your application may require changes to work on AWS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Your application may require changes to work on AWS” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Your application may require changes to work on AWS” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Your application may require changes to work on AWS”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Your application may require changes to work on AWS”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap aws-best-practices, “Your application may require changes to work on AWS” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Your application may require changes to work on AWS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Your application may require changes to work on AWS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "LoJICWHoV34_98EHXijDu": {
+      "title": "Always be redundant across availability zones (AZs)",
+      "kind": "checklist",
+      "summary": "“Always be redundant across availability zones (AZs)” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Always be redundant across availability zones (AZs)” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Always be redundant across availability zones (AZs)”",
+        "Nomear o risco se “Always be redundant across availability zones (AZs)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Always be redundant across availability zones (AZs)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Always be redundant across availability zones (AZs)” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Always be redundant across availability zones (AZs)” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Always be redundant across availability zones (AZs)” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Always be redundant across availability zones (AZs)” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Always be redundant across availability zones (AZs)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Always be redundant across availability zones (AZs)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "_SkFwb857XN2uWJyyZdou": {
+      "title": "Be aware of AWS service limits before you deploy",
+      "kind": "checklist",
+      "summary": "“Be aware of AWS service limits before you deploy” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Be aware of AWS service limits before you deploy” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Be aware of AWS service limits before you deploy”",
+        "Nomear o risco se “Be aware of AWS service limits before you deploy” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Be aware of AWS service limits before you deploy” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Be aware of AWS service limits before you deploy” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Be aware of AWS service limits before you deploy”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Be aware of AWS service limits before you deploy” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Be aware of AWS service limits before you deploy” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Be aware of AWS service limits before you deploy”"
+        ],
+        "answer": 2,
+        "explain": "“Be aware of AWS service limits before you deploy” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Be aware of AWS service limits before you deploy”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Be aware of AWS service limits before you deploy”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "427EO5liwm_ry8KACh85_": {
+      "title": "Decide on a naming convention early, and stick to it",
+      "kind": "checklist",
+      "summary": "“Decide on a naming convention early, and stick to it” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Decide on a naming convention early, and stick to it” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Decide on a naming convention early, and stick to it”",
+        "Nomear o risco se “Decide on a naming convention early, and stick to it” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Decide on a naming convention early, and stick to it” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Decide on a naming convention early, and stick to it” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Decide on a naming convention early, and stick to it” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Decide on a naming convention early, and stick to it”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Decide on a naming convention early, and stick to it”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap aws-best-practices, “Decide on a naming convention early, and stick to it” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Decide on a naming convention early, and stick to it”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Decide on a naming convention early, and stick to it”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HeCNj_8vAKvpoSfvBGMyw": {
+      "title": "Decide on a key-management strategy from the start",
+      "kind": "checklist",
+      "summary": "“Decide on a key-management strategy from the start” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Decide on a key-management strategy from the start” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Decide on a key-management strategy from the start”",
+        "Nomear o risco se “Decide on a key-management strategy from the start” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Decide on a key-management strategy from the start” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Decide on a key-management strategy from the start” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Decide on a key-management strategy from the start” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Decide on a key-management strategy from the start”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Decide on a key-management strategy from the start”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap aws-best-practices, “Decide on a key-management strategy from the start” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Decide on a key-management strategy from the start”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Decide on a key-management strategy from the start”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ktE5s3PFLceCs_PxKcT2h": {
+      "title": "Make sure AWS is right for your workload",
+      "kind": "checklist",
+      "summary": "“Make sure AWS is right for your workload” (grupo: Miscellaneous) no roadmap AWS Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Make sure AWS is right for your workload” em uma frase no contexto de AWS Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Make sure AWS is right for your workload”",
+        "Nomear o risco se “Make sure AWS is right for your workload” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Make sure AWS is right for your workload” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Make sure AWS is right for your workload” no grupo “Miscellaneous” (roadmap aws-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Make sure AWS is right for your workload” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Make sure AWS is right for your workload”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Make sure AWS is right for your workload”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap aws-best-practices, “Make sure AWS is right for your workload” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Make sure AWS is right for your workload”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Make sure AWS is right for your workload”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/aws-best-practices",
+          "url": "https://roadmap.sh/aws-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=0%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T04:12:02.534052+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "defaultStudyId": "information-systems",
+  "studies": [
+    {
+      "id": "information-systems",
+      "title": "Sistemas de Informação",
+      "short": "SI + Grok",
+      "kind": "si",
+      "status": "ready",
+      "grade": true,
+      "sourceUrl": "https://roadmap.sh/ai/roadmap/information-systems-m21g9",
+      "tree": "data/roadmaps/information-systems-m21g9.json",
+      "topics": "data/si-topics.json",
+      "quizzes": "data/si-quizzes.json",
+      "projects": "data/projects.json",
+      "grokBridge": "data/grok-bridge.json",
+      "gradeMap": "data/grade-map.json"
+    }
+  ]
+}

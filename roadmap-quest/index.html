@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Study Quest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app.css?v=20261228b" />
+</head>
+<body>
+  <a class="skip-link" href="#view-jornada">Ir para o conteúdo</a>
+  <div class="atmosphere" aria-hidden="true"></div>
+
+  <div class="boot-screen" id="boot-screen">
+    <div class="boot-card">
+      <div class="brand">Study <span>Quest</span></div>
+      <p class="muted" id="boot-msg">Carregando aulas…</p>
+      <div class="mini-bar boot-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20"><i id="boot-fill" style="width:20%"></i></div>
+      <button type="button" class="btn btn-amber" id="boot-retry" hidden>Tentar de novo</button>
+    </div>
+  </div>
+
+  <div class="app" id="app-root" hidden>
+    <header class="nav">
+      <div class="brand">Study <span>Quest</span></div>
+      <nav class="nav-tabs" aria-label="Principal">
+        <button type="button" class="nav-btn" data-view="estudos">Estudos</button>
+        <button type="button" class="nav-btn on" data-view="jornada" aria-current="page">Estudar</button>
+        <button type="button" class="nav-btn" data-view="desafio">Desafio</button>
+        <button type="button" class="nav-btn" data-view="quiz">Quiz</button>
+        <button type="button" class="nav-btn" data-view="grade" id="nav-grade">Grade</button>
+        <button type="button" class="nav-btn" data-view="loja">Loja</button>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="nav-chip study-chip" id="study-chip" title="Trocar estudo">SI + Grok</button>
+        <span class="nav-chip" id="nav-xp">0 XP</span>
+        <button type="button" class="btn btn-ghost" id="nav-foco" title="Iniciar foco">Foco</button>
+        <div class="timer-bar" id="timer-bar" hidden>
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <strong id="timer-clock">00:00</strong>
+          <button type="button" class="btn btn-ghost" id="timer-stop">Parar</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="view-estudos" class="view">
+      <div class="studies-page">
+        <header class="quiz-hero">
+          <p class="eyebrow">Seus caminhos</p>
+          <h1>Estudos</h1>
+          <p class="lead">
+            Cada estudo tem aulas, quizzes e desafios próprios. XP, sequência e loja continuam juntos.
+          </p>
+        </header>
+        <div class="study-cards" id="study-cards"></div>
+        <section class="study-new" aria-labelledby="study-new-title">
+          <h2 id="study-new-title">Novo estudo</h2>
+          <p class="muted">
+            Cole a URL do roadmap.sh (oficial ou o personalizado em /ai/roadmap/…).
+            O app baixa o mapa público e monta a base com Wikipedia, YouTube, quizzes e um desafio por seção.
+            Para o mesmo nível da trilha de Sistemas de Informação, peça ao agente para aprofundar o estudo.
+          </p>
+          <form id="study-ingest-form" class="study-form">
+            <label for="study-url">URL do roadmap</label>
+            <input id="study-url" name="url" type="url" required placeholder="https://roadmap.sh/ai/roadmap/…" autocomplete="off" />
+            <label for="study-title">Nome (opcional)</label>
+            <input id="study-title" name="title" type="text" placeholder="Ex.: Redes" autocomplete="off" />
+            <button type="submit" class="btn btn-amber" id="study-ingest-btn">Montar estudo</button>
+          </form>
+          <p class="muted" id="study-ingest-status" role="status"></p>
+        </section>
+      </div>
+    </main>
+
+    <main id="view-jornada" class="view on">
+      <div class="study-layout">
+        <div class="study-toolbar">
+          <div>
+            <p class="eyebrow" id="study-kicker">Estudo ativo</p>
+            <strong id="study-heading">Sistemas de Informação</strong>
+          </div>
+          <label class="sr-only" for="study-switch">Trocar estudo</label>
+          <select id="study-switch" aria-label="Trocar estudo"></select>
+        </div>
+        <div class="track-switch" role="tablist" aria-label="Trilha">
+          <button type="button" class="track-btn on" role="tab" aria-selected="true" data-track="trilha0" id="track-trilha0">
+            Trilha · SI + Grok
+          </button>
+          <button type="button" class="track-btn" role="tab" aria-selected="false" data-track="catalog" id="track-catalog" title="Libera ao concluir Sistemas de Informação">
+            Catálogo roadmap.sh
+            <span class="track-lock" id="catalog-lock">🔒</span>
+          </button>
+        </div>
+
+        <div id="trilha0-pane">
+        <div class="study-grid">
+          <aside class="rail" aria-label="Seu progresso">
+            <p class="rail-kicker" id="rail-kicker">Seu progresso · 1 XP = 1 min</p>
+            <div class="rail-top">
+              <div class="ring-wrap" title="Aulas da trilha obrigatória com quiz certo">
+                <div class="ring" id="progress-ring" style="--p:0">
+                  <div class="ring-inner">
+                    <strong id="ring-pct">0%</strong>
+                    <span id="ring-sub">0 aulas</span>
+                    <span class="ring-hint" id="ring-hint">0h de ~0h</span>
+                  </div>
+                </div>
+              </div>
+              <div class="rail-top-side">
+                <div class="level-box" title="Nível sobe com XP total; gastar na loja não rebaixa">
+                  <div class="lvl-label">Nível</div>
+                  <div class="lvl" id="level-name">Estagiário</div>
+                  <div class="xp-line" id="level-xp">0 XP</div>
+                  <div class="mini-bar"><i id="level-fill" style="width:0%"></i></div>
+                </div>
+                <div class="stats">
+                  <div class="stat" title="XP livre para gastar na Loja">
+                    <label>Saldo XP</label><strong id="stat-saldo">0</strong>
+                  </div>
+                  <div class="stat" id="stat-streak-wrap" title="Dias seguidos estudando">
+                    <label>Sequência</label><strong id="stat-streak">0d</strong>
+                  </div>
+                  <div class="stat" title="Minutos estudados hoje (aulas + Foco)">
+                    <label>Hoje</label><strong id="stat-hoje">0<span class="stat-unit">min</span></strong>
+                  </div>
+                  <div class="stat" title="Minutos desta semana (seg → hoje)">
+                    <label>Semana</label><strong id="stat-semana">0<span class="stat-unit">min</span></strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="risk" id="streak-risk" hidden>Sequência em risco — estude um pouco hoje.</p>
+
+            <details class="more-stats">
+              <summary>Meta · ritmo · mapa</summary>
+              <div class="week-goal" id="week-goal" title="Meta fixa: ~10h por semana">
+                <div class="week-goal-top">
+                  <span>Meta semanal</span>
+                  <strong id="week-goal-text">0 / 600 min</strong>
+                </div>
+                <div class="mini-bar"><i id="week-goal-fill" style="width:0%"></i></div>
+                <p class="rail-hint" id="week-goal-hint">Faltam 600 min pra meta</p>
+              </div>
+              <div class="pace-box">
+                <label for="pace-range">Ritmo (só previsão)</label>
+                <div class="pace-row">
+                  <input type="range" id="pace-range" min="30" max="240" step="30" value="120" />
+                  <strong id="pace-label">2h</strong>
+                </div>
+                <p class="pace" id="pace-line">No ritmo atual, fim em —</p>
+              </div>
+              <div class="heat-head">
+                <span>Mapa de estudo</span>
+                <span class="heat-legend" aria-hidden="true">
+                  <i class="heat l0"></i><i class="heat l1"></i><i class="heat l2"></i><i class="heat l3"></i><i class="heat l4"></i>
+                </span>
+              </div>
+              <p class="rail-hint">Quanto mais escuro/âmbar o dia, mais minutos.</p>
+              <div class="heatmap-wrap">
+                <div class="heatmap" id="heatmap" role="img" aria-label="Mapa de atividade"></div>
+              </div>
+            </details>
+          </aside>
+
+          <div class="path-col">
+            <div class="section-switcher">
+              <label class="sr-only" for="section-select">Seção</label>
+              <select id="section-select" aria-label="Escolher seção"></select>
+              <p class="section-hint muted" id="section-hint"></p>
+            </div>
+            <div id="phases" class="phases"></div>
+          </div>
+
+          <section class="lesson-col" aria-label="Aula">
+            <div class="detail-panel empty-detail" id="detail">
+              <p class="muted">Escolha uma aula na lista ao lado — ou toque em Continuar.</p>
+            </div>
+          </section>
+        </div>
+        </div>
+
+        <div id="catalog-pane" hidden>
+          <header class="catalog-hero">
+            <p class="eyebrow">Depois da Trilha 0</p>
+            <h2>Catálogo roadmap.sh</h2>
+            <p class="lead muted" id="catalog-lead">
+              Roadmaps oficiais. A sugestão é opcional. Ao escolher um mapa, copie o pedido e cole no chat para montar o estudo.
+            </p>
+            <p class="muted" id="catalog-locked-msg" hidden>
+              Conclua SI + Grok Build (aulas e desafios) para desbloquear.
+            </p>
+            <div id="catalog-suggest" class="catalog-suggest" hidden></div>
+          </header>
+          <div class="catalog-layout">
+            <div id="catalog-list" class="catalog-list"></div>
+            <section class="catalog-detail" aria-label="Mapa">
+              <div id="catalog-tree" class="catalog-tree">
+                <p class="muted">Escolha um roadmap na lista.</p>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <main id="view-desafio" class="view">
+      <div class="desafio-page">
+        <header class="quiz-hero">
+          <p class="eyebrow">Validação</p>
+          <h1>Desafios</h1>
+          <p class="lead">
+            Mini-projeto por seção: você recebe a entrada, monta a estrutura com o que as aulas ensinaram,
+            sem entregar código. O resultado esperado fica oculto. O desafio passa quando todos os campos estão certos.
+          </p>
+          <div class="quiz-stats" id="desafio-stats"></div>
+        </header>
+        <div id="desafio-list" class="desafio-list"></div>
+        <div id="desafio-panel" class="desafio-panel" hidden></div>
+      </div>
+    </main>
+
+    <main id="view-quiz" class="view">
+      <div class="quiz-page">
+        <header class="quiz-hero">
+          <p class="eyebrow">Revisão</p>
+          <h1>Quiz</h1>
+          <p class="lead" id="quiz-lead">Revisão das aulas cujo quiz do gate já foi acertado.</p>
+          <div class="quiz-stats" id="quiz-stats"></div>
+          <div class="actions-row" style="border:0;padding-top:0.5rem">
+            <button type="button" class="btn btn-amber" id="quiz-start">Começar</button>
+            <button type="button" class="btn" id="quiz-reset">Reiniciar</button>
+          </div>
+        </header>
+        <div class="quiz-card" id="quiz-card" hidden></div>
+        <div class="quiz-result" id="quiz-result" hidden></div>
+      </div>
+    </main>
+
+    <main id="view-grade" class="view">
+      <div class="grade-page">
+        <header class="quiz-hero">
+          <p class="eyebrow">Faculdade</p>
+          <h1>Grade</h1>
+          <p class="lead">
+            Checklist de cobertura. A ordem de estudo continua sendo a Trilha 0. Clique numa disciplina para ver as aulas ligadas. Quando a trilha não cobre a disciplina, ela aparece como lacuna.
+          </p>
+          <div class="quiz-stats" id="grade-summary"></div>
+        </header>
+        <div id="grade-list" class="grade-list"></div>
+      </div>
+    </main>
+
+    <main id="view-loja" class="view">
+      <div class="loja">
+        <div class="saldo">
+          <h2>Saldo para gastar</h2>
+          <div class="big" id="loja-saldo">0 XP</div>
+          <div class="break" id="loja-break">1 XP = 1 min · gastar não rebaixa o nível</div>
+          <div class="estoque" id="loja-estoque"></div>
+        </div>
+        <div class="toggle-row">
+          <div>
+            <strong>Estudar antes de gastar</strong>
+            <p class="muted" style="margin:0.15rem 0 0;font-size:0.85rem">Exige 30 min no dia</p>
+          </div>
+          <button type="button" class="toggle" id="afford-toggle" aria-pressed="false" aria-label="Estudar antes de gastar"><i></i></button>
+        </div>
+
+        <div class="section-label">roadmap.sh</div>
+        <div class="sync-panel" id="sync-panel">
+          <p class="muted" style="margin:0 0 0.6rem;font-size:0.85rem">
+            Ponte local (API não oficial). Cole o cookie <code>__roadmapsh_jt__</code> só aqui no localhost — nunca no chat.
+            Login em roadmap.sh → DevTools → Application → Cookies → copie o valor.
+          </p>
+          <p id="sync-status" class="sync-status">Desconectado</p>
+          <p id="sync-meta" class="sync-meta muted">Último sync: —</p>
+          <div class="toggle-row" style="margin:0.5rem 0">
+            <div>
+              <strong>Sync ao concluir / ao abrir / ao voltar à aba</strong>
+              <p class="muted" style="margin:0.15rem 0 0;font-size:0.85rem">União de Done · fila de retry se a rede falhar</p>
+            </div>
+            <button type="button" class="toggle" id="sync-toggle" aria-pressed="false" aria-label="Sync roadmap.sh"><i></i></button>
+          </div>
+          <label class="sr-only" for="sync-token">Token JWT</label>
+          <input type="password" id="sync-token" class="sync-token" placeholder="Cole __roadmapsh_jt__ aqui" autocomplete="off" />
+          <div class="actions-row" style="border:0;padding-top:0.55rem">
+            <button type="button" class="btn btn-amber" id="sync-save">Salvar conexão</button>
+            <button type="button" class="btn" id="sync-pull">Sincronizar agora</button>
+            <button type="button" class="btn" id="sync-doctor">Diagnosticar</button>
+            <button type="button" class="btn" id="sync-disconnect">Desconectar</button>
+          </div>
+          <pre id="sync-doctor-out" class="sync-doctor-out" hidden></pre>
+        </div>
+
+        <div class="section-label">Progresso</div>
+        <div class="sync-panel">
+          <p class="muted" style="margin:0 0 0.6rem;font-size:0.85rem">
+            Se uma aula concluída voltou para “Em progresso”, reparar restaura o status
+            (sem tirar XP) e abre o quiz pendente, se houver.
+          </p>
+          <div class="actions-row" style="border:0;padding-top:0">
+            <button type="button" class="btn btn-amber" id="progress-repair">Reparar progresso</button>
+          </div>
+        </div>
+
+        <div class="section-label">Google Drive</div>
+        <div class="sync-panel">
+          <p class="muted" style="margin:0 0 0.6rem;font-size:0.85rem">
+            Opcional. No Google Cloud, crie um OAuth do tipo Aplicativo da Web,
+            com origem <code>http://localhost:8765</code> e escopo Drive.
+            Cole só o Client ID aqui. O progresso continua local se o Drive ficar desligado.
+          </p>
+          <p id="drive-status" class="sync-status">Drive não configurado</p>
+          <label class="sr-only" for="drive-client-id">Client ID do Google</label>
+          <input type="text" id="drive-client-id" class="sync-token" placeholder="Cole o Client ID .apps.googleusercontent.com" autocomplete="off" />
+          <div class="actions-row" style="border:0;padding-top:0.55rem">
+            <button type="button" class="btn" id="drive-save">Salvar Client ID</button>
+            <button type="button" class="btn btn-amber" id="drive-connect">Conectar Drive</button>
+          </div>
+        </div>
+
+        <div class="section-label">Backup do progresso</div>
+        <div class="sync-panel">
+          <p class="muted" style="margin:0 0 0.6rem;font-size:0.85rem">
+            Exporte um JSON do seu progresso (aulas, quizzes, desafios, XP) ou importe um backup.
+            Importar substitui o progresso local atual.
+          </p>
+          <div class="actions-row" style="border:0;padding-top:0">
+            <button type="button" class="btn btn-amber" id="progress-export">Exportar JSON</button>
+            <label class="btn" for="progress-import-file">Importar JSON</label>
+            <input type="file" id="progress-import-file" accept="application/json,.json" hidden />
+          </div>
+        </div>
+
+        <div class="section-label">Metas</div>
+        <div id="loja-goals"></div>
+        <div class="reward-grid" id="loja-rewards"></div>
+      </div>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div class="catalog-prompt" id="catalog-prompt" hidden role="dialog" aria-modal="true" aria-labelledby="catalog-prompt-title">
+    <div class="catalog-prompt-card">
+      <p class="eyebrow" id="catalog-prompt-kicker">Montar estudo</p>
+      <h2 id="catalog-prompt-title">Cole o pedido no chat</h2>
+      <p class="muted" id="catalog-prompt-why"></p>
+      <p>Copie o pedido e cole aqui no chat. Eu monto vídeos, Wikipedia, texto, quizzes, desafios e projetos no nível da SI.</p>
+      <code id="catalog-prompt-text"></code>
+      <div class="actions-row" style="border:0;padding-top:0.8rem">
+        <button type="button" class="btn btn-amber" id="catalog-prompt-copy">Copiar pedido</button>
+        <button type="button" class="btn" id="catalog-prompt-map">Ver o mapa</button>
+        <button type="button" class="btn" id="catalog-prompt-close">Fechar</button>
+      </div>
+    </div>
+  </div>
+  <div class="levelup" id="levelup" hidden role="dialog" aria-modal="true" aria-labelledby="levelup-name">
+    <div class="levelup-card">
+      <p class="eyebrow">Nível novo</p>
+      <h2 id="levelup-name">—</h2>
+      <p class="muted">Continue. O ritmo é o que conta.</p>
+      <button type="button" class="btn btn-amber" id="levelup-ok">Seguir</button>
+    </div>
+  </div>
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="https://apis.google.com/js/api.js" async defer></script>
+  <script src="config.js?v=20261228b"></script>
+  <script src="js/gamification.js?v=20261228b"></script>
+  <script src="js/projects.js?v=20261228b"></script>
+  <script src="js/gates.js?v=20261228b"></script>
+  <script src="js/progress-io.js?v=20261228b"></script>
+  <script src="js/catalog-ui.js?v=20261228b"></script>
+  <script src="js/quiz-ui.js?v=20261228b"></script>
+  <script src="js/roadmap-sync.js?v=20261228b"></script>
+  <script src="js/studies.js?v=20261228b"></script>
+  <script src="js/roadmap.js?v=20261228b"></script>
+  <script src="js/drive.js?v=20261228b"></script>
+  <script src="js/app.js?v=20261228b"></script>
+</body>
+</html>

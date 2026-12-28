@@ -1,0 +1,446 @@
+{
+  "sectionId": "project-and-service-management",
+  "nodes": {
+    "project-and-service-management-project-management-project-scope": {
+      "summary": "Escopo do projeto delimita entregáveis, funcionalidades e trabalho incluídos, e lista de forma explícita o que fica de fora. O escopo protege prazo e orçamento porque qualquer pedido novo precisa ser comparado a essa fronteira. Sem a lista do que está fora, a equipe aceita demanda até perder o objetivo.",
+      "learn": [
+        "Escrever os entregáveis incluídos e a lista explícita do que está fora de escopo.",
+        "Confrontar um pedido novo com essa fronteira antes de aceitar trabalho extra.",
+        "Registrar mudança de escopo com impacto em prazo, custo e aceite."
+      ],
+      "example": "O município de Rio Claro contratou o portal CidadãoJá para emitir certidão negativa e acompanhar protocolo. Emissão de RG e folha de pagamento dos servidores ficaram escritas como fora de escopo. Quando o cartório pediu o RG no portal, o gerente mostrou a fronteira e abriu pedido formal de mudança, sem tratar isso como ajuste menor.",
+      "jobBridge": "No próximo projeto, publique a lista do que entra e do que fica de fora, e use essa lista na primeira demanda extra.",
+      "check": "O que o portal CidadãoJá entrega, e o que ficou explicitamente fora de escopo?",
+      "quiz": {
+        "prompt": "O cartório pediu emissão de RG no portal CidadãoJá, que foi contratado só para certidão e protocolo. O que o escopo do projeto exige?",
+        "correct": "Tratar o RG como fora de escopo e, se for incluir, abrir mudança com impacto em prazo e custo.",
+        "wrong": [
+          "Incluir o RG no mesmo contrato porque “é só mais uma tela”.",
+          "Apagar a lista do que está fora para evitar discussão.",
+          "Medir o sucesso só pela quantidade de reuniões da semana."
+        ],
+        "explain": "Escopo delimita o que entra e o que fica de fora. Pedido extra sem mudança formal fura a fronteira combinada."
+      }
+    },
+    "project-and-service-management-project-management-work-breakdown-structures": {
+      "summary": "A EAP (estrutura analítica do projeto, WBS) decompõe o trabalho em pacotes gerenciáveis, de modo que estimativa, dono e acompanhamento fiquem claros. Cada pacote tem entrega verificável. A EAP organiza o trabalho do projeto; ela não é o cronograma nem o organograma da empresa.",
+      "learn": [
+        "Decompor o projeto em pacotes de trabalho com entrega verificável.",
+        "Atribuir dono e critério de pronto a cada pacote folha.",
+        "Usar a EAP para estimar esforço e acompanhar o que já foi concluído."
+      ],
+      "example": "A fábrica ValePeças vai implantar ponto eletrônico. A EAP parte o projeto em cadastro de funcionários, integração com a folha, instalação dos relógios, treinamento dos líderes e piloto em uma unidade. Cada pacote tem dono: RH no cadastro, TI na integração, facilities nos relógios. O gerente acompanha pacote a pacote, não um bloco único chamado “implantar ponto”.",
+      "jobBridge": "Pegue um projeto em andamento e quebre o trabalho restante em pacotes com entrega, dono e critério de pronto.",
+      "check": "Quais pacotes a EAP da ValePeças criou, e por que isso ajuda a acompanhar o ponto eletrônico?",
+      "quiz": {
+        "prompt": "A ValePeças trata “implantar ponto eletrônico” como um bloco único e ninguém sabe o que já ficou pronto. O que a EAP resolve?",
+        "correct": "Decompor o trabalho em pacotes como cadastro, integração, relógios, treino e piloto, cada um com dono e entrega.",
+        "wrong": [
+          "Trocar a EAP por uma lista de compras de café da copa.",
+          "Usar só o organograma da fábrica, sem pacotes de trabalho.",
+          "Definir apenas a data final, sem decompor o que precisa ser feito."
+        ],
+        "explain": "A EAP decompõe o trabalho em pacotes para estimar, atribuir e acompanhar. Organograma, data isolada e lista alheia ao projeto não fazem esse recorte."
+      }
+    },
+    "project-and-service-management-project-management-scheduling": {
+      "summary": "O cronograma lista marcos, atividades e entregas, com dependências, recursos e datas de início e fim. Ele mostra a ordem possível do trabalho e o caminho que empurra a data final. Data sem dependência nem recurso é só desejo.",
+      "learn": [
+        "Listar atividades, dependências, recursos e marcos com datas.",
+        "Identificar o caminho que determina a data de término.",
+        "Atualizar o cronograma quando uma atividade atrasar e mostrar o efeito nos marcos seguintes."
+      ],
+      "example": "Na implantação do ponto da ValePeças, a carga dos funcionários no RH precisa terminar antes da integração com a folha. O marco do piloto ficou em 15 de março. Quando o cadastro atrasou cinco dias, o gerente deslocou a integração e avisou que o piloto só caberia em 20 de março, porque a dependência não podia ser invertida.",
+      "jobBridge": "No próximo plano, escreva dependências e um marco; se uma atividade atrasar, recalcule a data e avise quem depende dela.",
+      "check": "Por que o atraso no cadastro da ValePeças empurrou o piloto de 15 para 20 de março?",
+      "quiz": {
+        "prompt": "O cadastro de funcionários da ValePeças atrasou e a integração da folha depende desse cadastro. O que o cronograma deve mostrar?",
+        "correct": "A dependência, o efeito no marco do piloto e a nova data possível depois do atraso.",
+        "wrong": [
+          "Manter 15 de março no cartaz, ignorando o atraso do cadastro.",
+          "Tratar cronograma como lista de aniversários da equipe.",
+          "Começar a integração antes do cadastro, porque a data do piloto é sagrada."
+        ],
+        "explain": "Cronograma combina atividades, dependências, recursos e datas. Ignorar atraso ou inverter dependência torna a data irreal."
+      }
+    },
+    "project-and-service-management-project-management-budgeting": {
+      "summary": "Orçamento do projeto é o plano de recursos e custos para entregar o escopo no período combinado: pessoas, licenças, serviços, treinamento e reserva. Ele permite comparar previsto e realizado e pedir reforço com base em número. Orçamento anual da empresa inteira é outro recorte; aqui o foco é o custo do projeto.",
+      "learn": [
+        "Montar o orçamento do projeto com itens de custo, quantidade e período.",
+        "Incluir reserva para risco conhecido e critério para usá-la.",
+        "Comparar previsto e realizado e explicar o desvio ao patrocinador."
+      ],
+      "example": "O projeto de CRM da clínica OdontoMais orçou 420 horas de consultoria, 25 licenças anuais, treinamento de 18 atendentes e reserva de 8% para ajuste de integração. No segundo mês a consultoria já tinha consumido 60% das horas com 35% do escopo; a gerente levou o desvio ao patrocinador antes de estourar o teto.",
+      "jobBridge": "Monte ou atualize o orçamento do projeto com itens, reserva e um ponto de controle de previsto versus realizado.",
+      "check": "Quais itens entraram no orçamento do CRM da OdontoMais, e por que a gerente levou o desvio ao patrocinador no segundo mês?",
+      "quiz": {
+        "prompt": "A OdontoMais precisa controlar o custo do projeto de CRM. O que um orçamento de projeto deve conter?",
+        "correct": "Horas, licenças, treinamento e reserva, com acompanhamento de previsto versus realizado.",
+        "wrong": [
+          "Só o faturamento anual da clínica, sem custo do projeto.",
+          "Uma frase “vamos gastar o necessário”, sem itens nem reserva.",
+          "A lista de ramais da recepção, que não estima recurso do projeto."
+        ],
+        "explain": "Orçamento de projeto planeja recursos e custos do escopo. Número da empresa inteira, frase vaga e lista operacional não controlam o gasto do projeto."
+      }
+    },
+    "project-and-service-management-project-management-risk-management": {
+      "summary": "Gestão de riscos identifica, avalia e prioriza incertezas que podem afetar o projeto, e define resposta: evitar, mitigar, transferir ou aceitar, com monitoramento. Risco tem probabilidade, impacto e dono. Problema já ocorrido pede tratamento; risco ainda é possibilidade.",
+      "learn": [
+        "Registrar risco com causa, probabilidade, impacto e dono.",
+        "Escolher a resposta (mitigar, evitar, transferir ou aceitar) e o gatilho de revisão.",
+        "Acompanhar os riscos prioritários nas reuniões de controle do projeto."
+      ],
+      "example": "Na ValePeças, o SDK do leitor biométrico ainda não foi liberado pelo fornecedor. O risco “integração atrasa o piloto” ficou com probabilidade alta e impacto alto; o dono é o líder de TI. A resposta foi mitigar: protótipo com leitor reserva e cláusula de multa no contrato. Toda semana o risco entra na pauta até o SDK chegar.",
+      "jobBridge": "Abra ou atualize o registro de riscos com os três maiores itens, cada um com dono, resposta e data de revisão.",
+      "check": "Qual risco a ValePeças registrou sobre o SDK, e qual resposta foi combinada?",
+      "quiz": {
+        "prompt": "O SDK biométrico da ValePeças ainda não chegou e o piloto depende dele. Qual ação é gestão de risco?",
+        "correct": "Registrar probabilidade, impacto e dono, e mitigar com leitor reserva e acompanhamento semanal.",
+        "wrong": [
+          "Esperar o piloto falhar para só então descobrir o atraso do SDK.",
+          "Apagar o risco da lista para o painel parecer verde.",
+          "Tratar risco como sinônimo de tarefa já concluída."
+        ],
+        "explain": "Gestão de riscos age sobre incerteza antes do dano. Esperar a falha, esconder o risco ou confundir com tarefa feita deixa o projeto exposto."
+      }
+    },
+    "project-and-service-management-project-management-stakeholder-management": {
+      "summary": "Gestão de partes interessadas identifica quem afeta, é afetado ou se percebe afetado pelo projeto, e planeja engajamento conforme interesse e influência. Patrocinador, usuário, fornecedor, sindicato e regulador raramente querem a mesma coisa. Sem mapa e plano de comunicação, o projeto descobre oposição tarde.",
+      "learn": [
+        "Listar partes interessadas, interesse, influência e expectativa.",
+        "Definir frequência e canal de comunicação para cada grupo crítico.",
+        "Registrar conflito de expectativa e a decisão de engajamento tomada."
+      ],
+      "example": "No ponto eletrônico da ValePeças, o RH quer fechar a folha sem retrabalho, o sindicato teme vigilância, a TI precisa de integração estável e a diretoria quer reduzir hora extra. A gerente mapeou os quatro, fez reunião com o sindicato antes do piloto e combinou com o RH um boletim quinzenal. O fornecedor dos relógios entrou no mesmo mapa, com ponto focal nomeado.",
+      "jobBridge": "Monte um mapa simples de partes interessadas do projeto atual e marque quem precisa de conversa nesta semana.",
+      "check": "Quais partes interessadas a ValePeças mapeou no ponto eletrônico, e o que foi combinado com o sindicato?",
+      "quiz": {
+        "prompt": "O sindicato da ValePeças teme o ponto eletrônico e pode travar o piloto. O que a gestão de partes interessadas pede?",
+        "correct": "Mapear interesse e influência do sindicato e engajá-lo antes do piloto, com comunicação combinada.",
+        "wrong": [
+          "Falar só com a diretoria, porque usuário e sindicato não contam.",
+          "Enviar um único e-mail genérico no dia do go-live.",
+          "Tratar stakeholder como sinônimo de computador do projeto."
+        ],
+        "explain": "Partes interessadas afetam ou são afetadas pelo projeto. Ignorar grupo influente ou comunicar tarde aumenta o risco de bloqueio."
+      }
+    },
+    "project-and-service-management-project-management-project-evaluation": {
+      "summary": "Avaliação de projeto compara o resultado obtido com o objetivo e o benefício prometidos, depois da entrega ou em marcos combinados. Entregar o sistema no prazo não prova que o benefício aconteceu. A avaliação olha indicador de resultado, uso real e lição para o próximo investimento.",
+      "learn": [
+        "Retomar o objetivo e o benefício combinados no início do projeto.",
+        "Medir o resultado após a implantação, com dado de uso e de negócio.",
+        "Concluir se o benefício foi atingido, parcial ou não atingido, e registrar a lição."
+      ],
+      "example": "Seis meses depois do portal CidadãoJá, a prefeitura mediu: a fila presencial de certidão caiu de 40 para 12 pessoas por manhã, e 70% dos pedidos passaram a sair online. O software tinha sido entregue no prazo; a avaliação mostrou que o objetivo de reduzir fila foi atingido. A meta de protocolo 100% digital ficou em 55% e virou pendência de adoção, não de código.",
+      "jobBridge": "Num projeto já entregue, compare o indicador de benefício com a linha de base e escreva se o objetivo foi atingido.",
+      "check": "O portal CidadãoJá foi entregue no prazo; o que a avaliação mediu para julgar o sucesso do projeto?",
+      "quiz": {
+        "prompt": "O portal CidadãoJá entrou no ar no prazo. A prefeitura quer saber se o projeto valeu. O que a avaliação de projeto deve comparar?",
+        "correct": "Fila presencial e uso online contra o objetivo de reduzir atendimento no balcão.",
+        "wrong": [
+          "Apenas se o cronograma original foi cumprido, sem olhar o benefício.",
+          "A quantidade de reuniões do gerente durante o projeto.",
+          "O número de slides da apresentação de encerramento."
+        ],
+        "explain": "Avaliação de projeto julga resultado contra objetivo e benefício. Prazo, reuniões e slides não mostram se a fila caiu."
+      }
+    },
+    "project-and-service-management-agile-delivery-scrum": {
+      "summary": "Scrum é um framework de trabalho em equipe com papéis, eventos e incrementos em ciclos curtos chamados sprints. Product Owner ordena valor, Scrum Master remove impedimento e o time entrega um incremento potencialmente utilizável ao fim do ciclo. Scrum organiza colaboração e inspeção; ele não é sinônimo de qualquer reunião rápida.",
+      "learn": [
+        "Nomear os papéis Scrum e o incremento esperado ao fim da sprint.",
+        "Conduzir ou participar dos eventos: planejamento, daily, revisão e retrospectiva.",
+        "Mostrar um incremento inspecionável, não só tarefas “em andamento”."
+      ],
+      "example": "O time do app MatrículaFácil trabalha em sprints de duas semanas. Na revisão, mostrou a inscrição com boleto funcionando no ambiente de homologação; a secretaria testou e pediu ajuste no comprovante. O Scrum Master tinha removido o bloqueio de acesso ao gateway no meio da sprint. A daily durou 15 minutos e tratou impedimento, não status para o diretor.",
+      "jobBridge": "Na próxima sprint, deixe explícitos o objetivo, o incremento demonstrável e quem é PO, Scrum Master e time.",
+      "check": "O que o time da MatrículaFácil mostrou na revisão da sprint, e qual impedimento o Scrum Master removeu?",
+      "quiz": {
+        "prompt": "O time da MatrículaFácil termina duas semanas de trabalho. O que caracteriza Scrum neste ciclo?",
+        "correct": "Entregar um incremento inspecionável na revisão, com papéis e eventos do framework.",
+        "wrong": [
+          "Fazer daily de uma hora para reportar status ao diretor, sem incremento.",
+          "Trabalhar sem Product Owner e sem objetivo de sprint.",
+          "Chamar de Scrum qualquer lista de tarefas no quadro, sem ciclo nem revisão."
+        ],
+        "explain": "Scrum combina papéis, eventos e incremento em sprint. Daily alongada, ausência de PO e quadro sem ciclo não formam o framework."
+      }
+    },
+    "project-and-service-management-agile-delivery-kanban": {
+      "summary": "Kanban visualiza o fluxo de trabalho, limita o trabalho em andamento (WIP) e busca equilibrar demanda com capacidade. O quadro mostra gargalo; o limite de WIP impede começar demais e terminar de menos. Kanban melhora o fluxo contínuo; ele não exige sprint fechada como o Scrum.",
+      "learn": [
+        "Desenhar as colunas do fluxo real, da entrada à entrega.",
+        "Definir limite de WIP na coluna que acumula trabalho.",
+        "Medir tempo de ciclo e atacar o gargalo visível no quadro."
+      ],
+      "example": "A central de chamados da prefeitura de Aurora via 27 tickets “em atendimento” e quase nenhum fechado no dia. O time limitou essa coluna a 5 cartões. Quem terminava puxava o próximo da fila; em duas semanas o tempo médio de ciclo caiu de 9 para 4 dias, porque o gargalo da análise jurídica ficou óbvio no quadro.",
+      "jobBridge": "No fluxo atual, limite o WIP da coluna mais inchada e acompanhe o tempo de ciclo por uma semana.",
+      "check": "O que mudou na central de Aurora quando o WIP de “em atendimento” foi limitado a 5?",
+      "quiz": {
+        "prompt": "A central de Aurora começa muitos chamados e termina poucos. Qual prática é Kanban?",
+        "correct": "Visualizar o fluxo, limitar WIP em atendimento e puxar trabalho só quando houver capacidade.",
+        "wrong": [
+          "Abrir quantos chamados couberem no quadro, sem limite.",
+          "Esconder a coluna de gargalo para o quadro parecer limpo.",
+          "Trocar Kanban por uma sprint obrigatória, sem olhar o fluxo contínuo da central."
+        ],
+        "explain": "Kanban equilibra demanda e capacidade com fluxo visível e limite de WIP. Começar sem limite e esconder gargalo piora o ciclo."
+      }
+    },
+    "project-and-service-management-agile-delivery-iteration-planning": {
+      "summary": "Planejamento da iteração escolhe, dentro de um timebox, o trabalho que cabe na capacidade do time e avança a meta do ciclo. Entram itens prontos para desenvolvimento, estimativa de esforço e critério de pronto. O timebox limita o tempo; o plano limita o compromisso.",
+      "learn": [
+        "Definir a meta da iteração e a capacidade disponível no timebox.",
+        "Selecionar itens prontos que cabem nessa capacidade.",
+        "Recusar item sem critério de pronto ou que estoura a capacidade combinada."
+      ],
+      "example": "Na planning da MatrículaFácil, o time tem 10 dias úteis e duas pessoas de férias em três desses dias. A meta é liberar a inscrição com boleto. Entraram quatro itens já refinados; o relatório gerencial ficou de fora porque não tinha critério de aceite e estouraria a capacidade. O timebox da sprint continua em duas semanas, mesmo com pedido extra da secretaria.",
+      "jobBridge": "Na próxima planning, escreva meta, capacidade real e a lista do que fica de fora por falta de pronto ou de espaço.",
+      "check": "Por que o relatório gerencial ficou fora da iteração da MatrículaFácil?",
+      "quiz": {
+        "prompt": "A MatrículaFácil começa a iteração com capacidade reduzida por férias. O que o planejamento da iteração deve fazer?",
+        "correct": "Escolher itens prontos que cabem na capacidade do timebox e deixar de fora o que não tem aceite ou espaço.",
+        "wrong": [
+          "Aceitar todos os pedidos da secretaria para “não dizer não”.",
+          "Planejar sem meta, só empurrando cartões para a sprint.",
+          "Esticar o timebox sempre que um item não couber, sem revisar capacidade."
+        ],
+        "explain": "Planning da iteração cabe o trabalho na capacidade do timebox. Aceitar tudo, planejar sem meta ou esticar o ciclo sem critério quebra o compromisso."
+      }
+    },
+    "project-and-service-management-agile-delivery-backlog-management": {
+      "summary": "Gestão do backlog do produto mantém uma lista ordenada de funcionalidades e melhorias que o produto deve ter, com valor, ordem e refinamento. O backlog pertence ao produto, não à agenda pessoal de alguém. Itens sobem, descem, partem e saem conforme aprendizado e prioridade.",
+      "learn": [
+        "Ordenar o backlog do produto por valor e dependência, com itens refinados no topo.",
+        "Partir item grande demais para caber numa iteração.",
+        "Remover ou rebaixar item que deixou de servir ao produto."
+      ],
+      "example": "O backlog do app AgendaSUS lista: confirmar consulta por SMS, remarcar pela unidade, relatório de absenteísmo e integração com o prontuário. O Product Owner subiu o SMS porque a falta às consultas está em 22%, partiu a integração em dois itens e tirou o “app de aniversário dos servidores”, que não é funcionalidade deste produto. A lista pessoal de tarefas da desenvolvedora ficou fora do backlog.",
+      "jobBridge": "Abra o backlog do produto e confira ordem, tamanho e se há item pessoal ou de outro produto misturado.",
+      "check": "Por que o SMS subiu no backlog do AgendaSUS, e o que ficou de fora por não ser item do produto?",
+      "quiz": {
+        "prompt": "O AgendaSUS tem falta de 22% às consultas e um item “app de aniversário dos servidores” no meio da lista. O que a gestão do backlog do produto faz?",
+        "correct": "Sobe a confirmação por SMS, parte itens grandes e remove o que não pertence a este produto.",
+        "wrong": [
+          "Tratar o backlog como lista pessoal de afazeres da desenvolvedora.",
+          "Manter todos os itens na ordem de chegada, sem prioridade de produto.",
+          "Apagar o backlog e trabalhar só por pedido oral do dia."
+        ],
+        "explain": "Backlog do produto é a lista ordenada de funcionalidades do produto. Agenda pessoal, ordem de chegada e pedido oral não gerenciam esse artefato."
+      }
+    },
+    "project-and-service-management-agile-delivery-retrospectives": {
+      "summary": "Retrospectiva é o olhar estruturado do time sobre o próprio jeito de trabalhar no ciclo que passou, para melhorar o próximo. Discute processo, colaboração e ferramenta, e sai com poucas ações concretas. Revisão de produto olha o incremento com o cliente; retrospectiva olha o time.",
+      "learn": [
+        "Conduzir a retrospectiva com fatos do ciclo, não com culpa pessoal.",
+        "Escolher poucas ações de melhoria, com dono e prazo.",
+        "Revisar na retrospectiva seguinte se a ação anterior aconteceu."
+      ],
+      "example": "Depois da sprint em que o deploy da MatrículaFácil quebrou a inscrição, o time fez retrospectiva de 45 minutos. O fato: ninguém rodou o teste de fumaça porque o ambiente de homologação estava compartilhado com outro projeto. A ação: reservar a homologação nas duas horas antes do deploy, dona a Scrum Master, até a próxima sprint. Na retrospectiva seguinte conferiram que a reserva aconteceu.",
+      "jobBridge": "Na próxima retrospectiva, saia com no máximo duas ações, cada uma com dono, e revise-as no ciclo seguinte.",
+      "check": "Qual causa o time da MatrículaFácil identificou para o deploy quebrado, e qual ação combinou?",
+      "quiz": {
+        "prompt": "O deploy da MatrículaFácil quebrou a inscrição na sprint. O que a retrospectiva deve produzir?",
+        "correct": "Fatos do jeito de trabalhar, poucas ações com dono e revisão dessas ações no ciclo seguinte.",
+        "wrong": [
+          "Uma lista de culpados, sem mudança de processo.",
+          "A demonstração do incremento para a secretaria, que é revisão de produto.",
+          "Um discurso motivacional sem ação nem prazo."
+        ],
+        "explain": "Retrospectiva melhora o processo do time com ações concretas. Caça às bruxas, demo com o cliente e discurso vazio não fecham o ciclo de melhoria."
+      }
+    },
+    "project-and-service-management-agile-delivery-product-ownership": {
+      "summary": "Product ownership define visão e prioridade do backlog para o time construir sempre a próxima fatia de maior valor. O Product Owner decide ordem e aceite, protege o time de demanda paralela e diz não a pedido que dilui o objetivo. Vários “donos” conflitantes deixam o produto sem direção.",
+      "learn": [
+        "Declarar a visão do produto e o objetivo do ciclo em linguagem de valor.",
+        "Ordenar o backlog e recusar pedido que não serve a essa prioridade.",
+        "Aceitar ou devolver incremento com base no critério combinado."
+      ],
+      "example": "No AgendaSUS, o marketing pediu um banner de campanha no meio da sprint, enquanto o fluxo de pagamento da taxa de exame ainda falhava. A Product Owner manteve o pagamento no topo, explicou o custo de atraso da taxa e colocou o banner mais abaixo, com data. Na revisão, ela recusou a tela de pagamento porque o boleto não gerava código válido.",
+      "jobBridge": "Quando chegar pedido paralelo, compare com a prioridade do produto e registre a decisão de ordem ou de recusa.",
+      "check": "Por que a Product Owner do AgendaSUS manteve o pagamento à frente do banner de marketing?",
+      "quiz": {
+        "prompt": "O marketing pede banner urgente enquanto o pagamento da taxa do AgendaSUS falha. O que o product ownership exige?",
+        "correct": "Manter a prioridade no fluxo que gera valor e prejuízo agora, e ordenar o banner depois, com aceite baseado no critério.",
+        "wrong": [
+          "Aceitar o banner na hora porque o pedido veio de outra gerência.",
+          "Deixar cada desenvolvedor escolher a própria prioridade.",
+          "Aprovar o incremento de pagamento mesmo com boleto inválido, para cumprir a data."
+        ],
+        "explain": "Product ownership guarda visão, ordem e aceite. Pedido paralelo, prioridade fragmentada e aceite frouxo desviam o produto."
+      }
+    },
+    "project-and-service-management-agile-delivery-delivery-metrics": {
+      "summary": "Métricas de entrega acompanham o fluxo e o resultado do time: tempo de ciclo, throughput, previsibilidade, taxa de falha de mudança. Elas servem para melhorar o sistema de trabalho. Contar linhas de código ou horas sentadas mede esforço aparente, não entrega.",
+      "learn": [
+        "Escolher métricas de fluxo e de qualidade da entrega, com definição clara.",
+        "Acompanhar a tendência por várias iterações, sem punir pessoa por um número isolado.",
+        "Usar a métrica para achar gargalo ou instabilidade, e combinar uma ação."
+      ],
+      "example": "O time do AgendaSUS media “pontos por pessoa” e a fila de homologação crescia. Passou a acompanhar tempo de ciclo do item, itens concluídos por semana e percentual de deploys que precisaram de rollback. Em quatro semanas o ciclo estava estável em 6 dias e o rollback caiu depois de incluir teste de fumaça; a meta de pontos individuais foi aposentada.",
+      "jobBridge": "Troque uma métrica de vaidade do time por tempo de ciclo ou taxa de falha, e acompanhe a tendência por algumas semanas.",
+      "check": "Quais métricas de entrega o AgendaSUS passou a acompanhar, e o que elas revelaram sobre o fluxo?",
+      "quiz": {
+        "prompt": "O time do AgendaSUS quer melhorar a entrega, mas hoje só conta pontos por pessoa. Qual conjunto é métrica de entrega útil?",
+        "correct": "Tempo de ciclo, itens concluídos por semana e percentual de deploy com rollback.",
+        "wrong": [
+          "Linhas de código por desenvolvedor no mês.",
+          "Horas de cadeira ocupada, sem item entregue.",
+          "Número de reuniões convocadas, sem olhar fluxo nem falha."
+        ],
+        "explain": "Métrica de entrega olha fluxo e qualidade do que chega ao uso. Linha de código, hora sentada e quantidade de reunião não medem entrega."
+      }
+    },
+    "project-and-service-management-it-service-management-service-strategy": {
+      "summary": "Estratégia de serviço, no ciclo de vida ITIL, define quais serviços de TI a organização vai oferecer, para quem, com qual valor e a que custo. É a etapa de portfólio, demanda e posicionamento do serviço, antes de desenhar detalhe técnico. ITIL como um todo é o conjunto de práticas; esta aula é só a estratégia.",
+      "learn": [
+        "Listar serviços candidatos, público, valor esperado e custo de oferecer.",
+        "Decidir o que entra, o que fica de fora e o que será descontinuado no portfólio.",
+        "Ligar a escolha de serviço à demanda real do negócio, não só à tecnologia disponível."
+      ],
+      "example": "A Universidade Serra Alta revisou o portfólio de TI: e-mail institucional, ambiente de aprendizagem e VPN para pesquisa entram como serviços oficiais; hospedar site pessoal de professor ficou de fora por custo e suporte. A estratégia registrou quem usa cada serviço, o valor para ensino e pesquisa, e o teto de investimento do ano. Desenho de SLA e compra de servidor ficaram para as etapas seguintes.",
+      "jobBridge": "Pegue um pedido de “mais um sistema” e escreva público, valor, custo e se ele entra no portfólio de serviços.",
+      "check": "Quais serviços a Serra Alta manteve no portfólio, e o que ficou de fora na estratégia?",
+      "quiz": {
+        "prompt": "A Serra Alta precisa decidir quais serviços de TI oferecer no próximo ano. O que a estratégia de serviço faz?",
+        "correct": "Definir portfólio, público, valor e custo, incluindo o que não será oferecido.",
+        "wrong": [
+          "Configurar o firewall da VPN, atividade de desenho ou operação, não de estratégia.",
+          "Reiniciar o servidor do ambiente de aprendizagem no meio da aula.",
+          "Tratar estratégia de serviço como sinônimo de todo o ITIL, sem decidir o portfólio."
+        ],
+        "explain": "Estratégia de serviço escolhe o que oferecer, para quem e com qual valor. Configuração, incidente e a definição genérica de ITIL são outros recortes."
+      }
+    },
+    "project-and-service-management-it-service-management-service-design": {
+      "summary": "Desenho de serviço, no ciclo ITIL, especifica como o serviço novo ou alterado será entregue: requisitos, arquitetura, capacidade, disponibilidade, segurança, catálogo, fornecedor e suporte. O desenho traduz a estratégia em um serviço operável. Ainda não é a passagem para produção nem o dia a dia do atendimento.",
+      "learn": [
+        "Escrever requisitos de nível de serviço, capacidade, segurança e suporte.",
+        "Desenhar componentes, dependências e papéis de quem opera o serviço.",
+        "Publicar a ficha do serviço no catálogo antes da transição."
+      ],
+      "example": "Com a VPN aprovada na estratégia, a Serra Alta desenhou o serviço: autenticação com conta institucional, disponibilidade 99,5% em período letivo, capacidade para 2.000 sessões, criptografia, fila de suporte N1 e N2, e contrato com o provedor de link. A ficha entrou no catálogo com horário de atendimento e exclusão explícita de uso recreativo. Cutover e plantão começam só depois desse desenho.",
+      "jobBridge": "Para um serviço novo, rascunhe SLA, capacidade, segurança, suporte e a ficha de catálogo antes de falar em data de go-live.",
+      "check": "Quais requisitos a Serra Alta definiu no desenho da VPN, e o que ainda não começou nesta etapa?",
+      "quiz": {
+        "prompt": "A VPN da Serra Alta já foi escolhida no portfólio e ainda não está em produção. O que o desenho de serviço deve produzir?",
+        "correct": "Requisitos de disponibilidade, capacidade, segurança, suporte, fornecedor e ficha de catálogo.",
+        "wrong": [
+          "A decisão de oferecer ou não a VPN, que pertence à estratégia.",
+          "O atendimento do chamado de senha da VPN já em operação.",
+          "Apenas o nome ITIL, sem especificar como o serviço será entregue."
+        ],
+        "explain": "Desenho especifica como o serviço será entregue e suportado. Escolha de portfólio, atendimento do dia a dia e o rótulo ITIL não substituem essa especificação."
+      }
+    },
+    "project-and-service-management-it-service-management-service-transition": {
+      "summary": "Transição de serviço, no ciclo ITIL, leva o serviço desenhado para o ambiente real: construção, teste, treinamento, gestão de mudança, conhecimento e cutover, com plano de volta atrás. O objetivo é entrar em produção com risco controlado e operação preparada. Estratégia e desenho já aconteceram; operação contínua ainda não começou.",
+      "learn": [
+        "Planejar teste, treinamento, comunicação e janela de cutover.",
+        "Preparar critério de go/no-go e plano de rollback.",
+        "Transferir conhecimento e runbook para quem vai operar o serviço."
+      ],
+      "example": "A Serra Alta ia desligar o ambiente antigo de aprendizagem na sexta. A transição incluiu teste de carga com 1.500 alunos, treino dos monitores, comunicação aos coordenadores, janela sábado 6h, critério de go se o login e o envio de tarefa passassem, e rollback para o ambiente antigo até domingo 18h. O runbook foi entregue ao plantão; a operação contínua começa depois da virada aceita.",
+      "jobBridge": "Antes do próximo go-live, escreva testes, treino, janela, critério de go/no-go e rollback, e confirme que a operação recebeu o runbook.",
+      "check": "Quais critérios de go e de rollback a Serra Alta definiu na transição do ambiente de aprendizagem?",
+      "quiz": {
+        "prompt": "O novo ambiente de aprendizagem da Serra Alta está desenhado e precisa entrar no ar no fim de semana. O que a transição de serviço exige?",
+        "correct": "Teste, treino, comunicação, cutover com critério de go/no-go e plano de rollback, com runbook para a operação.",
+        "wrong": [
+          "Só decidir que o ambiente de aprendizagem faz parte do portfólio.",
+          "Redesenhar o SLA do zero no meio do cutover, sem plano de volta.",
+          "Deixar o plantão descobrir o sistema sozinho na segunda de manhã."
+        ],
+        "explain": "Transição coloca o serviço em produção com risco controlado e operação preparada. Estratégia, redesenho tardio e improviso no plantão não cumprem essa etapa."
+      }
+    },
+    "project-and-service-management-it-service-management-service-operation": {
+      "summary": "Operação de serviço, no ciclo ITIL, é o dia a dia do serviço já em produção: cumprir o nível combinado, atender usuário, monitorar, executar rotina e restaurar o serviço quando falha. É a etapa em que o valor prometido se realiza de fato. Não é o desenho nem a virada; é a sustentação contínua.",
+      "learn": [
+        "Operar o serviço conforme catálogo, horário e nível combinado.",
+        "Monitorar disponibilidade e fila de atendimento no dia a dia.",
+        "Executar rotinas e escalar quando o serviço sai da faixa operacional."
+      ],
+      "example": "Com o ambiente de aprendizagem no ar, a operação da Serra Alta acompanha login, envio de tarefa e fila N1 das 7h às 23h no período letivo. Toda manhã o plantão confere o painel de disponibilidade, responde chamado de senha e escala falha de envio para N2. Backup noturno e relatório semanal de SLA fazem parte da rotina; mudança grande volta para transição.",
+      "jobBridge": "No serviço que você sustenta, confira horário, nível combinado, rotina diária e caminho de escalonamento.",
+      "check": "O que a operação da Serra Alta faz no dia a dia do ambiente de aprendizagem já em produção?",
+      "quiz": {
+        "prompt": "O ambiente de aprendizagem da Serra Alta já está em produção. O que caracteriza a operação de serviço?",
+        "correct": "Sustentar disponibilidade, atendimento e rotinas para cumprir o nível combinado no dia a dia.",
+        "wrong": [
+          "Decidir se o serviço deve existir no portfólio.",
+          "Especificar pela primeira vez capacidade e segurança do serviço.",
+          "Fazer só o cutover do sábado, sem sustentação depois."
+        ],
+        "explain": "Operação é a sustentação contínua do serviço em produção. Portfólio, desenho e cutover pertencem a outras etapas do ciclo."
+      }
+    },
+    "project-and-service-management-it-service-management-incident-management": {
+      "summary": "Incidente é interrupção ou queda de qualidade de um serviço. Gestão de incidentes restaura o serviço o mais rápido possível, com registro, prioridade, comunicação e solução de contorno quando preciso. O foco é devolver o uso; achar a causa raiz definitiva é outro processo.",
+      "learn": [
+        "Registrar o incidente com impacto, urgência, prioridade e serviço afetado.",
+        "Aplicar contorno para restaurar o uso dentro do prazo combinado.",
+        "Comunicar status ao usuário e encerrar só quando o serviço voltar."
+      ],
+      "example": "Às 19h da véspera da prova, o ambiente de aprendizagem da Serra Alta parou de aceitar login. A central abriu incidente P1, avisou coordenadores, ativou o login de contingência e restaurou o acesso em 38 minutos. A causa ainda não estava clara; o importante naquela hora era a prova poder começar. A investigação longa ficou para depois da restauração.",
+      "jobBridge": "No próximo chamado de serviço fora do ar, registre prioridade, aplique contorno e meça o tempo até restaurar o uso.",
+      "check": "O que a central da Serra Alta fez para tratar o incidente de login na véspera da prova?",
+      "quiz": {
+        "prompt": "O ambiente de aprendizagem caiu na véspera da prova. Qual ação é gestão de incidentes?",
+        "correct": "Abrir incidente prioritário, comunicar, aplicar contorno e restaurar o login o mais rápido possível.",
+        "wrong": [
+          "Esperar a causa raiz completa antes de devolver o acesso aos alunos.",
+          "Fechar o chamado sem testar se o login voltou.",
+          "Tratar o caso só como projeto novo de substituição do ambiente, sem restaurar o serviço agora."
+        ],
+        "explain": "Incidente pede restauração rápida do serviço. Investigação longa, encerramento sem teste e projeto novo não devolvem o uso na hora da prova."
+      }
+    },
+    "project-and-service-management-it-service-management-problem-management": {
+      "summary": "Gestão de problemas busca a causa raiz de incidentes, sobretudo os recorrentes, e remove essa causa para o incidente não voltar. Pode haver solução de contorno conhecida enquanto a causa é tratada. Restaurar o serviço no calor do incidente não encerra o problema.",
+      "learn": [
+        "Agrupar incidentes repetidos e abrir registro de problema.",
+        "Investigar causa raiz com evidência, não só com o sintoma.",
+        "Implementar correção definitiva ou erro conhecido com contorno documentado."
+      ],
+      "example": "O ambiente de aprendizagem da Serra Alta caía toda segunda às 8h, e o incidente era restaurado com reinício. A gestão de problemas cruzou os registros: o job de backup das 7h50 travava o banco. A causa foi o agendamento do backup; o job mudou para 2h, o erro conhecido ficou documentado e as quedas de segunda pararam. O reinício das 8h deixou de ser a “solução”.",
+      "jobBridge": "Se o mesmo incidente voltar, abra problema, junte evidências e trate a causa, em vez de só repetir o contorno.",
+      "check": "Qual causa raiz a Serra Alta encontrou para as quedas de segunda, e o que mudou depois da correção?",
+      "quiz": {
+        "prompt": "O ambiente de aprendizagem cai toda segunda às 8h e volta após reinício. O que a gestão de problemas deve fazer?",
+        "correct": "Investigar a causa raiz dos incidentes repetidos e eliminar o job de backup que trava o banco.",
+        "wrong": [
+          "Continuar só reiniciando o servidor toda segunda, sem investigar.",
+          "Tratar cada queda como incidente isolado e nunca abrir problema.",
+          "Encerrar o caso quando o login volta, mesmo com a causa intacta."
+        ],
+        "explain": "Problema remove a causa para o incidente não recorrer. Contorno repetido restaura o momento e deixa a falha voltar."
+      }
+    },
+    "project-and-service-management-it-service-management-change-enablement": {
+      "summary": "Habilitação de mudança (change enablement) avalia, autoriza e acompanha alterações no serviço para obter benefício com risco aceitável. Há mudança padrão pré-aprovada, normal com avaliação e emergencial com rito mais curto. O objetivo é mudar com controle: impacto, janela, comunicação e rollback.",
+      "learn": [
+        "Classificar a mudança como padrão, normal ou emergencial.",
+        "Avaliar risco, impacto, janela, comunicação e plano de rollback antes de autorizar.",
+        "Registrar o resultado da mudança e acionar rollback se o serviço degradar."
+      ],
+      "example": "A Serra Alta pediu mudança na regra do firewall para liberar o laboratório de pesquisa à VPN. A mudança normal passou por avaliação de segurança, janela domingo 7h, aviso aos pesquisadores e rollback da regra anterior. No domingo o acesso falhou para um grupo; o time reverteu em 20 minutos e reagendou. A troca rotineira de senha de serviço, já pré-aprovada, segue o rito padrão, sem o mesmo comitê.",
+      "jobBridge": "Na próxima alteração em produção, classifique o tipo de mudança e anexe impacto, janela, comunicação e rollback antes de executar.",
+      "check": "Como a Serra Alta tratou a mudança do firewall, e o que fez quando o acesso falhou no domingo?",
+      "quiz": {
+        "prompt": "A Serra Alta vai alterar o firewall da VPN no fim de semana. O que a habilitação de mudança exige?",
+        "correct": "Avaliar risco e impacto, autorizar, executar na janela com comunicação e rollback se o serviço degradar.",
+        "wrong": [
+          "Alterar a regra em horário de aula, sem aviso nem plano de volta.",
+          "Tratar toda mudança como emergencial para pular a avaliação.",
+          "Fazer a mudança e só registrar depois, se alguém reclamar."
+        ],
+        "explain": "Change enablement controla risco da alteração. Improviso em horário crítico, abuso do rito emergencial e registro tardio aumentam incidente."
+      }
+    }
+  }
+}

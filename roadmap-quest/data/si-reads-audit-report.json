@@ -1,0 +1,251 @@
+{
+  "scanned": 343,
+  "ok": 324,
+  "noReads": 0,
+  "noWiki": 0,
+  "paid": 0,
+  "mismatch": 19,
+  "thinLt2": 0,
+  "humNoOfficial": 0,
+  "noReadsSample": [],
+  "noWikiSample": [],
+  "paidSample": [],
+  "mismatchSample": [
+    {
+      "id": "foundations-core-concepts-systems",
+      "title": "Systems",
+      "sectionId": "foundations",
+      "primary": "System",
+      "all": [
+        "Information system",
+        "Data",
+        "System"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "System"
+    },
+    {
+      "id": "foundations-core-concepts-boundaries",
+      "title": "Boundaries",
+      "sectionId": "foundations",
+      "primary": "Systems theory",
+      "all": [
+        "Information system",
+        "Data",
+        "Systems theory"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Systems theory"
+    },
+    {
+      "id": "system-design-architecture-patterns-hybrid-architecture",
+      "title": "Hybrid Architecture",
+      "sectionId": "system-design",
+      "primary": "Cloud computing",
+      "all": [
+        "Cloud computing"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Cloud computing"
+    },
+    {
+      "id": "software-development-application-integration-application-programming-interfaces",
+      "title": "Application Programming Interfaces",
+      "sectionId": "software-development",
+      "primary": "API",
+      "all": [
+        "API"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "API"
+    },
+    {
+      "id": "infrastructure-computing-platforms-containers",
+      "title": "Containers",
+      "sectionId": "infrastructure",
+      "primary": "OS-level virtualization",
+      "all": [
+        "Computer network",
+        "Virtualization",
+        "OS-level virtualization",
+        "Cloud computing"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "OS-level virtualization"
+    },
+    {
+      "id": "infrastructure-networks-connectivity-planning",
+      "title": "Connectivity Planning",
+      "sectionId": "infrastructure",
+      "primary": "Computer network",
+      "all": [
+        "Virtualization",
+        "Computer network",
+        "Cloud computing"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Computer network"
+    },
+    {
+      "id": "analytics-and-decision-support-business-intelligence-olap",
+      "title": "OLAP",
+      "sectionId": "analytics-and-decision-support",
+      "primary": "Online analytical processing",
+      "all": [
+        "Decision support system",
+        "Data visualization",
+        "Online analytical processing",
+        "Business intelligence"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Online analytical processing"
+    },
+    {
+      "id": "analytics-and-decision-support-artificial-intelligence-model-evaluation",
+      "title": "Model Evaluation",
+      "sectionId": "analytics-and-decision-support",
+      "primary": "Cross-validation (statistics)",
+      "all": [
+        "Decision support system",
+        "Data visualization",
+        "Cross-validation (statistics)",
+        "Business intelligence"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Cross-validation (statistics)"
+    },
+    {
+      "id": "project-and-service-management-agile-delivery-iteration-planning",
+      "title": "Iteration Planning",
+      "sectionId": "project-and-service-management",
+      "primary": "Timeboxing",
+      "all": [
+        "Project management",
+        "Agile software development",
+        "Timeboxing",
+        "ITIL"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Timeboxing"
+    },
+    {
+      "id": "project-and-service-management-it-service-management-service-strategy",
+      "title": "Service Strategy",
+      "sectionId": "project-and-service-management",
+      "primary": "ITIL",
+      "all": [
+        "Project management",
+        "Agile software development",
+        "ITIL"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "ITIL"
+    },
+    {
+      "id": "project-and-service-management-it-service-management-service-design",
+      "title": "Service Design",
+      "sectionId": "project-and-service-management",
+      "primary": "ITIL",
+      "all": [
+        "Project management",
+        "Agile software development",
+        "ITIL"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "ITIL"
+    },
+    {
+      "id": "project-and-service-management-it-service-management-service-transition",
+      "title": "Service Transition",
+      "sectionId": "project-and-service-management",
+      "primary": "ITIL",
+      "all": [
+        "Project management",
+        "Agile software development",
+        "ITIL"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "ITIL"
+    },
+    {
+      "id": "project-and-service-management-it-service-management-service-operation",
+      "title": "Service Operation",
+      "sectionId": "project-and-service-management",
+      "primary": "ITIL",
+      "all": [
+        "Project management",
+        "Agile software development",
+        "ITIL"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "ITIL"
+    },
+    {
+      "id": "implementation-and-operations-system-operations-operational-documentation",
+      "title": "Operational Documentation",
+      "sectionId": "implementation-and-operations",
+      "primary": "Runbook",
+      "all": [
+        "Runbook"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Runbook"
+    },
+    {
+      "id": "implementation-and-operations-reliability-engineering-resilience",
+      "title": "Resilience",
+      "sectionId": "implementation-and-operations",
+      "primary": "High availability",
+      "all": [
+        "High availability"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "High availability"
+    },
+    {
+      "id": "governance-and-strategy-it-governance-performance-oversight",
+      "title": "Performance Oversight",
+      "sectionId": "governance-and-strategy",
+      "primary": "Corporate governance of information technology",
+      "all": [
+        "Corporate governance of information technology"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Corporate governance of information technology"
+    },
+    {
+      "id": "governance-and-strategy-digital-strategy-investment-planning",
+      "title": "Investment Planning",
+      "sectionId": "governance-and-strategy",
+      "primary": "Capital budgeting",
+      "all": [
+        "Capital budgeting"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Capital budgeting"
+    },
+    {
+      "id": "governance-and-strategy-ethics-and-sustainability-environmental-impact",
+      "title": "Environmental Impact",
+      "sectionId": "governance-and-strategy",
+      "primary": "Green computing",
+      "all": [
+        "Green computing"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Green computing"
+    },
+    {
+      "id": "governance-and-strategy-ethics-and-sustainability-workforce-impacts",
+      "title": "Workforce Impacts",
+      "sectionId": "governance-and-strategy",
+      "primary": "Technological unemployment",
+      "all": [
+        "Technological unemployment"
+      ],
+      "reason": "title-wiki-mismatch",
+      "factWiki": "Technological unemployment"
+    }
+  ],
+  "thinSample": []
+}

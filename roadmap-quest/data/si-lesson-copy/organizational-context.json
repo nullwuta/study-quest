@@ -1,0 +1,446 @@
+{
+  "sectionId": "organizational-context",
+  "nodes": {
+    "organizational-context-business-fundamentals-organizational-structures": {
+      "summary": "A estrutura organizacional define como o trabalho é dividido, coordenado e supervisionado para atingir os objetivos da empresa. Ela estabelece hierarquia, amplitude de controle e quem participa de cada decisão. Modelos comuns incluem funcional, divisional, matricial e em rede; cada um muda o fluxo de autoridade e de informação. Em SI, a estrutura revela quem aprova requisitos, quem opera o sistema e onde a comunicação trava.",
+      "learn": [
+        "Desenhar o organograma do setor e marcar a cadeia de comando até o patrocinador do sistema",
+        "Classificar a estrutura vigente (funcional, divisional, matricial ou híbrida) com um exemplo real de decisão",
+        "Apontar um ponto em que a estrutura atual atrasa a passagem de informação entre áreas"
+      ],
+      "example": "Numa rede de clínicas, o diretor clínico responde ao conselho, enquanto cada unidade tem administrador próprio. O pedido de um prontuário eletrônico precisa da assinatura do diretor clínico e do financeiro corporativo; a TI da unidade não pode fechar escopo sozinha. Enquanto isso não fica claro, o fornecedor recebe três versões conflitantes do mesmo requisito.",
+      "jobBridge": "Antes da reunião de kickoff do próximo sistema, desenhe o organograma das áreas afetadas e marque quem aprova orçamento, quem opera no dia a dia e quem só precisa ser informado.",
+      "check": "Quem, na estrutura desta organização, tem autoridade para mudar o escopo de um sistema e quem apenas executa o processo?",
+      "quiz": {
+        "prompt": "Uma fábrica tem gerentes de produção, qualidade e manutenção, cada um com equipe própria, e o diretor industrial decide conflitos entre eles. Qual leitura da estrutura está correta?",
+        "correct": "É uma estrutura funcional: o trabalho se agrupa por especialidade e a coordenação sobe ao diretor comum.",
+        "wrong": [
+          "É uma estrutura matricial, porque cada operador responde a dois chefes de projeto ao mesmo tempo.",
+          "Não há estrutura, porque o processo de produção já descreve todas as tarefas.",
+          "A estrutura só importa para o RH; o sistema de informação ignora hierarquia."
+        ],
+        "explain": "Estrutura funcional agrupa pessoas por especialidade e concentra a coordenação no nível acima. Matriz exigiria dupla subordinação. Processo e organograma são coisas distintas: o processo diz o que se faz; a estrutura diz quem manda e quem decide."
+      }
+    },
+    "organizational-context-business-fundamentals-business-functions": {
+      "summary": "Funções de negócio são as áreas permanentes da organização que concentram um tipo de responsabilidade: vendas, financeiro, recursos humanos, operações, compras, marketing, TI. Cada função agrupa pessoas, competências e sistemas voltados ao mesmo propósito. Função não é o mesmo que processo: a função diz quem cuida de quê; o processo descreve a sequência de atividades que atravessa essas áreas. Em SI, mapear funções evita tratar um sistema de uma área como se fosse o negócio inteiro.",
+      "learn": [
+        "Listar as funções da organização estudada (vendas, financeiro, RH, operações e demais áreas reais)",
+        "Para cada função, anotar o sistema que ela usa hoje e o dado que ela produz",
+        "Separar, em uma frase, o que é função (área) e o que é processo (sequência que cruza áreas)"
+      ],
+      "example": "Na distribuidora de autopeças Horizonte, Vendas fecha o pedido com a oficina, Operações separa e despacha, Financeiro emite a nota e cobra, e RH controla a escala dos motoristas. O comercial pediu um CRM 'para a empresa toda', mas estoque, cobrança e folha continuam fora do escopo desse sistema. Sem nomear as funções, o projeto mistura quatro responsabilidades distintas num único backlog.",
+      "jobBridge": "Na próxima demanda de software, escreva quais funções de negócio serão afetadas (por exemplo vendas e financeiro) e quais ficam de fora, antes de listar telas.",
+      "check": "Quais funções de negócio desta organização produzem o dado que o sistema precisa, e qual função só consome esse dado?",
+      "quiz": {
+        "prompt": "O RH contrata o motorista, Operações escala a rota e Financeiro paga o frete. O que essa divisão descreve?",
+        "correct": "Funções de negócio: áreas estáveis com responsabilidades diferentes sobre o mesmo negócio.",
+        "wrong": [
+          "Um único processo, porque as três áreas tocam no caminhão.",
+          "A cadeia de valor de Porter, porque há atividades primárias e de apoio.",
+          "A estrutura matricial, porque o motorista tem três chefes de projeto."
+        ],
+        "explain": "RH, Operações e Financeiro são funções: cada uma guarda um tipo de responsabilidade. O processo seria a sequência 'contratar–escalar–pagar'. Cadeia de valor e matriz são outros recortes, não o nome das áreas."
+      }
+    },
+    "organizational-context-business-fundamentals-business-processes": {
+      "summary": "Um processo de negócio é uma sequência de atividades relacionadas que transforma entradas em uma saída com valor para um cliente interno ou externo. O processo tem início, fim, responsáveis e regras; ele costuma atravessar várias funções. Pedido-à-entrega, admissão de colaborador e fechamento contábil são processos, não departamentos. Em SI, o sistema deve apoiar o processo ponta a ponta, não só a tela de uma área.",
+      "learn": [
+        "Escolher um processo real e marcar início, fim, cliente e resultado entregue",
+        "Listar as atividades em ordem e indicar qual função executa cada uma",
+        "Identificar uma quebra em que o processo para porque a informação não passa de uma função à seguinte"
+      ],
+      "example": "No laboratório VitaLab, o processo 'exame até laudo' começa no pedido médico, passa por coleta, análise, liberação do patologista e envio ao paciente. Recepção, enfermagem, bancada e faturamento entram em momentos diferentes da mesma sequência. Quando o sistema só cobre a recepção, o laudo continua saindo por e-mail e o processo não fecha.",
+      "jobBridge": "Pegue o último pedido de melhoria e descreva o processo ponta a ponta em cinco a oito passos, com o cliente no início e o resultado no fim.",
+      "check": "Qual é o início, o fim e o cliente deste processo, e em que passo a informação hoje se perde entre funções?",
+      "quiz": {
+        "prompt": "Da entrada do pedido da oficina até a peça chegar e o boleto ser pago, várias áreas atuam em sequência. O que isso é?",
+        "correct": "Um processo de negócio: sequência de atividades que entrega um resultado ao cliente.",
+        "wrong": [
+          "A função Vendas, porque o pedido nasceu no comercial.",
+          "A estrutura organizacional da distribuidora.",
+          "A cultura da empresa, porque todo mundo 'sabe como se faz'."
+        ],
+        "explain": "Processo é a sequência ponta a ponta com resultado para o cliente. Função é a área (Vendas, Operações, Financeiro). Estrutura e cultura explicam autoridade e hábitos, não a sequência do pedido."
+      }
+    },
+    "organizational-context-business-fundamentals-value-chains": {
+      "summary": "A cadeia de valor, proposta por Michael Porter, organiza as atividades que criam e entregam valor ao cliente. Atividades primárias incluem logística de entrada, operações, logística de saída, marketing e vendas, e serviço pós-venda. Atividades de apoio — infraestrutura, RH, desenvolvimento de tecnologia e compras — sustentam as primárias. Em SI, a cadeia mostra onde um sistema reduz custo ou aumenta diferenciação, e onde só digitaliza um apoio interno.",
+      "learn": [
+        "Classificar as atividades da organização em primárias e de apoio, com um exemplo de cada",
+        "Marcar em qual elo da cadeia o cliente percebe valor (prazo, qualidade, preço ou atendimento)",
+        "Indicar um sistema atual e dizer se ele apoia atividade primária ou de suporte"
+      ],
+      "example": "Na torrefação Serra Alta, o café chega do produtor (logística de entrada), é torrado (operações), embalado e enviado às cafeterias (logística de saída), vendido com rastreio de origem (marketing) e trocado se o lote vier úmido (serviço). O módulo de folha de pagamento apoia RH, mas não muda o sabor nem o prazo que a cafeteria sente. Priorizar o rastreio do lote na expedição ataca um elo primário, não só um relatório interno.",
+      "jobBridge": "No próximo pedido de relatório ou app, marque em qual atividade da cadeia de valor ele atua e se o cliente final percebe alguma diferença.",
+      "check": "Qual atividade primária desta organização mais depende de informação correta, e o que o cliente perde se esse elo falhar?",
+      "quiz": {
+        "prompt": "A torrefação quer um sistema. Qual opção atua numa atividade primária da cadeia de valor de Porter?",
+        "correct": "Rastrear o lote da torra até a entrega na cafeteria, para cumprir prazo e origem prometidos.",
+        "wrong": [
+          "Automatizar só o cálculo de férias do RH, sem mudar produção nem entrega.",
+          "Trocar o papel de parede do portal interno da diretoria.",
+          "Comprar um ERP porque o concorrente também comprou."
+        ],
+        "explain": "Rastreio e entrega são logística de saída e serviço, elos primários. Folha de pagamento é apoio de RH. Compra por imitação não analisa onde a empresa cria valor."
+      }
+    },
+    "organizational-context-business-fundamentals-stakeholders": {
+      "summary": "Stakeholders são pessoas, grupos ou instituições que afetam ou são afetados pelas decisões e pelos sistemas da organização. Incluem clientes, colaboradores, fornecedores, reguladores, acionistas, sindicatos e a comunidade, não só quem usa a tela. Cada grupo tem interesse, poder e expectativa diferentes sobre o mesmo sistema. Em SI, ignorar um stakeholder relevante gera requisito incompleto, resistência na implantação ou risco legal.",
+      "learn": [
+        "Listar stakeholders internos e externos de um sistema, inclusive quem não opera a tela",
+        "Para cada grupo, anotar interesse, poder de influência e o que considera sucesso",
+        "Marcar um conflito de interesse entre dois stakeholders e quem arbitra"
+      ],
+      "example": "O hospital municipal quer um app de fila do pronto-socorro. Pacientes querem tempo de espera visível; enfermeiros temem exposição de desempenho; a prefeitura exige dado agregado para a ouvidoria; o conselho de saúde cobra acessibilidade; a operadora de plano quer relatório de glosa. Se o projeto ouvir só a recepção, o app pode violar privacidade do paciente e a obrigação de transparência da prefeitura.",
+      "jobBridge": "Monte uma tabela de stakeholders do próximo sistema com quatro colunas: grupo, interesse, poder e o que acontece se esse grupo for ignorado.",
+      "check": "Quem é afetado por este sistema mesmo sem fazer login, e que requisito esse grupo impõe?",
+      "quiz": {
+        "prompt": "No app de fila do pronto-socorro, quem deve entrar na lista de stakeholders mesmo sem operar o sistema?",
+        "correct": "O conselho de saúde e a prefeitura, porque são afetados e podem impor regras ao serviço.",
+        "wrong": [
+          "Somente quem clica no app, porque stakeholder é sinônimo de usuário da tela.",
+          "Apenas o fornecedor do software, porque ele escreve o código.",
+          "Ninguém fora da TI, porque requisito de sistema é assunto técnico."
+        ],
+        "explain": "Stakeholder é quem afeta ou é afetado, não só o usuário. Reguladores e órgãos de controle mudam requisitos de privacidade, acessibilidade e prestação de contas."
+      }
+    },
+    "organizational-context-business-fundamentals-organizational-culture": {
+      "summary": "Cultura organizacional é o conjunto de valores, normas e comportamentos compartilhados que orientam como as pessoas decidem e trabalham. Ela aparece no que é premiado, no que é punido e no que 'todo mundo sabe' sem estar escrito. Culturas podem ser hierárquicas ou colaborativas, avessas ou abertas a risco, formais ou informais. Em SI, a cultura decide se o dado será compartilhado, se o erro será reportado e se o novo sistema será usado de verdade.",
+      "learn": [
+        "Descrever três comportamentos observáveis que mostram a cultura da área (reunião, erro, compartilhamento de dado)",
+        "Contrastar um valor declarado no código de conduta com a prática cotidiana",
+        "Prever um risco de adoção do sistema ligado a essa cultura, não à tecnologia"
+      ],
+      "example": "Na cooperativa de crédito União Campo, o estatuto fala em transparência, mas gerentes de agência escondem inadimplência até o fechamento do mês para não 'estragar o ranking'. Um painel diário de risco seria tecnicamente simples; culturalmente, seria lido como denúncia. Sem tratar o incentivo do ranking, o painel nasce e ninguém alimenta o atraso real.",
+      "jobBridge": "Antes de propor um painel ou fluxo novo, anote um hábito local que pode esvaziar o sistema (esconder erro, pular etapa, guardar planilha paralela) e com quem validar isso.",
+      "check": "Qual norma informal desta área pode fazer as pessoas driblarem o sistema, mesmo que a tela funcione?",
+      "quiz": {
+        "prompt": "O código da cooperativa prega transparência, mas as agências escondem atraso até o fechamento para proteger o ranking. O que isso revela?",
+        "correct": "A cultura real (o que é premiado no dia a dia) pode contradizer o valor declarado e esvaziar o sistema.",
+        "wrong": [
+          "Cultura é só o organograma; ranking não influencia o uso de informação.",
+          "Se o painel estiver correto tecnicamente, a adoção acontece sozinha.",
+          "Cultura se resolve com um treinamento de senha no primeiro dia."
+        ],
+        "explain": "Cultura se vê no comportamento premiado, não no slogan. Um ranking que pune atraso visível ensina a esconder dado, e o painel perde a função."
+      }
+    },
+    "organizational-context-business-fundamentals-competitive-strategy": {
+      "summary": "Estratégia competitiva é a escolha de como a organização vai vencer no mercado: liderança em custo, diferenciação ou foco em um nicho. Sistemas de informação devem servir essa escolha, não apenas copiar a ferramenta do concorrente. Custo pede padronização, volume e eficiência; diferenciação pede dado de cliente, qualidade e experiência; foco pede profundidade num segmento. Em SI, o critério de sucesso de um projeto é o quanto ele reforça a estratégia, não o quanto parece moderno.",
+      "learn": [
+        "Classificar a estratégia da organização (custo, diferenciação ou foco) com evidência de preço, público e proposta",
+        "Ligar um sistema existente a essa estratégia e apontar um sistema que a contradiz",
+        "Definir um critério de sucesso do SI alinhado à estratégia, mensurável em operação"
+      ],
+      "example": "A farmácia popular RedeBairro compete por preço e giro rápido de genéricos. O concorrente de shopping compete por atendimento farmacêutico personalizado. Se a RedeBairro copiar o CRM de consulta longa do concorrente, o caixa fica mais lento e o custo por atendimento sobe. Um sistema que acelera reposição de gôndola e evita ruptura reforça a estratégia de custo; o CRM boutique, não.",
+      "jobBridge": "Na próxima proposta de sistema, escreva em uma linha a estratégia da organização e explique como a demanda reduz custo, diferencia a oferta ou aprofunda o nicho.",
+      "check": "Este sistema reforça custo, diferenciação ou foco, e o que piora na operação se a escolha estratégica for ignorada?",
+      "quiz": {
+        "prompt": "A RedeBairro vive de preço baixo e fila rápida. Qual investimento de SI está alinhado à estratégia dela?",
+        "correct": "Reposição automática de gôndola para evitar ruptura e manter o caixa ágil.",
+        "wrong": [
+          "Consulta farmacêutica de 20 minutos em cada venda, copiando a farmácia de shopping.",
+          "Um portal institucional sem efeito em estoque, preço ou tempo de atendimento.",
+          "Qualquer software novo, porque inovação por si só é estratégia."
+        ],
+        "explain": "Estratégia de custo pede eficiência e disponibilidade, não o ritual do concorrente diferenciado. Copiar a ferramenta alheia pode destruir a vantagem da própria empresa."
+      }
+    },
+    "organizational-context-process-analysis-process-mapping": {
+      "summary": "Mapeamento de processo registra o que a organização faz hoje: atividades, responsáveis, entradas, saídas, padrões de execução e critério de sucesso. O mapa AS-IS torna visível o processo real para quem não o executa. Pode usar fluxograma, raia (swimlane) ou SIPOC, desde que mostre sequência e dono de cada passo. Mapear é inventariar o processo atual; ainda não é diagnosticar atrasos nem desenhar o processo futuro em notação formal.",
+      "learn": [
+        "Desenhar o mapa AS-IS de um processo com início, fim, atividades e responsável de cada passo",
+        "Marcar entradas, saídas e o critério que diz se o passo foi bem executado",
+        "Validar o mapa com quem executa o trabalho e corrigir pelo menos um passo que estava só 'no papel'"
+      ],
+      "example": "No cartório da 3ª zona, a emissão de segunda via de certidão passa por senha, conferência de documento, busca no livro, taxa, impressão e assinatura. O mapa em raias mostrou que a busca no livro ainda é feita por um escrevente específico, embora o manual diga que 'qualquer um do balcão' resolve. Com o AS-IS na parede, o analista parou de desenhar tela antes de saber quem realmente busca o livro.",
+      "jobBridge": "Escolha um processo da sua área e entregue um mapa AS-IS de uma página, revisado por quem executa, com responsável em cada atividade.",
+      "check": "No mapa atual, quem executa cada passo e qual saída prova que o processo terminou?",
+      "quiz": {
+        "prompt": "A equipe lista as etapas da segunda via, o responsável de cada uma e o critério de certidão válida. Que técnica é essa?",
+        "correct": "Mapeamento de processo: registrar o que se faz hoje, quem faz e como se reconhece o sucesso.",
+        "wrong": [
+          "Análise de workflow, porque o mapa já mede fila, atraso e retrabalho.",
+          "Modelagem, porque qualquer desenho já é o processo futuro em BPMN.",
+          "Gestão de processos (BPM), porque um mapa isolado já governa a melhoria contínua."
+        ],
+        "explain": "Mapear é tornar o processo atual visível. Analisar workflow mede como o trabalho flui e onde trava. Modelar formaliza lógica para análise e automação. BPM é a disciplina contínua, não o desenho único."
+      }
+    },
+    "organizational-context-process-analysis-workflow-analysis": {
+      "summary": "Análise de workflow estuda como o trabalho se move entre pessoas e sistemas: filas, passagens de bastão, retrabalho, esperas e passos redundantes. O foco é o fluxo real, inclusive o que acontece entre uma atividade e a seguinte. Mede-se tempo de ciclo, tempo de espera e volume parado em cada handoff. Diferente do mapa, que descreve etapas e donos, o workflow pergunta onde o trabalho estaciona e por que volta.",
+      "learn": [
+        "Cronometrar ou estimar tempo de execução e tempo de espera em cada passagem do processo",
+        "Marcar handoffs entre pessoas ou sistemas e o retrabalho que eles geram",
+        "Apontar um passo redundante ou uma fila que alonga o ciclo sem agregar valor"
+      ],
+      "example": "No mesmo cartório, a certidão leva 12 minutos de trabalho efetivo e 2 dias de calendário. A análise de workflow mostrou 40 minutos de fila no caixa, retorno do protocolo quando falta o selo, e redigitação do nome no livro e no sistema. O mapa já listava as etapas; a análise mostrou que o atraso mora na espera e na passagem, não na busca do livro em si.",
+      "jobBridge": "No processo que você mapeou, anote três handoffs e estime quanto tempo o trabalho fica parado em cada um, com evidência de fila ou retrabalho.",
+      "check": "Onde o trabalho espera ou volta neste fluxo, e quanto isso alonga o tempo total em relação ao tempo de execução?",
+      "quiz": {
+        "prompt": "O mapa da certidão já existe. A analista agora mede fila no caixa, redigitação e retorno por falta de selo. O que ela está fazendo?",
+        "correct": "Análise de workflow: acompanhar como o trabalho se move e onde espera, volta ou se duplica.",
+        "wrong": [
+          "Mapeamento, porque medir fila é o mesmo que listar etapas e responsáveis.",
+          "Modelagem BPMN do processo futuro, pronta para automação.",
+          "Pesquisa de satisfação com o cidadão na porta do cartório."
+        ],
+        "explain": "Workflow olha o movimento do trabalho: espera, handoff e retrabalho. Mapa descreve o que existe. Modelo formal e pesquisa de satisfação respondem outras perguntas."
+      }
+    },
+    "organizational-context-process-analysis-process-modeling": {
+      "summary": "Modelagem de processo representa a lógica do trabalho em notação formal, para analisar, melhorar ou automatizar. Modelos usam eventos, atividades, decisões, mensagens e raias; BPMN é a notação mais comum em SI. O modelo explicita regras que o mapa informal deixa implícitas, como 'se o nome estiver incompleto, devolver ao requerente'. Modelar não substitui mapear o AS-IS nem medir o fluxo: ele formaliza o comportamento que se quer entender ou construir.",
+      "learn": [
+        "Representar um processo em notação com evento de início, atividades, pelo menos uma decisão e evento de fim",
+        "Explicitar uma regra de negócio no losango ou gateway, com os dois caminhos nomeados",
+        "Confrontar o modelo com o mapa AS-IS e marcar o que é descrição atual e o que já é proposta"
+      ],
+      "example": "Depois do mapa e da cronometragem, a equipe do cartório desenha em BPMN: evento 'pedido de certidão', gateway 'nome completo e documento conferem?', tarefa de sistema 'localizar registro', mensagem ao cartório de origem quando o livro está em outra zona. O desenvolvedor consegue ver a regra de devolução; no fluxograma de parede, essa decisão estava só na cabeça do escrevente.",
+      "jobBridge": "Modele em BPMN ou notação equivalente um trecho do processo com uma decisão real, e peça a um colega para executar o caminho só lendo o modelo.",
+      "check": "Qual regra de decisão deste processo o modelo torna explícita, e o que acontece em cada caminho?",
+      "quiz": {
+        "prompt": "O desenho tem evento de início, gateway 'documento confere?' e mensagem ao cartório de origem. O que isso é?",
+        "correct": "Modelagem de processo: formalizar lógica, decisões e trocas em notação que outros conseguem interpretar.",
+        "wrong": [
+          "Mapeamento AS-IS em papel de parede, só com nomes de etapas.",
+          "Análise de workflow, porque o gateway já mede o tempo de fila.",
+          "Entrevista com o cidadão, porque o modelo substitui a conversa."
+        ],
+        "explain": "Modelo formal captura eventos, decisões e mensagens. Mapa inventaria o atual. Workflow mede fluxo e atraso. Entrevista coleta necessidade; não desenha a lógica."
+      }
+    },
+    "organizational-context-process-analysis-bottleneck-analysis": {
+      "summary": "Gargalo é a etapa cuja capacidade limitada reduz a capacidade da cadeia inteira. Melhorar etapas que não são gargalo só empurra fila para o ponto estreito. A análise compara capacidade, demanda e estoque em processo em cada etapa, e distingue gargalo temporário de restrição estrutural. Em SI, automatizar o passo errado acelera a chegada de trabalho ao gargalo e piora o prazo percebido pelo cliente.",
+      "learn": [
+        "Medir capacidade por hora de cada etapa da cadeia e comparar com a demanda",
+        "Identificar onde o trabalho se acumula imediatamente antes da etapa mais lenta",
+        "Propor uma ação sobre o gargalo e dizer o que não adianta acelerar enquanto ele existir"
+      ],
+      "example": "No laboratório de análises clínicas, a coleta atende 80 pessoas por hora, a centrífuga processa 40 tubos por hora e a liberação de laudo chega a 90. Contratar mais coletadores só empilha tubos na frente da centrífuga. O prazo do paciente só cai se a capacidade da centrífuga subir ou se o fluxo for nivelado para essa restrição.",
+      "jobBridge": "Num processo com fila visível, meça a capacidade de três etapas seguidas e marque qual delas limita o restante da cadeia.",
+      "check": "Qual etapa limita a capacidade deste processo, e que fila se forma imediatamente antes dela?",
+      "quiz": {
+        "prompt": "Coleta faz 80/h, centrífuga 40/h e laudo 90/h. Onde está o gargalo e o que não resolve o prazo?",
+        "correct": "A centrífuga é o gargalo; aumentar só a coleta empilha tubos e não acelera o laudo.",
+        "wrong": [
+          "A coleta é o gargalo, porque é a primeira etapa da cadeia.",
+          "O laudo é o gargalo, porque é a última etapa e o cliente espera por ela.",
+          "Não há gargalo se todas as etapas estiverem ocupadas em algum momento do dia."
+        ],
+        "explain": "Gargalo é a menor capacidade da cadeia, não a primeira nem a última etapa. Acelerar o que já sobra só aumenta o estoque em processo na frente da restrição."
+      }
+    },
+    "organizational-context-process-analysis-performance-measures": {
+      "summary": "Medidas de desempenho, inclusive KPIs, avaliam se um processo, projeto ou organização atinge objetivos definidos. Uma boa medida tem fórmula, fonte de dado, meta, periodicidade e responsável. Indicadores de resultado olham o efeito (prazo, qualidade, custo); indicadores de processo olham o meio (fila, retrabalho, produtividade). Sem meta e dono, o número vira relatório; com medida errada, a equipe otimiza o que não importa.",
+      "learn": [
+        "Definir um KPI com objetivo, fórmula, fonte, meta, frequência e responsável",
+        "Separar indicador de resultado e indicador de processo para o mesmo objetivo",
+        "Criticar uma métrica atual que não mede o objetivo declarado"
+      ],
+      "example": "A cozinha delivery Panela Rápida promete entrega em 40 minutos. O painel atual mostra 'motoboys contratados' e 'likes no Instagram'. A medida alinhada é o tempo porta a porta por pedido, com meta de 40 minutos e percentual de atrasos acima disso. Quando o indicador certo entrou, ficou visível que o atraso nascia na montagem da sacola, não na falta de curtida.",
+      "jobBridge": "Troque uma métrica vaga do seu processo por um KPI com fórmula, meta e dono, e diga de onde o dado será extraído toda semana.",
+      "check": "Qual indicador prova que o objetivo deste processo foi atingido, e quem responde se a meta falhar?",
+      "quiz": {
+        "prompt": "A Panela Rápida promete 40 minutos. Qual medida avalia esse objetivo?",
+        "correct": "Tempo porta a porta por pedido, comparado à meta de 40 minutos, com percentual de atraso.",
+        "wrong": [
+          "Quantidade de motoboys no quadro, porque mais gente sempre significa entrega mais rápida.",
+          "Número de likes no Instagram da marca, porque visibilidade é desempenho.",
+          "Total de marmitas produzidas no mês, sem olhar prazo de entrega."
+        ],
+        "explain": "KPI liga-se ao objetivo. Volume produzido, quadro de pessoal e redes sociais podem ser úteis em outro objetivo, mas não medem a promessa de 40 minutos."
+      }
+    },
+    "organizational-context-process-analysis-process-improvement": {
+      "summary": "Melhoria de processo muda de forma sistemática a maneira de trabalhar para ganhar qualidade, velocidade ou custo, com evidência de antes e depois. Ciclos como PDCA pedem linha de base, causa, mudança controlada e nova medição. Melhoria não é instalar software nem trocar pessoas sem indicador. Em SI, o sistema novo só conta como melhoria se o processo medido ficar melhor no critério combinado.",
+      "learn": [
+        "Registrar a linha de base do processo com o mesmo indicador que será usado depois",
+        "Propor uma mudança específica ligada à causa do problema, não a uma ferramenta genérica",
+        "Medir de novo após a mudança e comparar com a linha de base no mesmo critério"
+      ],
+      "example": "Na farmácia do hospital, a dispensação levava 22 minutos e havia troca de lote em controlados. A equipe reorganizou prateleiras por giro e restringiu a dupla checagem aos psicotrópicos. Trinta dias depois, o tempo caiu para 11 minutos e o erro de lote caiu 60%, medido no mesmo relatório. Sem o número de antes, a mudança teria sido só opinião do turno da manhã.",
+      "jobBridge": "Escolha um problema de processo, grave a linha de base desta semana e defina qual número você vai medir de novo depois da mudança.",
+      "check": "Qual era o desempenho antes, o que mudou no processo, e o indicador depois confirma a melhoria?",
+      "quiz": {
+        "prompt": "A farmácia reorganizou prateleiras e quer afirmar que o processo melhorou. O que é indispensável?",
+        "correct": "Comparar o mesmo indicador antes e depois da mudança, com linha de base registrada.",
+        "wrong": [
+          "Instalar um software novo, mesmo sem número anterior de tempo ou erro.",
+          "Trocar o farmacêutico responsável, porque pessoa nova já é melhoria.",
+          "Aumentar a quantidade de telas no sistema, porque mais interface significa processo melhor."
+        ],
+        "explain": "Melhoria se prova com evidência antes/depois no critério combinado. Ferramenta, troca de pessoa ou tela nova podem até ajudar, mas sem medição não há como afirmar ganho."
+      }
+    },
+    "organizational-context-process-analysis-business-process-management": {
+      "summary": "Gestão de processos de negócio (BPM) é a disciplina de descobrir, modelar, analisar, medir, melhorar, otimizar e, quando couber, automatizar processos como ativos da organização. BPM trata o processo como algo com dono, versão, indicador e ciclo contínuo, não como um fluxograma feito uma vez. Pode haver apoio de sistemas BPMS, mas a disciplina existe mesmo sem suíte. Em SI, BPM evita que cada projeto reinvente o processo e perca o que já foi aprendido.",
+      "learn": [
+        "Nomear o dono de um processo crítico e o indicador pelo qual ele responde",
+        "Descrever o ciclo vigente: como o processo é revisto, versionado e comunicado",
+        "Diferenciar um projeto pontual de mapeamento da gestão contínua daquele processo"
+      ],
+      "example": "A seguradora Porto Claro trata 'aviso de sinistro' como ativo: há dono do processo, modelo vigente, meta de prazo regulatório e revisão trimestral. Quando a regra de documentos muda, a versão do processo sobe, o script do atendimento é atualizado e o KPI da semana seguinte mostra o efeito. Antes, cada mudança virava e-mail solto e cada filial avisava o sinistro de um jeito.",
+      "jobBridge": "Para um processo da sua área, registre dono, versão atual, KPI e a próxima data de revisão, mesmo que o 'sistema de BPM' ainda seja uma pasta controlada.",
+      "check": "Quem é o dono deste processo, como a versão vigente é comunicada e quando ele será revisto de novo?",
+      "quiz": {
+        "prompt": "A seguradora tem dono do processo de sinistro, modelo versionado, KPI de prazo e revisão trimestral. O que isso caracteriza?",
+        "correct": "BPM: tratar o processo como ativo gerido em ciclo contínuo, da descoberta à melhoria.",
+        "wrong": [
+          "Um mapeamento único, porque o fluxograma na parede já encerra a gestão.",
+          "A compra de uma suíte BPMS, porque BPM é o nome do software.",
+          "A automação da primeira tela, sem dono, versão nem indicador."
+        ],
+        "explain": "BPM é disciplina contínua com dono, medição e revisão. Mapa isolado, software ou automação pontual podem apoiar, mas não substituem a gestão do processo como ativo."
+      }
+    },
+    "organizational-context-requirements-discovery-stakeholder-interviews": {
+      "summary": "Entrevista com stakeholder é conversa estruturada ou semiestruturada com uma pessoa (ou um grupo pequeno) para elicitar objetivos, dores, exceções e conhecimento tácito. O analista prepara roteiro, escuta mais do que afirma e registra decisões, dúvidas e exemplos concretos. Entrevista aprofunda o ponto de vista de quem vive o trabalho; ela não substitui o confronto de visões em grupo nem a observação do trabalho no local. Em SI, a entrevista revela o que o entrevistado considera óbvio demais para escrever num chamado.",
+      "learn": [
+        "Preparar roteiro com objetivo da entrevista, perguntas abertas e espaço para exceções",
+        "Conduzir a conversa com um stakeholder, registrar exemplos reais e validar o entendimento no fim",
+        "Extrair da nota pelo menos um requisito candidato e uma dúvida ainda aberta"
+      ],
+      "example": "A analista conversa 40 minutos só com a enfermeira da triagem da UPA. A enfermeira conta que, quando o sistema cai, anota alergia no verso da ficha e que ignora o campo 'queixa principal' porque a lista não tem os termos do plantão. Nada disso estava no chamado da TI. A entrevista não reuniu o médico nem a recepção; serviu para aprofundar o trabalho de uma pessoa.",
+      "jobBridge": "Agende uma entrevista de 30 a 45 minutos com um usuário-chave, leve roteiro com perguntas de exceção ('o que você faz quando o sistema falha?') e devolva a ata para confirmação.",
+      "check": "Que exceção ou gambiarra este stakeholder revelou na entrevista e que não estava em nenhum documento?",
+      "quiz": {
+        "prompt": "A analista conversa sozinha com a enfermeira da triagem sobre o que ela faz quando o sistema cai. Que técnica é essa?",
+        "correct": "Entrevista: elicitar necessidade e conhecimento tácito de um stakeholder, com profundidade.",
+        "wrong": [
+          "Workshop, porque qualquer conversa sobre requisito já é sessão facilitada de grupo.",
+          "Observação, porque escutar a enfermeira equivale a acompanhar o plantão no local.",
+          "Pesquisa, porque um roteiro de entrevista já mede a opinião de todos os plantões."
+        ],
+        "explain": "Entrevista aprofunda uma voz. Workshop reúne vários stakeholders para conflito e acordo. Observação vê o trabalho real no local. Pesquisa aplica as mesmas perguntas a muita gente."
+      }
+    },
+    "organizational-context-requirements-discovery-workshops": {
+      "summary": "Workshop de requisitos reúne vários stakeholders numa sessão facilitada para expor necessidades, resolver conflitos e acordar escopo. O facilitador conduz a pauta, equilibra vozes e registra decisões, pendências e donos. O ganho em relação a entrevistas em série é o confronto direto de visões que não cabem numa conversa isolada. Workshop não substitui a profundidade da entrevista individual nem o que só aparece quando se observa o trabalho no local.",
+      "learn": [
+        "Montar pauta, lista de participantes e decisões que a sessão precisa fechar",
+        "Facilitar o confronto de dois interesses opostos e registrar o acordo ou o impasse com dono",
+        "Publicar a ata com escopo acordado, itens fora de escopo e próximos passos datados"
+      ],
+      "example": "Na mesma UPA, médico, enfermagem, recepção e TI sentam três horas. A recepção quer senha por ordem de chegada; o médico quer prioridade clínica. O facilitador impede que a reunião vire fila de reclamações e fecha a regra: classificação de risco define a ordem, e a senha só organiza quem ainda não foi classificado. Nenhuma entrevista isolada teria forçado esse acordo na mesma sala.",
+      "jobBridge": "Marque um workshop de 2 horas com os stakeholders em conflito, leve uma decisão explícita para fechar e saia com ata de escopo, não só com lista de desejos.",
+      "check": "Qual conflito entre stakeholders este workshop precisa resolver, e qual decisão sairá da sessão?",
+      "quiz": {
+        "prompt": "Médico e recepção discordam da ordem de atendimento e o grupo fecha a regra na mesma sala, com facilitador. O que ocorreu?",
+        "correct": "Workshop: sessão facilitada para vários stakeholders alinharem necessidade, conflito e escopo.",
+        "wrong": [
+          "Entrevistas em série, porque ouvir várias pessoas em dias diferentes produz o mesmo acordo.",
+          "Observação do plantão, porque a reunião substitui ver o trabalho no local.",
+          "Análise do protocolo antigo, porque documento resolve conflito de prioridade sozinho."
+        ],
+        "explain": "Workshop existe para o confronto e o acordo no grupo. Entrevista aprofunda um lado. Observação mostra a prática. Documento informa a regra escrita, não o pacto entre as áreas."
+      }
+    },
+    "organizational-context-requirements-discovery-surveys": {
+      "summary": "Pesquisa por questionário aplica as mesmas perguntas a um grupo amplo para medir frequência, opinião, volume ou satisfação. Serve para amplitude: quantas pessoas enfrentam o problema e em que intensidade. Questionário bem feito tem público definido, amostra, perguntas neutras e plano de análise. Pesquisa não aprofunda exceção como a entrevista, não resolve conflito como o workshop e não mostra a prática como a observação no local.",
+      "learn": [
+        "Definir público, pergunta de pesquisa e tamanho mínimo de resposta antes de enviar o formulário",
+        "Escrever perguntas fechadas e uma aberta, sem induzir a resposta desejada",
+        "Tabular o resultado e separar o que é padrão coletivo do que ainda exige entrevista ou observação"
+      ],
+      "example": "A rede Farol tem 42 lojas e 380 caixas. O questionário pergunta com que frequência o leitor de código falha, em quais horários e se o caixa digita o código à mão. 61% relatam falha no pico da tarde. O número justifica investigar, mas não mostra se o cabo está frouxo ou se o código da embalagem está apagado — isso pede ida à loja, não mais uma pergunta.",
+      "jobBridge": "Se a dúvida for 'quantos sofrem isso?', monte um questionário curto para o público certo; se for 'como isso acontece?', não use pesquisa no lugar de observação.",
+      "check": "Que padrão esta pesquisa consegue medir em muita gente, e que detalhe ela não consegue revelar?",
+      "quiz": {
+        "prompt": "A rede pergunta a 380 caixas com que frequência o leitor falha. Para que essa técnica serve?",
+        "correct": "Pesquisa: medir padrão e frequência em muitos usuários com as mesmas perguntas.",
+        "wrong": [
+          "Observação no caixa de uma loja, porque o percentual já mostra a gambiarra local.",
+          "Entrevista em profundidade com o supervisor, porque amostra grande substitui conversa.",
+          "Workshop de três horas, porque questionário já confronta TI e operações."
+        ],
+        "explain": "Pesquisa ganha em amplitude e perde em profundidade. Ela diz quantos relatam a falha; não mostra o trabalho real nem resolve o conflito entre áreas."
+      }
+    },
+    "organizational-context-requirements-discovery-observation": {
+      "summary": "Observação em requisitos é acompanhar o trabalho real no local onde ele acontece, para ver o que as pessoas fazem de fato. O analista registra sequência, interrupções, ferramentas paralelas, filas e gambiarras, de preferência sem transformar a rotina numa entrevista. Quem executa omite o que considera óbvio, constrangedor ou fora da norma. Observar o caixa, o balcão ou o plantão não é estudo observacional de epidemiologia: o objetivo é elicitar requisito a partir da prática, não medir associação entre variáveis de saúde.",
+      "learn": [
+        "Combinar horário e posto de observação com a liderança, deixando claro que o foco é o trabalho, não a avaliação da pessoa",
+        "Anotar a sequência real, interrupções e artefatos paralelos (papel, planilha, recado) sem corrigir o executor na hora",
+        "Confrontar o que foi visto com o que foi dito em entrevista e listar as diferenças como requisitos ou riscos"
+      ],
+      "example": "No caixa da Farol, o analista vê a operadora colar o código de barras na palma da mão e digitar o CPF de um cartão antigo porque o leitor falha no pico. Ela não citou isso na entrevista: 'o sistema funciona'. A observação no posto mostrou a gambiarra, o tempo extra e o risco de cobrar o cliente errado.",
+      "jobBridge": "Passe um turno ao lado de quem executa a tarefa crítica, anote três diferenças entre o procedimento escrito e o trabalho real, e leve essas notas à próxima conversa de requisito.",
+      "check": "O que você viu no local que ninguém descreveu na entrevista, e que requisito isso muda?",
+      "quiz": {
+        "prompt": "O analista acompanha o caixa no horário de pico e anota o código colado na palma da mão. O que ele está fazendo?",
+        "correct": "Observação de requisitos: ver o trabalho real no local, inclusive atalhos que a pessoa não relata.",
+        "wrong": [
+          "Estudo observacional de epidemiologia, medindo associação sem intervir nas variáveis.",
+          "Entrevista estruturada, porque estar no caixa já é fazer perguntas com roteiro fechado.",
+          "Pesquisa online, porque um turno observado representa estatisticamente todas as lojas."
+        ],
+        "explain": "Em SI, observação é ir ao local e ver a prática. Não é desenho de estudo clínico. Entrevista pergunta; pesquisa mede muita gente; só a observação captura a gambiarra no momento em que ela acontece."
+      }
+    },
+    "organizational-context-requirements-discovery-document-analysis": {
+      "summary": "Análise de documentos examina artefatos já existentes — procedimentos, formulários, contratos, normas, chamados, planilhas e especificações antigas — para extrair regras, vocabulário e lacunas. O documento mostra o trabalho oficial; a prática pode divergir. O analista compara versões, datas e donos, e marca o que está desatualizado. Em SI, documento é fonte de requisito e também evidência de conflito com o que se observa no local.",
+      "learn": [
+        "Inventariar documentos relevantes com dono, data e se ainda estão em uso",
+        "Extrair regras, campos obrigatórios e exceções escritas, citando a origem",
+        "Comparar dois artefatos (norma versus formulário, ou manual versus chamado) e registrar a lacuna"
+      ],
+      "example": "O manual da farmácia hospitalar de 2019 exige dupla checagem de psicotrópicos. O formulário atual não tem campo para o segundo farmacêutico. O chamado 4412 registra três dispensações sem essa conferência. A análise de documentos, sem ainda ir ao balcão, já mostra regra vigente, sistema incompleto e histórico de falha.",
+      "jobBridge": "Reúna o procedimento, o formulário e três chamados recentes do processo; liste regras escritas que o sistema atual não obriga.",
+      "check": "Qual regra está escrita no documento, e em que artefato atual essa regra deixou de ser exigida?",
+      "quiz": {
+        "prompt": "A analista compara o manual de 2019, o formulário vigente e o chamado 4412. Que técnica é essa?",
+        "correct": "Análise de documentos: extrair regras e lacunas de artefatos já existentes.",
+        "wrong": [
+          "Observação no balcão, porque ler o chamado equivale a ver a dispensação.",
+          "Workshop com o plantão, porque três documentos já representam o acordo do grupo.",
+          "História de usuário escrita pelo desenvolvedor, sem olhar o manual."
+        ],
+        "explain": "Documento informa o oficial e o histórico. Observação vê a prática. Workshop acordá escopo. História de usuário formula necessidade; não substitui a leitura da norma."
+      }
+    },
+    "organizational-context-requirements-discovery-user-stories": {
+      "summary": "História de usuário é uma descrição curta e informal de uma necessidade, escrita do ponto de vista de quem usa o sistema. O formato clássico diz o papel, o desejo e o benefício: como [papel], quero [ação], para [valor]. A história cabe num cartão e se completa com critérios de aceite; ela não é especificação completa nem caso de uso detalhado. Em SI, a história mantém o foco no resultado do usuário e evita lista de telas sem propósito.",
+      "learn": [
+        "Escrever três histórias no formato papel–desejo–benefício, com papéis reais do processo",
+        "Acrescentar critérios de aceite verificáveis em pelo menos uma história",
+        "Rejeitar uma 'história' que na verdade é tarefa técnica sem usuário nem benefício"
+      ],
+      "example": "Na farmácia hospitalar, a farmacêutica de plantão precisa recusar caixa vencida sem abrir outro sistema. A história fica: 'Como farmacêutica de plantão, quero ver lote e validade ao bipar o psicotrópico, para recusar a caixa vencida na hora.' O critério de aceite: ao bipar, lote e validade aparecem em até dois segundos e o sistema bloqueia validade vencida. 'Criar tabela de lotes' não é história: não tem papel nem benefício.",
+      "jobBridge": "Transforme o próximo pedido de tela em história de usuário com papel, necessidade, benefício e dois critérios de aceite testáveis.",
+      "check": "Qual papel usa isso, o que essa pessoa quer fazer e qual benefício prova que a história ficou pronta?",
+      "quiz": {
+        "prompt": "Qual texto é uma história de usuário, e não uma tarefa técnica?",
+        "correct": "Como farmacêutica de plantão, quero ver lote e validade ao bipar o psicotrópico, para recusar a caixa vencida.",
+        "wrong": [
+          "Criar a tabela LOTES no banco com as colunas lote e validade.",
+          "O sistema deve ser moderno, rápido e igual ao do concorrente.",
+          "Reunião com a TI na terça para definir o cronograma do módulo."
+        ],
+        "explain": "História fala do usuário, da necessidade e do valor. Tarefa de banco, slogan de qualidade e reunião de projeto não descrevem o que a pessoa precisa realizar."
+      }
+    },
+    "organizational-context-requirements-discovery-requirements-traceability": {
+      "summary": "Rastreabilidade de requisitos liga a origem da necessidade ao requisito, ao desenho, ao teste e à entrega. O elo para frente mostra o que foi construído a partir de cada necessidade; o elo para trás mostra por que um componente existe. Quando uma regra muda, a rastreabilidade indica o que revisar. Em SI, sem essa cadeia o time discute tela sem saber qual objetivo, norma ou stakeholder justifica o item.",
+      "learn": [
+        "Montar uma matriz simples: origem → requisito → elemento de solução → teste",
+        "Para um requisito, percorrer o elo para trás até o stakeholder, documento ou norma de origem",
+        "Simular uma mudança de regra e listar requisitos, telas e testes afetados"
+      ],
+      "example": "A regra 'psicotrópico exige segundo farmacêutico' veio do manual de 2019, virou o requisito R-14, a tela de conferência e o teste T-07. Quando a Anvisa altera o texto, a equipe não reabre o projeto inteiro: segue o elo e revisa R-14, a tela e o T-07. Sem a matriz, alguém 'ajusta a interface' e o teste antigo continua passando com a regra morta.",
+      "jobBridge": "Escolha cinco requisitos do backlog atual e ligue cada um à origem (entrevista, norma ou documento) e ao teste que prova o atendimento.",
+      "check": "Se esta regra mudar amanhã, quais requisitos, componentes e testes o elo de rastreabilidade manda revisar?",
+      "quiz": {
+        "prompt": "A Anvisa altera a regra do psicotrópico. O que a rastreabilidade permite fazer primeiro?",
+        "correct": "Seguir o elo da origem até o requisito, a tela e o teste afetados pela mudança.",
+        "wrong": [
+          "Recriar o sistema do zero, porque mudança de norma invalida qualquer histórico.",
+          "Entrevistar de novo todos os usuários, sem consultar requisito nem teste já ligados.",
+          "Trocar o banco de dados, porque regra de conferência é só detalhe de interface."
+        ],
+        "explain": "Rastreabilidade existe para impacto de mudança. Ela aponta o que revisar. Recomeçar, reentrevistar todo mundo ou trocar tecnologia ignora a cadeia já documentada."
+      }
+    }
+  }
+}

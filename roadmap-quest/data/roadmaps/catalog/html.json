@@ -1,0 +1,538 @@
+{
+  "ok": true,
+  "slug": "html",
+  "title": "HTML",
+  "type": "skill",
+  "topics": [
+    {
+      "id": "4gst44L8-ps9YFMHzucfN",
+      "title": "What are markup languages?",
+      "kind": "subtopic",
+      "y": 54.60774675227296
+    },
+    {
+      "id": "nXRjahYSDqfEqY26yfLEt",
+      "title": "What is HTTP?",
+      "kind": "subtopic",
+      "y": 76.22770550705798
+    },
+    {
+      "id": "Xy15NSxlS0QXYNzEvgocK",
+      "title": "Frontend Development",
+      "kind": "subtopic",
+      "y": 107.60774675227296
+    },
+    {
+      "id": "JkLec2vSBMFAUc1Dzra-L",
+      "title": "Introduction",
+      "kind": "topic",
+      "y": 108.60774675227296
+    },
+    {
+      "id": "oRjacb1OqAlsP-YB16Nuy",
+      "title": "Domain names",
+      "kind": "subtopic",
+      "y": 129.22770550705798
+    },
+    {
+      "id": "t9KmPbRh6pkfouPi1mBqJ",
+      "title": "Hosting",
+      "kind": "subtopic",
+      "y": 182.22770550705798
+    },
+    {
+      "id": "b83npHc-R9M03hEGzA9Ha",
+      "title": "HTML",
+      "kind": "subtopic",
+      "y": 186.29409510784598
+    },
+    {
+      "id": "fX71CXA26cUxY5WX_zABi",
+      "title": "CSS",
+      "kind": "subtopic",
+      "y": 186.29409510784598
+    },
+    {
+      "id": "F-9uI39S9oYVGA8hi7aZI",
+      "title": "JavaScript",
+      "kind": "subtopic",
+      "y": 186.29409510784598
+    },
+    {
+      "id": "0Q41Bm_TZqsC7X-MH8uFe",
+      "title": "DNS",
+      "kind": "subtopic",
+      "y": 235.22770550705798
+    },
+    {
+      "id": "0CHn_ubTBRWgrYGy0moZh",
+      "title": "How the web works",
+      "kind": "topic",
+      "y": 235.29409510784598
+    },
+    {
+      "id": "nOIijMH-3TvcO1KL6qzwf",
+      "title": "Tags and Attributes",
+      "kind": "subtopic",
+      "y": 283.0718298386647
+    },
+    {
+      "id": "4gvPprSH7hRS4gtXNMcCF",
+      "title": "Browsers",
+      "kind": "subtopic",
+      "y": 288.227705507058
+    },
+    {
+      "id": "qXcn_AGcGWjT8GgjaW5WN",
+      "title": "Case Insensitivity",
+      "kind": "subtopic",
+      "y": 336.0718298386647
+    },
+    {
+      "id": "6vGbvRsmQgOpRh8JJ3RF_",
+      "title": "What is SEO?",
+      "kind": "subtopic",
+      "y": 341.227705507058
+    },
+    {
+      "id": "Ego3XwBDgqlXOj6jSNvpy",
+      "title": "HTML Entities",
+      "kind": "subtopic",
+      "y": 389.0718298386647
+    },
+    {
+      "id": "-ME4w8Bm5krSH14Yno4E5",
+      "title": "HTML Comments",
+      "kind": "subtopic",
+      "y": 442.0718298386647
+    },
+    {
+      "id": "VscH3rVqpX29vaKmdCMop",
+      "title": "!DOCTYPE",
+      "kind": "subtopic",
+      "y": 484.0718298386647
+    },
+    {
+      "id": "IUsaaRxiuOn3y9uYbpsJ0",
+      "title": "Whitespaces",
+      "kind": "subtopic",
+      "y": 495.0718298386647
+    },
+    {
+      "id": "93tSk4RwWfkfOyaA7I9Gn",
+      "title": "body",
+      "kind": "subtopic",
+      "y": 537.0718298386647
+    },
+    {
+      "id": "fP2cPskF9KzppZUhfyB8U",
+      "title": "html",
+      "kind": "subtopic",
+      "y": 537.0718298386647
+    },
+    {
+      "id": "MjGfRzhVZRxu545TbJ1AJ",
+      "title": "Basic Tags",
+      "kind": "topic",
+      "y": 538.1586507539203
+    },
+    {
+      "id": "AmIRWclu6IYViWHXnGA8U",
+      "title": "h1 to h6",
+      "kind": "subtopic",
+      "y": 589.7042252018592
+    },
+    {
+      "id": "ceAHMWQeaqURKWy628QBH",
+      "title": "meta",
+      "kind": "subtopic",
+      "y": 590.0718298386647
+    },
+    {
+      "id": "Ufgy4-kC2drCov4MqEhjy",
+      "title": "head",
+      "kind": "subtopic",
+      "y": 590.0718298386647
+    },
+    {
+      "id": "SS7JmTrySRmRlzInvRJxw",
+      "title": "title",
+      "kind": "subtopic",
+      "y": 642.7042252018592
+    },
+    {
+      "id": "czmIvZYONFDxB2UNpT8U1",
+      "title": "p",
+      "kind": "subtopic",
+      "y": 642.7042252018592
+    },
+    {
+      "id": "ihP3FIRMr8iQTdOja_CxV",
+      "title": "div",
+      "kind": "subtopic",
+      "y": 668.8904823482779
+    },
+    {
+      "id": "f7-umBvAzDZxHtHgJMCj6",
+      "title": "span",
+      "kind": "subtopic",
+      "y": 668.8904823482779
+    },
+    {
+      "id": "Bdu0_AcAADs7YiCaHte1g",
+      "title": "hr",
+      "kind": "subtopic",
+      "y": 695.7042252018592
+    },
+    {
+      "id": "cBKw3jiAvdXVwUryV1aJl",
+      "title": "br",
+      "kind": "subtopic",
+      "y": 695.7042252018592
+    },
+    {
+      "id": "efddQv5AZqvGmIyuYuCr7",
+      "title": "b / strong",
+      "kind": "subtopic",
+      "y": 748.7042252018592
+    },
+    {
+      "id": "-2BvwJsqa5K8Tb8oSDUC8",
+      "title": "pre",
+      "kind": "subtopic",
+      "y": 748.7042252018592
+    },
+    {
+      "id": "ksKI4TDz4_9IcmNORczWo",
+      "title": "Textual Tags",
+      "kind": "topic",
+      "y": 749.8509646934533
+    },
+    {
+      "id": "Wu3oW_gnjKTYV8QJHdNxi",
+      "title": "Grouping text",
+      "kind": "topic",
+      "y": 749.8509646934533
+    },
+    {
+      "id": "9EGwQalXfVGpVcMpTeD4V",
+      "title": "i / em",
+      "kind": "subtopic",
+      "y": 801.7042252018592
+    },
+    {
+      "id": "9S2IUUWVv_Q7ZfD7VqfhH",
+      "title": "mark",
+      "kind": "subtopic",
+      "y": 801.7042252018592
+    },
+    {
+      "id": "PikSDs0EZ93RauZc_GDEw",
+      "title": "id",
+      "kind": "subtopic",
+      "y": 851.7999384702566
+    },
+    {
+      "id": "R0mDuO5V5NJI8Yupc_i8i",
+      "title": "class",
+      "kind": "subtopic",
+      "y": 851.7999384702566
+    },
+    {
+      "id": "JU8Ff3DSCn_db0K7-P-Op",
+      "title": "sub",
+      "kind": "subtopic",
+      "y": 854.7042252018592
+    },
+    {
+      "id": "o1rSXBsjhD-sN0FdOK_dm",
+      "title": "sup",
+      "kind": "subtopic",
+      "y": 854.7042252018592
+    },
+    {
+      "id": "7iDMmYQ-2Q6hrrFnUgRuP",
+      "title": "Data Attributes",
+      "kind": "subtopic",
+      "y": 903.7042252018592
+    },
+    {
+      "id": "xgw2ux-2Poml1fjWxjFsu",
+      "title": "Standard attributes",
+      "kind": "topic",
+      "y": 903.7042252018592
+    },
+    {
+      "id": "wmAps9IeAvOxcqBqgUAXN",
+      "title": "Links",
+      "kind": "subtopic",
+      "y": 907.7042252018592
+    },
+    {
+      "id": "GpaI2IDHDOZjyT3AZMbYD",
+      "title": "style",
+      "kind": "subtopic",
+      "y": 956.7042252018592
+    },
+    {
+      "id": "znqYy9Tgfpe-qakjRr7KU",
+      "title": "Priority Hints",
+      "kind": "subtopic",
+      "y": 1002.1653646015204
+    },
+    {
+      "id": "oHbzYpFInyr5aKCe-NWkC",
+      "title": "Lists and Types",
+      "kind": "topic",
+      "y": 1054.717801515647
+    },
+    {
+      "id": "3P9p18a9EjbjjMtzpoVRN",
+      "title": "Table Tag",
+      "kind": "topic",
+      "y": 1056.1653646015204
+    },
+    {
+      "id": "f5O_U9dt0b73ZhLrWWz2L",
+      "title": "img vs figure",
+      "kind": "subtopic",
+      "y": 1056.1653646015204
+    },
+    {
+      "id": "ePOzN3Sh5tCYlAbsweWU0",
+      "title": "Ordered lists",
+      "kind": "subtopic",
+      "y": 1149.6919021162566
+    },
+    {
+      "id": "94HB2gvHgcEIeFQTlbVDu",
+      "title": "Images",
+      "kind": "subtopic",
+      "y": 1153.6919021162566
+    },
+    {
+      "id": "LKn40uz56vYrPnLG3I-CY",
+      "title": "Unordered lists",
+      "kind": "subtopic",
+      "y": 1202.6919021162566
+    },
+    {
+      "id": "UevJNi2HHNzpCAx7Icd0k",
+      "title": "Embedding Media",
+      "kind": "topic",
+      "y": 1202.6919021162566
+    },
+    {
+      "id": "mWc4HuNQACXGpJjEPa79j",
+      "title": "Video",
+      "kind": "subtopic",
+      "y": 1206.6919021162566
+    },
+    {
+      "id": "k8FZPxFcDPVnXBONWUhME",
+      "title": "Audio",
+      "kind": "subtopic",
+      "y": 1206.6919021162566
+    },
+    {
+      "id": "pEcxDj3dSgAwxydwKWU7d",
+      "title": "Definition lists",
+      "kind": "subtopic",
+      "y": 1255.6919021162566
+    },
+    {
+      "id": "W0pWVr4cdxSan9Ceu5t7i",
+      "title": "iframe",
+      "kind": "subtopic",
+      "y": 1259.6919021162566
+    },
+    {
+      "id": "9FAlTHlRj_DVjbpuiGRzD",
+      "title": "CSP",
+      "kind": "subtopic",
+      "y": 1259.6919021162566
+    },
+    {
+      "id": "wDBnbKni0SamOqNhnp87B",
+      "title": "Nested lists",
+      "kind": "subtopic",
+      "y": 1308.6919021162566
+    },
+    {
+      "id": "9R5WYPxlChmz6bevJUwsT",
+      "title": "Labels and Inputs",
+      "kind": "subtopic",
+      "y": 1406.5123618759412
+    },
+    {
+      "id": "P_wR4dwto2NKrvTRbdBIX",
+      "title": "Using Forms",
+      "kind": "topic",
+      "y": 1459.5123618759412
+    },
+    {
+      "id": "-UlDLjC8VsrKB9yexMtlr",
+      "title": "File Uploads",
+      "kind": "subtopic",
+      "y": 1459.5123618759412
+    },
+    {
+      "id": "v3Uf4LTfCbyasNJ-2Vfj9",
+      "title": "del",
+      "kind": "subtopic",
+      "y": 1466.6043984023954
+    },
+    {
+      "id": "Hx8mfbfkvRrBqLypE_NL3",
+      "title": "s",
+      "kind": "subtopic",
+      "y": 1466.6043984023954
+    },
+    {
+      "id": "G_hZBbIGOLn1-sh1jROL3",
+      "title": "ins",
+      "kind": "subtopic",
+      "y": 1466.6043984023954
+    },
+    {
+      "id": "6NvYDlYYLZzf4IHXu0dWs",
+      "title": "Form Validation",
+      "kind": "subtopic",
+      "y": 1512.5123618759412
+    },
+    {
+      "id": "HxgDw9gh1vHiMIMyZW8H2",
+      "title": "Limitations",
+      "kind": "subtopic",
+      "y": 1565.5123618759412
+    },
+    {
+      "id": "PE_WoH4nbGAJSJT14Qli0",
+      "title": "cite",
+      "kind": "subtopic",
+      "y": 1580.4446554680808
+    },
+    {
+      "id": "aeovzlUV4oWwZCMcAoRVC",
+      "title": "abbr",
+      "kind": "subtopic",
+      "y": 1580.4446554680808
+    },
+    {
+      "id": "aJTXstcrsINdov7yrH8cE",
+      "title": "Semantic Markup",
+      "kind": "topic",
+      "y": 1614.3454609580529
+    },
+    {
+      "id": "jfC0Og9340AK7b3Fhp4WI",
+      "title": "dfn",
+      "kind": "subtopic",
+      "y": 1633.4446554680808
+    },
+    {
+      "id": "PGKWhfXEd3Iv0AIhL7y4_",
+      "title": "address",
+      "kind": "subtopic",
+      "y": 1633.4446554680808
+    },
+    {
+      "id": "B-Bv4aY_tGgWakyT8TgEe",
+      "title": "blockquote",
+      "kind": "subtopic",
+      "y": 1687.4446554680808
+    },
+    {
+      "id": "Xprekf2SY1fevcR2P5gRw",
+      "title": "q",
+      "kind": "subtopic",
+      "y": 1687.4446554680808
+    },
+    {
+      "id": "51NlCt5pvWNfa70WaE2M4",
+      "title": "Styling Basics",
+      "kind": "topic",
+      "y": 1755.0634143054344
+    },
+    {
+      "id": "5Ze6iqSnZLpQWnhUSGQOE",
+      "title": "Including JavaScript",
+      "kind": "topic",
+      "y": 1755.9685484800357
+    },
+    {
+      "id": "0AF0Xs2nWVZav9t5Eh9NX",
+      "title": "header",
+      "kind": "subtopic",
+      "y": 1804.9685484800357
+    },
+    {
+      "id": "4uKQubirOgXz9ZvfR9cWa",
+      "title": "nav",
+      "kind": "subtopic",
+      "y": 1804.9685484800357
+    },
+    {
+      "id": "InNY2DPYlnZaeBG9X_sMI",
+      "title": "main",
+      "kind": "subtopic",
+      "y": 1804.9685484800357
+    },
+    {
+      "id": "ievbuvgPKo261hM-9F117",
+      "title": "Inline CSS",
+      "kind": "subtopic",
+      "y": 1856.662368322
+    },
+    {
+      "id": "99wo0cNHe0sU63_aDBrxY",
+      "title": "article",
+      "kind": "subtopic",
+      "y": 1857.9685484800357
+    },
+    {
+      "id": "1WvHjkclwT-LUGdeuygzV",
+      "title": "section",
+      "kind": "subtopic",
+      "y": 1857.9685484800357
+    },
+    {
+      "id": "YHoag7UR40OeIVUjfhQg_",
+      "title": "Accessibility",
+      "kind": "topic",
+      "y": 1857.9685484800357
+    },
+    {
+      "id": "1uhThwxjHgXPu_i1__1eE",
+      "title": "Internal CSS",
+      "kind": "subtopic",
+      "y": 1909.662368322
+    },
+    {
+      "id": "VahoGEC6I3jX1916MsmUY",
+      "title": "aside",
+      "kind": "subtopic",
+      "y": 1910.9685484800357
+    },
+    {
+      "id": "rjE1yjFZ6KBWXgXDRIZc1",
+      "title": "footer",
+      "kind": "subtopic",
+      "y": 1910.9685484800357
+    },
+    {
+      "id": "yEl77JIN5-ixN5Ay247qp",
+      "title": "Basics of SEO",
+      "kind": "topic",
+      "y": 1959.9685484800357
+    },
+    {
+      "id": "PhC4amuHcgxujOJisNsIr",
+      "title": "External CSS",
+      "kind": "subtopic",
+      "y": 1962.662368322
+    }
+  ],
+  "resourceType": "roadmap",
+  "resourceId": "html"
+}

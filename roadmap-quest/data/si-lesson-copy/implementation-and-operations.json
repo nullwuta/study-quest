@@ -1,0 +1,446 @@
+{
+  "sectionId": "implementation-and-operations",
+  "nodes": {
+    "implementation-and-operations-system-implementation-solution-configuration": {
+      "summary": "Configuração de solução adapta um pacote pronto (ERP, CRM, SaaS) com parâmetros, regras e extensões, em vez de reescrever o sistema do zero. Telas, fluxos, alçadas e campos customizados ficam registrados para sobreviver a atualizações do fornecedor. Customizar demais o código interno torna cada upgrade um projeto novo e esconde a regra de negócio no lugar errado.",
+      "learn": [
+        "Listar quais regras do processo cabem em parâmetro do pacote e quais exigem extensão documentada",
+        "Registrar tela, fluxo, alçada e campo customizado como configuração versionada",
+        "Recusar customização de código quando um ajuste suportado pelo fornecedor resolve a necessidade"
+      ],
+      "example": "A rede de clínicas OdontoNorte comprou um CRM de agendamento. A recepção precisa de campo de convênio, lembrete por WhatsApp e alçada para remarcar cirurgia. O time liga esses recursos nas configurações do pacote e só cria extensão quando o produto não cobre o fluxo.",
+      "jobBridge": "Pegue um processo da sua área e marque, item a item, o que entra como parâmetro do sistema atual e o que realmente pede desenvolvimento.",
+      "check": "Por que registrar a configuração do pacote importa quando o fornecedor publica uma atualização?",
+      "quiz": {
+        "prompt": "A OdontoNorte precisa de campo de convênio no agendamento. O CRM já oferece campo customizado e fluxo de confirmação. O desenvolvedor propõe clonar o módulo e reescrever a tela. Qual decisão respeita configuração de solução?",
+        "correct": "Usar o campo e o fluxo suportados, documentar a regra de convênio e evitar fork do módulo",
+        "wrong": [
+          "Reescrever o módulo para ter controle total do código da recepção",
+          "Pedir à recepção que continue anotando convênio no papel ao lado do CRM",
+          "Esperar o go-live e só depois decidir se o campo entra no pacote"
+        ],
+        "explain": "Configurar o pacote guarda a regra onde o fornecedor consegue atualizar. Fork esconde a necessidade num código paralelo e transforma cada upgrade em retrabalho."
+      }
+    },
+    "implementation-and-operations-system-implementation-data-migration": {
+      "summary": "Migração de dados seleciona, limpa, transforma e transfere registros de um sistema para outro, e só termina quando a conferência prova que o destino está completo e correto. Mapeamento de campos, tratamento de duplicata e ensaio de carga evitam que o sistema novo nasça com histórico quebrado. Volume transferido sem reconciliação não conta como migração concluída.",
+      "learn": [
+        "Montar o mapa de campos entre origem e destino, incluindo códigos que mudam de significado",
+        "Separar registros sujos, duplicados e incompletos antes da carga definitiva",
+        "Conferir totais, chaves e amostras depois do ensaio, não só o número de linhas importadas"
+      ],
+      "example": "A Farmácia Popular de Campinas ainda guarda 12.400 fichas no MedSoft. Antes da carga no prontuário novo, a equipe unifica CPFs duplicados, traduz códigos de alergia e compara uma amostra de pacientes entre os dois sistemas.",
+      "jobBridge": "Escolha um cadastro que você usa e escreva o mapa origem-destino de cinco campos, com a regra de limpeza de cada um.",
+      "check": "O que precisa estar verdadeiro, além de 'os dados foram copiados', para a migração ser aceita?",
+      "quiz": {
+        "prompt": "A carga da Farmácia Popular importou 12.400 linhas. A amostra mostra 80 pacientes com alergia traduzida errado e 40 CPFs duplicados no destino. O que a equipe deve fazer?",
+        "correct": "Tratar o mapeamento e as duplicatas, repetir o ensaio e só então aceitar a migração",
+        "wrong": [
+          "Declarar a migração pronta porque o volume de origem chegou ao destino",
+          "Apagar o MedSoft no mesmo dia para forçar o uso do prontuário novo",
+          "Deixar a correção para o usuário na primeira consulta de cada paciente"
+        ],
+        "explain": "Migração inclui validar conteúdo, não só mover volume. Alergia errada no prontuário é falha de transformação, mesmo com a contagem de linhas batendo."
+      }
+    },
+    "implementation-and-operations-system-implementation-user-acceptance-testing": {
+      "summary": "Teste de aceitação do usuário é a validação feita por quem executa o trabalho real: o sistema atende a rotina, as regras e os critérios combinados. Casos de UAT nascem do dia a dia do usuário, com dados próximos do operacional, e o aceite é uma decisão de negócio. Passar em teste técnico de TI não substitui essa confirmação.",
+      "learn": [
+        "Escrever casos de UAT a partir de tarefas reais do usuário, com resultado esperado observável",
+        "Conduzir a sessão com o usuário executando o fluxo, sem o analista completar o trabalho no lugar dele",
+        "Registrar aceite, ressalva ou recusa com evidência do que o trabalho real exigiu"
+      ],
+      "example": "No laboratório da Universidade Estadual, a coordenadora Mara testa o novo pedido de reagentes. Ela só assina quando consegue pedir, aprovar, receber o lote e lançar o laudo do jeito que a rotina da qualidade exige.",
+      "jobBridge": "Escreva três casos de UAT de uma tarefa que você faz hoje, com o resultado que o usuário precisa ver para aceitar o sistema.",
+      "check": "Quem valida se o sistema atende o trabalho real no teste de aceitação do usuário?",
+      "quiz": {
+        "prompt": "O time de TI da universidade rodou 120 testes automáticos no pedido de reagentes e declarou o sistema aceito. Mara ainda não conseguiu lançar o laudo após receber o lote. O que falta?",
+        "correct": "A validação de Mara, no fluxo real da qualidade, de que o sistema atende o trabalho dela",
+        "wrong": [
+          "Mais testes unitários no servidor, porque aceite técnico já cobre o usuário",
+          "Um treinamento gravado, que substitui a sessão de aceitação",
+          "A assinatura do fornecedor, que é quem define se o contrato foi cumprido"
+        ],
+        "explain": "UAT pergunta se o usuário consegue fazer o trabalho real. Teste técnico prova que o software se comporta; aceite de negócio prova que a rotina cabe no sistema."
+      }
+    },
+    "implementation-and-operations-system-implementation-deployment-planning": {
+      "summary": "Planejamento de implantação organiza tudo o que torna o sistema disponível para uso: ambientes, janela, sequência de tarefas, comunicação, donos e critério de abortar. Inclui o lado de quem publica e o lado de quem passa a usar o serviço. Uma data no calendário, sem essa lista, deixa operação, suporte e negócio improvisando na hora H.",
+      "learn": [
+        "Montar a sequência da implantação com dono, ambiente e dependência de cada passo",
+        "Definir a janela, o público avisado e o critério objetivo para abortar a publicação",
+        "Preparar o suporte do primeiro dia: canal, plantão e o que o usuário precisa saber para começar"
+      ],
+      "example": "A cooperativa de crédito Serra Azul vai publicar o app de boletos num sábado à noite. O plano nomeia quem sobe o pacote, quem confere o ambiente de agência, quem avisa os gerentes e em qual falha a publicação para.",
+      "jobBridge": "Para a próxima publicação que você acompanhar, liste ambiente, dono, janela, aviso ao usuário e o critério de parar.",
+      "check": "O que um plano de implantação precisa ter além da data marcada no calendário?",
+      "quiz": {
+        "prompt": "A Serra Azul marcou sábado, 22h, para o app de boletos. Não há dono da conferência nas agências, nem critério para abortar se o login falhar. O que o planejamento de implantação ainda exige?",
+        "correct": "Sequência com donos, conferência por ambiente, comunicação e critério claro de abortar",
+        "wrong": [
+          "Só o horário, porque a data já comunica o que cada área deve fazer",
+          "Um e-mail genérico na segunda, depois que o app já estiver no ar",
+          "Deixar cada agência decidir sozinha quando começar a usar o app"
+        ],
+        "explain": "Implantação é o conjunto de atividades que torna o sistema usável. Sem dono, conferência e critério de parada, a janela vira improviso."
+      }
+    },
+    "implementation-and-operations-system-implementation-cutover-strategies": {
+      "summary": "Estratégia de cutover define como as pessoas e os processos saem do sistema antigo e passam a operar no novo: big bang, fases ou paralelo. Cada opção troca risco de interrupção, custo de operação dupla e tempo de convivência entre os dois mundos. A escolha depende do tamanho da operação, da qualidade da migração e do quanto o negócio aguenta ficar sem o serviço.",
+      "learn": [
+        "Comparar big bang, cutover em fases e operação paralela para o mesmo processo",
+        "Apontar o risco dominante de cada estratégia no contexto da operação",
+        "Escolher a estratégia com critério de negócio: impacto da parada, capacidade de suporte e prontidão dos dados"
+      ],
+      "example": "A rede de padarias Trigo Vivo tem 18 lojas. Trocar o caixa de todas no mesmo domingo concentra o risco; começar pelas três lojas do centro permite corrigir o estoque antes de espalhar a mudança.",
+      "jobBridge": "Para um sistema que você usa, descreva como seria um cutover em fases e o que precisaria estar pronto na primeira unidade.",
+      "check": "Quando a operação paralela faz sentido, mesmo sendo mais cara?",
+      "quiz": {
+        "prompt": "A Trigo Vivo ainda não conferiu o estoque das 18 lojas. O fornecedor insiste em desligar o caixa antigo em todas no mesmo domingo. Qual leitura de cutover é a mais adequada?",
+        "correct": "Um big bang com dados ainda duvidosos concentra o risco; fases por loja ou paralelo reduzem o impacto",
+        "wrong": [
+          "Big bang é sempre a melhor estratégia porque encurta o projeto",
+          "Paralelo é obrigatório em qualquer troca de caixa, independente do risco",
+          "Cutover só trata de servidores; a ordem das lojas é assunto de marketing"
+        ],
+        "explain": "A estratégia de cutover escolhe como o trabalho migra. Com estoque não conferido e 18 lojas, fases ou paralelo protegem a operação melhor do que desligar tudo de uma vez."
+      }
+    },
+    "implementation-and-operations-system-implementation-user-training": {
+      "summary": "Treinamento de usuário ensina a competência necessária para executar o trabalho no sistema novo: tarefa, decisão e erro comum do próprio papel. Material genérico de tela não substitui prática com o fluxo real, no ritmo de quem opera caixa, balcão ou plantão. Sem essa competência, o sistema entra no ar e o trabalho continua do jeito antigo.",
+      "learn": [
+        "Montar o treino a partir das tarefas reais de cada papel, não da lista de menus",
+        "Incluir exercício com dado próximo do operacional e o erro mais comum daquele papel",
+        "Checar se a pessoa consegue completar a tarefa sozinha ao fim da sessão"
+      ],
+      "example": "Os motoristas da Cerâmica Vale do Itajaí precisam registrar entrega no tablet. O treino usa o romaneio do dia, o apontamento de avaria e o fechamento da rota, com o supervisor observando o registro completo.",
+      "jobBridge": "Escolha um papel de usuário e escreva o roteiro de treino de uma tarefa real, com o critério de 'conseguiu fazer sozinho'.",
+      "check": "Como saber se o treinamento preparou a pessoa para o trabalho, e não só para reconhecer a tela?",
+      "quiz": {
+        "prompt": "A Cerâmica mostrou aos motoristas um vídeo de 20 minutos com todos os menus do tablet. No dia seguinte, metade não registrou avaria na entrega. O que o treinamento ainda precisa cobrir?",
+        "correct": "Prática da tarefa real de entrega, com o registro de avaria que o papel exige",
+        "wrong": [
+          "Mais um vídeo, agora com a voz do diretor explicando a importância do tablet",
+          "Liberar o tablet sem treino, porque o uso diário ensina sozinho",
+          "Treinar só o supervisor, que depois preenche o apontamento pelos motoristas"
+        ],
+        "explain": "Treinamento forma competência no trabalho. Menu e vídeo não garantem que o motorista execute o apontamento que a operação precisa."
+      }
+    },
+    "implementation-and-operations-system-implementation-adoption-support": {
+      "summary": "Suporte à adoção acompanha o uso depois que o sistema já está disponível: dúvidas, recaídas para planilha, campeões locais e barreiras de processo. Implantar e treinar não garantem que a inovação entre na rotina; grupos diferentes adotam em ritmos diferentes. Adoção se mede pelo trabalho feito no sistema, não pelo número de logins no primeiro dia.",
+      "learn": [
+        "Medir uso real das tarefas críticas, além de login e presença no treino",
+        "Identificar quem ainda opera no processo antigo e qual barreira explica a recaída",
+        "Combinar apoio local, ajuste de processo e reforço pontual para os grupos que ainda não adotaram"
+      ],
+      "example": "Seis semanas depois do ERP, o financeiro da Metalúrgica Horizonte ainda fecha o mês em planilha. Há superusuários nas filiais, mas ninguém olha quem voltou ao hábito antigo nem por que o fechamento não cabe no sistema.",
+      "jobBridge": "Escolha uma ferramenta nova da sua área e anote uma tarefa crítica e como você verificaria se ela está sendo feita no sistema.",
+      "check": "Por que login no primeiro dia não prova que o sistema foi adotado?",
+      "quiz": {
+        "prompt": "O ERP da Metalúrgica Horizonte tem 100% de contas ativas. O fechamento mensal continua na planilha da controladoria. O que o suporte à adoção deve tratar?",
+        "correct": "A recaída no processo antigo e a barreira que impede o fechamento real no ERP",
+        "wrong": [
+          "Nada: conta ativa já demonstra que a adoção terminou",
+          "Só um novo comunicado pedindo que todos usem o ERP",
+          "Desligar a planilha sem entender por que o fechamento não cabe no sistema"
+        ],
+        "explain": "Adoção é o trabalho migrar para o sistema. Conta ativa com fechamento em planilha mostra que a rotina crítica ainda não foi adotada."
+      }
+    },
+    "implementation-and-operations-system-operations-monitoring": {
+      "summary": "Monitoramento coleta sinais contínuos de saúde do serviço — métricas, logs e alertas — para a operação detectar desvio antes que o usuário precise reclamar. O alerta útil aponta sintoma, limiar e quem responde; ruído demais faz a equipe ignorar o que importa. Sem monitoramento, a primeira evidência de falha costuma ser a fila no atendimento.",
+      "learn": [
+        "Escolher sinais que refletem a experiência do serviço, como fila, erro e tempo de resposta",
+        "Definir limiar, destinatário e ação esperada para cada alerta relevante",
+        "Revisar alertas que disparam sem ação, para reduzir ruído e manter o que detecta falha cedo"
+      ],
+      "example": "O portal de matrícula da Faculdade Litoral fica lento todo dia às 18h. O gráfico de fila do servidor existe, mas ninguém o observa; a secretaria só descobre o problema quando o aluno liga.",
+      "jobBridge": "Liste três sinais do serviço que você opera e, para um deles, escreva o limiar e quem deve agir.",
+      "check": "Qual é a diferença entre ter um gráfico e monitorar de fato um serviço?",
+      "quiz": {
+        "prompt": "Às 18h o portal da Faculdade Litoral enfileira matrículas. O gráfico de fila sobe, nenhum alerta chega à operação e o aluno liga para a secretaria. O que o monitoramento falhou em fazer?",
+        "correct": "Transformar o sinal de fila em alerta com limiar e responsável antes da reclamação",
+        "wrong": [
+          "Pedir ao aluno que tente de novo mais tarde, sem olhar o gráfico",
+          "Aumentar o volume do telefone da secretaria para atender mais ligações",
+          "Desligar o gráfico, porque reclamação do usuário já é monitoramento suficiente"
+        ],
+        "explain": "Monitorar é coletar o sinal e disparar resposta a tempo. Gráfico sem alerta e sem dono deixa a falha chegar primeiro ao usuário."
+      }
+    },
+    "implementation-and-operations-system-operations-capacity-planning": {
+      "summary": "Planejamento de capacidade estima o recurso necessário para atender a demanda atual e a demanda que vem: usuários, transações, armazenamento e picos sazonais. Capacidade de projeto é o teto técnico; capacidade efetiva desconta manutenção, folga e gargalo do processo. Sem essa conta, o serviço quebra no dia de maior uso, quando a operação mais precisa dele.",
+      "learn": [
+        "Medir a demanda atual e o pico previsível do serviço, com unidade clara (pedidos, sessões, GB)",
+        "Comparar capacidade efetiva com o pico, deixando folga para manutenção e crescimento",
+        "Propor ação antes do pico: ampliar recurso, limitar carga ou mudar o processo que gera o gargalo"
+      ],
+      "example": "O e-commerce da vinícola Quinta do Vale espera a Black Friday. Nas sextas comuns o checkout já usa 70% da CPU; a conta de capacidade precisa incluir o pico da campanha, não a média do mês.",
+      "jobBridge": "Para um serviço que você usa, anote a demanda típica, o pico conhecido e se a capacidade atual cobre esse pico com folga.",
+      "check": "Por que planejar capacidade pela média do mês falha em época de pico?",
+      "quiz": {
+        "prompt": "O checkout da Quinta do Vale usa 70% da CPU nas sextas comuns. A Black Friday costuma triplicar pedidos. Qual ação de planejamento de capacidade é adequada?",
+        "correct": "Estimar o pico da campanha, comparar com a capacidade efetiva e ampliar ou limitar carga antes da data",
+        "wrong": [
+          "Manter a capacidade atual, porque 70% ainda deixa 30% livre na sexta comum",
+          "Esperar a Black Friday para ver se o checkout aguenta e só então comprar servidor",
+          "Medir só o espaço em disco, porque capacidade de e-commerce é armazenamento"
+        ],
+        "explain": "Capacidade se planeja contra a demanda de pico. 70% na sexta comum já indica que o triplo de pedidos estoura o checkout."
+      }
+    },
+    "implementation-and-operations-system-operations-backup-and-recovery": {
+      "summary": "Backup é a cópia dos dados guardada em outro lugar para restaurar o original depois de perda, corrupção ou exclusão. Recuperação é o ato testado de trazer esses dados de volta no prazo que o negócio aceita. Cópia que nunca foi restaurada em ensaio não prova que o backup funciona.",
+      "learn": [
+        "Definir o que copiar, com que frequência e onde a cópia fica, fora do sistema de origem",
+        "Executar um ensaio de restauração e conferir se o dado voltou utilizável",
+        "Registrar retenção, responsável e o tempo real gasto para recuperar um arquivo ou um banco"
+      ],
+      "example": "O cartório digital da 3ª zona perdeu a pasta de procurações de terça. O backup existia, mas ninguém tinha restaurado um arquivo de teste no último trimestre; a recuperação virou tentativa às cegas.",
+      "jobBridge": "Verifique, no ambiente que você usa, quando foi o último ensaio de restauração e quanto tempo ele levou.",
+      "check": "Por que a existência do arquivo de backup não basta para afirmar que a recuperação está pronta?",
+      "quiz": {
+        "prompt": "O cartório perdeu as procurações de terça. Há cópia noturna em disco externo, mas o último teste de restauração foi há um ano e falhou por senha esquecida. O que a operação precisa tratar?",
+        "correct": "Restaurar de verdade, conferir o conteúdo e corrigir o procedimento de recuperação",
+        "wrong": [
+          "Considerar o backup suficiente, porque a cópia noturna existe no disco externo",
+          "Pedir aos escreventes que redigitem as procurações de memória",
+          "Aumentar a frequência da cópia sem nunca testar a volta dos dados"
+        ],
+        "explain": "Backup sem recuperação testada é esperança. O cartório só sabe se está protegido quando consegue devolver o arquivo utilizável."
+      }
+    },
+    "implementation-and-operations-system-operations-patch-management": {
+      "summary": "Gestão de patches inventaria o que está instalado, avalia a correção, testa em ambiente controlado, aplica na janela combinada e confirma o resultado. Patch corrige defeito ou vulnerabilidade; aplicar sem teste pode derrubar o serviço, e adiar sem critério deixa a falha conhecida no ar. O ciclo fecha quando a versão corrigida está registrada e o serviço segue estável.",
+      "learn": [
+        "Inventariar sistemas e versões que ainda não receberam a correção relevante",
+        "Testar o patch em ambiente próximo do real antes da janela de produção",
+        "Aplicar, verificar o serviço e atualizar o inventário com a versão nova"
+      ],
+      "example": "Os totens de senha da Rede Saúde Popular ainda rodam a versão de março. Na segunda chegou correção do fornecedor; a operação precisa testar num totem de homologação, aplicar por unidade e conferir a emissão de senha.",
+      "jobBridge": "Escolha um sistema que você usa e anote a versão atual, se há correção pendente e quem autoriza a janela de aplicação.",
+      "check": "Quais passos fecham o ciclo de um patch, além de baixar o arquivo do fornecedor?",
+      "quiz": {
+        "prompt": "A Rede Saúde Popular recebeu correção dos totens. Um técnico quer aplicar em todos os 40 equipamentos na hora do almoço, sem teste. Qual conduta de gestão de patches é adequada?",
+        "correct": "Testar em homologação, aplicar na janela combinada e conferir a emissão de senha em cada unidade",
+        "wrong": [
+          "Aplicar já em todos, porque patch de fornecedor nunca quebra o serviço",
+          "Ignorar a correção até o totem falhar, para não mexer no que está funcionando",
+          "Pedir ao paciente que reinicie o totem quando a senha não sair"
+        ],
+        "explain": "Patch management equilibra correção e estabilidade. Teste, janela e verificação evitam tanto a falha conhecida quanto a queda causada pela própria atualização."
+      }
+    },
+    "implementation-and-operations-system-operations-configuration-management": {
+      "summary": "Gestão de configuração em operações mantém a baseline do ambiente e do sistema: versões, parâmetros, serviços e itens que precisam permanecer consistentes com o desenho aprovado. Mudança fora dessa baseline explica por que dois servidores 'iguais' se comportam diferente. Inventário de ativos ajuda, mas o núcleo é a configuração controlada e rastreável, não a compra de uma CMDB.",
+      "learn": [
+        "Registrar a baseline do ambiente: versão, parâmetro crítico e serviço que deve estar ativo",
+        "Comparar o estado atual com a baseline e tratar desvio como mudança a controlar",
+        "Atualizar a baseline só depois de mudança autorizada e verificada"
+      ],
+      "example": "Dois servidores de impressão do Hospital São Lucas deveriam ser gêmeos. Um aceita IPP; o outro ainda usa fila Windows antiga. Ninguém tem a baseline gravada, então o plantão não sabe qual configuração é a correta.",
+      "jobBridge": "Escolha um ambiente que você conhece e escreva cinco itens da baseline: versão, parâmetro ou serviço que precisa estar igual em todos os nós.",
+      "check": "O que a baseline de configuração permite descobrir quando dois servidores 'iguais' falham de jeitos diferentes?",
+      "quiz": {
+        "prompt": "No Hospital São Lucas, um servidor de impressão aceita IPP e o gêmeo ainda usa fila antiga. O plantão não tem registro do estado aprovado. O que a gestão de configuração pede primeiro?",
+        "correct": "Estabelecer a baseline do ambiente e tratar o desvio entre os dois servidores",
+        "wrong": [
+          "Comprar uma CMDB e considerar o problema resolvido pelo cadastro de ativos",
+          "Reiniciar os dois servidores até a impressão voltar, sem comparar parâmetros",
+          "Deixar cada plantonista ajustar a fila do jeito que preferir"
+        ],
+        "explain": "Em operações, configuração é a baseline do ambiente. Sem o estado aprovado, o desvio entre gêmeos fica invisível e cada correção vira palpite."
+      }
+    },
+    "implementation-and-operations-system-operations-service-desk": {
+      "summary": "Service desk é o ponto único de contato entre o usuário e a TI: registra o pedido, classifica, resolve o que cabe no primeiro nível e encaminha o restante com rastreio. O usuário não precisa adivinhar ramal, grupo de WhatsApp ou chefe de plantão. Gestão de incidente trata a interrupção do serviço; o desk é a porta de entrada que recebe, informa e acompanha o chamado.",
+      "learn": [
+        "Descrever o service desk como canal único de contato, com registro obrigatório do pedido",
+        "Separar o papel do desk (receber, informar, acompanhar) do tratamento técnico profundo da interrupção",
+        "Medir se o usuário consegue abrir e acompanhar o chamado sem procurar um técnico pelo nome"
+      ],
+      "example": "Na prefeitura de Joinville, o servidor pede senha no ramal do técnico, o professor abre WhatsApp e o RH manda e-mail ao chefe de TI. Não há um ponto único que registre e devolva o andamento.",
+      "jobBridge": "Observe como um pedido de TI chega hoje na sua organização e anote se existe um canal único com número de chamado.",
+      "check": "O que o service desk oferece ao usuário que um grupo informal de mensagens não oferece?",
+      "quiz": {
+        "prompt": "Na prefeitura de Joinville, cada secretaria chama um técnico diferente e ninguém registra o pedido. Qual mudança caracteriza a implantação de um service desk?",
+        "correct": "Um ponto único de contato que registra, informa o andamento e encaminha o que o primeiro nível não resolve",
+        "wrong": [
+          "Publicar a lista de ramais de todos os técnicos para o usuário escolher o mais rápido",
+          "Tratar o desk como o time que só apaga incêndio de servidor, sem falar com o usuário",
+          "Pedir que cada secretaria continue no WhatsApp, desde que o técnico responda"
+        ],
+        "explain": "Service desk é a porta única: o usuário fala com a TI por um canal, o pedido fica rastreável e o técnico deixa de ser um contato pessoal."
+      }
+    },
+    "implementation-and-operations-system-operations-operational-documentation": {
+      "summary": "Documentação operacional reúne runbooks e procedimentos que o plantão executa: o que verificar, em que ordem, como confirmar o resultado e quando escalar. O texto serve quem está de turno, inclusive quem não desenhou o sistema. Procedimento só na cabeça de uma pessoa some nas férias, no desligamento e na madrugada.",
+      "learn": [
+        "Escrever o runbook de uma rotina com pré-condição, passos, verificação e critério de escalar",
+        "Testar o procedimento com alguém que não o escreveu e corrigir o que ficou ambíguo",
+        "Guardar a versão vigente onde o plantão encontra, com data e responsável pela revisão"
+      ],
+      "example": "Às 2h o plantão da central da operadora precisa reiniciar o coletor de SMS. Só a analista de férias sabia a ordem dos serviços; o runbook atualizado permite que o turno da madrugada execute e confira a fila.",
+      "jobBridge": "Documente uma rotina que hoje depende de uma pessoa: passos, como conferir o sucesso e quando chamar alguém.",
+      "check": "Por que um runbook precisa ser executável por quem não desenhou o sistema?",
+      "quiz": {
+        "prompt": "O coletor de SMS da operadora parou às 2h. A única pessoa que conhecia o reinício está de férias e o wiki tem um parágrafo vago. O que a documentação operacional precisa oferecer ao plantão?",
+        "correct": "Passos ordenados, verificação do resultado e o momento de escalar, testados por outro operador",
+        "wrong": [
+          "O telefone pessoal da analista de férias, para ela orientar por ligação",
+          "Um diagrama de arquitetura sem dizer o que fazer quando a fila para",
+          "A senha do servidor num papel colado no monitor, sem o procedimento"
+        ],
+        "explain": "Runbook é procedimento de operação. Sem passos verificáveis, o plantão da madrugada não consegue recuperar o serviço sozinho."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-availability-objectives": {
+      "summary": "Objetivo de disponibilidade traduz o nível combinado de serviço no ar em um número verificável, como 99,5% ao mês, e no tempo de queda que esse número ainda permite. Alta disponibilidade é a característica de manter o desempenho operacional por um período longo; o objetivo diz quanto disso o serviço promete. Sem o número e a janela de medição, 'sistema estável' vira opinião.",
+      "learn": [
+        "Converter um percentual de disponibilidade em minutos de indisponibilidade aceitáveis na janela",
+        "Definir o que conta como serviço disponível para o usuário, não só para o servidor ligado",
+        "Comparar a queda real do período com o objetivo combinado"
+      ],
+      "example": "O sistema de leitos do hospital estadual promete 99,5% no acordo com o estado. A operação ainda não traduziu isso em minutos de queda por mês, nem combinou se lentidão extrema conta como indisponível.",
+      "jobBridge": "Pegue um serviço que você usa e escreva um objetivo de disponibilidade com percentual, janela e o que conta como fora do ar.",
+      "check": "O que um objetivo de disponibilidade precisa deixar explícito além do percentual?",
+      "quiz": {
+        "prompt": "O contrato do sistema de leitos cita 99,5%. Em março houve 6 horas fora do ar e ninguém sabe se o objetivo foi furado. O que faltou no objetivo de disponibilidade?",
+        "correct": "A janela de medição e a tradução do percentual em tempo de queda aceitável",
+        "wrong": [
+          "Nada: 99,5% é um número alto o bastante para dispensar conta de minutos",
+          "Trocar o percentual por 'o sistema deve ser robusto', que é mais fácil de comunicar",
+          "Medir só se o servidor respondeu ping, mesmo com a tela de leitos travada"
+        ],
+        "explain": "Disponibilidade combinada vira gestão quando o percentual tem janela e critério de serviço. 6 horas num mês estouram 99,5%, que permite cerca de 3,6 horas."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-resilience": {
+      "summary": "Resiliência é a capacidade do serviço de absorver distúrbio, continuar em modo degradado quando preciso e voltar ao nível normal sem colapso da operação. Inclui pessoas, processo e tecnologia: o que o usuário ainda consegue fazer enquanto parte do sistema falha. Não se confunde com meta de uptime, com mascarar componente defeituoso nem com o plano de reconstruir depois de um desastre.",
+      "learn": [
+        "Descrever o modo degradado: o que o serviço ainda entrega quando um pedaço falha",
+        "Identificar dependências cuja queda derruba o trabalho inteiro, em vez de só uma função",
+        "Ensaiar a volta ao normal depois do distúrbio, com critério de serviço restabelecido"
+      ],
+      "example": "Quando o link da unidade de saúde de Manaus cai, o posto ainda emite receita em modo local e sincroniza depois. A consulta segue; a falha do link não interrompe o atendimento.",
+      "jobBridge": "Escolha um serviço e descreva o que o usuário ainda consegue fazer se a dependência principal cair por uma hora.",
+      "check": "Como resiliência se mostra no trabalho do usuário durante a falha, e não só depois da volta?",
+      "quiz": {
+        "prompt": "O link de Manaus caiu. O posto continua emitindo receita localmente e sincroniza quando a rede volta. Qual propriedade essa operação demonstra?",
+        "correct": "Resiliência: o serviço absorve o distúrbio, opera degradado e retoma o nível normal depois",
+        "wrong": [
+          "Apenas alta disponibilidade, porque o percentual mensal de uptime já estava no contrato",
+          "Tolerância a falha de hardware, porque um disco do servidor foi espelhado",
+          "Recuperação de desastre, porque o plano prevê restaurar o data center em outra cidade"
+        ],
+        "explain": "Resiliência aparece na capacidade de seguir o trabalho sob distúrbio e voltar. Uptime, componente redundante e restore de desastre são outras propriedades."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-fault-tolerance": {
+      "summary": "Tolerância a falhas é a capacidade do sistema de conter um defeito interno — disco, fonte, nó, sensor — para que o erro não vire falha visível do serviço. Redundância, detecção e troca automática fazem o componente reserva assumir enquanto o defeituoso é reparado. O usuário continua no serviço pleno; a falha do componente fica confinada.",
+      "learn": [
+        "Apontar o componente cuja falha o desenho precisa conter, sem interromper o serviço",
+        "Explicar o mecanismo de contenção: reserva, detecção e troca, com o serviço seguindo no ar",
+        "Distinguir falha de componente contida de interrupção que o usuário já percebeu"
+      ],
+      "example": "O storage do prontuário do Hospital São Lucas tem discos em RAID. Um disco falha de madrugada; o conjunto segue lendo e gravando, e o plantão troca o disco sem tirar o prontuário do ar.",
+      "jobBridge": "Identifique um componente crítico do serviço que você usa e anote se existe reserva capaz de assumir sem o usuário perceber.",
+      "check": "O que o usuário deve perceber, ou deixar de perceber, quando a tolerância a falhas funciona?",
+      "quiz": {
+        "prompt": "Um disco do prontuário falhou às 3h. O RAID manteve leitura e gravação, e a enfermagem seguiu registrando medicação. O que essa contenção demonstra?",
+        "correct": "Tolerância a falhas: o defeito do disco foi contido e o serviço permaneceu pleno",
+        "wrong": [
+          "Resiliência em modo degradado, porque a enfermagem passou a anotar medicação no papel",
+          "Objetivo de disponibilidade, porque o hospital já tinha combinado um percentual no contrato",
+          "Recuperação de desastre, porque o prontuário foi restaurado de fita em outro hospital"
+        ],
+        "explain": "Tolerância a falhas contém o defeito interno para o serviço continuar. Modo papel, percentual de uptime e restore em outro sítio são respostas diferentes."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-disaster-recovery": {
+      "summary": "Recuperação de desastre restaura serviços de TI depois de uma interrupção grave: perda de sítio, corrupção ampla, incêndio, enchente. O plano usa cópias, réplicas e um sítio alternativo, com RTO (tempo máximo para voltar) e RPO (perda máxima de dados) testados. É a resposta ao evento que já tirou o serviço do ar em escala, distinta de manter uptime no dia a dia.",
+      "learn": [
+        "Declarar RTO e RPO do serviço crítico e o sítio ou meio usado para restaurar",
+        "Descrever a sequência de recuperação: declarar o desastre, subir o alternativo, conferir dados e reabrir o serviço",
+        "Executar ou revisar um teste de recuperação e comparar o tempo real com o RTO"
+      ],
+      "example": "Um incêndio atinge o data center da cooperativa de pecuária de Dourados. O plano sobe o ERP no sítio de Campo Grande em até 8 horas, com perda máxima de 15 minutos de lançamentos, e o teste do semestre mediu 6 horas.",
+      "jobBridge": "Para um sistema crítico, escreva RTO, RPO e onde os dados seriam restaurados se o sítio principal ficasse indisponível.",
+      "check": "O que RTO e RPO dizem, cada um, sobre a volta do serviço depois do desastre?",
+      "quiz": {
+        "prompt": "Após o incêndio em Dourados, o ERP voltou em Campo Grande em 6 horas e perdeu 10 minutos de lançamentos. O plano pedia RTO de 8 horas e RPO de 15 minutos. Como ler esse resultado?",
+        "correct": "A recuperação de desastre cumpriu tempo de volta e perda de dados combinados",
+        "wrong": [
+          "O evento prova alta disponibilidade, porque o percentual anual de uptime não mudou",
+          "Bastava o RAID local, porque tolerância a falhas já cobre incêndio do prédio",
+          "O RPO foi furado, porque qualquer minuto perdido invalida a recuperação"
+        ],
+        "explain": "DR mede restauração após interrupção grave. 6 horas e 10 minutos cabem em RTO 8 h e RPO 15 min; RAID e uptime não substituem o sítio alternativo."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-observability": {
+      "summary": "Observabilidade em operações é a capacidade de inferir o estado interno do serviço a partir do que ele emite: logs, métricas e traces. Com esses três sinais, a equipe segue uma requisição, vê onde a latência nasce e explica uma falha que o ping sozinho não mostra. Monitorar um limiar conhecido é necessário; observar é conseguir investigar o que ainda não tinha alarme pronto.",
+      "learn": [
+        "Usar métricas para ver tendência e saturação, logs para o evento e traces para o caminho da requisição",
+        "Seguir um pedido do usuário pelos serviços até o ponto em que o tempo ou o erro aparece",
+        "Formular a hipótese do estado interno com base nesses sinais, sem depender só do relato do usuário"
+      ],
+      "example": "O app de delivery da Cozinha da Vila ficou lento, mas o ping do servidor está verde. A equipe cruza trace do pedido, métrica da fila de pagamento e log da API do adquirente para achar onde a requisição emperra.",
+      "jobBridge": "Pegue uma reclamação recente de lentidão e liste qual log, qual métrica e qual trace ajudariam a inferir o estado interno.",
+      "check": "Como logs, métricas e traces juntos permitem inferir o que o serviço está fazendo por dentro?",
+      "quiz": {
+        "prompt": "O delivery da Cozinha da Vila está lento. O servidor responde ping e a CPU está baixa. Qual conjunto de sinais permite inferir o estado interno?",
+        "correct": "Traces do pedido, métricas da fila e logs da API de pagamento, lidos em conjunto",
+        "wrong": [
+          "Só o ping verde, que já prova que o serviço interno está saudável",
+          "Apenas o número de ligações no atendimento, sem olhar o caminho da requisição",
+          "Um diagrama de arquitetura impresso, sem dado emitido pelo sistema em execução"
+        ],
+        "explain": "Observabilidade em operações infere o estado interno pelos sinais emitidos. Ping e CPU isolados não mostram onde a requisição do pedido parou."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-service-level-objectives": {
+      "summary": "SLO é o alvo interno de um nível de serviço, medido por um indicador (SLI), como '99% das buscas em até 800 ms em 28 dias'. Ele orienta a operação e o orçamento de erro antes de o descumprimento virar crise contratual. SLA é o acordo com o cliente; SLO é a meta que o time usa para operar com folga em relação a esse acordo.",
+      "learn": [
+        "Escrever um SLO com indicador, alvo, janela e o que conta como evento bom ou ruim",
+        "Medir o SLI no período e calcular quanto do orçamento de erro já foi gasto",
+        "Distinguir o SLO interno do SLA contratual e agir quando o alvo interno começa a furar"
+      ],
+      "example": "A livraria Página Viva opera com SLO de 99% das buscas em até 800 ms em 28 dias. Na terceira semana o indicador caiu para 98,4%; o time congela mudanças arriscadas antes de o atraso chegar ao cliente.",
+      "jobBridge": "Proponha um SLO para um serviço que você usa: indicador, alvo, janela e a ação se o alvo começar a furar.",
+      "check": "Qual é a diferença de uso entre SLO e SLA na operação do dia a dia?",
+      "quiz": {
+        "prompt": "A busca da Página Viva está em 98,4% dentro de 800 ms, abaixo do SLO de 99%. O SLA com o marketplace ainda não foi violado. O que o time deve fazer?",
+        "correct": "Tratar o furo do SLO interno agora, para proteger o serviço antes do descumprimento contratual",
+        "wrong": [
+          "Ignorar o SLO, porque só o SLA com o marketplace tem valor operacional",
+          "Baixar o alvo para 98% no meio da janela, para o indicador voltar a parecer verde",
+          "Medir só a disponibilidade do servidor, sem olhar o tempo das buscas"
+        ],
+        "explain": "SLO é a meta interna medida pelo SLI. Agir quando ela fura evita que o atraso vire violação do acordo com o cliente."
+      }
+    },
+    "implementation-and-operations-reliability-engineering-post-incident-reviews": {
+      "summary": "Revisão pós-incidente reconstrói o que falhou, o que funcionou e quais ações concretas fortalecem o sistema, com dono e prazo. O tom é sem culpa: o objetivo é entender condições e decisões, não achar um culpado para punir. Sem essa revisão, o mesmo incidente volta na próxima janela de pico.",
+      "learn": [
+        "Montar a linha do tempo do incidente com fatos, detecção, impacto e recuperação",
+        "Separar causa contribuintes, o que conteve o dano e o que atrasou a resposta",
+        "Sair com ações verificáveis, dono e prazo, e revisar se elas foram feitas"
+      ],
+      "example": "A gráfica Expresso Norte ficou 47 minutos sem emitir nota fiscal. Na revisão, operação, desenvolvimento e atendimento montam a linha do tempo, registram que o alerta chegou tarde e definem um teste do certificado com dono e data.",
+      "jobBridge": "Depois de uma falha que você testemunhou, escreva a linha do tempo em cinco marcos e uma ação com dono e prazo.",
+      "check": "O que uma revisão pós-incidente precisa produzir, além da narrativa do que aconteceu?",
+      "quiz": {
+        "prompt": "Depois dos 47 minutos sem nota fiscal, o gerente da Expresso Norte quer apenas o nome de quem 'deixou o certificado vencer'. O que a revisão pós-incidente deve entregar?",
+        "correct": "Linha do tempo, o que falhou e o que funcionou, e ações com dono para o sistema não repetir a falha",
+        "wrong": [
+          "Um culpado formal, para o restante do time aprender pelo exemplo",
+          "Um pedido de desculpas ao cliente, sem mudar detecção nem procedimento",
+          "O encerramento do chamado, porque o serviço já voltou e o incidente acabou"
+        ],
+        "explain": "Revisão sem culpa busca aprendizado e ação. Caçar nome encerra a conversa e deixa certificado, alerta e procedimento iguais."
+      }
+    }
+  }
+}

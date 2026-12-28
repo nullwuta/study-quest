@@ -1,0 +1,1442 @@
+{
+  "version": 1,
+  "slug": "css",
+  "source": "wikipedia-en",
+  "curateVersion": 6,
+  "byId": {
+    "eR9zEKc2xQtOPNjOgke4_": {
+      "ok": true,
+      "title": "Introduction",
+      "wikiTitle": "Introduction",
+      "url": "https://en.wikipedia.org/wiki/Introduction",
+      "extract": "An introduction is an act of presenting, framing, or making a person, idea, object, or other subject known to an audience, usually done intentionally and typically for the purpose of establishing familiarity and shaping the audience's initial perception or understanding of who or what is being introduced. The audience may range from a single individual to a large population, and the introduction may concern something entirely new or something already known in other contexts. The introduction itself can range from a few words spoken on behalf of the person or thing being introduced, to a book-length examination or semester-length academic course designed to familiarize the audience with a complex topic. Through the circumstances, manner, and content of an introduction, the person or organization making it may seek to influence the first impressions of those receiving it. Introductions occur in various contexts, including the initial presentation of people to others, the communication of new ideas, and the unveiling of products or designs. In forms of communication such as text writing and music, an introduction may also be an opening portion of a larger work that prepares the reader",
+      "keyTerms": [
+        "introduction",
+        "audience",
+        "person",
+        "communication",
+        "contexts",
+        "initial",
+        "introduced",
+        "introductions"
+      ],
+      "ptHook": "Em SI, “Introduction” não é só rótulo no mapa — ancore no conceito: An introduction is an act of presenting, framing, or making a person, idea, object, or other subject known to an audience, usually done intentionally and…"
+    },
+    "6OjCZPf10yJqNIdFkI4l-": {
+      "ok": true,
+      "title": "HTML",
+      "wikiTitle": "HTML",
+      "url": "https://en.wikipedia.org/wiki/HTML",
+      "extract": "Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.\nWeb browsers receive HTML documents from a web server or from local storage and render the documents into multimedia web pages. HTML describes the structure of a web page semantically and originally included cues for its appearance.\nHTML elements are the building blocks of HTML pages. With HTML constructs, images and other objects such as interactive forms may be embedded into the rendered page. HTML provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes, and other items. HTML elements are delineated by tags, written using angle brackets. Tags such as <img> and <input> directly introduce content into the page. Other tags such as <p> and its corresponding closing tag </p> surround and provide information about document text and may include sub-element tags. Browsers do not display the HTML tags, but use them to",
+      "keyTerms": [
+        "html",
+        "web",
+        "tags",
+        "documents",
+        "browsers",
+        "content",
+        "language",
+        "markup"
+      ],
+      "ptHook": "Em SI, “HTML” não é só rótulo no mapa — ancore no conceito: Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser."
+    },
+    "J1RsZPDKX-ocDvTh-Bg7N": {
+      "ok": true,
+      "title": "JavaScript",
+      "wikiTitle": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript",
+      "extract": "JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS. Created by Brendan Eich in 1995, it is maintained by Ecma International's TC39 technical committee, with related Web APIs maintained by W3C and WHATWG. In 2025, JavaScript was the most widely used programming language on GitHub.\nWeb browsers have a dedicated JavaScript engine that executes the client code. These engines are also utilized in some servers and a variety of apps. The most popular runtime system for non-browser usage is Node.js.\nJavaScript is a high-level, often just-in-time–compiled language that conforms to the ECMAScript standard. It has dynamic typing, prototype-based object-orientation, and first-class functions. It is multi-paradigm, supporting event-driven, functional, and imperative programming styles. It has application programming interfaces (APIs) for working with text, dates, regular expressions, standard data structures, and the Document Object Model (DOM).\nThe ECMAScript standard does not include any input/output (I/O), such as networking, storage, or graphics facilities. In practice, the web browser or other runtime system provides JavaScript APIs for I/O.\nAl",
+      "keyTerms": [
+        "javascript",
+        "web",
+        "apis",
+        "ecmascript",
+        "programming",
+        "language",
+        "standard",
+        "brendan"
+      ],
+      "ptHook": "Em SI, “JavaScript” não é só rótulo no mapa — ancore no conceito: JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS."
+    },
+    "9ZUXy6s9IAIEM5GHk_bXR": {
+      "ok": true,
+      "title": "CSS",
+      "wikiTitle": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS",
+      "extract": "Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document written in a markup language, such as HTML or XML (including XML dialects such as SVG, MathML, or XHTML). CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.\nCSS is designed to enable the separation of content and presentation, including layout, colors, and fonts. This separation can improve content accessibility, since the content can be written without concern for its presentation; provide more flexibility and control in the specification of presentation characteristics; enable multiple web pages to share formatting by specifying the relevant CSS in a separate .css file, which reduces complexity and repetition in the structural content; and enable the .css file to be cached to improve the page load speed between the pages that share the file and its formatting.\nSeparation of formatting and content also makes it feasible to present the same markup page in different styles for different rendering methods, such as on-screen, in print, by voice (via speech-based browser or screen reader), and on Braille-based tactile devices. CSS also",
+      "keyTerms": [
+        "css",
+        "content",
+        "html",
+        "presentation",
+        "separation",
+        "xml",
+        "enable",
+        "file"
+      ],
+      "ptHook": "Em SI, “CSS” não é só rótulo no mapa — ancore no conceito: Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document written in a markup language, such as…"
+    },
+    "zW49OvVO-kLh0M4JCE4_w": {
+      "ok": true,
+      "title": "Frontend development",
+      "wikiTitle": "Front-end web development",
+      "url": "https://en.wikipedia.org/wiki/Front-end_web_development",
+      "extract": "Front-end web development is the development of the graphical user interface of a website through the use of HTML, CSS, and JavaScript so users can view and interact with that website.",
+      "keyTerms": [
+        "frontend",
+        "css",
+        "development",
+        "front-end",
+        "html",
+        "javascript",
+        "website",
+        "graphical"
+      ],
+      "ptHook": "Em SI, “Frontend development” não é só rótulo no mapa — ancore no conceito: Front-end web development is the development of the graphical user interface of a website through the use of HTML, CSS, and JavaScript so users can view and…"
+    },
+    "B0JUjbCN35MMGtFb5sCyB": {
+      "ok": true,
+      "title": "Inline CSS",
+      "wikiTitle": "Inline skates",
+      "url": "https://en.wikipedia.org/wiki/Inline_skates",
+      "extract": "Inline skates are boots with wheels arranged in a single line from front to back, allowing one to move in an ice skate-like fashion. Inline skates are a type of roller skate. Inline skates became prominent in the late 1980s with the rise of Rollerblade, Inc., and peaked in the late 1990s. The registered trademark Rollerblade has since become a generic trademark: \"rollerblading\" is now a verb for skating with inline skates, or \"rollerblades.\"\nIn the 21st century, inline skates come in many varieties, suitable for different types of inline skating activities and sports such as recreational skating, urban skating, roller hockey, street hockey, speed skating, slalom skating, aggressive skating, vert skating, and artistic inline skating. Inline skaters can be found at traditional roller rinks, street hockey rinks, skateparks, and on urban streets. In cities around the world, skaters organize urban group skates. Paris Friday Night Fever Skate (Randonnée du Vendredi Soir) is renowned for its large crowd size, as well as its iconic +10 mile urban routes. Wednesday Night Skate NYC is its equivalent in New York City, also run by volunteers, albeit smaller in size.",
+      "keyTerms": [
+        "css",
+        "inline",
+        "skating",
+        "skates",
+        "skate",
+        "night",
+        "rollerblade",
+        "urban"
+      ],
+      "ptHook": "Em SI, “Inline CSS” não é só rótulo no mapa — ancore no conceito: Inline skates are boots with wheels arranged in a single line from front to back, allowing one to move in an ice skate-like fashion."
+    },
+    "kis-VQIdFVywHhBPr8tLY": {
+      "ok": true,
+      "title": "External CSS",
+      "wikiTitle": "External cardinal",
+      "url": "https://en.wikipedia.org/wiki/External_cardinal",
+      "extract": "In the category of the members of the College of Cardinals in the central Middle Ages (11th to 13th century), an external cardinal (as opposed to a \"curial cardinal\") was a cardinal of the Holy Roman Church who was not a member of the Roman Curia, being either the bishop of a non-suburbicarian diocese or the abbot of an abbey not in Rome. In the wider sense, it may also concern cardinals who were appointed to the external episcopal sees and resigned their memberships in the College of Cardinals with this appointment. The term can be used also of cardinals who were generally curial cardinals, but for some time exercised the posts of administrators or prelates of the external churches.\nToday, the great majority of the cardinals are archbishops of the main metropolitan dioceses of the world and reside in their countries. Apart from the exclusive right of the election of the new pope, their dignity is purely honorific. However, originally the College of Cardinals was simply a college of the clergy of the City of Rome, constituted of the bishops of the seven dioceses (called suburbicarian sees) bordering the diocese of Rome (cardinal-bishops), priests of the parochial churches of Rome (",
+      "keyTerms": [
+        "css",
+        "cardinals",
+        "rome",
+        "college",
+        "roman",
+        "cardinal",
+        "external",
+        "who"
+      ],
+      "ptHook": "Em SI, “External CSS” não é só rótulo no mapa — ancore no conceito: In the category of the members of the College of Cardinals in the central Middle Ages (11th to 13th century), an external cardinal (as opposed to a \"curial…"
+    },
+    "gARjh5W-R_93_WeS8xxwe": {
+      "ok": true,
+      "title": "Internal CSS",
+      "wikiTitle": "Internal combustion engine",
+      "url": "https://en.wikipedia.org/wiki/Internal_combustion_engine",
+      "extract": "An internal combustion engine (ICE or IC engine) is a heat engine in which the combustion of a fuel occurs with an oxidizer (usually air) in a combustion chamber that is an integral part of the working fluid flow circuit. In an internal combustion engine, the expansion of the high-temperature and high-pressure gases produced by combustion applies direct force to components of the engine. The force is typically applied to pistons (piston engine), turbine blades (gas turbine), a rotor (Wankel engine), or a nozzle (jet engine). This force moves the component over a distance. This process transforms chemical energy into kinetic energy which is used to propel, move or power whatever the engine is attached to.\nThe first commercially successful internal combustion engines were invented in the mid-19th century. The first modern internal combustion engine, the Otto engine, was designed in 1876 by the German engineer Nicolaus Otto. The term internal combustion engine usually refers to an engine in which combustion is intermittent, such as the more familiar two-stroke and four-stroke piston engines, along with variants, such as the six-stroke piston engine and the Wankel rotary engine. A seco",
+      "keyTerms": [
+        "css",
+        "engine",
+        "combustion",
+        "internal",
+        "otto",
+        "wankel",
+        "force",
+        "piston"
+      ],
+      "ptHook": "Em SI, “Internal CSS” não é só rótulo no mapa — ancore no conceito: An internal combustion engine (ICE or IC engine) is a heat engine in which the combustion of a fuel occurs with an oxidizer (usually air) in a combustion…"
+    },
+    "Y4ODIPSKsWg0k1K5rHVh7": {
+      "ok": false,
+      "title": "Cascading order"
+    },
+    "hq4lsadaQAmTD6vBdmJ_W": {
+      "ok": true,
+      "title": "CSS Basics",
+      "wikiTitle": "CLS (command)",
+      "url": "https://en.wikipedia.org/wiki/CLS_(command)",
+      "extract": "In computing, CLS (for clear screen) is a command used by the command-line interpreters COMMAND.COM and cmd.exe on DOS, Digital Research FlexOS, IBM OS/2, Microsoft Windows and ReactOS operating systems to clear the screen or console window of commands and any output generated by them. It does not clear the user's history of commands, however.\nThe command is also available in the DEC RT-11 operating system, in the open-source MS-DOS emulator DOSBox and in the EFI shell. In other environments, such as Linux and Unix, the same functionality is provided by the clear command.",
+      "keyTerms": [
+        "basics",
+        "css",
+        "command",
+        "clear",
+        "cls",
+        "com",
+        "commands",
+        "dec"
+      ],
+      "ptHook": "Em SI, “CSS Basics” não é só rótulo no mapa — ancore no conceito: In computing, CLS (for clear screen) is a command used by the command-line interpreters COMMAND.COM and cmd.exe on DOS, Digital Research FlexOS, IBM OS/2,…"
+    },
+    "v5fDxilI3q2vvt_B4Mxer": {
+      "ok": true,
+      "title": "Selector",
+      "wikiTitle": "Selector (sport)",
+      "url": "https://en.wikipedia.org/wiki/Selector_(sport)",
+      "extract": "In some team sports, a selector is a member of a selection panel which chooses teams or individuals to represent a country or club or other representative team in sporting competitions.\nFor example, a selector in cricket is an administrative position involved in choosing players to represent a particular team in a match. Or, in Gaelic games a selector (sometimes referred to by the Irish term roghnóir) is a person who helps pick a team to represent a club or county team.\nSelectors may be past players, but can also be current coaches. Current captains may also have an influence.",
+      "keyTerms": [
+        "selector",
+        "team",
+        "current",
+        "represent",
+        "club",
+        "gaelic",
+        "irish",
+        "players"
+      ],
+      "ptHook": "Em SI, “Selector” não é só rótulo no mapa — ancore no conceito: In some team sports, a selector is a member of a selection panel which chooses teams or individuals to represent a country or club or other representative…"
+    },
+    "GULUvSWLu8sPRuH0Xnbi5": {
+      "ok": true,
+      "title": "Declaration",
+      "wikiTitle": "Declaration Concerning Status of Catholics Becoming Freemasons",
+      "url": "https://en.wikipedia.org/wiki/Declaration_Concerning_Status_of_Catholics_Becoming_Freemasons",
+      "extract": "The Declaration Concerning Status of Catholics Becoming Freemasons is a February 1981 declaration by the Congregation for the Doctrine of the Faith (CDF) under Cardinal Franjo Šeper which restated the Catholic Church's prohibition against Catholics becoming Freemasons.\nIt contains three points of \"confirmation and clarification\" about \"erroneous and tendentious interpretations\" of a leaked 1974 private clarification, on interpretation of 1917 Code of Canon Law canon 2335, from the CDF to episcopal conferences:\n\n\"canonical discipline remains in full force and has not been modified in any way\"\n\"neither the excommunication nor the other penalties envisaged have been abrogated\"\nthe intention of the 1974 letter was to remind about \"the general principles of interpretation of penal laws for the solution of the cases of individual persons which may be submitted to the judgment of ordinaries\" and not \"to permit Episcopal Conferences to issue public pronouncements by way of a judgment of a general character on the nature of Masonic associations, which would imply a derogation from the aforesaid norms\".\nThe confusion arose from a leaked 1974 private clarification written to some episcopal co",
+      "keyTerms": [
+        "declaration",
+        "catholics",
+        "cdf",
+        "episcopal",
+        "freemasons",
+        "becoming",
+        "canon",
+        "clarification"
+      ],
+      "ptHook": "Em SI, “Declaration” não é só rótulo no mapa — ancore no conceito: The Declaration Concerning Status of Catholics Becoming Freemasons is a February 1981 declaration by the Congregation for the Doctrine of the Faith (CDF)…"
+    },
+    "obhoMq0OIyEolhppby1XM": {
+      "ok": true,
+      "title": "Rules",
+      "wikiTitle": "Rules Compendium",
+      "url": "https://en.wikipedia.org/wiki/Rules_Compendium",
+      "extract": "Rules Compendium is a book written for the 3.5 edition of the Dungeons & Dragons fantasy role-playing game.",
+      "keyTerms": [
+        "rules",
+        "compendium",
+        "dragons",
+        "dungeons",
+        "book",
+        "edition",
+        "fantasy",
+        "game"
+      ],
+      "ptHook": "Em SI, “Rules” não é só rótulo no mapa — ancore no conceito: Rules Compendium is a book written for the 3.5 edition of the Dungeons & Dragons fantasy role-playing game."
+    },
+    "l7bBJLtKWkrzSfSPkZlBI": {
+      "ok": true,
+      "title": "Absolute vs Relative",
+      "wikiTitle": "Absolute and relative terms",
+      "url": "https://en.wikipedia.org/wiki/Absolute_and_relative_terms",
+      "extract": "The distinction between absolute and relative terms was introduced by Peter Unger in his 1971 paper A Defense of Skepticism and differentiates between terms that, in their most literal sense, don't admit of degrees (absolute terms) and those that do (relative terms). According to his account, the term \"flat\", for example, is absolute because a surface is either perfectly (or absolutely) flat or isn't flat at all. The terms \"bumpy\" or \"curved\", on the other hand, are relative because there is no such thing as \"absolute bumpiness\" or \"absolute curvedness\" (although in analytic geometry curvedness is quantified). A bumpy surface can always be made bumpier. A truly flat surface, however, can never be made flatter. Colloquially, he acknowledges, we do say things like \"surface A is flatter than surface B\", but this is just a shorter way of saying \"surface A is closer to being flat than surface B\". This paraphrasing, however, doesn't work for relative terms. Another important aspect of absolute terms, one that motivated this choice of terminology, is that they can always be modified by the term \"absolutely\". For example, it is quite natural to say \"this surface is absolutely flat\", but it",
+      "keyTerms": [
+        "surface",
+        "terms",
+        "absolute",
+        "flat",
+        "relative",
+        "absolutely",
+        "according",
+        "always"
+      ],
+      "ptHook": "Em SI, “Absolute vs Relative” não é só rótulo no mapa — ancore no conceito: The distinction between absolute and relative terms was introduced by Peter Unger in his 1971 paper A Defense of Skepticism and differentiates between terms…"
+    },
+    "yRqSmhRwvZXbNXuCNYCzo": {
+      "ok": false,
+      "title": "Units with functions"
+    },
+    "ffhmG-be4Ct09eOxwzU9y": {
+      "ok": true,
+      "title": "CSS Units",
+      "wikiTitle": "CSS Huntsville",
+      "url": "https://en.wikipedia.org/wiki/CSS_Huntsville",
+      "extract": "CSS Huntsville was a Confederate ironclad floating battery built at Selma, Alabama, from 1862 to 1863 during the American Civil War.",
+      "keyTerms": [
+        "units",
+        "alabama",
+        "american",
+        "civil",
+        "confederate",
+        "css",
+        "huntsville",
+        "selma"
+      ],
+      "ptHook": "Em SI, “CSS Units” não é só rótulo no mapa — ancore no conceito: CSS Huntsville was a Confederate ironclad floating battery built at Selma, Alabama, from 1862 to 1863 during the American Civil War."
+    },
+    "UKUulhLMTcmwi-jDDoGTp": {
+      "ok": false,
+      "title": "Comments"
+    },
+    "FKQcANNYYf-kYQj-kyKL_": {
+      "ok": true,
+      "title": "element",
+      "wikiTitle": "Element (song)",
+      "url": "https://en.wikipedia.org/wiki/Element_(song)",
+      "extract": "\"Element\" (stylized as \"ELEMENT.\") is a song by American rapper Kendrick Lamar, from his fourth studio album Damn, released on April 14, 2017. The fourth track on the album (eleventh on the Collector's Edition of Damn), the song was written by Lamar, Sounwave, James Blake, and Ricci Riera and produced by Sounwave, Blake, and Riera, with additional production by Tae Beast and Bēkon. The song charted in multiple countries in 2017.",
+      "keyTerms": [
+        "element",
+        "blake",
+        "damn",
+        "lamar",
+        "riera",
+        "sounwave",
+        "song",
+        "album"
+      ],
+      "ptHook": "Em SI, “element” não é só rótulo no mapa — ancore no conceito: \"Element\" (stylized as \"ELEMENT.\") is a song by American rapper Kendrick Lamar, from his fourth studio album Damn, released on April 14, 2017."
+    },
+    "4LjxorN5jQnm9ZWKPk-pu": {
+      "ok": true,
+      "title": "universal",
+      "wikiTitle": "Universal",
+      "url": "https://en.wikipedia.org/wiki/Universal",
+      "extract": "Universal is the adjective for universe.\nUniversal may also refer to:",
+      "keyTerms": [
+        "universal",
+        "adjective",
+        "refer",
+        "universe"
+      ],
+      "ptHook": "Em SI, “universal” não é só rótulo no mapa — ancore no conceito: Universal is the adjective for universe."
+    },
+    "p3niPUep5J2h4x0tv4CLM": {
+      "ok": true,
+      "title": "class",
+      "wikiTitle": "Class",
+      "url": "https://en.wikipedia.org/wiki/Class",
+      "extract": "A class is generally a group or category defined by some classification.\nClass, Classes, or The Class may refer to:\n\nClass (taxonomy), a taxonomic rank\nClass (knowledge representation), a collection of individuals or objects\nClass (philosophy), an analytical concept used differently from such group phenomena as \"types\" or \"kinds\"\nClass (set theory), a collection of sets that can be unambiguously defined by a property that all its members share\nDrug class, various pharmacological, chemical, and legal classifications of biologically active compounds\nHazard class, a dangerous goods classification\nSocial class, the hierarchical arrangement of individuals in society, usually defined by wealth and occupation",
+      "keyTerms": [
+        "class",
+        "defined",
+        "classes",
+        "classification",
+        "collection",
+        "drug",
+        "group",
+        "hazard"
+      ],
+      "ptHook": "Em SI, “class” não é só rótulo no mapa — ancore no conceito: A class is generally a group or category defined by some classification."
+    },
+    "TSItk9mQJphdRID9mgGwU": {
+      "ok": true,
+      "title": "grouping",
+      "wikiTitle": "Grouping",
+      "url": "https://en.wikipedia.org/wiki/Grouping",
+      "extract": "Grouping generally refers to the creation of one or more groups, or to the groups themselves.\nMore specifically, grouping may refer to:\n\nShot grouping in shooting sports and other uses of firearms\nthe use of symbols of grouping in mathematics (parentheses, etc.)\nthe creation of social groups\nThe 1923 amalgamations of British railway companies per the Railways Act 1921",
+      "keyTerms": [
+        "grouping",
+        "groups",
+        "act",
+        "british",
+        "creation",
+        "railways",
+        "shot",
+        "amalgamations"
+      ],
+      "ptHook": "Em SI, “grouping” não é só rótulo no mapa — ancore no conceito: Grouping generally refers to the creation of one or more groups, or to the groups themselves."
+    },
+    "U6dcnopmzzsppCQ9uy8E-": {
+      "ok": true,
+      "title": "id",
+      "wikiTitle": "ID",
+      "url": "https://en.wikipedia.org/wiki/ID",
+      "extract": "ID most often refers to:\n\nIdentity document, a document used to verify a person's identity\nIdentifier, a symbol which uniquely identifies an object or record\nID or its variants may also refer to:",
+      "keyTerms": [
+        "identity",
+        "document",
+        "identifier",
+        "identifies",
+        "its",
+        "object",
+        "person",
+        "record"
+      ],
+      "ptHook": "Em SI, “id” não é só rótulo no mapa — ancore no conceito: ID most often refers to: Identity document, a document used to verify a person's identity Identifier, a symbol which uniquely identifies an object or record…"
+    },
+    "BaIUVApePcGNdYabadnbz": {
+      "ok": false,
+      "title": "Simple selectors"
+    },
+    "HB0GXMRA87a-NWv6JXxWg": {
+      "ok": true,
+      "title": "descendant",
+      "wikiTitle": "Descendants (franchise)",
+      "url": "https://en.wikipedia.org/wiki/Descendants_(franchise)",
+      "extract": "Descendants is an American media franchise centered on a series of Disney Channel musical fantasy films. The franchise was created by Josann McGibbon and Sara Parriott, with the first three films directed by Kenny Ortega, the fourth directed by Jennifer Phang, and the fifth directed by Kimmy Gatewood.\nThe Descendants franchise is set in a universe that continues the narratives of Disney's animated classic films. The initial film trilogy stars Dove Cameron, Cameron Boyce, Sofia Carson, and Booboo Stewart, and each film follows the lives of the teenage children of four Disney Villains who reside on the Isle of the Lost. They are invited to the kingdom of Auradon by the teenage son of Queen Belle and King Beast. The first film premiered as a Disney Channel Original Movie on July 31, 2015. Due to its success, a sequel was produced and premiered across six Disney-owned networks in July 21, 2017. The third film debuted on Disney Channel on August 2, 2019. A spin-off film to the previous three, Descendants: The Rise of Red, starring Kylie Cantrall and Malia Baker, was released on Disney+ on July 12, 2024, which was followed by a sequel, Descendants: Wicked Wonderland, released on July 16,",
+      "keyTerms": [
+        "descendant",
+        "disney",
+        "descendants",
+        "july",
+        "channel",
+        "film",
+        "cameron",
+        "directed"
+      ],
+      "ptHook": "Em SI, “descendant” não é só rótulo no mapa — ancore no conceito: Descendants is an American media franchise centered on a series of Disney Channel musical fantasy films."
+    },
+    "qvOddcSKg21RJBG5XTGfU": {
+      "ok": false,
+      "title": "Next Sibling"
+    },
+    "UojAVB7wZgGhLd9r8ZVYF": {
+      "ok": true,
+      "title": "child",
+      "wikiTitle": "Child",
+      "url": "https://en.wikipedia.org/wiki/Child",
+      "extract": "A child (pl. children) is a human being between the stages of birth and puberty, or between the developmental period of infancy and puberty. The term may also refer to an unborn human being. In English-speaking countries, the legal definition of child generally refers to a minor, in this case as a person younger than the local age of majority (there are exceptions such as, for example, the consumption and purchase of alcoholic beverages even after said age of majority), regardless of their physical, mental, and emotional development as biological adults. Children generally have fewer rights and responsibilities than adults. They are generally classed as unable to make serious decisions, such as informed consent. \nChild may also describe a relationship with a parent (such as sons and daughters of any age) or, metaphorically, an authority figure, or signify group membership in a clan, tribe, or religion; it can also signify being strongly affected by a specific time, place, or circumstance, as in \"a child of nature\" or \"a child of the Sixties.\"",
+      "keyTerms": [
+        "child",
+        "age",
+        "children",
+        "generally",
+        "adults",
+        "english-speaking",
+        "human",
+        "majority"
+      ],
+      "ptHook": "Em SI, “child” não é só rótulo no mapa — ancore no conceito: A child (pl."
+    },
+    "_dWrjp_fK4gmGwiWrgBbb": {
+      "ok": false,
+      "title": "Subsequent Sibling"
+    },
+    "8xpK4SVUDvxil_hR-LaJ4": {
+      "ok": false,
+      "title": "Combinator selectors"
+    },
+    "_KdEkwm0GmKHcahivCubL": {
+      "ok": true,
+      "title": "Pseudo Classes",
+      "wikiTitle": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS",
+      "extract": "Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document written in a markup language, such as HTML or XML (including XML dialects such as SVG, MathML, or XHTML). CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.\nCSS is designed to enable the separation of content and presentation, including layout, colors, and fonts. This separation can improve content accessibility, since the content can be written without concern for its presentation; provide more flexibility and control in the specification of presentation characteristics; enable multiple web pages to share formatting by specifying the relevant CSS in a separate .css file, which reduces complexity and repetition in the structural content; and enable the .css file to be cached to improve the page load speed between the pages that share the file and its formatting.\nSeparation of formatting and content also makes it feasible to present the same markup page in different styles for different rendering methods, such as on-screen, in print, by voice (via speech-based browser or screen reader), and on Braille-based tactile devices. CSS also",
+      "keyTerms": [
+        "classes",
+        "pseudo",
+        "css",
+        "content",
+        "html",
+        "presentation",
+        "separation",
+        "xml"
+      ],
+      "ptHook": "Em SI, “Pseudo Classes” não é só rótulo no mapa — ancore no conceito: Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document written in a markup language, such as…"
+    },
+    "yj2GTGrlDHp9gNd3C476k": {
+      "ok": true,
+      "title": "Pseudo Elements",
+      "wikiTitle": "Skeletal formula",
+      "url": "https://en.wikipedia.org/wiki/Skeletal_formula",
+      "extract": "The skeletal formula, line-angle formula, bond-line formula or shorthand formula of an organic compound is a type of minimalist structural formula representing a molecule's atoms, bonds and some details of its geometry. The lines in a skeletal formula represent bonds between carbon atoms, unless labelled with another element. Labels are optional for carbon atoms, and the hydrogen atoms attached to them.\nAn early form of this representation was first developed by organic chemist August Kekulé, while the modern form is closely related to and influenced by the Lewis structure of molecules and their valence electrons. Hence they are sometimes termed Kekulé structures or Lewis–Kekulé structures. Skeletal formulas have become ubiquitous in organic chemistry, partly because they are relatively quick and simple to draw, and also because the curved arrow notation used for discussions of reaction mechanisms and electron delocalization can be readily superimposed.  \nSeveral other ways of depicting chemical structures are also commonly used in organic chemistry (though less frequently than skeletal formulae). For example, conformational structures look similar to skeletal formulae and are used",
+      "keyTerms": [
+        "elements",
+        "pseudo",
+        "formula",
+        "kekul",
+        "skeletal",
+        "atoms",
+        "lewis",
+        "organic"
+      ],
+      "ptHook": "Em SI, “Pseudo Elements” não é só rótulo no mapa — ancore no conceito: The skeletal formula, line-angle formula, bond-line formula or shorthand formula of an organic compound is a type of minimalist structural formula…"
+    },
+    "m6KQMN1XWo4uWqs2F3KXH": {
+      "ok": false,
+      "title": "Attribute selectors"
+    },
+    "LZZheBKkxXSVwyW4hSCw5": {
+      "ok": true,
+      "title": "Font families",
+      "wikiTitle": "Typeface",
+      "url": "https://en.wikipedia.org/wiki/Typeface",
+      "extract": "A typeface is a design of letters, numbers and other symbols, to be used in printing or for electronic display. Most typefaces include variations in size (e.g., 24 point), weight (e.g., light, bold), slope (e.g., italic), width (e.g., condensed), and so on. Each of these variations of the typeface is a font.\nThere are thousands of typefaces, with new ones being developed constantly.\nThe profession of designing typefaces is called type design. Designers of typefaces are called type designers and are often employed by type foundries. In desktop publishing, type designers are sometimes also called \"font developers\" or \"font designers\". A typographer is someone who uses typefaces to design a page layout.\nA typeface is a collection of glyphs, each of which represents a grapheme –  an individual letter, number, punctuation mark or other symbol. There are typefaces tailored for certain uses, such as cartography, astrology or mathematics.",
+      "keyTerms": [
+        "families",
+        "typefaces",
+        "designers",
+        "there",
+        "type",
+        "design",
+        "font",
+        "typeface"
+      ],
+      "ptHook": "Em SI, “Font families” não é só rótulo no mapa — ancore no conceito: A typeface is a design of letters, numbers and other symbols, to be used in printing or for electronic display."
+    },
+    "X2aBWF0Dl88M-dULDSL9J": {
+      "ok": true,
+      "title": "Font Size",
+      "wikiTitle": "Point (typography)",
+      "url": "https://en.wikipedia.org/wiki/Point_(typography)",
+      "extract": "In typography, the point is the smallest unit of measure. It is used for measuring font size, leading, and other items on a printed page. The size of the point has varied throughout printing's history. Since the 18th century, the size of a point has been between 0.18 and 0.4 millimeters. Following the advent of desktop publishing in the 1980s and 1990s, digital printing has largely supplanted the letterpress printing and has established the desktop publishing (DTP) point as the de facto standard. The DTP point is defined as 1⁄72 of an inch (or exactly 0.3527 mm) and, as with earlier American point sizes, is considered to be 1⁄12 of a pica.\nIn metal type, the point size of a font describes the height of the metal body on which that font's characters were cast. In digital type, letters of a computer font are designed around an imaginary space called an \"em square\". When the point size of a font is specified, the font is scaled so that its em square has a side length of that particular length in points. Although the letters of a font usually fit within the font's em square, there is not necessarily any size relationship between the two, so the point size does not necessarily correspon",
+      "keyTerms": [
+        "point",
+        "font",
+        "size",
+        "has",
+        "dtp",
+        "printing",
+        "square",
+        "although"
+      ],
+      "ptHook": "Em SI, “Font Size” não é só rótulo no mapa — ancore no conceito: In typography, the point is the smallest unit of measure."
+    },
+    "Ha84l1MXtbuSrUeQxRq7g": {
+      "ok": false,
+      "title": "Font Style"
+    },
+    "KZ-B_6zH3gkJhFFL_yRSm": {
+      "ok": false,
+      "title": "Font Shorthand"
+    },
+    "1-agoKIdWelaazIOe3haM": {
+      "ok": true,
+      "title": "Google Fonts",
+      "wikiTitle": "Google Fonts",
+      "url": "https://en.wikipedia.org/wiki/Google_Fonts",
+      "extract": "Google Fonts (formerly known as Google Web Fonts) is a computer font and web font service owned by Google. This includes free and open source font families, an interactive web directory for browsing the library, and APIs for using the fonts via CSS and Android. Google Fonts is also used with Google Workspace software such as Docs, Sheets, Drawings and Slides.\nPopular fonts in the Google Fonts library include Roboto, Open Sans, Lato, Oswald and Montserrat. National Fonts and PT Fonts are also available in the Google Fonts library.",
+      "keyTerms": [
+        "fonts",
+        "google",
+        "web",
+        "font",
+        "library",
+        "open",
+        "android",
+        "apis"
+      ],
+      "ptHook": "Em SI, “Google Fonts” não é só rótulo no mapa — ancore no conceito: Google Fonts (formerly known as Google Web Fonts) is a computer font and web font service owned by Google."
+    },
+    "74sme3agcXP7TRSGjYcWG": {
+      "ok": true,
+      "title": "rgb",
+      "wikiTitle": "RGB color model",
+      "url": "https://en.wikipedia.org/wiki/RGB_color_model",
+      "extract": "The RGB color model is an additive color model in which the red, green, and blue primary colors of light are added together in various ways to reproduce a broad array of colors. The name of the model comes from the initials of the three additive primary colors— red, green, and blue.\nThe main purpose of the RGB color model is for the sensing, representation, and display of images in electronic systems, such as televisions and computers, though it has also been used in conventional photography and colored lighting. Before the electronic age, the RGB color model already had a solid theory behind it, based in human perception of colors.\nRGB is a device-dependent color model: different devices detect or reproduce a given RGB value differently, since the color elements (such as phosphors or dyes) and their response to the individual red, green, and blue levels vary from manufacturer to manufacturer, or even in the same device over time. Thus an RGB value does not define the same color across devices without some kind of color management.\nTypical RGB input devices are color TV and video cameras, image scanners, and digital cameras. Typical RGB output devices are TV sets of various technol",
+      "keyTerms": [
+        "rgb",
+        "color",
+        "model",
+        "colors",
+        "devices",
+        "typical",
+        "blue",
+        "green"
+      ],
+      "ptHook": "Em SI, “rgb” não é só rótulo no mapa — ancore no conceito: The RGB color model is an additive color model in which the red, green, and blue primary colors of light are added together in various ways to reproduce a…"
+    },
+    "9vVxubL4bB3FPQOPoM0TV": {
+      "ok": true,
+      "title": "Named Colors",
+      "wikiTitle": "Indexed color",
+      "url": "https://en.wikipedia.org/wiki/Indexed_color",
+      "extract": "In computing, indexed color is a technique to manage digital images' colors in a limited fashion, in order to save computer storage, while speeding up display refresh and file transfers. It is a form of vector quantization compression.\nWhen an image is encoded in this way, color information is not directly carried by the image pixel data, but is stored in a separate piece of data called a color lookup table (CLUT) or palette: an array of color specifications. Every element in the array represents a color, indexed by its position within the array. For color information, each image pixel then specifies only its index into the palette. \nThis technique is sometimes referred as pseudocolor or indirect color, as colors are addressed indirectly.",
+      "keyTerms": [
+        "named",
+        "color",
+        "array",
+        "image",
+        "clut",
+        "colors",
+        "every",
+        "indexed"
+      ],
+      "ptHook": "Em SI, “Named Colors” não é só rótulo no mapa — ancore no conceito: In computing, indexed color is a technique to manage digital images' colors in a limited fashion, in order to save computer storage, while speeding up…"
+    },
+    "GA3Rqg75oRZgFYi2ZzLH6": {
+      "ok": true,
+      "title": "hsl",
+      "wikiTitle": "HSL and HSV",
+      "url": "https://en.wikipedia.org/wiki/HSL_and_HSV",
+      "extract": "HSL and HSV are the two most common cylindrical-coordinate representations of points in an RGB color model. The two representations rearrange the geometry of RGB in an attempt to be more intuitive and perceptually relevant than the cartesian (cube) representation. Developed in the 1970s for computer graphics applications, HSL and HSV are used today in color pickers, in image editing software, and less commonly in image analysis and computer vision.\nHSL stands for hue, saturation, and lightness, and is often also called HLS. HSV stands for hue, saturation, and value, and is also often called HSB (B for brightness). A third model, common in computer vision applications, is HSI, for hue, saturation, and intensity. However, while typically consistent, these definitions are not standardized, and any of these abbreviations might be used for any of these three or several other related cylindrical models. (For technical definitions of these terms, see below.)\nIn each cylinder, the angle around the central vertical axis corresponds to \"hue\", the distance from the axis corresponds to \"saturation\", and the distance along the axis corresponds to \"lightness\", \"value\" or \"brightness\". Note that ",
+      "keyTerms": [
+        "hsl",
+        "hsv",
+        "hue",
+        "rgb",
+        "saturation",
+        "these",
+        "axis",
+        "computer"
+      ],
+      "ptHook": "Em SI, “hsl” não é só rótulo no mapa — ancore no conceito: HSL and HSV are the two most common cylindrical-coordinate representations of points in an RGB color model."
+    },
+    "wgopn2aZpRKXKw3PSCvWQ": {
+      "ok": true,
+      "title": "rgba, hsla",
+      "wikiTitle": "R. G. Balan",
+      "url": "https://en.wikipedia.org/wiki/R._G._Balan",
+      "extract": "R. G. Balan (born 22 November 1921, date of death unknown) was of the Malayan Peoples' Anti-Japanese Army. He worked underground in Tapah-Kampar area as a Communist Party of Malaya's Tamil publicist during the Japanese occupation of Malaya. He was a close friend with Abdullah CD and Suriani Abdullah, whom both of them were also active members of Communist Party of Malaya.",
+      "keyTerms": [
+        "hsla",
+        "rgba",
+        "malaya",
+        "abdullah",
+        "communist",
+        "party",
+        "anti-japanese",
+        "army"
+      ],
+      "ptHook": "Em SI, “rgba, hsla” não é só rótulo no mapa — ancore no conceito: R."
+    },
+    "ZlU2dJj5myMd3hOc4ycOi": {
+      "ok": true,
+      "title": "hex",
+      "wikiTitle": "Hex",
+      "url": "https://en.wikipedia.org/wiki/Hex",
+      "extract": "Hex usually refers to:\n\nCurse, a type of malicious wish\nHexadecimal, a base-16 number system often used in computer nomenclature\nHex, HEX, or The Hex may also refer to:",
+      "keyTerms": [
+        "hex",
+        "curse",
+        "hexadecimal",
+        "base-16",
+        "computer",
+        "malicious",
+        "nomenclature",
+        "number"
+      ],
+      "ptHook": "Em SI, “hex” não é só rótulo no mapa — ancore no conceito: Hex usually refers to: Curse, a type of malicious wish Hexadecimal, a base-16 number system often used in computer nomenclature Hex, HEX, or The Hex may…"
+    },
+    "ATd9RE303X79aAmqvwS08": {
+      "ok": true,
+      "title": "Background Color",
+      "wikiTitle": "Web colors",
+      "url": "https://en.wikipedia.org/wiki/Web_colors",
+      "extract": "Web colors, also known as hex codes and color codes, are colors used in displaying web pages on the World Wide Web;  they can be described by way of three methods:  a color may be specified as an RGB triplet,  in hexadecimal format (a hex triplet) or according to its common English name in some cases. A color tool or other graphics software is often used to generate color values. In some uses, hexadecimal color codes are specified with notation using a leading number sign (#). A color is specified according to the intensity of its red, green and blue components, each represented by eight bits. Thus, there are 24 bits used to specify a web color within the sRGB gamut, and 16,777,216 colors that may be so specified. In hexadecimal, these are specified with two hexadecimal digits per color, leading to a total of six hexadecimal digits. In some contexts, it is possible to specify two more place values, which provide a transparency (alpha) channel.\nColors outside the sRGB gamut can be specified in Cascading Style Sheets by making one or more of the red, green and blue components negative or greater than 100%, so the color space is theoretically an unbounded extrapolation of sRGB similar",
+      "keyTerms": [
+        "background",
+        "color",
+        "specified",
+        "web",
+        "colors",
+        "hexadecimal",
+        "codes",
+        "srgb"
+      ],
+      "ptHook": "Em SI, “Background Color” não é só rótulo no mapa — ancore no conceito: Web colors, also known as hex codes and color codes, are colors used in displaying web pages on the World Wide Web; they can be described by way of three…"
+    },
+    "d-rp-EHKyHnzuIHWHOc7C": {
+      "ok": false,
+      "title": "Background Image"
+    },
+    "_9QA5_mLJ8_eiQN0ucIkQ": {
+      "ok": false,
+      "title": "Background Gradient"
+    },
+    "BBpeQcb7Y21C7-r3PFIMW": {
+      "ok": false,
+      "title": "Background Position"
+    },
+    "6i0Zl05VMzUsh47cuUH4-": {
+      "ok": false,
+      "title": "Background Attachment"
+    },
+    "qJ3bBc7pNgZQU5I31kqKA": {
+      "ok": true,
+      "title": "Padding",
+      "wikiTitle": "HTML element",
+      "url": "https://en.wikipedia.org/wiki/HTML_element",
+      "extract": "An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include document, document fragment, interface, and attribute nodes). The first used version of HTML was written by Tim Berners-Lee in 1993 and there have since been many versions of HTML. The current de facto standard is governed by the industry group WHATWG and is known as the HTML Living Standard.\nAn HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add semantics and formatting to parts of a document (e.g., make text bold, organize it into paragraphs, lists, and tables, or embed hyperlinks and images). Each element can have HTML attributes specified. Elements can also have content, including other elements and text.",
+      "keyTerms": [
+        "padding",
+        "html",
+        "document",
+        "elements",
+        "nodes",
+        "standard",
+        "text",
+        "berners-lee"
+      ],
+      "ptHook": "Em SI, “Padding” não é só rótulo no mapa — ancore no conceito: An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include…"
+    },
+    "tOADYKk7o5cFaMLKxdiYa": {
+      "ok": true,
+      "title": "Border",
+      "wikiTitle": "Border",
+      "url": "https://en.wikipedia.org/wiki/Border",
+      "extract": "Borders are generally defined as geographical boundaries, imposed either by features such as oceans and terrain, or by political entities such as governments, sovereign states, federated states, and other subnational entities. Political borders can be established through warfare, colonization, or mutual agreements between the political entities that reside in those areas.\n\nSome borders—such as most states' internal administrative borders, or inter-state borders within the Schengen Area—are open and completely unguarded. Most external political borders are partially or fully controlled, and may be crossed legally only at designated border checkpoints; adjacent border zones may also be controlled. For the purposes of border control, airports and seaports are also classed as borders. Most countries have some form of border control to regulate or limit the movement of people, animals, and goods into and out of the country. Under international law, each country is generally permitted to legislate the conditions that have to be met in order to cross its borders, and to prevent people from crossing its borders in violation of those laws.\nBuffer zones may be set up on borders between belli",
+      "keyTerms": [
+        "border",
+        "borders",
+        "political",
+        "entities",
+        "states",
+        "area",
+        "buffer",
+        "control"
+      ],
+      "ptHook": "Em SI, “Border” não é só rótulo no mapa — ancore no conceito: Borders are generally defined as geographical boundaries, imposed either by features such as oceans and terrain, or by political entities such as…"
+    },
+    "e_m7y5YYPLFbVtoG79DBb": {
+      "ok": true,
+      "title": "Margin",
+      "wikiTitle": "HTML element",
+      "url": "https://en.wikipedia.org/wiki/HTML_element",
+      "extract": "An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include document, document fragment, interface, and attribute nodes). The first used version of HTML was written by Tim Berners-Lee in 1993 and there have since been many versions of HTML. The current de facto standard is governed by the industry group WHATWG and is known as the HTML Living Standard.\nAn HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add semantics and formatting to parts of a document (e.g., make text bold, organize it into paragraphs, lists, and tables, or embed hyperlinks and images). Each element can have HTML attributes specified. Elements can also have content, including other elements and text.",
+      "keyTerms": [
+        "margin",
+        "html",
+        "document",
+        "elements",
+        "nodes",
+        "standard",
+        "text",
+        "berners-lee"
+      ],
+      "ptHook": "Em SI, “Margin” não é só rótulo no mapa — ancore no conceito: An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include…"
+    },
+    "jPSQNDH4UpmVoLEf6RIjy": {
+      "ok": true,
+      "title": "Box Shadows",
+      "wikiTitle": "Box of Shadows",
+      "url": "https://en.wikipedia.org/wiki/Box_of_Shadows",
+      "extract": "Box of Shadows (aka The Ghostmaker) is an American fantasy thriller film directed by Mauro Borrelli, produced by Ed Polgardy and Scott Rudolph and written from Borelli and Scott Svatos. The film stars Domiziano Arcangeli, Ford Austin and Naomi Ueno.",
+      "keyTerms": [
+        "shadows",
+        "scott",
+        "american",
+        "arcangeli",
+        "austin",
+        "borelli",
+        "borrelli",
+        "box"
+      ],
+      "ptHook": "Em SI, “Box Shadows” não é só rótulo no mapa — ancore no conceito: Box of Shadows (aka The Ghostmaker) is an American fantasy thriller film directed by Mauro Borrelli, produced by Ed Polgardy and Scott Rudolph and written…"
+    },
+    "Jipq1yvlLNL0TbsVImCDk": {
+      "ok": true,
+      "title": "inline",
+      "wikiTitle": "Inline skates",
+      "url": "https://en.wikipedia.org/wiki/Inline_skates",
+      "extract": "Inline skates are boots with wheels arranged in a single line from front to back, allowing one to move in an ice skate-like fashion. Inline skates are a type of roller skate. Inline skates became prominent in the late 1980s with the rise of Rollerblade, Inc., and peaked in the late 1990s. The registered trademark Rollerblade has since become a generic trademark: \"rollerblading\" is now a verb for skating with inline skates, or \"rollerblades.\"\nIn the 21st century, inline skates come in many varieties, suitable for different types of inline skating activities and sports such as recreational skating, urban skating, roller hockey, street hockey, speed skating, slalom skating, aggressive skating, vert skating, and artistic inline skating. Inline skaters can be found at traditional roller rinks, street hockey rinks, skateparks, and on urban streets. In cities around the world, skaters organize urban group skates. Paris Friday Night Fever Skate (Randonnée du Vendredi Soir) is renowned for its large crowd size, as well as its iconic +10 mile urban routes. Wednesday Night Skate NYC is its equivalent in New York City, also run by volunteers, albeit smaller in size.",
+      "keyTerms": [
+        "inline",
+        "skating",
+        "skates",
+        "skate",
+        "night",
+        "rollerblade",
+        "urban",
+        "hockey"
+      ],
+      "ptHook": "Em SI, “inline” não é só rótulo no mapa — ancore no conceito: Inline skates are boots with wheels arranged in a single line from front to back, allowing one to move in an ice skate-like fashion."
+    },
+    "uhHBvhgHjmIZDeOEPi_pZ": {
+      "ok": true,
+      "title": "block",
+      "wikiTitle": "Blockchain",
+      "url": "https://en.wikipedia.org/wiki/Blockchain",
+      "extract": "A blockchain is a distributed ledger with growing lists of records (blocks) that are securely linked together via cryptographic hashes. Each block contains a cryptographic hash of the previous block, a timestamp, and transaction data (generally represented as a Merkle tree, where data nodes are represented by leaves). Since each block contains information about the previous block, they effectively form a chain (viz. a linked list data structure), with each additional block linking to the ones before it. Consequently, blockchain transactions are resistant to alteration because, once recorded, the data in any given block cannot be changed retroactively without altering all subsequent blocks and obtaining network consensus to accept these changes.\nBlockchains are typically managed by a peer-to-peer (P2P) computer network for use as a public distributed ledger, where nodes collectively adhere to a consensus algorithm protocol to add and validate new transaction blocks. Although blockchain records are not unalterable, since blockchain forks are possible, blockchains may be considered secure by design and exemplify a distributed computing system with high Byzantine fault tolerance.\nA blo",
+      "keyTerms": [
+        "block",
+        "blockchain",
+        "blockchains",
+        "blocks",
+        "distributed",
+        "since",
+        "although",
+        "byzantine"
+      ],
+      "ptHook": "Em SI, “block” não é só rótulo no mapa — ancore no conceito: A blockchain is a distributed ledger with growing lists of records (blocks) that are securely linked together via cryptographic hashes."
+    },
+    "cQ4FdKzwvMu5FD0Xk-U73": {
+      "ok": true,
+      "title": "inline-block",
+      "wikiTitle": "Inline hockey",
+      "url": "https://en.wikipedia.org/wiki/Inline_hockey",
+      "extract": "Inline hockey or roller hockey is a variant of hockey played on a hard, smooth surface, with players using inline skates to move and ice hockey sticks to shoot a hard, plastic puck into their opponent's goal to score points. The sport is a very fast-paced and free-flowing game and is considered a contact sport, but body checking is prohibited. There are five players including the goalkeeper from each team on the rink at a time, while teams normally consist of 16 players. There are professional leagues, one of which is the Professional Inline Hockey Association.\nUnlike ice hockey, there are no blue lines or defensive zones in roller hockey. This means that, according to most rule codes, there are no offsides or icings that can occur during gameplay. This along with fewer players on the rink allows for faster gameplay. There are traditionally two 20-minute periods or four 10-minute periods with a stopped clock.\nInternationally, inline hockey is represented by the World Skate which organized an annual world championship, the International Ice Hockey Federation (IIHF) ceased to organize its own championship. In the United States, the highest governing body for the sport is USA Roller S",
+      "keyTerms": [
+        "block",
+        "hockey",
+        "there",
+        "inline",
+        "ice",
+        "players",
+        "roller",
+        "professional"
+      ],
+      "ptHook": "Em SI, “inline-block” não é só rótulo no mapa — ancore no conceito: Inline hockey or roller hockey is a variant of hockey played on a hard, smooth surface, with players using inline skates to move and ice hockey sticks to…"
+    },
+    "doVYds82d5w1hIc33hkMq": {
+      "ok": true,
+      "title": "none",
+      "wikiTitle": "None",
+      "url": "https://en.wikipedia.org/wiki/None",
+      "extract": "None most often refers to:\n\nZero, the mathematical concept of the quantity \"none\"\nEmpty set, the mathematical concept of the collection of things represented by \"none\"\nnone, an indefinite pronoun in the English language\nNone may also refer to:",
+      "keyTerms": [
+        "none",
+        "concept",
+        "empty",
+        "english",
+        "mathematical",
+        "zero",
+        "collection",
+        "indefinite"
+      ],
+      "ptHook": "Em SI, “none” não é só rótulo no mapa — ancore no conceito: None most often refers to: Zero, the mathematical concept of the quantity \"none\" Empty set, the mathematical concept of the collection of things represented…"
+    },
+    "sO-XiY9yJZMedzyR_7Gdq": {
+      "ok": true,
+      "title": "visibility",
+      "wikiTitle": "Visibility",
+      "url": "https://en.wikipedia.org/wiki/Visibility",
+      "extract": "In meteorology, visibility is the measure of the distance at which an object or light can be clearly discerned. It depends on the transparency of the surrounding air and as such, it is unchanging no matter the ambient light level or time of day. It is reported within surface weather observations and METAR code either in meters or statute miles, depending upon the country. Visibility affects all forms of traffic: roads, railways, sailing and aviation.\nThe geometric range of vision is limited by the curvature of the Earth and depends on the eye level and the height of the object being viewed. In geodesy, the atmospheric refraction must be taken into account when calculating geodetic visibility.",
+      "keyTerms": [
+        "visibility",
+        "depends",
+        "earth",
+        "level",
+        "light",
+        "metar",
+        "object",
+        "account"
+      ],
+      "ptHook": "Em SI, “visibility” não é só rótulo no mapa — ancore no conceito: In meteorology, visibility is the measure of the distance at which an object or light can be clearly discerned."
+    },
+    "un_IujSN8vtDM40OOJC1n": {
+      "ok": true,
+      "title": "Position",
+      "wikiTitle": "Position",
+      "url": "https://en.wikipedia.org/wiki/Position",
+      "extract": "Position often refers to:\n\nPosition (geometry), the spatial location (rather than orientation) of an entity\nPosition, a job or occupation\nPosition, another way to say \"championship place\" or \"rank\" (Winner, runner-up, second runner-up, etc.)\nPosition may also refer to:",
+      "keyTerms": [
+        "position",
+        "runner-up",
+        "winner",
+        "another",
+        "championship",
+        "entity",
+        "etc",
+        "geometry"
+      ],
+      "ptHook": "Em SI, “Position” não é só rótulo no mapa — ancore no conceito: Position often refers to: Position (geometry), the spatial location (rather than orientation) of an entity Position, a job or occupation Position, another…"
+    },
+    "iLVla2ZPA3WlWFmP2sc6H": {
+      "ok": false,
+      "title": "CSS Specificity"
+    },
+    "-uEIqIN1xxqlQzOmVgVUc": {
+      "ok": false,
+      "title": "Floating Elements"
+    },
+    "KoJ7syHd7Y3gyWW93dRnQ": {
+      "ok": false,
+      "title": "Multicolumn layout"
+    },
+    "Xa8oKhrZ2Y_Fsx3PjdMrt": {
+      "ok": true,
+      "title": "Flexbox",
+      "wikiTitle": "Flexbox",
+      "url": "https://en.wikipedia.org/wiki/Flexbox",
+      "extract": "CSS Flexible Box Layout, commonly known as Flexbox, is a CSS web layout model. It is in the W3C's candidate recommendation (CR) stage. The flex layout allows responsive elements within a container to be automatically arranged  depending on viewport (device screen) size.",
+      "keyTerms": [
+        "flexbox",
+        "css",
+        "layout",
+        "box",
+        "flexible",
+        "w3c",
+        "allows",
+        "arranged"
+      ],
+      "ptHook": "Em SI, “Flexbox” não é só rótulo no mapa — ancore no conceito: CSS Flexible Box Layout, commonly known as Flexbox, is a CSS web layout model."
+    },
+    "6nemkEmghB_0SWBOHyI7a": {
+      "ok": true,
+      "title": "Grid",
+      "wikiTitle": "Grid computing",
+      "url": "https://en.wikipedia.org/wiki/Grid_computing",
+      "extract": "Grid computing is the use of widely distributed computer resources to reach a common goal. A computing grid can be thought of as a distributed system with non-interactive workloads that involve many files. Grid computing is distinguished from conventional high-performance computing systems such as cluster computing in that grid computers have each node set to perform a different task/application. Grid computers also tend to be more heterogeneous and geographically dispersed (thus not physically coupled) than cluster computers. Although a single grid can be dedicated to a particular application, commonly a grid is used for a variety of purposes. Grids are often constructed with general-purpose grid middleware software libraries. Grid sizes can be quite large.\nGrids are a form of distributed computing composed of many networked loosely coupled computers acting together to perform large tasks. For certain applications, distributed or grid computing can be seen as a special type of parallel computing that relies on complete computers (with onboard CPUs, storage, power supplies, network interfaces, etc.) connected to a computer network (private or public) by a conventional network inter",
+      "keyTerms": [
+        "grid",
+        "computing",
+        "computers",
+        "distributed",
+        "grids",
+        "network",
+        "although",
+        "application"
+      ],
+      "ptHook": "Em SI, “Grid” não é só rótulo no mapa — ancore no conceito: Grid computing is the use of widely distributed computer resources to reach a common goal."
+    },
+    "I1wmKcLyjQUiJXPtsGye7": {
+      "ok": true,
+      "title": "CSS Functions",
+      "wikiTitle": "C standard library",
+      "url": "https://en.wikipedia.org/wiki/C_standard_library",
+      "extract": "The C standard library, sometimes referred to as libc, is the standard library for the C programming language specified in the ISO C standard. Starting from the original ANSI C standard, it was developed at the same time as the C POSIX library, which is a superset of it. Since ANSI C was adopted by the International Organization for Standardization, the C standard library is also called the ISO C library.\nThe C standard library provides and includes macros, type definitions and functions for tasks such as string manipulation, mathematical computation, input/output processing, memory management, and input/output.",
+      "keyTerms": [
+        "functions",
+        "css",
+        "library",
+        "standard",
+        "ansi",
+        "iso",
+        "input",
+        "international"
+      ],
+      "ptHook": "Em SI, “CSS Functions” não é só rótulo no mapa — ancore no conceito: The C standard library, sometimes referred to as libc, is the standard library for the C programming language specified in the ISO C standard."
+    },
+    "WGR5E9CXsZCxIhwZyCSKq": {
+      "ok": false,
+      "title": "CSS Variables"
+    },
+    "1-VTjOseACNKca6TU07aM": {
+      "ok": true,
+      "title": "Media Queries",
+      "wikiTitle": "Media queries",
+      "url": "https://en.wikipedia.org/wiki/Media_queries",
+      "extract": "Media queries is a feature of CSS 3 allowing content rendering to adapt to different conditions such as screen resolution (e.g. mobile and desktop screen size). It became a W3C recommended standard in June 2012, and is a cornerstone technology of responsive web design (RWD).",
+      "keyTerms": [
+        "queries",
+        "css",
+        "june",
+        "media",
+        "rwd",
+        "screen",
+        "w3c",
+        "adapt"
+      ],
+      "ptHook": "Em SI, “Media Queries” não é só rótulo no mapa — ancore no conceito: Media queries is a feature of CSS 3 allowing content rendering to adapt to different conditions such as screen resolution (e.g."
+    },
+    "IkN7i3ERk_lTOD0mBj3JO": {
+      "ok": false,
+      "title": "Container Queries"
+    },
+    "9XDJcFh7V-7ppAEP_8hJl": {
+      "ok": false,
+      "title": "Responsive typography"
+    },
+    "LDIZoK-XgmwqPdLH01vC5": {
+      "ok": true,
+      "title": "Accessibility",
+      "wikiTitle": "Web accessibility",
+      "url": "https://en.wikipedia.org/wiki/Web_accessibility",
+      "extract": "Web accessibility, or eAccessibility, is the inclusive practice of ensuring there are no barriers that prevent interaction with, or access to, websites on the World Wide Web by people with disabilities, including both physical and mental disabilities. Through the curb cut effect, it also benefits people with situational disabilities and those with socio-economic restrictions on bandwidth and speed. When sites are correctly designed, developed and edited, more users have equal access to information and functionality.\nFor example, when a site is coded with semantically meaningful HTML, with textual equivalents provided for images and with links named meaningfully, this helps blind users using text-to-speech software or text-to-Braille hardware. When text and images are large or enlargeable, it is easier for users with poor sight to read and understand the content. When links are underlined (or otherwise differentiated) as well as colored, this ensures that color blind users will be able to notice them. When clickable links and areas are large, this helps users who cannot control a mouse with precision. When pages are not coded in a way that hinders navigation by means of the keyboard",
+      "keyTerms": [
+        "accessibility",
+        "users",
+        "web",
+        "disabilities",
+        "links",
+        "access",
+        "blind",
+        "coded"
+      ],
+      "ptHook": "Em SI, “Accessibility” não é só rótulo no mapa — ancore no conceito: Web accessibility, or eAccessibility, is the inclusive practice of ensuring there are no barriers that prevent interaction with, or access to, websites on…"
+    },
+    "-dPxULwMhdnnBoX3givbd": {
+      "ok": true,
+      "title": "Performance",
+      "wikiTitle": "Performance",
+      "url": "https://en.wikipedia.org/wiki/Performance",
+      "extract": "A performance is an act or process of staging or presenting a play, concert, or other forms of entertainment. It is also defined as the action or process of carrying out or accomplishing an action, task, or function.",
+      "keyTerms": [
+        "performance",
+        "action",
+        "accomplishing",
+        "act",
+        "carrying",
+        "concert",
+        "defined",
+        "entertainment"
+      ],
+      "ptHook": "Em SI, “Performance” não é só rótulo no mapa — ancore no conceito: A performance is an act or process of staging or presenting a play, concert, or other forms of entertainment."
+    },
+    "awMTGfeQlXQNILvEO8nOJ": {
+      "ok": false,
+      "title": "Properties & Values"
+    },
+    "1bCeydLILdEKV9NJe83gK": {
+      "ok": true,
+      "title": "Sass",
+      "wikiTitle": "Sass (style sheet language)",
+      "url": "https://en.wikipedia.org/wiki/Sass_(style_sheet_language)",
+      "extract": "Sass (short for syntactically awesome style sheets) is a preprocessor scripting language that is interpreted or compiled into Cascading Style Sheets (CSS). SassScript is the scripting language itself.\nSass consists of two syntaxes. The original syntax, called \"the indented syntax\", uses a syntax similar to Haml. It uses indentation to separate code blocks and newline characters to separate rules. The newer syntax, SCSS (Sassy CSS), uses block formatting like that of CSS. It uses braces to denote code blocks and semicolons to separate rules within a block. The indented syntax and SCSS files are traditionally given the extensions .sass and .scss, respectively.\nCSS3 consists of a series of selectors and pseudo-selectors that group rules that apply to them. Sass (in the larger context of both syntaxes) extends CSS by providing several mechanisms available in more traditional programming languages, particularly object-oriented languages, but that are not available to CSS3 itself. When SassScript is interpreted, it creates blocks of CSS rules for various selectors as defined by the Sass file. The Sass interpreter translates SassScript into CSS. Alternatively, Sass can monitor the .sass o",
+      "keyTerms": [
+        "sass",
+        "css",
+        "sassscript",
+        "scss",
+        "syntax",
+        "css3",
+        "rules",
+        "uses"
+      ],
+      "ptHook": "Em SI, “Sass” não é só rótulo no mapa — ancore no conceito: Sass (short for syntactically awesome style sheets) is a preprocessor scripting language that is interpreted or compiled into Cascading Style Sheets (CSS)."
+    },
+    "EOGYRC1TiXOwrR1pjW6Ky": {
+      "ok": true,
+      "title": "PostCSS",
+      "wikiTitle": "PostCSS",
+      "url": "https://en.wikipedia.org/wiki/PostCSS",
+      "extract": "PostCSS is a software development tool that uses JavaScript-based plugins to automate routine CSS operations. It was designed by Andrey Sitnik with the idea taking its origin in his front-end work for Evil Martians.",
+      "keyTerms": [
+        "postcss",
+        "andrey",
+        "css",
+        "evil",
+        "javascript-based",
+        "martians",
+        "sitnik",
+        "automate"
+      ],
+      "ptHook": "Em SI, “PostCSS” não é só rótulo no mapa — ancore no conceito: PostCSS is a software development tool that uses JavaScript-based plugins to automate routine CSS operations."
+    },
+    "r28JBMZLEqZMDm-tVDYZk": {
+      "ok": true,
+      "title": "BEM",
+      "wikiTitle": "Sandra Bem",
+      "url": "https://en.wikipedia.org/wiki/Sandra_Bem",
+      "extract": "Sandra Ruth Lipsitz Bem (June 22, 1944 – May 20, 2014) was an American psychologist known for her works in androgyny and gender studies. Her pioneering work on gender roles, gender polarization and gender stereotypes led directly to more equal employment opportunities for women in the United States.",
+      "keyTerms": [
+        "bem",
+        "gender",
+        "her",
+        "american",
+        "june",
+        "lipsitz",
+        "ruth",
+        "sandra"
+      ],
+      "ptHook": "Em SI, “BEM” não é só rótulo no mapa — ancore no conceito: Sandra Ruth Lipsitz Bem (June 22, 1944 – May 20, 2014) was an American psychologist known for her works in androgyny and gender studies."
+    },
+    "DjeaAmUlNtNV3f8W0-dKf": {
+      "ok": true,
+      "title": "CSS Modules",
+      "wikiTitle": "Module (C++)",
+      "url": "https://en.wikipedia.org/wiki/Module_(C%2B%2B)",
+      "extract": "Modules in C++ are a feature added in C++20 implementing modular programming as a modern alternative to precompiled headers. A module in C++ comprises a single translation unit. Like header files and implementation files, a module can contain declarations and definitions, but differ from precompiled headers in that they do not require the preprocessor directive #include, but rather are accessed using the keyword import. A module must be declared using the keyword module to indicate that the translation unit is a module. A module, once compiled, is stored as a built module interface (BMI) file which behaves similarly to a .pch (precompiled header) file. Module symbols and imports are resolved at the compilation stage, not the linking stage.\nModules most commonly have the extension .cppm (primarily common within Clang and GCC toolchains), though some alternative extensions include .ixx and .mxx (more common in Microsoft/MSVC toolchains), or even the traditional C++ extension .cpp.\nThough the standard C language does not have modules, dialects of C allow for modules, such as Clang C. However, the syntax and semantics of Clang C modules differ from C++ modules significantly.",
+      "keyTerms": [
+        "css",
+        "module",
+        "modules",
+        "clang",
+        "not",
+        "precompiled",
+        "though",
+        "alternative"
+      ],
+      "ptHook": "Em SI, “CSS Modules” não é só rótulo no mapa — ancore no conceito: Modules in C++ are a feature added in C++20 implementing modular programming as a modern alternative to precompiled headers."
+    },
+    "UInkC4leVjIsSXPN1y62W": {
+      "ok": true,
+      "title": "CSS-in-JS",
+      "wikiTitle": "CSS-in-JS",
+      "url": "https://en.wikipedia.org/wiki/CSS-in-JS",
+      "extract": "CSS-in-JS is a styling technique by which JavaScript is used to style components. When this JavaScript is parsed, CSS is generated (usually as a <style> element) and attached into the DOM. It enables the abstraction of CSS to the component level itself, using JavaScript to describe styles in a declarative and maintainable way. There are multiple implementations of this concept in the form of libraries such as\n\nEmotion\nStyled Components\nJSS\nThese libraries allow the creation of styled components using tagged template literals. For example, using styled components in a React project would look like the following:\n\nSome outcomes that may be achieved through CSS-in-JS can not be obtained using traditional CSS techniques. It is possible to make the styles dynamic in line with just a few conditional statements. Programmers may also write more modular code, with CSS being encapsulated in the same block as the programmer's JavaScript, scoping it to that module only.",
+      "keyTerms": [
+        "css",
+        "javascript",
+        "components",
+        "styled",
+        "dom",
+        "emotion",
+        "jss",
+        "libraries"
+      ],
+      "ptHook": "Em SI, “CSS-in-JS” não é só rótulo no mapa — ancore no conceito: CSS-in-JS is a styling technique by which JavaScript is used to style components."
+    },
+    "mGYDsQ1QzimmO3U1CnJUu": {
+      "ok": false,
+      "title": "Font Variant"
+    },
+    "vo34F_AHkMlyq6uNRPk-1": {
+      "ok": true,
+      "title": "Text Styling",
+      "wikiTitle": "String (computer science)",
+      "url": "https://en.wikipedia.org/wiki/String_(computer_science)",
+      "extract": "In computer programming, a string is traditionally a sequence of characters, either as a literal constant or as some kind of variable. The latter may allow its elements to be mutated and the length changed, or it may be fixed (after creation). A string is often implemented as an array data structure of bytes (or words) that stores a sequence of elements, typically characters, using some character encoding. More general, string may also denote a sequence (or list) of data other than just characters.\nDepending on the programming language and precise data type used, a variable declared to be a string may either cause storage in memory to be statically allocated for a predetermined maximum length or employ dynamic allocation to allow it to hold a variable number of elements.\nWhen a string appears literally in source code, it is known as a string literal or an anonymous string.\nIn formal languages, which are used in mathematical logic and theoretical computer science, a string is a finite sequence of symbols that are chosen from a set called an alphabet.",
+      "keyTerms": [
+        "styling",
+        "text",
+        "string",
+        "sequence",
+        "characters",
+        "elements",
+        "variable",
+        "allow"
+      ],
+      "ptHook": "Em SI, “Text Styling” não é só rótulo no mapa — ancore no conceito: In computer programming, a string is traditionally a sequence of characters, either as a literal constant or as some kind of variable."
+    },
+    "lo6OuD5hsZ7_r01jp-u0U": {
+      "ok": true,
+      "title": "Color",
+      "wikiTitle": "Color",
+      "url": "https://en.wikipedia.org/wiki/Color",
+      "extract": "Color (or colour in Commonwealth English) is the visual perception produced by the activation of the different types of cone cells in the eye caused by light. Though color is not an inherent property of matter, color perception is related to an object's light absorption, emission, reflection and transmission. For most humans, visible wavelengths of light are the ones perceived in the visible light spectrum, with three types of cone cells (trichromacy). Other animals may have a different number of cone cell types or have eyes sensitive to different wavelengths, such as bees that can distinguish ultraviolet, and thus have a different color sensitivity range. Animal perception of color originates from different light wavelength or spectral sensitivity in cone cell types, which is then processed by the brain.\nColors have perceived properties such as hue, colorfulness, and lightness. Colors can also be additively mixed (mixing light) or subtractively mixed (mixing pigments). If one color is mixed in the right proportions, because of metamerism, they may look the same as another stimulus with a different reflection or emission spectrum. For convenience, colors can be organized in a color",
+      "keyTerms": [
+        "color",
+        "different",
+        "light",
+        "colors",
+        "cone",
+        "types",
+        "mixed",
+        "perception"
+      ],
+      "ptHook": "Em SI, “Color” não é só rótulo no mapa — ancore no conceito: Color (or colour in Commonwealth English) is the visual perception produced by the activation of the different types of cone cells in the eye caused by light."
+    },
+    "ZyqKZMIkQ22ysFqmhL3ZN": {
+      "ok": true,
+      "title": "Direction",
+      "wikiTitle": "Direction – Social Democracy",
+      "url": "https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy",
+      "extract": "Direction – Social Democracy (Slovak: Smer – sociálna demokracia), also commonly referred to as Smer, is a left-wing populist and left-wing nationalist political party in Slovakia led by its founder and incumbent prime minister, Robert Fico.  The party identifies as social-democratic, and was described as a combination of \"leftist economics and nationalist appeal\".\nFounded by Fico in 1999 as a split from the post-communist Party of the Democratic Left, Smer initially defined itself as the Third Way party. It incorporated ‘Social Democracy’ into its name after merging with several minor centre-left parties in 2005. It has dominated Slovak politics since 2006, leading three coalition governments (2006–2010, 2016–2020, 2023–present) and one single-party government (2012–2016). During its time in power, it continued the European integration of Slovakia, reversed some economically liberal reforms implemented by previous centre-right governments and introduced various social welfare measures. Smer-led governments have been associated with numerous political corruption scandals.\nAfter the 2020 parliamentary election, which marked Smer's return to the opposition, Slovak authorities investi",
+      "keyTerms": [
+        "direction",
+        "smer",
+        "slovak",
+        "party",
+        "social",
+        "democracy",
+        "fico",
+        "slovakia"
+      ],
+      "ptHook": "Em SI, “Direction” não é só rótulo no mapa — ancore no conceito: Direction – Social Democracy (Slovak: Smer – sociálna demokracia), also commonly referred to as Smer, is a left-wing populist and left-wing nationalist…"
+    },
+    "SABFbvM47j1cYCyeNfMZR": {
+      "ok": false,
+      "title": "Text Alignment"
+    },
+    "AUzbo8UwpL-XxvhMCvtoe": {
+      "ok": true,
+      "title": "Text Decoration",
+      "wikiTitle": "Underscore",
+      "url": "https://en.wikipedia.org/wiki/Underscore",
+      "extract": "An underscore or underline is a line drawn under a segment of text.  In proofreading, underscoring is a convention that says \"set this text in italic type\", traditionally used on manuscript or typescript as an instruction to the printer. Its use to add emphasis in modern finished documents is generally avoided.\nThe (freestanding) underscore character, _, also called a low line, or low dash, originally appeared on the typewriter so that underscores could be typed. To produce an underscored word, the word was typed, the typewriter carriage was moved back to the beginning of the word, and the word was overtyped with the underscore character.\nIn modern usage, underscoring is achieved with a markup language, with the Unicode combining low line or as a standard facility of word processing software. The free-standing underscore character is used to indicate word boundaries in situations where spaces are not allowed, such as in computer filenames, email addresses, and in Internet URLs, for example Mr_John_Smith.",
+      "keyTerms": [
+        "decoration",
+        "text",
+        "word",
+        "underscore",
+        "character",
+        "line",
+        "low",
+        "internet"
+      ],
+      "ptHook": "Em SI, “Text Decoration” não é só rótulo no mapa — ancore no conceito: An underscore or underline is a line drawn under a segment of text."
+    },
+    "v0IUvnrLv3OiBQ-NkM9Lv": {
+      "ok": false,
+      "title": "Text Transform"
+    },
+    "U3oH6TFRezkciuROAU0wd": {
+      "ok": true,
+      "title": "Text Spacing",
+      "wikiTitle": "Text shaping",
+      "url": "https://en.wikipedia.org/wiki/Text_shaping",
+      "extract": "Text shaping is the process of converting text to glyph indices and positions as part of text rendering. It is complementary to font rendering as part of the text rendering process; font rendering is used to generate the glyphs, and text shaping decides which glyphs to render and where they should be put on the image plane. Unicode is generally used to specify the text to be rendered.\nText shaping results in substantially better results on Latin script; for some scripts with complex text layout such as Arabic script, text shaping is necessary for text to be readable at all.\nMost graphical user interface systems, including those in macOS, iOS, and Microsoft Windows have their own native text rendering engines that include text shaping. Microsoft's Uniscribe framework permits the use of pluggable shaping engines. Monotype's WorldType system also provides shaping functions.\nIn the open source world, HarfBuzz is a popular text shaping engine. According to HarfBuzz's developers, HarfBuzz is used by a range of software products including Android, Chrome, ChromeOS, Firefox, GNOME, GTK+, KDE, Qt, LibreOffice, OpenJDK, XeTeX, PlayStation, Microsoft Edge, Adobe Photoshop, Illustrator, InDesi",
+      "keyTerms": [
+        "spacing",
+        "text",
+        "shaping",
+        "harfbuzz",
+        "microsoft",
+        "rendering",
+        "according",
+        "adobe"
+      ],
+      "ptHook": "Em SI, “Text Spacing” não é só rótulo no mapa — ancore no conceito: Text shaping is the process of converting text to glyph indices and positions as part of text rendering."
+    },
+    "aB04IOoWwIxm7BvwfgTYj": {
+      "ok": false,
+      "title": "Line Height"
+    },
+    "RqyaHX4Krk9e-6Eq9FHnS": {
+      "ok": false,
+      "title": "Background"
+    },
+    "Mq4Oo9cCWqkPGHkgpNRTz": {
+      "ok": false,
+      "title": "Text Shadows"
+    },
+    "AJR5CRYOedHzJ20hROIjo": {
+      "ok": true,
+      "title": "Box Model",
+      "wikiTitle": "Box modeling",
+      "url": "https://en.wikipedia.org/wiki/Box_modeling",
+      "extract": "Box modeling is a technique in 3D modeling where a primitive shape (such as a box, cylinder, sphere, etc.) is used to make the basic shape of the final model. This basic shape is then used to sculpt out the final model. The process uses a number of repetitive steps to reach the final product, which can lead to a more efficient and more controlled modelling process.",
+      "keyTerms": [
+        "box",
+        "final",
+        "shape",
+        "basic",
+        "model",
+        "modeling",
+        "controlled",
+        "cylinder"
+      ],
+      "ptHook": "Em SI, “Box Model” não é só rótulo no mapa — ancore no conceito: Box modeling is a technique in 3D modeling where a primitive shape (such as a box, cylinder, sphere, etc.) is used to make the basic shape of the final model."
+    },
+    "quGp1pgbrEH37WA5URb_g": {
+      "ok": true,
+      "title": "Width / Height",
+      "wikiTitle": "Wyeth Heights",
+      "url": "https://en.wikipedia.org/wiki/Wyeth_Heights",
+      "extract": "Wyeth Heights (80°45′S 29°33′W) is a rock heights rising to 1,335 m at the head of Blaiklock Glacier, forming the southeast extremity of Otter Highlands in western Shackleton Range. The feature was surveyed by the Commonwealth Trans-Antarctic Expedition in 1957 and was photographed from the air by the U.S. Navy in 1967. It was further surveyed by the British Antarctic Survey (BAS) from 1968 to 1971. It was named by the United Kingdom Antarctic Place-Names Committee (UK-APC) after Robert B. Wyeth, a BAS geologist on Stonington Island from 1971 to 1973 who worked in the Shackleton Range in 1971.\n This article incorporates public domain material from \"Wyeth Heights\". Geographic Names Information System. United States Geological Survey.",
+      "keyTerms": [
+        "height",
+        "width",
+        "wyeth",
+        "heights",
+        "antarctic",
+        "bas",
+        "range",
+        "shackleton"
+      ],
+      "ptHook": "Em SI, “Width / Height” não é só rótulo no mapa — ancore no conceito: Wyeth Heights (80°45′S 29°33′W) is a rock heights rising to 1,335 m at the head of Blaiklock Glacier, forming the southeast extremity of Otter Highlands in…"
+    },
+    "EirP1Bs-FGEtPxuY2k7wF": {
+      "ok": true,
+      "title": "Outline",
+      "wikiTitle": "Outline Convention on Transfrontier Co-operation",
+      "url": "https://en.wikipedia.org/wiki/Outline_Convention_on_Transfrontier_Co-operation",
+      "extract": "The European Outline Convention on Transfrontier Co-operation between Territorial Communities or Authorities, also called the Madrid Convention, was launched by the Council of Europe (CoE) in 1980. The convention provides a legal framework for the establishment of cross-border regions. As of 2014, it has been ratified by 39 CoE member states.\nThe convention has two parts. Whereas the first part contains the legally binding regulations of the treaties, the second part lists a series of ‘model agreements’, both for the inter-state and the local levels, as options for possible CBC arrangements. This latter part of the convention is intended for guidance only and has no treaty value. \nThe legally binding obligation the Convention puts on the signatory states is to facilitate cross-border cooperation between territorial authorities and to promote the conclusion of agreements that may prove necessary for this purpose (art. 1). Furthermore, the contracting parties commit to encourage any initiative by territorial authorities inspired by the model agreements listed in part two of the convention. At the same time, the fulfilment of these obligations is subject to a number of clauses. CBC sh",
+      "keyTerms": [
+        "outline",
+        "convention",
+        "authorities",
+        "cbc",
+        "coe",
+        "part",
+        "territorial",
+        "agreements"
+      ],
+      "ptHook": "Em SI, “Outline” não é só rótulo no mapa — ancore no conceito: The European Outline Convention on Transfrontier Co-operation between Territorial Communities or Authorities, also called the Madrid Convention, was…"
+    },
+    "SSAhePvKuRJU4TQw5NuVZ": {
+      "ok": true,
+      "title": "Display",
+      "wikiTitle": "Display resolution standards",
+      "url": "https://en.wikipedia.org/wiki/Display_resolution_standards",
+      "extract": "A display resolution standard is a commonly used width and height dimension (display resolution) of an electronic visual display device, measured in pixels. This information is used for electronic devices such as a computer monitor. Certain combinations of width and height are standardized (e.g. by VESA) and typically given a name and an initialism which is descriptive of its dimensions.\nThe graphics display resolution is also known as the display mode or the video mode, although these terms usually include further specifications such as the image refresh rate and the color depth.\nThe resolution itself only indicates the number of distinct pixels that can be displayed on a screen, which affects the sharpness and clarity of the image. It can be controlled by various factors, such as the type of display device, the signal format, the aspect ratio, and the refresh rate.\nSome graphics display resolutions are frequently referenced with a single number (e.g. in \"1080p\" or \"4K\"), which represents the number of horizontal or vertical pixels. More generally, any resolution can be expressed as two numbers separated by a multiplication sign (e.g. \"1920×1080\"), which represent the width and he",
+      "keyTerms": [
+        "display",
+        "resolution",
+        "number",
+        "pixels",
+        "width",
+        "certain",
+        "device",
+        "electronic"
+      ],
+      "ptHook": "Em SI, “Display” não é só rótulo no mapa — ancore no conceito: A display resolution standard is a commonly used width and height dimension (display resolution) of an electronic visual display device, measured in pixels."
+    },
+    "gm7kRAgfG3FKJqZhZ3Noj": {
+      "ok": true,
+      "title": "Opacity",
+      "wikiTitle": "Opacity",
+      "url": "https://en.wikipedia.org/wiki/Opacity",
+      "extract": "Opacity is the measure of impenetrability to electromagnetic or other kinds of radiation, especially visible light.  In radiative transfer, it describes the absorption and scattering of radiation in a medium, such as a plasma, dielectric, shielding material, glass, etc. An opaque object is neither transparent nor translucent. When light strikes an interface between two substances, in general, some may be reflected, some absorbed, some scattered, and the rest transmitted (also see refraction). \nReflection can be diffuse, for example light reflecting off a white wall, or specular, for example light reflecting off a mirror. An opaque substance transmits no light, and therefore reflects, scatters, or absorbs all of it. Other categories of visual appearance, related to the perception of regular or diffuse reflection and transmission of light, have been organized under the concept of cesia in an order system with three variables, including opacity, transparency and translucency among the involved aspects. \nBoth mirrors and carbon black are opaque. Opacity depends on the frequency of the light being considered. For instance, some kinds of glass, while transparent in the visual range, are ",
+      "keyTerms": [
+        "opacity",
+        "light",
+        "opaque",
+        "reflection",
+        "diffuse",
+        "example",
+        "glass",
+        "kinds"
+      ],
+      "ptHook": "Em SI, “Opacity” não é só rótulo no mapa — ancore no conceito: Opacity is the measure of impenetrability to electromagnetic or other kinds of radiation, especially visible light."
+    },
+    "Hp51JS9rwAMdWhYnex5NB": {
+      "ok": true,
+      "title": "Relative",
+      "wikiTitle": "Relative clause",
+      "url": "https://en.wikipedia.org/wiki/Relative_clause",
+      "extract": "A relative clause is a clause that modifies a noun or noun phrase and uses some grammatical device to indicate that one of the arguments in the relative clause refers to the noun or noun phrase. For example, in the sentence I met a man who wasn't too sure of himself, the subordinate clause who wasn't too sure of himself is a relative clause since it modifies the noun man and uses the pronoun who to indicate that the same \"MAN\" is referred to in the subordinate clause (in this case as its subject).\nIn many languages, relative clauses are introduced by a special class of pronouns called relative pronouns, such as who in the example just given. In other languages, relative clauses may be marked in different ways: they may be introduced by a special class of conjunctions called relativizers, the main verb of the relative clause may appear in a special morphological variant, or a relative clause may be indicated by word order alone. In some languages, more than one of these mechanisms may be possible.",
+      "keyTerms": [
+        "relative",
+        "clause",
+        "noun",
+        "man",
+        "who",
+        "languages",
+        "special",
+        "class"
+      ],
+      "ptHook": "Em SI, “Relative” não é só rótulo no mapa — ancore no conceito: A relative clause is a clause that modifies a noun or noun phrase and uses some grammatical device to indicate that one of the arguments in the relative…"
+    },
+    "7LhPT3h-BEdHSF2iOevVl": {
+      "ok": true,
+      "title": "Absolute",
+      "wikiTitle": "Absolute Championship Akhmat",
+      "url": "https://en.wikipedia.org/wiki/Absolute_Championship_Akhmat",
+      "extract": "Absolute Championship Akhmat (ACA), formerly known as Absolute Championship Berkut (ACB), is a Chechen mixed martial arts, kickboxing, and Brazilian jiu-jitsu organization and one of the leading promotions in Europe. To date, most events have been hosted in Grozny, Chechnya. ACA has also held events in other Russian cities, as well as in Australia, Austria, Azerbaijan, Belarus, Belgium, Brazil, Canada, China, England, France, Georgia, Germany, Italy, Kazakhstan, the Netherlands, Poland, Romania, Scotland, Slovakia, Tajikistan, Turkey, the United Arab Emirates and the United States.",
+      "keyTerms": [
+        "absolute",
+        "aca",
+        "championship",
+        "united",
+        "acb",
+        "akhmat",
+        "arab",
+        "australia"
+      ],
+      "ptHook": "Em SI, “Absolute” não é só rótulo no mapa — ancore no conceito: Absolute Championship Akhmat (ACA), formerly known as Absolute Championship Berkut (ACB), is a Chechen mixed martial arts, kickboxing, and Brazilian…"
+    },
+    "mJifV0kjJTwkllmZVSqec": {
+      "ok": false,
+      "title": "Sticky"
+    },
+    "eL0kdDRPnwpCU_FWKDPkD": {
+      "ok": true,
+      "title": "Fixed",
+      "wikiTitle": "Fixed stars",
+      "url": "https://en.wikipedia.org/wiki/Fixed_stars",
+      "extract": "In astronomy, the fixed stars (Latin: stellae fixae) are the lights (luminary points), mainly stars visible to the naked eye, that appear not to move relative to each other against the dark background of the night sky. They are defined in contrast to lights that appear to move relative to each other and to the fixed stars, which include classical planets and comets. The fixed stars include all the stars visible to the naked eye other than the Sun, as well as the faint band of the Milky Way. Due to their star-like appearance when viewed with the naked eye, the few visible individual nebulae and other deep-sky objects are also counted among the fixed stars. Approximately 6,000 stars are visible to the naked eye under optimal conditions.\nThe term fixed stars is a misnomer because those celestial objects are not actually fixed with respect to one another or to Earth. Due to their immense distance from Earth, these objects appear to move so slowly in the sky that the change in their relative positions is nearly imperceptible on human timescales, except under careful examination with modern instruments, such as telescopes, that can reveal their proper motions. Hence, they can be consider",
+      "keyTerms": [
+        "fixed",
+        "stars",
+        "due",
+        "earth",
+        "eye",
+        "naked",
+        "visible",
+        "appear"
+      ],
+      "ptHook": "Em SI, “Fixed” não é só rótulo no mapa — ancore no conceito: In astronomy, the fixed stars (Latin: stellae fixae) are the lights (luminary points), mainly stars visible to the naked eye, that appear not to move…"
+    },
+    "qaZfDil0Slda9t-RN0KWH": {
+      "ok": true,
+      "title": "Static",
+      "wikiTitle": "Static single-assignment form",
+      "url": "https://en.wikipedia.org/wiki/Static_single-assignment_form",
+      "extract": "In compiler design, static single assignment form (often abbreviated as SSA form or simply SSA) is a type of intermediate representation (IR) where each variable is assigned exactly once. SSA is used in most high-quality optimizing compilers for imperative languages, including LLVM, the GNU Compiler Collection, and many commercial compilers.\nThere are efficient algorithms for converting programs into SSA form. To convert to SSA, existing variables in the original IR are split into versions, new variables typically indicated by the original name with a subscript, so that every definition gets its own version. Additional statements that assign to new versions of variables may also need to be introduced at the join point of two control flow paths. Converting from SSA form to machine code is also efficient.\nSSA makes numerous analyses needed for optimizations easier to perform, such as determining use-define chains, because when looking at a use of a variable there is only one place where that variable may have received a value. Most optimizations can be adapted to preserve SSA form, so that one optimization can be performed after another with no additional analysis. The SSA based opti",
+      "keyTerms": [
+        "static",
+        "ssa",
+        "form",
+        "additional",
+        "compiler",
+        "converting",
+        "there",
+        "variable"
+      ],
+      "ptHook": "Em SI, “Static” não é só rótulo no mapa — ancore no conceito: In compiler design, static single assignment form (often abbreviated as SSA form or simply SSA) is a type of intermediate representation (IR) where each…"
+    },
+    "Q-6tdHPE-xpPGIG8J_Wz7": {
+      "ok": true,
+      "title": "Tables",
+      "wikiTitle": "Greetings from Your Hometown",
+      "url": "https://en.wikipedia.org/wiki/Greetings_from_Your_Hometown",
+      "extract": "Greetings from Your Hometown is the seventh studio album by the American pop rock band Jonas Brothers. It was released on August 8, 2025, through Republic Records. The album contains guest appearances from Dean Lewis, Switchfoot, and Marshmello. Production was handled by Lewis and Marshmello themselves, alongside Ryan Daly, Cook Classics, Jordan Riley, Joshua Murty, Julian Bunetta, Gabe Simon, Mark Schick, Nolan Sipe, Colin Foote, Alex Borel, Alexander 23, Hazey Eyes, Tommy English, Jeremy Hatcher, Josette Maskin, the Monsters & Strangerz, Ryan Tedder, Jason Evigan, Mike Elizondo, Digital Farm Animals, Connor McDonough, and Earwulf. It serves as the follow-up to the band's sixth studio album, The Album (2023).\nThe album was supported by the release of three singles, \"Love Me to Heaven\", released on March 21, \"No Time to Talk\", released on June 20, 2025, and \"I Can't Lose\", released on July 15, 2025. To promote the album, as well as their 20 years as a band, the brothers embarked on the Jonas20: Greetings from Your Hometown Tour, which commenced on August 10, 2025, with a concert at the MetLife Stadium, in East Rutherford, New Jersey, and is set to conclude on December 22, 2025, at ",
+      "keyTerms": [
+        "tables",
+        "album",
+        "august",
+        "greetings",
+        "hometown",
+        "lewis",
+        "marshmello",
+        "released"
+      ],
+      "ptHook": "Em SI, “Tables” não é só rótulo no mapa — ancore no conceito: Greetings from Your Hometown is the seventh studio album by the American pop rock band Jonas Brothers."
+    },
+    "xep8iF-7XOYLY2xeblM-A": {
+      "ok": false,
+      "title": "Z-Index / Stacking Context"
+    },
+    "kcfgt2pu3MCsgki391tpa": {
+      "ok": false,
+      "title": "Images and Filters"
+    },
+    "U34z2pZgkH8NqiXMr5iuI": {
+      "ok": true,
+      "title": "Flow Layout",
+      "wikiTitle": "Layout manager",
+      "url": "https://en.wikipedia.org/wiki/Layout_manager",
+      "extract": "Layout managers are software components used in widget toolkits which have the ability to lay out graphical control elements by their relative positions without using distance units. It is often more natural to define component layouts in this manner than to define their position in pixels or common distance units, so a number of popular widget toolkits include this ability by default. Widget toolkits that provide this function can generally be classified into two groups:\n\nThose where the layout behavior is coded in special graphic containers. This is the case in XUL and the .NET Framework widget toolkit (both in Windows Forms and in XAML).\nThose where the layout behavior is coded in layout managers, that can be applied to any graphic container. This is the case in the Swing widget toolkit that is part of the Java API.",
+      "keyTerms": [
+        "flow",
+        "widget",
+        "layout",
+        "those",
+        "toolkits",
+        "ability",
+        "api",
+        "behavior"
+      ],
+      "ptHook": "Em SI, “Flow Layout” não é só rótulo no mapa — ancore no conceito: Layout managers are software components used in widget toolkits which have the ability to lay out graphical control elements by their relative positions…"
+    },
+    "ZwlCU9jE9YBcEOBo0vFqq": {
+      "ok": false,
+      "title": "Transforms"
+    },
+    "qmKXfmheAvlap45aFrP9m": {
+      "ok": true,
+      "title": "Keyframe Animations",
+      "wikiTitle": "Key frame",
+      "url": "https://en.wikipedia.org/wiki/Key_frame",
+      "extract": "In animation and filmmaking, a key frame (or keyframe) is a drawing or shot that defines the starting and ending points of a smooth transition. These are called frames because their position in time is measured in frames on a strip of film or on a digital video editing timeline. A sequence of key frames defines which movement the viewer will see, whereas the position of the key frames on the film, video, or animation defines the timing of the movement. Because only two or three key frames over the span of a second do not create the illusion of movement, the remaining frames are filled with \"inbetweens\".",
+      "keyTerms": [
+        "animations",
+        "keyframe",
+        "frames",
+        "key",
+        "defines",
+        "movement",
+        "animation",
+        "film"
+      ],
+      "ptHook": "Em SI, “Keyframe Animations” não é só rótulo no mapa — ancore no conceito: In animation and filmmaking, a key frame (or keyframe) is a drawing or shot that defines the starting and ending points of a smooth transition."
+    },
+    "SNcVcjcvtph3W7KTx1N-v": {
+      "ok": true,
+      "title": "Transitions",
+      "wikiTitle": "Transition Assistance Program",
+      "url": "https://en.wikipedia.org/wiki/Transition_Assistance_Program",
+      "extract": "The Transition Assistance Program (TAP) is a U.S. Department of Defense (DoD) led program that provides information and training to ensure service members transitioning from active-duty are prepared for their next step in life - whether pursuing additional education, finding a job in the public or private sector, or starting their own business.\nEvery year, approximately 200,000 men and women leave U.S. military service and return to life as civilians, a process known as the military to civilian transition.\nThe Transition Assistance Program (TAP) provides information, tools and training to ensure service members and their spouses are prepared for the next step in civilian life.\nMilitary to civilian transition occurs within a complex and dynamic network of relationships, programs, services, and benefits, which includes transition planning and assistance efforts by individual Service branches, the interagency TAP partnership, and community resources delivered through local government, private industry, and nonprofit organizations.\nIn addition to the Military Departments, TAP is the result of a partnership between the Departments of Defense (DoD), Labor (DOL), Veterans Affairs (VA), Ho",
+      "keyTerms": [
+        "transitions",
+        "tap",
+        "transition",
+        "military",
+        "assistance",
+        "program",
+        "service",
+        "defense"
+      ],
+      "ptHook": "Em SI, “Transitions” não é só rótulo no mapa — ancore no conceito: The Transition Assistance Program (TAP) is a U.S."
+    },
+    "XuySIveFuvA_FvqDnNPRL": {
+      "ok": true,
+      "title": "Lists",
+      "wikiTitle": "List",
+      "url": "https://en.wikipedia.org/wiki/List",
+      "extract": "A list is a set of discrete items of information collected and set forth in some format for utility, entertainment, or other purposes. A list may be memorialized in any number of ways, including existing only in the mind of the list-maker, but lists are frequently written down on paper, or maintained electronically. Although lists may be made for entertainment, lists are \"most frequently a tool\".",
+      "keyTerms": [
+        "lists",
+        "although",
+        "entertainment",
+        "frequently",
+        "list",
+        "set",
+        "but",
+        "collected"
+      ],
+      "ptHook": "Em SI, “Lists” não é só rótulo no mapa — ancore no conceito: A list is a set of discrete items of information collected and set forth in some format for utility, entertainment, or other purposes."
+    },
+    "jV9oHJdtocQzzALylaFnA": {
+      "ok": true,
+      "title": "Font Weight",
+      "wikiTitle": "Typeface anatomy",
+      "url": "https://en.wikipedia.org/wiki/Typeface_anatomy",
+      "extract": "Typeface anatomy describes the graphic elements that make up letters in a typeface or font (a specific size, slope, and style of a typeface).",
+      "keyTerms": [
+        "weight",
+        "typeface",
+        "anatomy",
+        "describes",
+        "elements",
+        "font",
+        "graphic",
+        "letters"
+      ],
+      "ptHook": "Em SI, “Font Weight” não é só rótulo no mapa — ancore no conceito: Typeface anatomy describes the graphic elements that make up letters in a typeface or font (a specific size, slope, and style of a typeface)."
+    }
+  }
+}

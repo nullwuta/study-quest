@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "slug": "code-review",
+  "source": "wikipedia-en",
+  "curateVersion": 5,
+  "byId": {
+    "ANbBMKHS6CtWDDY0tpiSh": {
+      "ok": true,
+      "title": "Code Styles",
+      "wikiTitle": "Code stylometry",
+      "url": "https://en.wikipedia.org/wiki/Code_stylometry",
+      "extract": "Code stylometry (also known as program authorship attribution or source code authorship analysis) is the application of stylometry to computer code to attribute authorship to anonymous binary or source code. It often involves breaking down and examining the distinctive patterns and characteristics of the programming code and then comparing them to computer code whose authorship is known. Unlike software forensics, code stylometry attributes authorship for purposes other than intellectual property infringement, including plagiarism detection, copyright investigation, and authorship verification.",
+      "keyTerms": [
+        "styles",
+        "code",
+        "authorship",
+        "stylometry",
+        "computer",
+        "source",
+        "unlike",
+        "analysis"
+      ],
+      "ptHook": "Em SI, “Code Styles” não é só rótulo no mapa — ancore no conceito: Code stylometry (also known as program authorship attribution or source code authorship analysis) is the application of stylometry to computer code to…"
+    },
+    "UDHO5T8xijJUCoX0CCvZD": {
+      "ok": true,
+      "title": "Tests",
+      "wikiTitle": "Test",
+      "url": "https://en.wikipedia.org/wiki/Test",
+      "extract": "Test(s), testing, or TEST most often refers to:\n\nTest (assessment), an educational assessment intended to measure the respondents' knowledge or other abilities\nTest(s), testing, or TEST may also refer to:",
+      "keyTerms": [
+        "tests",
+        "test",
+        "assessment",
+        "testing",
+        "abilities",
+        "educational",
+        "intended",
+        "knowledge"
+      ],
+      "ptHook": "Em SI, “Tests” não é só rótulo no mapa — ancore no conceito: Test(s), testing, or TEST most often refers to: Test (assessment), an educational assessment intended to measure the respondents' knowledge or other…"
+    },
+    "NpsaEW0R2Q70E9sDWkb5u": {
+      "ok": true,
+      "title": "Documentation",
+      "wikiTitle": "Software documentation",
+      "url": "https://en.wikipedia.org/wiki/Software_documentation",
+      "extract": "Software documentation is written text or illustration that accompanies computer software or is embedded in the source code. The documentation either explains how the software operates or how to use it, and may mean different things to people in different roles.\nDocumentation is an important part of software engineering. Types of documentation include:\n\nRequirements – Statements that identify attributes, capabilities, characteristics, or qualities of a system. This is the foundation for what will be or has been implemented.\nArchitecture/Design – Overview of software. Includes relations to an environment and construction principles to be used in design of software components.\nTechnical – Documentation of code, algorithms, interfaces, and APIs.\nEnd user – Manuals for the end-user, system administrators and support staff.\nMarketing – How to market the product and analysis of the market demand.",
+      "keyTerms": [
+        "documentation",
+        "software",
+        "how",
+        "design",
+        "apis",
+        "architecture",
+        "code",
+        "different"
+      ],
+      "ptHook": "Em SI, “Documentation” não é só rótulo no mapa — ancore no conceito: Software documentation is written text or illustration that accompanies computer software or is embedded in the source code."
+    },
+    "PRgkDV4rFasYnHItL5ubS": {
+      "ok": false,
+      "title": "Implementation Semantics"
+    },
+    "-VG9gkmIG2V6r7er-sYjY": {
+      "ok": true,
+      "title": "API Semantics",
+      "wikiTitle": "Aposematism",
+      "url": "https://en.wikipedia.org/wiki/Aposematism",
+      "extract": "Aposematism is the advertising by an animal or plant, whether terrestrial or aquatic, to potential predators that it is not worth attacking or eating. This unprofitability may consist of any defences that make the prey difficult to kill and eat, such as toxicity, venom, foul taste or smell, sharp spines, or aggressive nature. These advertising signals may take the form of conspicuous coloration, sounds, odours, or other perceivable characteristics. Aposematic signals are beneficial for both predator and prey, because both avoid potential harm.\nThe term was coined in 1877 by Edward Bagnall Poulton for Alfred Russel Wallace's concept of warning coloration. Aposematism is exploited in Müllerian mimicry, wherein species with strong defences evolve to resemble one another. By mimicking similarly coloured species the warning signal to predators is shared, causing the predators to learn more quickly at less cost.\nA genuine aposematic signal that a species actually possesses chemical or physical defences is not the only way to deter predators. In Batesian mimicry, a mimicking species resembles an aposematic model closely enough to share the protection, while many species have bluffing deim",
+      "keyTerms": [
+        "semantics",
+        "api",
+        "species",
+        "aposematic",
+        "aposematism",
+        "predators",
+        "defences",
+        "advertising"
+      ],
+      "ptHook": "Em SI, “API Semantics” não é só rótulo no mapa — ancore no conceito: Aposematism is the advertising by an animal or plant, whether terrestrial or aquatic, to potential predators that it is not worth attacking or eating."
+    }
+  }
+}

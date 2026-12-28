@@ -1,0 +1,446 @@
+{
+  "sectionId": "security-and-privacy",
+  "nodes": {
+    "security-and-privacy-security-fundamentals-confidentiality": {
+      "summary": "Confidencialidade restringe quem pode ver ou receber uma informação, mesmo quando a pessoa já está autenticada na empresa. O sigilo vale para dado pessoal, segredo comercial e qualquer conteúdo cuja divulgação cause dano. Acordos de confidencialidade e leis limitam a circulação, mas o sistema precisa aplicar a mesma regra no acesso ao registro. Se qualquer colaborador abre o prontuário ou a folha só porque está logado, a confidencialidade já falhou.",
+      "learn": [
+        "Classificar um dado como restrito e apontar o público autorizado a lê-lo",
+        "Detectar um pedido de acesso que amplia o círculo de leitores sem justificativa",
+        "Separar autenticação (quem é) de autorização para ver o conteúdo"
+      ],
+      "example": "A analista de RH da metalúrgica Vale Verde precisa consultar o CID de um atestado para liberar o benefício. O supervisor da linha pediu o mesmo PDF no grupo do WhatsApp da produção, dizendo que queria entender a ausência. O RH enviou apenas o número de dias afastados e recusou o diagnóstico.",
+      "jobBridge": "Na próxima demanda de relatório, liste os campos pessoais e recuse exportação completa quando o destinatário só precisa de um recorte.",
+      "check": "Quem pode ver o diagnóstico no caso da Vale Verde, e por que o supervisor ficou de fora?",
+      "quiz": {
+        "prompt": "O supervisor da Vale Verde quer o PDF do atestado com CID para entender a ausência na linha. Qual decisão protege a confidencialidade?",
+        "correct": "Informar só os dias de afastamento e manter o diagnóstico restrito ao RH e à medicina do trabalho",
+        "wrong": [
+          "Enviar o PDF no grupo da produção, porque o supervisor já está autenticado no WhatsApp corporativo",
+          "Alterar o CID no sistema para um código mais genérico, para o arquivo circular sem risco",
+          "Manter o sistema de atestados no ar o dia inteiro, porque disponibilidade resolve o pedido"
+        ],
+        "explain": "Confidencialidade limita leitores. Autenticar o supervisor não autoriza o diagnóstico. Trocar o código mexe na integridade do registro. Manter o sistema no ar trata de disponibilidade, outro objetivo da tríade CIA."
+      }
+    },
+    "security-and-privacy-security-fundamentals-integrity": {
+      "summary": "Integridade garante que o dado continue correto e consistente durante todo o ciclo de vida: criação, alteração, armazenamento e uso. Uma mudança sem dono, sem trilha ou feita por quem não deveria pode gerar decisão errada mesmo com o sistema disponível e o acesso restrito. Controles de integridade detectam adulteração, erro de digitação e gravação incompleta. O foco é a confiabilidade do conteúdo, não o sigilo nem o uptime.",
+      "learn": [
+        "Identificar uma alteração de dado que ficou sem autor, horário ou valor anterior",
+        "Comparar o registro no sistema com a evidência de origem (nota, receita, contrato)",
+        "Propor um controle que impeça ou denuncie mudança indevida de conteúdo"
+      ],
+      "example": "No estoque da rede Farol, o saldo de amoxicilina no ERP mostrava 40 caixas. A nota fiscal da última entrada registrava 80. Ninguém tinha permissão extra; o operador da madrugada corrigiu o saldo na planilha e o job noturno gravou o número novo por cima. A farmácia vendeu até zerar um estoque que ainda existia na prateleira.",
+      "jobBridge": "Quando um saldo, preço ou cadastro divergir da fonte, peça o histórico de alteração antes de aceitar o número da tela.",
+      "check": "No caso da Farol, o que quebrou: o sigilo do saldo, a correção do saldo ou o horário de funcionamento do ERP?",
+      "quiz": {
+        "prompt": "O saldo de amoxicilina da Farol foi sobrescrito de 80 para 40 sem trilha, e a farmácia vendeu até zerar um estoque real. Qual propriedade da tríade CIA falhou?",
+        "correct": "Integridade: o número gravado deixou de corresponder à entrada real e ninguém consegue reconstruir a mudança",
+        "wrong": [
+          "Confidencialidade: o saldo de amoxicilina vazou para um concorrente",
+          "Disponibilidade: o ERP ficou fora do ar e a farmácia não conseguiu consultar nada",
+          "Consentimento: o paciente não autorizou o uso do lote na receita"
+        ],
+        "explain": "Integridade é acurácia e consistência do dado no tempo. O ERP estava no ar e o saldo não vazou. O problema foi um valor alterado sem evidência nem autor identificável."
+      }
+    },
+    "security-and-privacy-security-fundamentals-availability": {
+      "summary": "Disponibilidade é a capacidade de o sistema estar operável quando a missão pede o serviço. Um dado íntegro e sigiloso não ajuda se o caixa, o prontuário ou o portal ficam inacessíveis no horário de uso. Manutenção, falha de energia, saturação e ataque de negação de serviço afetam essa propriedade. O desenho inclui redundância, backup restaurável e tempo máximo de recuperação acordado com o negócio.",
+      "learn": [
+        "Definir o horário crítico e o tempo máximo aceitável sem o serviço",
+        "Distinguir um incidente de queda de um incidente de vazamento ou adulteração",
+        "Apontar o que o negócio ainda consegue fazer se o sistema principal cair"
+      ],
+      "example": "Na segunda de pico da clínica Horizonte, o prontuário eletrônico ficou 47 minutos sem responder depois de uma queda de energia no rack da recepção. Os médicos tinham crachá e os registros no disco estavam corretos. Mesmo assim, ninguém abria histórico de alergia nem emitia receita. A equipe voltou ao papel e atrasou 19 consultas.",
+      "jobBridge": "Pergunte ao dono do processo qual é o tempo máximo sem o sistema e se existe um caminho degradado ensaiado.",
+      "check": "No caso da clínica Horizonte, por que 47 minutos sem prontuário é falha de disponibilidade, e não de confidencialidade?",
+      "quiz": {
+        "prompt": "Na clínica Horizonte o prontuário ficou 47 minutos inacessível após queda de energia. Os registros no disco estavam corretos e ninguém sem crachá entrou na sala. O que falhou?",
+        "correct": "Disponibilidade: o serviço não estava operável no horário em que a consulta precisava dele",
+        "wrong": [
+          "Confidencialidade: o histórico de alergia foi enviado ao laboratório sem autorização",
+          "Integridade: a queda de energia alterou o CID dos pacientes internados",
+          "Consentimento: os pacientes não assinaram o termo de uso do prontuário naquela manhã"
+        ],
+        "explain": "Disponibilidade mede se o sistema está pronto para a missão. Os dados continuavam corretos e restritos. O prejuízo veio da interrupção do atendimento."
+      }
+    },
+    "security-and-privacy-security-fundamentals-identity-management": {
+      "summary": "Gestão de identidade cria, autentica e autoriza identidades digitais, ligando uma pessoa real a contas e direitos de acesso. Sem ciclo de vida (admissão, mudança de função, desligamento), contas órfãs e usuários compartilhados quebram o rastro. Autenticar prova quem está na sessão. Autorizar decide o que essa identidade pode fazer depois.",
+      "learn": [
+        "Ligar uma conta a uma pessoa nomeada e recusar login genérico de equipe",
+        "Descrever o que acontece com a identidade na admissão, na troca de cargo e no desligamento",
+        "Separar a prova de identidade da lista de permissões que vem depois"
+      ],
+      "example": "Na transportadora Rota Sul, o conferente Marcos saiu na sexta. Na segunda, o WMS ainda aceitava o usuário mrota com a senha do quadro da doca. O substituto conferiu 60 volumes com essa conta. O RH já tinha bloqueado o crachá físico, mas o diretório de TI não recebeu o desligamento.",
+      "jobBridge": "No próximo desligamento ou troca de função, confirme se a conta digital foi encerrada ou rebaixada no mesmo dia do crachá.",
+      "check": "Por que a conta mrota ainda ativa depois da saída de Marcos é um problema de identidade, e não só de senha fraca?",
+      "quiz": {
+        "prompt": "Marcos saiu da Rota Sul e o substituto continuou conferindo volumes com o usuário mrota. Qual falha de gestão de identidade aparece primeiro?",
+        "correct": "A identidade digital não acompanhou o ciclo de vida da pessoa: desligamento no RH e conta ainda válida no diretório",
+        "wrong": [
+          "O WMS cifrou o saldo de volumes com algoritmo fraco no disco da doca",
+          "O backup do WMS não rodou na madrugada de domingo",
+          "A política de retenção apagou o histórico de conferência cedo demais"
+        ],
+        "explain": "Identidade liga pessoa, conta e direitos ao longo do tempo. Conta órfã depois do desligamento impede saber quem executou a conferência. Cifra, backup e retenção tratam outros controles."
+      }
+    },
+    "security-and-privacy-security-fundamentals-access-control": {
+      "summary": "Controle de acesso decide se um sujeito pode ler, alterar ou usar um objeto. A decisão combina identidade, papel, recurso e ação. Modelos comuns incluem menor privilégio, necessidade de saber e listas por função. Ter login válido não concede o direito de abrir qualquer pasta, tela ou API.",
+      "learn": [
+        "Nomear o sujeito, o objeto e a ação em um pedido de acesso",
+        "Aplicar menor privilégio: o papel recebe só o que a função exige",
+        "Revisar um grupo amplo que concede leitura além da necessidade de saber"
+      ],
+      "example": "No jurídico da prefeitura de Serra Alta, o estagiário de protocolo conseguia abrir a pasta de processos disciplinares porque o grupo Todos_Servidores tinha leitura em Documentos/RH. Ele só precisava protocolar ofícios. A senha dele estava correta. A regra da pasta é que estava larga demais.",
+      "jobBridge": "Ao liberar uma pasta ou tela, escreva o papel, a ação permitida e o motivo de negócio antes de pedir o acesso à TI.",
+      "check": "No caso de Serra Alta, o estagiário autenticou. Qual decisão de acesso deveria ter recusado a leitura da pasta disciplinar?",
+      "quiz": {
+        "prompt": "O estagiário de protocolo de Serra Alta abriu processos disciplinares porque Todos_Servidores tinha leitura na pasta. Qual ajuste aplica controle de acesso?",
+        "correct": "Restringir a pasta ao papel jurídico e de RH, com menor privilégio e necessidade de saber",
+        "wrong": [
+          "Pedir que o estagiário troque a senha a cada 30 dias e mantenha o grupo Todos_Servidores",
+          "Publicar os processos na intranet para aumentar a disponibilidade dos documentos",
+          "Cifrar o disco do notebook do estagiário e deixar a permissão da pasta como está"
+        ],
+        "explain": "Controle de acesso decide sujeito, objeto e ação. Senha forte ou disco cifrado não corrigem uma regra de pasta larga. Disponibilidade dos documentos não justifica leitura indevida."
+      }
+    },
+    "security-and-privacy-security-fundamentals-encryption": {
+      "summary": "Criptografia transforma informação em um formato que, em condições adequadas, só partes autorizadas conseguem decifrar. Ela protege dado em trânsito e em repouso quando o suporte físico ou o canal deixa de ser confiável. A chave precisa de guarda tão cuidadosa quanto o dado. Cifrar o disco não substitui controle de acesso na aplicação, e acesso controlado não substitui cifra em notebook ou backup que sai do prédio.",
+      "learn": [
+        "Indicar se o dado precisa de proteção em trânsito, em repouso ou nos dois",
+        "Explicar por que a chave deve ficar fora do mesmo arquivo ou mídia do dado",
+        "Reconhecer um backup ou notebook com dado pessoal legível como risco de exposição"
+      ],
+      "example": "O notebook do comercial da cooperativa Lume foi esquecido no bagageiro do ônibus da linha Centro-Porto. O disco tinha a planilha de cooperados com CPF e conta bancária em arquivo aberto. A tela pedia senha do Windows, mas o disco não estava cifrado. Quem retirou o HD leu a planilha em outro computador.",
+      "jobBridge": "Antes de levar base com CPF para fora do ambiente controlado, confirme cifra do disco e canal, e onde a chave é guardada.",
+      "check": "Por que a senha da tela do notebook da Lume não impediu a leitura da planilha depois que o HD saiu do aparelho?",
+      "quiz": {
+        "prompt": "O notebook da cooperativa Lume, com planilha de CPF em disco sem cifra, foi perdido no ônibus. Qual medida de criptografia reduziria o dano da mídia extraviada?",
+        "correct": "Cifrar o disco em repouso e guardar a chave fora do próprio notebook",
+        "wrong": [
+          "Trocar o papel do comercial de leitura para edição na pasta de cooperados",
+          "Aumentar o tempo de sessão do Windows para o usuário não redigitar a senha",
+          "Publicar a planilha no portal interno para o time recuperar o arquivo mais rápido"
+        ],
+        "explain": "Cifra em repouso torna o conteúdo ilegível sem a chave quando o suporte sai do controle físico. Permissão de pasta e tempo de sessão não protegem um HD lido em outro computador."
+      }
+    },
+    "security-and-privacy-security-fundamentals-security-awareness": {
+      "summary": "Conscientização em segurança é o conhecimento e a atitude das pessoas sobre a proteção dos ativos físicos e, sobretudo, informacionais. Campanha anual em slide não muda o hábito sozinha. O time precisa reconhecer pedido suspeito, engenharia social e atalho inseguro no fluxo real. Cultura aparece quando a pessoa pausa, verifica o canal oficial e reporta sem medo de punição.",
+      "learn": [
+        "Reconhecer um pedido urgente que tenta pular o canal oficial de TI ou RH",
+        "Descrever o procedimento de verificação e reporte antes de clicar ou informar dado",
+        "Avaliar se o treino da equipe muda comportamento no dia a dia, e não só a presença na palestra"
+      ],
+      "example": "Na padaria industrial Trigo Bom, o encarregado recebeu um e-mail com o visual do RH pedindo para revalidar a senha do ponto em 20 minutos, senão o salário atrasaria. Ele quase digitou a senha. A colega da expedição lembrou o combinado da última reunião: RH não pede senha por link, e qualquer urgência se confirma no ramal interno. O encarregado ligou e o RH negou o envio.",
+      "jobBridge": "Diante de um pedido urgente de senha, pagamento ou base de clientes, pause e confirme pelo canal interno já conhecido.",
+      "check": "Qual hábito da Trigo Bom evitou que o encarregado entregasse a senha do ponto?",
+      "quiz": {
+        "prompt": "O encarregado da Trigo Bom recebeu um e-mail urgente, com visual do RH, pedindo a senha do ponto. Qual ação mostra conscientização aplicada?",
+        "correct": "Não clicar, confirmar no ramal interno e reportar a mensagem suspeita ao canal combinado",
+        "wrong": [
+          "Responder o e-mail com a senha, porque o remetente usava o logotipo da empresa",
+          "Encaminhar a mensagem a todos os colegas para cada um testar o link",
+          "Desligar o servidor de ponto, para ninguém conseguir autenticar naquela tarde"
+        ],
+        "explain": "Conscientização é atitude no fluxo real: pausar, verificar no canal oficial e reportar. Logotipo não prova origem. Espalhar o link ou derrubar o serviço amplia o dano."
+      }
+    },
+    "security-and-privacy-risk-management-threat-identification": {
+      "summary": "Ameaça é uma ação ou evento que pode causar impacto indesejado a sistema, dado ou serviço. Identificar ameaças lista o que pode acontecer e quem ou o que dispara o evento: falha, erro humano, desastre, abuso interno ou ataque. Ameaça não é o mesmo que vulnerabilidade: a primeira é o cenário de dano, a segunda é a fraqueza que torna o cenário mais fácil.",
+      "learn": [
+        "Listar ameaças ao ativo em foco, com o impacto possível em uma frase",
+        "Distinguir a ameaça (evento de dano) da fraqueza que a facilita",
+        "Incluir ameaças internas, acidentais e ambientais, além de ataques externos"
+      ],
+      "example": "O hospital Santa Inês mapeou o ativo resultados de laboratório. A equipe escreveu quatro ameaças: interrupção do envio ao pronto-socorro, troca acidental de laudo entre pacientes, divulgação da lista de exames de saúde ocupacional e indisponibilidade do PACS depois de tempestade. Ainda não tinham ranqueado servidores sem patch. Primeiro fecharam o que poderia dar errado.",
+      "jobBridge": "No próximo desenho de processo, escreva três ameaças ao ativo principal antes de discutir ferramenta ou fornecedor.",
+      "check": "No mapa do Santa Inês, qual item é ameaça e qual seria só a fraqueza que a facilita?",
+      "quiz": {
+        "prompt": "O Santa Inês listou troca acidental de laudo entre pacientes e divulgação da lista de exames ocupacionais. Em que etapa do risco a equipe está?",
+        "correct": "Identificação de ameaças: descreve eventos que causariam dano ao ativo de resultados",
+        "wrong": [
+          "Tratamento de risco: já escolheu aceitar, mitigar ou transferir cada evento",
+          "Prontidão de auditoria: já reuniu evidência para o auditor de TI",
+          "Gestão de consentimento: já registrou o opt-in de cada paciente"
+        ],
+        "explain": "Identificar ameaça nomeia o evento e o impacto. Tratamento, auditoria e consentimento vêm depois de entender o que pode dar errado."
+      }
+    },
+    "security-and-privacy-risk-management-vulnerability-assessment": {
+      "summary": "Avaliação de vulnerabilidade identifica, quantifica e prioriza fraquezas em um sistema. O resultado é um inventário ranqueado: o que está exposto, quão grave é e o que tratar primeiro. Entram configuração frouxa, versão sem suporte, permissão excessiva e processo sem dono. O relatório descreve a fraqueza e o risco associado, sem transformar a aula em roteiro de exploração.",
+      "learn": [
+        "Inventariar fraquezas de um sistema e classificar gravidade com critério explícito",
+        "Separar achado técnico de achado de processo (conta compartilhada, patch atrasado)",
+        "Entregar uma lista priorizada para o dono decidir o tratamento"
+      ],
+      "example": "A prefeitura de Porto Claro contratou uma avaliação no sistema de IPTU. O relatório apontou três fraquezas em ordem: servidor de arquivos ainda em sistema sem suporte na rede interna, grupo de atendimento com permissão de exportar a base completa e ausência de revisão trimestral de contas. A TI recebeu gravidade, ativo afetado e prazo sugerido de correção para cada item.",
+      "jobBridge": "Peça ao relatório de vulnerabilidade a lista ordenada por gravidade e o dono de cada correção, e não só a contagem de achados.",
+      "check": "O que a avaliação de Porto Claro entregou além de uma lista solta de problemas?",
+      "quiz": {
+        "prompt": "O relatório de IPTU de Porto Claro ranqueou sistema sem suporte, exportação ampla e contas sem revisão. O que essa entrega caracteriza?",
+        "correct": "Avaliação de vulnerabilidade: identifica e prioriza fraquezas para o dono tratar",
+        "wrong": [
+          "Plano de continuidade: define o nível mínimo de serviço depois de um desastre",
+          "Política de retenção: define por quanto tempo guardar o carnê de IPTU",
+          "Mapa de capacidades: descreve o que a prefeitura precisa saber fazer"
+        ],
+        "explain": "Avaliação de vulnerabilidade quantifica e ranqueia fraquezas. Continuidade, retenção e capacidade respondem outras perguntas de gestão."
+      }
+    },
+    "security-and-privacy-risk-management-risk-analysis": {
+      "summary": "Análise de risco estima probabilidade e impacto para priorizar tratamento em vez de palpite. Um evento raro e devastador pode ficar acima de um evento frequente e barato, ou o contrário, conforme o critério da organização. A análise cruza ameaça, vulnerabilidade e valor do ativo. Sem essa conta explícita, o time gasta esforço no problema mais barulhento.",
+      "learn": [
+        "Estimar probabilidade e impacto de um cenário com critério combinado",
+        "Ordenar dois riscos diferentes e justificar a posição com os dois eixos",
+        "Registrar a premissa da estimativa para a decisão poder ser revista"
+      ],
+      "example": "A fintech Cais comparou dois cenários. Falha do data center secundário: probabilidade baixa, impacto alto, 8 horas sem Pix. Senha de operação colada no monitor do plantão: probabilidade alta, impacto médio, um operador indevido no painel. A diretoria vinha gastando só no gerador. A análise mostrou o post-it no plantão como risco mais urgente naquela semana, pelo produto dos dois eixos.",
+      "jobBridge": "Antes de pedir orçamento de segurança, coloque probabilidade e impacto lado a lado em uma tabela simples de dois ou três riscos.",
+      "check": "Por que a Cais priorizou o post-it no plantão mesmo com impacto menor que a falha do data center?",
+      "quiz": {
+        "prompt": "A Cais estimou data center secundário como raro e grave, e senha no monitor como frequente e média. Qual papel a análise de risco cumpre?",
+        "correct": "Ordenar os cenários por probabilidade e impacto para escolher o que tratar primeiro",
+        "wrong": [
+          "Cifrar o backup do Pix com um algoritmo escolhido pelo plantão",
+          "Publicar o laudo de impacto na intranet sem dono nem prazo",
+          "Apagar o histórico de login para reduzir o volume de logs"
+        ],
+        "explain": "Análise de risco estima e prioriza. Cifra, publicação e apagar log são ações pontuais que não substituem a comparação explícita dos cenários."
+      }
+    },
+    "security-and-privacy-risk-management-risk-treatment": {
+      "summary": "Tratamento de risco é a escolha do que fazer depois da análise: mitigar com controle, evitar encerrando a atividade, transferir parte do impacto ou aceitar com dono, prazo e risco residual escrito. A decisão precisa ficar registrada. Tratar não significa zerar todo risco.",
+      "learn": [
+        "Escolher entre mitigar, evitar, transferir e aceitar para um risco nomeado",
+        "Declarar o risco residual e quem o aceita",
+        "Recusar tratamento implícito do tipo depois a gente vê"
+      ],
+      "example": "A rede de clínicas Bem Estar tinha risco alto de notebook com prontuário saindo da unidade. A diretoria evitou o uso fora da clínica para a equipe volante, mitigou com disco cifrado nos aparelhos que ainda circulam, transferiu parte do impacto com seguro de mídia e aceitou o risco residual de perda dentro do prédio, com revisão em seis meses. Cada escolha ficou no registro com um nome responsável.",
+      "jobBridge": "Para o risco mais alto da sua lista, escreva a opção de tratamento, o residual e o nome de quem aceita.",
+      "check": "Quais das quatro opções a Bem Estar usou no risco do notebook com prontuário?",
+      "quiz": {
+        "prompt": "A Bem Estar proibiu notebook fora da unidade, cifrou os que circulam, contratou seguro e aceitou o residual interno com revisão. O que isso demonstra?",
+        "correct": "Tratamento de risco: evitar, mitigar, transferir e aceitar com dono e prazo",
+        "wrong": [
+          "Identificação de ameaça: só listar o que pode acontecer com o prontuário",
+          "Avaliação de vulnerabilidade: só ranquear versões de sistema sem decisão",
+          "Resposta a incidente: só conter um vazamento que já ocorreu"
+        ],
+        "explain": "Tratamento decide o destino do risco depois de analisá-lo. Listar ameaça, ranquear fraqueza ou conter incidente são etapas diferentes do ciclo."
+      }
+    },
+    "security-and-privacy-risk-management-security-controls": {
+      "summary": "Controle de segurança é a salvaguarda que evita, detecta, corrige ou reduz risco a ativo físico, informação ou sistema. Controles se classificam como preventivos, detectivos e corretivos, e também como administrativos, técnicos e físicos. Um risco relevante raramente se segura com uma única camada. O controle precisa de dono, evidência de funcionamento e ligação clara com o risco tratado.",
+      "learn": [
+        "Classificar um controle como preventivo, detectivo ou corretivo",
+        "Combinar pelo menos duas camadas (pessoa, processo, tecnologia ou espaço físico)",
+        "Ligar cada controle ao risco que ele trata e à evidência de que opera"
+      ],
+      "example": "No centro de distribuição da Aurora, o risco era retirada de medicamento controlado fora do horário. A empresa colocou três controles: crachá na porta da câmara (preventivo e físico), alerta quando a porta abre depois das 22h (detectivo) e conferência do livro de psicotrópicos na manhã seguinte (corretivo). Um único cadeado não cobria o turno da madrugada.",
+      "jobBridge": "Para um risco atual, nomeie um controle preventivo, um detectivo e um corretivo, mesmo que um deles ainda não exista.",
+      "check": "No centro Aurora, qual controle detecta e qual corrige depois da abertura indevida?",
+      "quiz": {
+        "prompt": "A Aurora colocou crachá na câmara, alerta de porta após 22h e conferência do livro na manhã seguinte. Como classificar o alerta das 22h?",
+        "correct": "Controle detectivo: avisa que o evento ocorreu, sem impedir sozinho a abertura",
+        "wrong": [
+          "Controle preventivo: o alerta impede fisicamente a porta de abrir",
+          "Tratamento por aceitação: a empresa decidiu conviver com a retirada noturna",
+          "Princípio de privacidade: o alerta existe para pedir consentimento do paciente"
+        ],
+        "explain": "Detectivo identifica o desvio. O crachá tenta prevenir. A conferência corrige e reconstrói o que aconteceu. Aceitação e consentimento não descrevem o alerta."
+      }
+    },
+    "security-and-privacy-risk-management-incident-response": {
+      "summary": "Gestão de incidente de segurança monitora eventos, detecta desvio e executa resposta: contenção, erradicação, recuperação e lição aprendida. Incidente inclui vazamento por erro, conta comprometida e alteração indevida, não só ataque famoso. O plano define quem declara o incidente, o que preservar e quando comunicar jurídico, titulares e autoridade.",
+      "learn": [
+        "Reconhecer um evento que deve ser declarado como incidente, e não só como chamado comum",
+        "Ordenar contenção, preservação de evidência, comunicação e recuperação",
+        "Registrar papéis: quem decide, quem comunica e quem restaura o serviço"
+      ],
+      "example": "Às 2h14 o monitoramento da operadora Nexo viu download em massa da base de assinantes pela conta de um analista de faturamento. O plantão declarou incidente, desativou a sessão, preservou o log e acionou o encarregado de dados. Só depois restaurou o acesso mínimo para o fechamento do dia. A causa e o volume vazado entraram no relatório interno na mesma manhã.",
+      "jobBridge": "Confira se o time sabe quem declara incidente e qual é o primeiro ato de contenção, sem apagar evidência.",
+      "check": "Na Nexo, o que veio antes de devolver o acesso ao faturamento?",
+      "quiz": {
+        "prompt": "A Nexo viu download em massa às 2h14 pela conta do faturamento. Qual sequência está alinhada à resposta a incidente?",
+        "correct": "Declarar o incidente, conter a sessão, preservar o log, comunicar o encarregado e só então recuperar o acesso mínimo",
+        "wrong": [
+          "Apagar o log da madrugada para o fechamento do dia não atrasar",
+          "Pedir ao analista que continue o download para medir o tamanho da base",
+          "Esperar a auditoria anual para decidir se o evento foi grave"
+        ],
+        "explain": "Resposta a incidente contém, preserva evidência, comunica e recupera com critério. Apagar log, continuar o evento ou adiar a decisão aumenta o dano e apaga o rastro."
+      }
+    },
+    "security-and-privacy-risk-management-business-continuity": {
+      "summary": "Continuidade de negócio é a capacidade de manter produtos e serviços em nível mínimo aceitável depois de um incidente disruptivo. Backup sozinho não é o plano. O plano diz quais processos seguem, com quais pessoas, em qual local e em quanto tempo. Ensaio periódico mostra se o nível combinado realmente se sustenta.",
+      "learn": [
+        "Nomear o processo crítico e o nível mínimo de serviço depois da disrupção",
+        "Distinguir recuperação de TI de continuidade do processo de negócio",
+        "Apontar o que precisa estar ensaiado: pessoas, local, fornecedor e comunicação"
+      ],
+      "example": "A enchente isolou o escritório da cooperativa Águas Claras por três dias. O plano de continuidade previa que o atendimento de boletos seguisse no polo da cidade vizinha, com 40% da capacidade e prazo extra de um dia. O core bancário voltou em 6 horas no site reserva. Os cooperados ainda conseguiram segunda via e acordo, porque o processo tinha sede alternativa e roteiro de papel para a fila presencial.",
+      "jobBridge": "Pergunte ao dono do processo crítico qual serviço mínimo precisa continuar se o prédio ou o sistema principal ficar indisponível por 48 horas.",
+      "check": "Por que a Águas Claras precisou do polo vizinho, e não só do site reserva do core bancário?",
+      "quiz": {
+        "prompt": "Depois da enchente, o core da Águas Claras voltou em 6 horas, mas o atendimento de boletos só se manteve porque o polo vizinho operou a 40%. O que isso ilustra?",
+        "correct": "Continuidade de negócio: manter o serviço em nível aceitável, além de religar o sistema",
+        "wrong": [
+          "Confidencialidade: o polo vizinho passou a ver a base completa sem necessidade",
+          "Gestão de consentimento: cada cooperado precisou aceitar cookies do polo reserva",
+          "Avaliação de vulnerabilidade: a enchente foi ranqueada como fraqueza de software"
+        ],
+        "explain": "Continuidade cobre o processo de ponta a ponta em nível mínimo acordado. Religar o core é recuperação de TI, necessária e insuficiente sozinha."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-privacy-principles": {
+      "summary": "Privacidade é a condição de a pessoa controlar, em alguma medida, o acesso, a observação e a divulgação de informações sobre si. Princípios recorrentes incluem finalidade, necessidade, transparência, segurança e responsabilização. Coletar porque o campo existe no formulário viola necessidade, e usar o dado para um fim novo sem clareza viola finalidade.",
+      "learn": [
+        "Apontar a finalidade declarada de uma coleta e recusar campo sem uso",
+        "Verificar se o titular consegue entender quem usa o dado e para quê",
+        "Aplicar minimização: o processo funciona com menos dado pessoal"
+      ],
+      "example": "O app de entrega Rápido Já pedia localização o tempo todo, inclusive com o aplicativo fechado, para melhorar o serviço. O cliente só precisava do ponto de entrega no momento do pedido. A revisão de privacidade cortou o rastreio contínuo, deixou a finalidade escrita na tela do pedido e removeu o campo data de nascimento, que a logística nunca usava.",
+      "jobBridge": "Em um formulário novo, risque cada campo pessoal que o processo não usa para a finalidade declarada.",
+      "check": "Quais princípios a Rápido Já violava ao pedir localização contínua e data de nascimento?",
+      "quiz": {
+        "prompt": "A Rápido Já coletava localização com o app fechado e data de nascimento sem uso na logística. Qual correção aplica princípio de privacidade?",
+        "correct": "Limitar a coleta ao ponto de entrega no pedido e remover o campo sem finalidade",
+        "wrong": [
+          "Manter a coleta contínua e só cifrar o banco, porque segurança substitui necessidade",
+          "Pedir ao cliente que aceite tudo em um único botão, sem dizer o uso da localização",
+          "Guardar a localização para sempre, para o app ficar mais personalizado no futuro"
+        ],
+        "explain": "Privacidade pede finalidade, necessidade e transparência. Cifra ajuda a proteger, mas não autoriza coleta excessiva. Botão único opaco e retenção eterna aumentam o desvio."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-data-protection": {
+      "summary": "Proteção de dados pessoais combina medidas técnicas e organizacionais exigidas por lei e política: acesso restrito, cifra, mascaramento, registro de operação e contrato com operador. O dever vale para controlador e para quem trata o dado em nome dele. Proteger é o conjunto de salvaguardas no ciclo do dado pessoal, não um único produto de segurança.",
+      "learn": [
+        "Listar medidas técnicas e organizacionais para um tratamento de dado pessoal",
+        "Identificar o operador que trata dado em nome da empresa e o que o contrato precisa cobrir",
+        "Aplicar mascaramento ou restrição de exportação em tela de suporte"
+      ],
+      "example": "No suporte da escola digital Letra Viva, o atendente via CPF e nota do aluno na mesma tela. A proteção combinou máscara no CPF, perfil que impede exportar a turma inteira, backup cifrado e cláusula no contrato do provedor de nuvem proibindo uso secundário. A política interna passou a exigir termo de confidencialidade de quem entra no plantão de matrícula.",
+      "jobBridge": "Na próxima tela de suporte com dado pessoal, proponha máscara, restrição de exportação e o nome do operador que hospeda a base.",
+      "check": "Quais medidas da Letra Viva são técnicas e quais são organizacionais?",
+      "quiz": {
+        "prompt": "O suporte da Letra Viva via CPF completo e podia exportar a turma. Qual conjunto caracteriza proteção de dados?",
+        "correct": "Mascarar o CPF, restringir exportação, cifrar backup e obrigar o operador de nuvem por contrato",
+        "wrong": [
+          "Deixar a tela completa e só pedir desculpas se um chamado vazar",
+          "Publicar a lista de alunos no mural digital para aumentar a transparência da escola",
+          "Trocar o nome do sistema de CRM para CMS, sem mudar acesso nem contrato"
+        ],
+        "explain": "Proteção de dados junta salvaguarda técnica e regra organizacional no ciclo do dado pessoal. Pedir desculpas depois, publicar a lista ou só renomear o sistema não reduz o risco."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-consent-management": {
+      "summary": "Gestão de consentimento registra a autorização livre, informada e específica do titular para um uso de dados pessoais. O pedido precisa dizer finalidade, quem trata e como revogar. Caixa pré-marcada e aceite escondido no termo geral enfraquecem a prova. Consentimento de privacidade não se confunde com consentimento clínico de procedimento: o objeto aqui é o tratamento de dado pessoal.",
+      "learn": [
+        "Verificar se o pedido de consentimento nomeia a finalidade de uso do dado pessoal",
+        "Registrar data, versão do texto e possibilidade de revogação",
+        "Separar consentimento de dado pessoal de outras bases legais, quando o tratamento não depende do aceite"
+      ],
+      "example": "O e-commerce Casa Lima enviava newsletter e ofertas de parceiros porque o cadastro vinha com a caixa já marcada. A gestão de consentimento passou a pedir opt-in separado para marketing, guardou a versão do texto e o horário do clique, e desligou o envio assim que a cliente revogou no painel da conta. O pedido de compra continuou, porque a entrega não dependia daquele aceite.",
+      "jobBridge": "Revise um formulário de marketing e confirme se o consentimento de dado pessoal é específico, desmarcado por padrão e revogável.",
+      "check": "Por que a Casa Lima precisou de opt-in separado para newsletter, e não só do aceite do pedido de compra?",
+      "quiz": {
+        "prompt": "A Casa Lima enviava ofertas de parceiros com caixa pré-marcada no cadastro. Qual ajuste alinha a gestão de consentimento de dados pessoais?",
+        "correct": "Pedir opt-in específico para marketing, registrar a prova e honrar a revogação no painel",
+        "wrong": [
+          "Manter a caixa marcada e só cifrar a lista de e-mails em trânsito",
+          "Pedir assinatura do termo de cirurgia, porque consentimento é sempre clínico",
+          "Apagar o histórico de aceites para reduzir o volume de dados guardados"
+        ],
+        "explain": "Consentimento de privacidade autoriza um uso declarado de dado pessoal e precisa de prova e revogação. Cifra não substitui o aceite. O tema da aula não é consentimento médico. Apagar a prova impede demonstrar a autorização."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-records-retention": {
+      "summary": "Retenção de registros define quanto tempo cada tipo de informação permanece, onde fica e quando é eliminada ou arquivada, da criação ao descarte. Guardar para sempre aumenta risco e custo, e apagar cedo demais quebra obrigação legal, defesa em processo ou auditoria. A tabela de temporalidade precisa de dono e de execução real no sistema.",
+      "learn": [
+        "Associar um tipo de registro ao prazo de guarda e ao evento que dispara o descarte",
+        "Distinguir arquivo corrente, guarda intermediária e eliminação",
+        "Apontar um repositório paralelo que fura a tabela de temporalidade"
+      ],
+      "example": "O SAC da Vivo Lar guardava chamados com CPF e gravação de voz em pasta compartilhada sem prazo. A tabela de retenção passou a manter o chamado por 5 anos para defesa do consumidor, mover a gravação para arquivo com acesso restrito após 90 dias e eliminar o CPF da pasta de trabalho quando o prazo vencesse. A caixa de entrada do supervisor deixou de ser o arquivo oficial.",
+      "jobBridge": "Escolha um tipo de registro do seu processo e escreva prazo, local oficial e o que acontece no vencimento.",
+      "check": "O que a Vivo Lar mudou no destino do chamado depois dos 5 anos e da gravação depois de 90 dias?",
+      "quiz": {
+        "prompt": "A Vivo Lar mantinha chamados com CPF para sempre na pasta do supervisor. Qual prática aplica retenção de registros?",
+        "correct": "Definir prazo por tipo de registro, restringir o arquivo intermediário e eliminar o dado quando o prazo vencer",
+        "wrong": [
+          "Copiar todos os chamados para mais três nuvens, para nunca perder nada",
+          "Apagar os chamados no mesmo dia, mesmo com prazo legal de defesa ainda aberto",
+          "Publicar os CPFs na intranet para o time achar o histórico mais rápido"
+        ],
+        "explain": "Retenção equilibra guarda necessária e descarte no prazo. Cópia eterna e publicação aumentam exposição. Apagar antes da obrigação legal quebra o dever de guarda."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-regulatory-requirements": {
+      "summary": "Requisitos regulatórios de um sistema de informação incluem deveres da LGPD e normas setoriais sobre dado pessoal, segurança e prestação de contas. O produto precisa de base legal, finalidade, direitos do titular, registro de operações e, quando couber, relatório de impacto. Descumprir gera risco jurídico e de interrupção do serviço.",
+      "learn": [
+        "Nomear a obrigação legal que o sistema precisa cumprir no tratamento de dado pessoal",
+        "Ligar um requisito da LGPD a um comportamento concreto da aplicação",
+        "Identificar quando o fluxo exige avaliação de impacto ou atendimento a direito do titular"
+      ],
+      "example": "O aplicativo escolar Nota 10 passou a coletar biometria da catraca de alunos menores para o ranking de pontualidade nas redes sociais da escola. A análise jurídica mostrou ausência de base legal adequada, falta de informação aos responsáveis e uso além da finalidade de acesso ao prédio. O requisito regulatório exigiu parar o ranking, limitar a biometria ao controle de entrada e abrir canal para o responsável exercer direitos previstos na LGPD.",
+      "jobBridge": "Em uma funcionalidade nova com dado pessoal, liste base legal, finalidade e o direito do titular que o sistema precisa atender.",
+      "check": "Qual obrigação da LGPD o ranking biométrico da Nota 10 descumpria?",
+      "quiz": {
+        "prompt": "A Nota 10 usava biometria de menores da catraca para ranking em rede social, sem base legal clara nem canal ao responsável. Qual leitura está correta?",
+        "correct": "O sistema descumpre requisito regulatório da LGPD sobre tratamento de dado pessoal de criança e adolescente",
+        "wrong": [
+          "O caso é só de regulação biológica de crescimento escolar, sem dever sobre o sistema",
+          "Basta o ranking ficar disponível, porque disponibilidade é o único dever legal",
+          "A escola pode ignorar a LGPD se o aplicativo tiver sido comprado de um fornecedor"
+        ],
+        "explain": "Requisito regulatório aqui é dever legal sobre o tratamento no sistema, em especial a LGPD. Não se trata de norma de biologia. Fornecedor não transfere o dever do controlador. Disponibilidade não substitui base legal."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-audit-readiness": {
+      "summary": "Prontidão para auditoria é manter evidência organizada e recuperável para exame independente de controles de TI, segurança e privacidade. O auditor pede política vigente, log, registro de acesso, prova de consentimento, relatório de impacto e ata de revisão. Evidência produzida na véspera, sem trilha, deixa o controle sem prova de que operou no período.",
+      "learn": [
+        "Montar o pacote de evidências que um auditor de TI ou privacidade pediria",
+        "Mostrar que o controle operou no período, e não só que o documento existe",
+        "Localizar dono, data e sistema de origem de cada evidência"
+      ],
+      "example": "A operadora de saúde Pleno recebeu auditoria de privacidade com 15 dias de aviso. O encarregado reuniu a política de acesso vigente, amostra de logs de prontuário, registro de pedidos de titulares atendidos no prazo, RIPD do app e atas do comitê. O financeiro tinha o balanço em ordem, mas isso não respondia quem acessou o exame de um beneficiário no trimestre.",
+      "jobBridge": "Escolha um controle de acesso ou de consentimento e verifique se você consegue puxar a evidência do último trimestre em um dia.",
+      "check": "Por que o balanço da Pleno não bastou para a auditoria de privacidade?",
+      "quiz": {
+        "prompt": "A auditoria de privacidade da Pleno pediu log de prontuário, pedidos de titulares e RIPD. O financeiro ofereceu só o balanço. O que faltou?",
+        "correct": "Prontidão de auditoria de TI e privacidade: evidência de que os controles de dado pessoal operaram",
+        "wrong": [
+          "Um novo algoritmo de cifra escolhido na manhã da visita do auditor",
+          "A troca do ERP por um CRM, para o auditor ver tela mais moderna",
+          "A exclusão dos logs antigos, para o pacote de evidências ficar menor"
+        ],
+        "explain": "Auditoria de privacidade e TI examina se o controle existiu e funcionou, com prova recuperável. Balanço financeiro, tela nova ou apagar log não demonstram esse funcionamento."
+      }
+    },
+    "security-and-privacy-privacy-and-compliance-ethical-data-use": {
+      "summary": "Uso ético de dados vai além do que a lei permite no papel: justiça, transparência, limite de finalidade e redução de dano. Um tratamento pode ter base legal e ainda assim discriminar, opacar o critério ou explorar vulnerabilidade. Ética pergunta quem ganha, quem perde e se a pessoa entenderia o uso se lesse em linguagem simples. O desenho do sistema precisa recusar atalho que maximiza métrica às custas do titular.",
+      "learn": [
+        "Identificar um uso de dado que é legal ou cinzento e ainda assim injusto ou opaco",
+        "Explicar o critério de uma decisão automatizada em linguagem que o titular entenda",
+        "Propor um limite de finalidade ou de variável que reduza dano"
+      ],
+      "example": "A financeira Norte Crédito usava o CEP como atalho no score. Bairros inteiros recebiam recusa automática, mesmo com renda comprovada. O modelo não pedia dado sensível de forma explícita, e o jurídico dizia que o CEP era só endereço. A revisão ética tirou o CEP como proxy de grupo, publicou os fatores principais da decisão e abriu revisão humana para recusa automática.",
+      "jobBridge": "Em um score, ranking ou segmentação, pergunte se alguma variável funciona como proxy de grupo e se o titular entende o critério.",
+      "check": "Por que tirar o CEP do score da Norte Crédito foi uma decisão ética, e não só técnica?",
+      "quiz": {
+        "prompt": "A Norte Crédito recusava pedidos pelo CEP, com efeito concentrado em certos bairros, e o jurídico dizia que endereço não é dado sensível. Qual avaliação ética cabe?",
+        "correct": "O uso é injusto e opaco: o CEP funciona como proxy de grupo e o titular não entende a recusa",
+        "wrong": [
+          "Se o CEP está no cadastro, qualquer uso futuro é automaticamente ético",
+          "Ética de dados só vale para hospital, nunca para crédito",
+          "Basta cifrar o CEP no banco para o score deixar de causar dano"
+        ],
+        "explain": "Uso ético olha justiça, transparência e dano, mesmo quando o campo parece banal. Presença no cadastro e cifra não legitimam um critério discriminatório e inexplicável."
+      }
+    }
+  }
+}

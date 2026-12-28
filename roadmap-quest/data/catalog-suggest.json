@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "note": "Sugestão opcional depois da Trilha 0. A ordem segue as lacunas da Grade, não a jornada genérica do catálogo.",
+  "rules": [
+    {
+      "gapId": "algoritmos-programacao",
+      "slug": "python",
+      "studyId": "python",
+      "why": "Fecha a lacuna de Algoritmos e Programação."
+    },
+    {
+      "gapId": "estrutura-dados",
+      "slug": "datastructures-and-algorithms",
+      "studyId": "datastructures-and-algorithms",
+      "why": "Fecha a lacuna de Estrutura de Dados."
+    },
+    {
+      "gapId": "poo",
+      "slug": "java",
+      "studyId": "java",
+      "why": "Fecha a lacuna de Programação Orientada a Objetos."
+    },
+    {
+      "gapId": "modelagem-bd",
+      "slug": "sql",
+      "studyId": "sql",
+      "why": "Fecha a prática de SQL da modelagem de banco."
+    },
+    {
+      "gapId": "ferramentas-web",
+      "slug": "javascript",
+      "studyId": "javascript",
+      "why": "Fecha HTML, CSS e JavaScript da disciplina web."
+    },
+    {
+      "gapId": "engenharia-software",
+      "slug": "git-github",
+      "studyId": "git-github",
+      "why": "Fecha a prática de repositório da Engenharia de Software."
+    },
+    {
+      "gapId": "estatistica",
+      "slug": "data-analyst",
+      "studyId": "data-analyst",
+      "why": "Fecha probabilidade, distribuição, inferência e regressão."
+    },
+    {
+      "gapId": "arquitetura-computadores",
+      "slug": "computer-science",
+      "studyId": "computer-science",
+      "why": "Fecha CPU, memória e conjunto de instruções."
+    },
+    {
+      "gapId": "sistemas-operacionais",
+      "slug": "linux",
+      "studyId": "linux",
+      "why": "Fecha processos, memória e sistema de arquivos."
+    },
+    {
+      "gapId": "teste-software",
+      "slug": "qa",
+      "studyId": "qa",
+      "why": "Fecha a escrita de testes automatizados."
+    },
+    {
+      "gapId": "fundamentos-seguranca",
+      "slug": "cyber-security",
+      "studyId": "cyber-security",
+      "why": "Fecha segurança de aplicações e controles em profundidade."
+    },
+    {
+      "gapId": "computacao-nuvem",
+      "slug": "docker",
+      "studyId": "docker",
+      "why": "Fecha o empacotamento que a nuvem da SI só apresenta."
+    },
+    {
+      "gapId": "infraestrutura-ti",
+      "slug": "kubernetes",
+      "studyId": "kubernetes",
+      "why": "Fecha orquestração e infraestrutura como código."
+    },
+    {
+      "gapId": "bd-nao-relacional",
+      "slug": "mongodb",
+      "studyId": "mongodb",
+      "why": "Fecha bancos de documento."
+    },
+    {
+      "gapId": "inteligencia-artificial",
+      "slug": "ai-engineer",
+      "studyId": "ai-engineer",
+      "why": "Fecha API, RAG e agentes."
+    }
+  ]
+}

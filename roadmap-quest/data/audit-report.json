@@ -1,0 +1,307 @@
+{
+  "journeySections": [
+    "foundations",
+    "grok-bridge",
+    "organizational-context",
+    "data-management",
+    "systems-analysis",
+    "system-design",
+    "software-development",
+    "infrastructure",
+    "security-and-privacy",
+    "enterprise-systems",
+    "analytics-and-decision-support",
+    "project-and-service-management",
+    "implementation-and-operations",
+    "governance-and-strategy",
+    "advanced-topics",
+    "cidadania-responsabilidade",
+    "estudos-socioantropologicos",
+    "raciocinio-logico",
+    "leitura-producao-textos",
+    "lgpd-texto"
+  ],
+  "lessonCount": 379,
+  "catalogCount": 98,
+  "quizVersion": 13,
+  "projectVersion": 6,
+  "findings": [
+    {
+      "sev": "OK",
+      "area": "Dados",
+      "title": "379 aulas com conteúdo",
+      "detail": "SI 374 + Grok 5",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Quiz em todas as aulas",
+      "detail": "v13",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Desafio",
+      "title": "1 desafio por seção da jornada",
+      "detail": "20 projetos",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Bancos de bloco OK",
+      "detail": "SI topics 61 · bank 62",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Sem leak enunciado=resposta",
+      "detail": "0",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Grok com respostas distintas",
+      "detail": "5 únicas",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Enunciado diferente do exemplo da aula",
+      "detail": "0",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Opção certa não copia o texto da aula",
+      "detail": "0",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Bloco com perguntas próprias",
+      "detail": "62 blocos",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Banco revisado v13",
+      "detail": "reviewed",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Regra",
+      "title": "isLeafDone só conta done",
+      "detail": "Skip sem progresso/XP",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Regra",
+      "title": "Streak/heatmap em data local",
+      "detail": "localDateStr",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Unlock exige done (não skip)",
+      "detail": "isCleared",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Quiz da aula no gate",
+      "detail": "lessonQuizPassed",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Quiz do bloco no gate",
+      "detail": "topicQuizPassed",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Desafio no gate de seção",
+      "detail": "sectionProjectDone",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Catálogo após Trilha 0",
+      "detail": "trilha0Complete",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Anel conta aula validada da trilha obrigatória",
+      "detail": "countValidatedLeaves",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Revisão não grava o gate da aula",
+      "detail": "if (!lessonQuizPassed(item.id))",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Primeira seção abre no início",
+      "detail": "sectionIndex <= 0",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Seção opcional segue a seção anterior",
+      "detail": "sectionUnlocked sequencial",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Toast de Skip alinhado à regra",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Desafio",
+      "title": "Passa com todos os campos certos",
+      "detail": "passRatio 1",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Desafio",
+      "title": "Hint e placeholder sem gabarito",
+      "detail": "26 desafios",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Desafio",
+      "title": "Desafios revisados preservados",
+      "detail": "v6",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Sync",
+      "title": "Pull só sinaliza Done remoto; XP e unlock ficam no estudo local",
+      "detail": "remoteDone",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Sync",
+      "title": "Token no .gitignore",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Quiz",
+      "title": "Versão do banco carimbada / invalida em bump",
+      "detail": "quizBankVersion",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Catálogo",
+      "title": "98 packs com nodes",
+      "detail": "0 vazios",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Catálogo",
+      "title": "Lead usa contagem após filtro empty",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Conteúdo",
+      "title": "Todas as aulas com vídeo",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "XP",
+      "title": "Bônus seção (+100) + desafio (+120) empilhados de propósito",
+      "detail": "Dois marcos diferentes",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Desafio",
+      "title": "Lock da lista usa sectionFullyValidated",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Loja",
+      "title": "Regras de recompensa (weekend/shield) presentes",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Serve",
+      "title": "Porta 8765 + proxy roadmap",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Serve",
+      "title": "Boot checks (JWT, catálogo, stale)",
+      "detail": "sem regen automático",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Sync",
+      "title": "Uso diário: lastSync + fila retry + focus pull",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "P2",
+      "area": "Conteúdo",
+      "title": "36 sem officialLinks",
+      "detail": "",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
+      "area": "Unlock",
+      "title": "Cadeia documentada no código",
+      "detail": "Done → quiz aula → quiz bloco → desafio → próxima seção → catálogo",
+      "fix": ""
+    }
+  ],
+  "counts": {
+    "OK": 38,
+    "P2": 1
+  }
+}

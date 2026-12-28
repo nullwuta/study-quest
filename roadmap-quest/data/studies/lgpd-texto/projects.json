@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "xpPass": 120,
+  "passRatio": 1,
+  "projects": [
+    {
+      "id": "proj-lgpd-texto-dados-pessoais",
+      "afterSectionId": "lgpd-texto-dados-pessoais",
+      "title": "Classificar a planilha da Horizonte",
+      "eyebrow": "Mini-projeto · dados-pessoais",
+      "scenario": "A planilha da Horizonte tem pac. 441, telefone, diagnóstico de diabetes e o CNPJ da clínica. Lia pede a cópia do prontuário. A recepção diz que o arquivo é da clínica.",
+      "goal": "Classifique dado, titular e tratamento.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "pessoal",
+          "label": "Campos de dado pessoal",
+          "type": "tokens",
+          "hint": "Identificam a pessoa",
+          "placeholder": "pac 441, telefone"
+        },
+        {
+          "id": "sensivel",
+          "label": "Campo sensível",
+          "type": "tokens",
+          "hint": "Saúde",
+          "placeholder": "diagnostico"
+        },
+        {
+          "id": "titular",
+          "label": "Titular do prontuário",
+          "type": "choice",
+          "options": [
+            {
+              "value": "lia",
+              "label": "Lia"
+            },
+            {
+              "value": "clinica",
+              "label": "A clínica"
+            },
+            {
+              "value": "recepcao",
+              "label": "A recepção"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "pessoal": {
+          "anyOf": [
+            [
+              "441",
+              "pac"
+            ],
+            [
+              "telefone",
+              "nome"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "sensivel": {
+          "anyOf": [
+            [
+              "diagnostico",
+              "diagnóstico",
+              "diabetes",
+              "saude",
+              "saúde"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "titular": {
+          "equals": "lia"
+        }
+      }
+    },
+    {
+      "id": "proj-lgpd-texto-bases-direitos",
+      "afterSectionId": "lgpd-texto-bases-direitos",
+      "title": "Base, aceite e papéis",
+      "eyebrow": "Mini-projeto · bases-direitos",
+      "scenario": "A Horizonte cuida de Lia com o prontuário. A Aurora marca sozinha o aceite de ofertas e trava a matrícula. A Nuvem Sul hospeda o prontuário e quer usar a lista em produto próprio. Lia pede saber o compartilhamento.",
+      "goal": "Aponte base, falha de consentimento, papel e direito.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "base",
+          "label": "Base do cuidado de Lia",
+          "type": "tokens",
+          "hint": "Não é cookie",
+          "placeholder": "tutela da saude"
+        },
+        {
+          "id": "aceite",
+          "label": "Falha do aceite da Aurora",
+          "type": "tokens",
+          "hint": "Liberdade",
+          "placeholder": "caixa marcada matricula"
+        },
+        {
+          "id": "papel",
+          "label": "Papel da Nuvem Sul",
+          "type": "choice",
+          "options": [
+            {
+              "value": "operador",
+              "label": "Operador"
+            },
+            {
+              "value": "titular",
+              "label": "Titular"
+            },
+            {
+              "value": "anpd",
+              "label": "ANPD"
+            }
+          ]
+        },
+        {
+          "id": "direito",
+          "label": "Direito de Lia",
+          "type": "tokens",
+          "hint": "Saber o compartilhamento",
+          "placeholder": "acesso informacao"
+        }
+      ],
+      "answer": {
+        "base": {
+          "anyOf": [
+            [
+              "saude",
+              "saúde",
+              "tutela",
+              "cuidado"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "aceite": {
+          "anyOf": [
+            [
+              "livre",
+              "marcada",
+              "matricula",
+              "matrícula",
+              "oferta"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "papel": {
+          "equals": "operador"
+        },
+        "direito": {
+          "anyOf": [
+            [
+              "acesso",
+              "informacao",
+              "informação",
+              "compartilh"
+            ]
+          ],
+          "minGroups": 1
+        }
+      }
+    },
+    {
+      "id": "proj-lgpd-texto-deveres",
+      "afterSectionId": "lgpd-texto-deveres",
+      "title": "Incidente e mínimo necessário",
+      "eyebrow": "Mini-projeto · deveres",
+      "scenario": "A planilha com nome e exame foi ao grupo errado e a equipe só apagou a mensagem. A cantina pede CPF e foto para vender o lanche. A ANPD não é o ramal da recepção.",
+      "goal": "Trate incidente, necessidade e autoridade.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "incidente",
+          "label": "O que fazer depois do envio errado",
+          "type": "tokens",
+          "hint": "Além de apagar",
+          "placeholder": "registrar conter avaliar"
+        },
+        {
+          "id": "minimo",
+          "label": "Campos que a cantina deve cortar",
+          "type": "tokens",
+          "hint": "Excesso",
+          "placeholder": "cpf foto"
+        },
+        {
+          "id": "anpd",
+          "label": "Papel da ANPD",
+          "type": "choice",
+          "options": [
+            {
+              "value": "autoridade",
+              "label": "Autoridade da LGPD"
+            },
+            {
+              "value": "suporte",
+              "label": "Suporte do sistema"
+            },
+            {
+              "value": "titular",
+              "label": "Titular do dado"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "incidente": {
+          "anyOf": [
+            [
+              "registrar",
+              "registro"
+            ],
+            [
+              "conter",
+              "comunicar",
+              "avaliar",
+              "incidente"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "minimo": {
+          "anyOf": [
+            [
+              "cpf"
+            ],
+            [
+              "foto"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "anpd": {
+          "equals": "autoridade"
+        }
+      }
+    }
+  ]
+}

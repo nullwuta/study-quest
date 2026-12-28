@@ -1,0 +1,1024 @@
+{
+  "version": 1,
+  "slug": "typescript",
+  "source": "wikipedia-en",
+  "curateVersion": 6,
+  "byId": {
+    "KDd40JOAvZ8O1mfhTYB3K": {
+      "ok": false,
+      "title": "Introduction to TypeScript"
+    },
+    "MQWzN_kXxVJMOYbRXSGJc": {
+      "ok": false,
+      "title": "TypeScript vs JavaScript"
+    },
+    "dcLaEU_lb0z_QypL1ZhpX": {
+      "ok": false,
+      "title": "TS and JS Interoperability"
+    },
+    "dA8CNQOgJRDa0T7rmyS7f": {
+      "ok": false,
+      "title": "Installation and Configuration"
+    },
+    "DmqrX56d9KnBcOSwlJR2q": {
+      "ok": false,
+      "title": "tsconfig.json"
+    },
+    "RrExVb7l2gd0s_TlNdLeD": {
+      "ok": true,
+      "title": "Compiler Options",
+      "wikiTitle": "Optimizing compiler",
+      "url": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+      "extract": "An optimizing compiler is a compiler designed to generate code that is optimized in aspects such as minimizing program execution time, memory usage, storage size, and power consumption. Optimization is generally implemented as a sequence of optimizing transformations, a.k.a. compiler optimizations – algorithms that transform code to produce semantically equivalent code optimized for some aspect.\nOptimization is limited by a number of factors. Theoretical analysis indicates that some optimization problems are NP-complete, or even undecidable. Also, producing perfectly optimal code is not possible since optimizing for one aspect often degrades performance for another (see: superoptimization). Optimization is a collection of heuristic methods for improving resource usage in typical programs.",
+      "keyTerms": [
+        "options",
+        "optimization",
+        "code",
+        "compiler",
+        "optimizing",
+        "aspect",
+        "np-complete",
+        "optimized"
+      ],
+      "ptHook": "Em SI, “Compiler Options” não é só rótulo no mapa — ancore no conceito: An optimizing compiler is a compiler designed to generate code that is optimized in aspects such as minimizing program execution time, memory usage, storage…"
+    },
+    "qdy4ZIY2EKgmPNdu_ndcg": {
+      "ok": false,
+      "title": "Running TypeScript"
+    },
+    "Iv_t13PSVzet5VPKFtAp1": {
+      "ok": true,
+      "title": "tsc",
+      "wikiTitle": "TUM School of Computation, Information and Technology",
+      "url": "https://en.wikipedia.org/wiki/TUM_School_of_Computation,_Information_and_Technology",
+      "extract": "The TUM School of Computation, Information and Technology (CIT) is a school of the Technical University of Munich, established in 2022 by the merger of three former departments. As of 2022, it is structured into the Department of Mathematics, the Department of Computer Engineering, the Department of Computer Science, and the Department of Electrical Engineering.",
+      "keyTerms": [
+        "tsc",
+        "department",
+        "computer",
+        "engineering",
+        "school",
+        "cit",
+        "computation",
+        "electrical"
+      ],
+      "ptHook": "Em SI, “tsc” não é só rótulo no mapa — ancore no conceito: The TUM School of Computation, Information and Technology (CIT) is a school of the Technical University of Munich, established in 2022 by the merger of…"
+    },
+    "ZCM2_X4BiKh5FTCizrr-E": {
+      "ok": true,
+      "title": "ts-node",
+      "wikiTitle": "Yuki Tsunoda",
+      "url": "https://en.wikipedia.org/wiki/Yuki_Tsunoda",
+      "extract": "Yuki Tsunoda (Japanese: 角田 裕毅, Hepburn: Tsunoda Yūki; pronounced [tsɯnoda jɯ̟ᵝːkʲi]; born 11 May 2000) is a Japanese racing driver who serves as a reserve driver in Formula One for Red Bull Racing and Racing Bulls. Tsunoda competed in Formula One full-time from 2021 to 2025, and served as a reserve driver in 2026.\nBorn in Sagamihara and raised in Tokyo, Tsunoda began competitive kart racing aged nine. Supported by Honda since 2016 through the Honda Formula Dream Project, Tsunoda graduated to junior formulae the same year. He won his first full championship at the JAF Japan F4 East Series in 2017, winning the F4 Japanese Championship the next season. In 2019, he progressed to FIA Formula 3 with Jenzer and became a member of the Red Bull Junior Team, before finishing third in his rookie season of FIA Formula 2 in 2020 with Carlin.\nTsunoda debuted in Formula One for AlphaTauri in 2021, using a Honda powertrain alongside Pierre Gasly; he finished a career-best fourth at the Abu Dhabi Grand Prix that year. Tsunoda retained his seat at AlphaTauri in 2022 and 2023, partnering Nyck de Vries and Daniel Ricciardo in the latter. He remained at the team for the 2024 season as they re-branded t",
+      "keyTerms": [
+        "node",
+        "tsunoda",
+        "formula",
+        "honda",
+        "japanese",
+        "racing",
+        "alphatauri",
+        "bull"
+      ],
+      "ptHook": "Em SI, “ts-node” não é só rótulo no mapa — ancore no conceito: Yuki Tsunoda (Japanese: 角田 裕毅, Hepburn: Tsunoda Yūki; pronounced [tsɯnoda jɯ̟ᵝːkʲi]; born 11 May 2000) is a Japanese racing driver who serves as a reserve…"
+    },
+    "_bZ71i36haWgHQTY0yMOx": {
+      "ok": true,
+      "title": "TS Playground",
+      "wikiTitle": "The Playground (film)",
+      "url": "https://en.wikipedia.org/wiki/The_Playground_(film)",
+      "extract": "The Playground is a 2017 American thriller film directed by Edreace Purmul. The film was written by Purmul, Ramona Frye and Dean Mounir. It stars Myles Cranford, Merrick McCartha, Shane P. Allen, Christopher Salazar and Ghadir Mounib. The film won Best Narrative Feature at the San Diego Film Awards and was distributed by Indie Rights.",
+      "keyTerms": [
+        "playground",
+        "film",
+        "purmul",
+        "allen",
+        "american",
+        "awards",
+        "best",
+        "christopher"
+      ],
+      "ptHook": "Em SI, “TS Playground” não é só rótulo no mapa — ancore no conceito: The Playground is a 2017 American thriller film directed by Edreace Purmul."
+    },
+    "qcrGApxNzkGYxgcd7o45d": {
+      "ok": false,
+      "title": "TypeScript Types"
+    },
+    "hfIHxa5i_5rEpjtzqEsic": {
+      "ok": true,
+      "title": "boolean",
+      "wikiTitle": "Boolean",
+      "url": "https://en.wikipedia.org/wiki/Boolean",
+      "extract": "Any kind of logic, function, expression, or theory based on the work of George Boole is considered Boolean.  \nRelated to this, \"Boolean\" may refer to:\n\nBoolean data type, a form of data with only two possible values (usually \"true\" and \"false\")\nBoolean algebra, a logical calculus of truth values or set membership\nBoolean algebra (structure), a set with operations resembling logical ones\nBoolean domain, a set consisting of exactly two elements whose interpretations include false and true\nBoolean circuit, a mathematical model for digital logical circuits.\nBoolean expression, an expression in a programming language that produces a Boolean value when evaluated\nBoolean function, a function that determines Boolean values or operators\nBoolean model (probability theory), a model in stochastic geometry\nBoolean network, a certain network consisting of a set of Boolean variables whose state is determined by other variables in the network\nBoolean processor, a 1-bit variable computing unit\nBoolean ring, a mathematical ring for which x2 = x for every element x\nBoolean satisfiability problem,  the problem of determining if there exists an interpretation that satisfies a given Boolean formula\nBool",
+      "keyTerms": [
+        "boolean",
+        "set",
+        "expression",
+        "function",
+        "logical",
+        "model",
+        "network",
+        "values"
+      ],
+      "ptHook": "Em SI, “boolean” não é só rótulo no mapa — ancore no conceito: Any kind of logic, function, expression, or theory based on the work of George Boole is considered Boolean."
+    },
+    "UH9d3cvGy_e67WFNFwCyf": {
+      "ok": true,
+      "title": "number",
+      "wikiTitle": "Number",
+      "url": "https://en.wikipedia.org/wiki/Number",
+      "extract": "A number is a mathematical object used to count, measure, order and label. The most basic examples are the natural numbers: 1, 2, 3, 4, 5, and so forth. Individual numbers can be represented in spoken or written language with number words, or with dedicated symbols called numerals; for example, \"eleven\" is a number word and \"11\" is the corresponding numeral. As only a limited list of symbols can be memorized, a numeral system is used to represent any number in an organized way. The most common representation is the Hindu–Arabic numeral system, a decimal system which can display any non-negative integer using a combination of ten Arabic numeral symbols called digits. Numerals can be used for counting (as with cardinal number of a collection or set), for labelling (as with telephone numbers), for ordering (as with serial numbers), and for codes (as with ISBNs). In common usage, however, a numeral is not clearly distinguished from the number that it represents.\nIn mathematics, the notion of a number has been extended over the centuries to include zero (0), negative numbers such as negative one (−1), rational numbers such as one half (12), real numbers such as the square root of 2 (2),",
+      "keyTerms": [
+        "number",
+        "numbers",
+        "numeral",
+        "arabic",
+        "numerals",
+        "symbols",
+        "common",
+        "hindu"
+      ],
+      "ptHook": "Em SI, “number” não é só rótulo no mapa — ancore no conceito: A number is a mathematical object used to count, measure, order and label."
+    },
+    "d8iV-IBZ6cSnH8Z5_HRmc": {
+      "ok": true,
+      "title": "string",
+      "wikiTitle": "String",
+      "url": "https://en.wikipedia.org/wiki/String",
+      "extract": "String is a long flexible tool made from fibers twisted together into a single strand, or from multiple such strands which are in turn twisted together. String is used to tie, bind, or hang other objects. It is also used as a material to make things, such as textiles, and in arts and crafts. String is a simple tool, and its use by humans is known to have been developed tens of thousands of years ago. String may also be a component in other tools, and in devices as diverse as weapons, musical instruments, and toys. The ubiquity of string as a tool has led to conceptual and scientific uses of the term, including strings in computer science, cosmic strings, and string theory.",
+      "keyTerms": [
+        "string",
+        "tool",
+        "strings",
+        "together",
+        "twisted",
+        "ago",
+        "arts",
+        "bind"
+      ],
+      "ptHook": "Em SI, “string” não é só rótulo no mapa — ancore no conceito: String is a long flexible tool made from fibers twisted together into a single strand, or from multiple such strands which are in turn twisted together."
+    },
+    "yLlQg7BF--ZwRHbXBWfOi": {
+      "ok": false,
+      "title": "void"
+    },
+    "Sa6IZtM4XJstultz-pbh0": {
+      "ok": false,
+      "title": "undefined"
+    },
+    "cjAwawhZLo1qVQ93XIdm2": {
+      "ok": true,
+      "title": "null",
+      "wikiTitle": "Natural language processing",
+      "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+      "extract": "Natural language processing (NLP) is the processing of natural language information by a computer. NLP is an intersectional subfield of computational linguistics and computer science, and is closely associated with artificial intelligence. NLP is also related to information retrieval, knowledge representation, and linguistics more broadly.\nMajor processing tasks in an NLP system include: speech recognition, text classification, natural language understanding, and natural language generation.",
+      "keyTerms": [
+        "null",
+        "nlp",
+        "natural",
+        "language",
+        "processing",
+        "computer",
+        "linguistics",
+        "major"
+      ],
+      "ptHook": "Em SI, “null” não é só rótulo no mapa — ancore no conceito: Natural language processing (NLP) is the processing of natural language information by a computer."
+    },
+    "mVKsM7R4Ivpdhnbwt1aRb": {
+      "ok": true,
+      "title": "Interface",
+      "wikiTitle": "Communication protocol",
+      "url": "https://en.wikipedia.org/wiki/Communication_protocol",
+      "extract": "A communication protocol is a system of rules that allows two or more entities of a communications system to transmit information. The protocol defines the rules, syntax, semantics, and synchronization of communication and possible error recovery methods. Protocols may be implemented by hardware, software, or a combination of both.\nCommunicating systems use well-defined formats for exchanging various messages. Each message has an exact meaning intended to elicit a response from a range of possible responses predetermined for that particular situation. The specified behavior is typically independent of how it is to be implemented. Communication protocols have to be agreed upon by the parties involved. To reach an agreement, a protocol may be developed into a technical standard. A programming language describes the same for computations, so there is a close analogy between protocols and programming languages: protocols are to communication what programming languages are to computations. An alternate formulation states that protocols are to communication what algorithms are to computation.\nMultiple protocols often describe different aspects of a single communication. A group of protoc",
+      "keyTerms": [
+        "interface",
+        "communication",
+        "protocols",
+        "programming",
+        "protocol",
+        "communicating",
+        "computations",
+        "implemented"
+      ],
+      "ptHook": "Em SI, “Interface” não é só rótulo no mapa — ancore no conceito: A communication protocol is a system of rules that allows two or more entities of a communications system to transmit information."
+    },
+    "tTSITP1W1ymS-njbFb8Ts": {
+      "ok": true,
+      "title": "Class",
+      "wikiTitle": "Class",
+      "url": "https://en.wikipedia.org/wiki/Class",
+      "extract": "A class is generally a group or category defined by some classification.\nClass, Classes, or The Class may refer to:\n\nClass (taxonomy), a taxonomic rank\nClass (knowledge representation), a collection of individuals or objects\nClass (philosophy), an analytical concept used differently from such group phenomena as \"types\" or \"kinds\"\nClass (set theory), a collection of sets that can be unambiguously defined by a property that all its members share\nDrug class, various pharmacological, chemical, and legal classifications of biologically active compounds\nHazard class, a dangerous goods classification\nSocial class, the hierarchical arrangement of individuals in society, usually defined by wealth and occupation",
+      "keyTerms": [
+        "class",
+        "defined",
+        "classes",
+        "classification",
+        "collection",
+        "drug",
+        "group",
+        "hazard"
+      ],
+      "ptHook": "Em SI, “Class” não é só rótulo no mapa — ancore no conceito: A class is generally a group or category defined by some classification."
+    },
+    "bfZIXHceDKDGQl-24kQpT": {
+      "ok": true,
+      "title": "Enum",
+      "wikiTitle": "Enumerated type",
+      "url": "https://en.wikipedia.org/wiki/Enumerated_type",
+      "extract": "In computer programming, an enumerated type is a data type consisting of a set of named values called elements, members, enumeral, or enumerators of the type. The enumerator names are usually identifiers that behave as constants in the language. An enumerated type can be seen as a degenerate tagged union of unit type. A variable that has been declared as having an enumerated type can be assigned any of the enumerators as a value. In other words, an enumerated type defines a set of discrete, mutually exclusive constants that are not generally written to a concrete representation in the computer's memory; compilers and interpreters can represent them arbitrarily without specification from the programmer.",
+      "keyTerms": [
+        "enum",
+        "type",
+        "enumerated",
+        "computer",
+        "constants",
+        "enumerators",
+        "set",
+        "arbitrarily"
+      ],
+      "ptHook": "Em SI, “Enum” não é só rótulo no mapa — ancore no conceito: In computer programming, an enumerated type is a data type consisting of a set of named values called elements, members, enumeral, or enumerators of the type."
+    },
+    "YbDuIo1BbZKEAZwmXlCdZ": {
+      "ok": true,
+      "title": "Array",
+      "wikiTitle": "Army Network Enterprise Technology Command",
+      "url": "https://en.wikipedia.org/wiki/Army_Network_Enterprise_Technology_Command",
+      "extract": "United States Army Network Enterprise Technology Command (NETCOM) is a US Military unit subordinate to United States Army Cyber Command. NETCOM's mission is to operate and defend the computer networks of the United States Army. The numerical command for NETCOM was 9th Army Signal Command, though this distinction was removed on 1 October 2011. Its heritage can be traced back to the creation of the 9th Service Company in 1918. The command headquarters is at Fort Huachuca, Arizona. Major General Jacqueline D. McPhail assumed command of NETCOM in August 2024.",
+      "keyTerms": [
+        "array",
+        "command",
+        "army",
+        "netcom",
+        "states",
+        "united",
+        "arizona",
+        "august"
+      ],
+      "ptHook": "Em SI, “Array” não é só rótulo no mapa — ancore no conceito: United States Army Network Enterprise Technology Command (NETCOM) is a US Military unit subordinate to United States Army Cyber Command."
+    },
+    "jq-GD0DLyzrEXQKUmt5kv": {
+      "ok": true,
+      "title": "Tuple",
+      "wikiTitle": "Tuple",
+      "url": "https://en.wikipedia.org/wiki/Tuple",
+      "extract": "In mathematics, a tuple is a finite sequence (or ordered list) of numbers. More generally, it is a sequence of mathematical objects, called the elements of the tuple. An n-tuple is a tuple of n elements, where n is a non-negative integer. There is only one 0-tuple, called the empty tuple. A 1-tuple, a 2-tuple, and a 3-tuple are commonly called respectively a singleton, an ordered pair, and a triple (or triplet). The term \"infinite tuple\" is occasionally used for infinite sequences.\nTuples are usually written by listing the elements within parentheses \"( )\" and separated by commas; for example, (2, 7, 4, 1, 7) denotes a 5-tuple. Other types of brackets are sometimes used, although they may have a different meaning.\nAn n-tuple can be formally defined as the image of a function that has the set of the first n natural numbers as its domain (1, 2, ..., n). Tuples may be also defined from ordered pairs by a recurrence starting from an ordered pair; indeed, an n-tuple can be identified with the ordered pair of its (n − 1) first elements and its nth element, for example, (((1,2),3),4)=(1,2,3,4).\nIn computer science, tuples come in many forms. Most typed functional programming languages imp",
+      "keyTerms": [
+        "tuple",
+        "ordered",
+        "tuples",
+        "elements",
+        "its",
+        "n-tuple",
+        "pair",
+        "defined"
+      ],
+      "ptHook": "Em SI, “Tuple” não é só rótulo no mapa — ancore no conceito: In mathematics, a tuple is a finite sequence (or ordered list) of numbers."
+    },
+    "vnqvm_WiaKqpdxrW4wRGa": {
+      "ok": true,
+      "title": "Object",
+      "wikiTitle": "Object (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Object_(computer_science)",
+      "extract": "In software development, an object is a  semantic entity that has state, behavior, and identity.\nAn object can model some part of reality or can be an invention of the design process whose collaborations with other such objects serve as the mechanisms that provide some higher-level behavior. Put another way, an object represents an individual, identifiable item, unit, or entity, either real or abstract, with a well-defined role in the problem domain.\nA programming language can be classified based on its support for objects. A language that provides an encapsulation construct for state, behavior, and identity is classified as object-based. If the language also provides polymorphism and inheritance it is classified as object-oriented. A language that supports creating an object from a class is classified as class-based. A language that supports object creation via a template object is classified as prototype-based.\nThe concept of object is used in many different software contexts, including:\n\nPossibly the most common use is in-memory objects in a computer program written in an object-based language.\nInformation systems can be modeled with objects representing their components and int",
+      "keyTerms": [
+        "object",
+        "language",
+        "classified",
+        "objects",
+        "behavior",
+        "entity",
+        "identity",
+        "object-based"
+      ],
+      "ptHook": "Em SI, “Object” não é só rótulo no mapa — ancore no conceito: In software development, an object is a semantic entity that has state, behavior, and identity."
+    },
+    "O2TYbd9i_OQwQk2dKh-ly": {
+      "ok": false,
+      "title": "unknown"
+    },
+    "yXiLegSlL7SveU8rBGj8U": {
+      "ok": true,
+      "title": "any",
+      "wikiTitle": "Army Network Enterprise Technology Command",
+      "url": "https://en.wikipedia.org/wiki/Army_Network_Enterprise_Technology_Command",
+      "extract": "United States Army Network Enterprise Technology Command (NETCOM) is a US Military unit subordinate to United States Army Cyber Command. NETCOM's mission is to operate and defend the computer networks of the United States Army. The numerical command for NETCOM was 9th Army Signal Command, though this distinction was removed on 1 October 2011. Its heritage can be traced back to the creation of the 9th Service Company in 1918. The command headquarters is at Fort Huachuca, Arizona. Major General Jacqueline D. McPhail assumed command of NETCOM in August 2024.",
+      "keyTerms": [
+        "command",
+        "army",
+        "netcom",
+        "states",
+        "united",
+        "arizona",
+        "august",
+        "company"
+      ],
+      "ptHook": "Em SI, “any” não é só rótulo no mapa — ancore no conceito: United States Army Network Enterprise Technology Command (NETCOM) is a US Military unit subordinate to United States Army Cyber Command."
+    },
+    "0pi9VTbngcAIswuu5LIYg": {
+      "ok": false,
+      "title": "never"
+    },
+    "pGFnTqi0-RSj0YRmNA5iy": {
+      "ok": true,
+      "title": "as const",
+      "wikiTitle": "AS CotonTchad",
+      "url": "https://en.wikipedia.org/wiki/AS_CotonTchad",
+      "extract": "Association Sportive CotonTchad is a football club from Chad based in N'Djamena.",
+      "keyTerms": [
+        "const",
+        "association",
+        "chad",
+        "cotontchad",
+        "djamena",
+        "sportive",
+        "based",
+        "club"
+      ],
+      "ptHook": "Em SI, “as const” não é só rótulo no mapa — ancore no conceito: Association Sportive CotonTchad is a football club from Chad based in N'Djamena."
+    },
+    "Ba0baUbomrW9td_K8U-5L": {
+      "ok": false,
+      "title": "as [type]"
+    },
+    "afTNr36VqeXoJpHxm2IoS": {
+      "ok": true,
+      "title": "as any",
+      "wikiTitle": "As Any Fool Can See",
+      "url": "https://en.wikipedia.org/wiki/As_Any_Fool_Can_See",
+      "extract": "\"As Any Fool Can See\" is a song written by Paul Nelson and Kenny Beard, and recorded by American country music artist Tracy Lawrence. It was released on December 13, 1994 as the second single from his album, I See It Now. The song peaked at number 2 on the U.S. Billboard Hot Country Songs chart and at number 18 on Canada's RPM country chart.",
+      "keyTerms": [
+        "country",
+        "see",
+        "american",
+        "beard",
+        "billboard",
+        "canada",
+        "chart",
+        "december"
+      ],
+      "ptHook": "Em SI, “as any” não é só rótulo no mapa — ancore no conceito: \"As Any Fool Can See\" is a song written by Paul Nelson and Kenny Beard, and recorded by American country music artist Tracy Lawrence."
+    },
+    "mjaL5ocLnM8VQlhUxW6KU": {
+      "ok": false,
+      "title": "Non-null Assertion"
+    },
+    "HD1UGOidp7JGKdW6CEdQ_": {
+      "ok": false,
+      "title": "satisfies keyword"
+    },
+    "KUur-gfOBQodTS-irFet7": {
+      "ok": true,
+      "title": "Type Inference",
+      "wikiTitle": "Type inference",
+      "url": "https://en.wikipedia.org/wiki/Type_inference",
+      "extract": "In type theory, type inference (sometimes called type reconstruction) is the automatic detection of the type of an expression.  These include programming languages and mathematical type systems, but also natural languages in some branches of computer science and linguistics.\nTypeability is sometimes used quasi-synonymously with type inference, however some authors make a distinction between typeability as a decision problem (that has yes/no answer) and type inference as the computation of an actual type for a term.",
+      "keyTerms": [
+        "type",
+        "inference",
+        "typeability",
+        "languages",
+        "sometimes",
+        "these",
+        "actual",
+        "answer"
+      ],
+      "ptHook": "Em SI, “Type Inference” não é só rótulo no mapa — ancore no conceito: In type theory, type inference (sometimes called type reconstruction) is the automatic detection of the type of an expression."
+    },
+    "alMJCEyUZ90xz-2_g3YRj": {
+      "ok": true,
+      "title": "Type Compatibility",
+      "wikiTitle": "Structural type system",
+      "url": "https://en.wikipedia.org/wiki/Structural_type_system",
+      "extract": "A structural type system (or property-based type system) is a major class of type systems in which type compatibility and equivalence are determined by the type's actual structure or definition and not by other characteristics such as its name or place of declaration. Structural systems are used to determine if types are equivalent and whether a type is a subtype of another. It contrasts with nominative systems, where comparisons are based on the names of the types or explicit declarations, and duck typing, in which only the part of the structure accessed at runtime is checked for compatibility.",
+      "keyTerms": [
+        "type",
+        "structural",
+        "compatibility",
+        "structure",
+        "types",
+        "accessed",
+        "actual",
+        "another"
+      ],
+      "ptHook": "Em SI, “Type Compatibility” não é só rótulo no mapa — ancore no conceito: A structural type system (or property-based type system) is a major class of type systems in which type compatibility and equivalence are determined by the…"
+    },
+    "qefnsugcveizVq2TORRgn": {
+      "ok": false,
+      "title": "Combining Types"
+    },
+    "5z5w3yv1HbOpMlzEd4Iot": {
+      "ok": true,
+      "title": "Union Types",
+      "wikiTitle": "Union type",
+      "url": "https://en.wikipedia.org/wiki/Union_type",
+      "extract": "In computer science, a union is a value that may have any of multiple representations or formats within the same area of memory, or a variable that may hold such a data structure. Some programming languages support a union type for such a data type. In other words, a union type specifies the permitted types that may be stored in its instances, e.g., float and int. In contrast with a record, which could be defined to contain both a float and an integer, a union can hold only one at a time.\nA union can be pictured as a chunk of memory that is used to store variables of different data types. Once a new value is assigned to a field, the existing data is overwritten with the new data. The memory area storing the value has no intrinsic type (other than just bytes or words of memory), but the value can be treated as one of several abstract data types, having the type of the value that was last written to the memory area.\nIn type theory, a union has a sum type; this corresponds to disjoint union in mathematics.\nDepending on the language and type, a union value may be used in some operations, such as assignment and comparison for equality, without knowing its specific type. Other operations",
+      "keyTerms": [
+        "type",
+        "union",
+        "value",
+        "memory",
+        "area",
+        "types",
+        "depending",
+        "float"
+      ],
+      "ptHook": "Em SI, “Union Types” não é só rótulo no mapa — ancore no conceito: In computer science, a union is a value that may have any of multiple representations or formats within the same area of memory, or a variable that may hold…"
+    },
+    "RWYXEZMODUrqwRWf_Lqi9": {
+      "ok": false,
+      "title": "Intersection Types"
+    },
+    "M_3O21zjppgWptIT5dtu8": {
+      "ok": true,
+      "title": "Type Aliases",
+      "wikiTitle": "Type aliasing",
+      "url": "https://en.wikipedia.org/wiki/Type_aliasing",
+      "extract": "Type aliasing is a feature in some programming languages that allows creating a reference to a type using another name. It does not create a new type hence does not increase type safety. It can be used to shorten a long name. Languages allowing type aliasing include: C++, C# Crystal, D, Dart, Elixir, Elm, F#, Go, Hack, Haskell, Julia, Kotlin, Nim, OCaml, Python, Rust, Scala, Swift and TypeScript.",
+      "keyTerms": [
+        "aliases",
+        "type",
+        "languages",
+        "aliasing",
+        "crystal",
+        "dart",
+        "does",
+        "elixir"
+      ],
+      "ptHook": "Em SI, “Type Aliases” não é só rótulo no mapa — ancore no conceito: Type aliasing is a feature in some programming languages that allows creating a reference to a type using another name."
+    },
+    "t1Tcesfq7bV2TkHcfD6lU": {
+      "ok": false,
+      "title": "keyof Operator"
+    },
+    "cFZsxpYHDxm7IWwergb3r": {
+      "ok": false,
+      "title": "Type Guards / Narrowing"
+    },
+    "EDOU5a7UK17yp3PdFBJMc": {
+      "ok": true,
+      "title": "instanceof",
+      "wikiTitle": "Typeof",
+      "url": "https://en.wikipedia.org/wiki/Typeof",
+      "extract": "typeof, alternately also typeOf, and TypeOf, is an operator provided by several programming languages to determine the data type of a variable. This is useful when constructing programs that must accept multiple types of data without explicitly specifying the type.\nIn languages that support polymorphism and type casting, the typeof operator may have one of two distinct meanings when applied to an object. In some languages, such as Visual Basic, the typeof operator returns the dynamic type of the object. That is, it returns the true, original type of the object, irrespective of any type casting. In these languages, the typeof operator is the method for obtaining run-time type information.\nIn other languages, such as C# or D and, in C (as of C23), the typeof operator returns the static type of the operand. That is, it evaluates to the declared type at that instant in the program, irrespective of its original form. These languages usually have other constructs for obtaining run-time type information, such as typeid.\nSuch an operator may be usable as a value, providing a run-time representation of the type, or as a type itself that can be applied to a value.",
+      "keyTerms": [
+        "instanceof",
+        "type",
+        "typeof",
+        "languages",
+        "operator",
+        "object",
+        "returns",
+        "run-time"
+      ],
+      "ptHook": "Em SI, “instanceof” não é só rótulo no mapa — ancore no conceito: typeof, alternately also typeOf, and TypeOf, is an operator provided by several programming languages to determine the data type of a variable."
+    },
+    "ZiOcFZy85p7tLzUkyKDei": {
+      "ok": true,
+      "title": "typeof",
+      "wikiTitle": "Typeof",
+      "url": "https://en.wikipedia.org/wiki/Typeof",
+      "extract": "typeof, alternately also typeOf, and TypeOf, is an operator provided by several programming languages to determine the data type of a variable. This is useful when constructing programs that must accept multiple types of data without explicitly specifying the type.\nIn languages that support polymorphism and type casting, the typeof operator may have one of two distinct meanings when applied to an object. In some languages, such as Visual Basic, the typeof operator returns the dynamic type of the object. That is, it returns the true, original type of the object, irrespective of any type casting. In these languages, the typeof operator is the method for obtaining run-time type information.\nIn other languages, such as C# or D and, in C (as of C23), the typeof operator returns the static type of the operand. That is, it evaluates to the declared type at that instant in the program, irrespective of its original form. These languages usually have other constructs for obtaining run-time type information, such as typeid.\nSuch an operator may be usable as a value, providing a run-time representation of the type, or as a type itself that can be applied to a value.",
+      "keyTerms": [
+        "typeof",
+        "type",
+        "languages",
+        "operator",
+        "object",
+        "returns",
+        "run-time",
+        "these"
+      ],
+      "ptHook": "Em SI, “typeof” não é só rótulo no mapa — ancore no conceito: typeof, alternately also typeOf, and TypeOf, is an operator provided by several programming languages to determine the data type of a variable."
+    },
+    "Wy2yIK5vgLjEcc9VjuQK5": {
+      "ok": true,
+      "title": "Equality",
+      "wikiTitle": "Equality",
+      "url": "https://en.wikipedia.org/wiki/Equality",
+      "extract": "Equality generally refers to the fact of being equal, of having the same value.\nIn specific contexts, equality may refer to:",
+      "keyTerms": [
+        "equality",
+        "contexts",
+        "equal",
+        "fact",
+        "generally",
+        "having",
+        "refer",
+        "refers"
+      ],
+      "ptHook": "Em SI, “Equality” não é só rótulo no mapa — ancore no conceito: Equality generally refers to the fact of being equal, of having the same value."
+    },
+    "Xonbxc7MvMEonKBvbkCAH": {
+      "ok": true,
+      "title": "Truthiness",
+      "wikiTitle": "Truthiness",
+      "url": "https://en.wikipedia.org/wiki/Truthiness",
+      "extract": "Truthiness is the belief or assertion that a particular statement is true based on the intuition or perceptions of some individual or individuals, without regard to evidence, logic, intellectual examination, or facts. Truthiness can range from ignorant assertions of falsehoods to deliberate duplicity or propaganda intended to sway opinions.\nThe concept of truthiness has emerged as a major subject of discussion surrounding U.S. politics during the late 20th and early 21st centuries due to the increasing perception among observers of a rise in propaganda and a growing hostility toward factual reporting and fact-based discussion.",
+      "keyTerms": [
+        "truthiness",
+        "discussion",
+        "propaganda",
+        "assertion",
+        "assertions",
+        "based",
+        "belief",
+        "centuries"
+      ],
+      "ptHook": "Em SI, “Truthiness” não é só rótulo no mapa — ancore no conceito: Truthiness is the belief or assertion that a particular statement is true based on the intuition or perceptions of some individual or individuals, without…"
+    },
+    "1DOSAieOmWUNNsQQrqf2m": {
+      "ok": false,
+      "title": "Type Predicates"
+    },
+    "qOynVkDi1gFz0mxyJHjfJ": {
+      "ok": false,
+      "title": "TypeScript Functions"
+    },
+    "9FIhHwDNzyKpb42NmSv3K": {
+      "ok": false,
+      "title": "Typing Functions"
+    },
+    "-0Zp6b8NjDyz9MAQE3HfS": {
+      "ok": true,
+      "title": "Function Overloading",
+      "wikiTitle": "Function overloading",
+      "url": "https://en.wikipedia.org/wiki/Function_overloading",
+      "extract": "In some programming languages, function overloading or method overloading is the ability to create multiple functions of the same name with different implementations. Calls to an overloaded function will run a specific implementation of that function appropriate to the context of the call, allowing one function call to perform different tasks depending on context.",
+      "keyTerms": [
+        "function",
+        "call",
+        "calls",
+        "context",
+        "different",
+        "overloading",
+        "ability",
+        "allowing"
+      ],
+      "ptHook": "Em SI, “Function Overloading” não é só rótulo no mapa — ancore no conceito: In some programming languages, function overloading or method overloading is the ability to create multiple functions of the same name with different…"
+    },
+    "aH1DxiG5xrdNlKutJ_gTz": {
+      "ok": false,
+      "title": "TypeScript Interfaces"
+    },
+    "TxkEpoOiuUm-fXJuFVKcH": {
+      "ok": false,
+      "title": "Types vs Interfaces"
+    },
+    "O-9WQqidujLIEOTcOfy4n": {
+      "ok": false,
+      "title": "Extending Interfaces"
+    },
+    "fY40W8prpgiNqRL50w7ub": {
+      "ok": false,
+      "title": "Interface Declaration"
+    },
+    "lvtTSHH9yBTCiLng8btnI": {
+      "ok": true,
+      "title": "Hybrid Types",
+      "wikiTitle": "Hybrid coronary revascularization",
+      "url": "https://en.wikipedia.org/wiki/Hybrid_coronary_revascularization",
+      "extract": "Hybrid coronary revascularization (HCR) or hybrid coronary bypass is a relatively new type of heart surgery that provides an alternative to traditional coronary artery bypass surgery (CABG) or percutaneous coronary intervention (PCI or PTCA) by combining the two into one operation. It is this combining aspect that \"hybrid\" refers to. HCR is one of several types of hybrid cardiac surgery; it is not to be confused with a MIDCAB (minimally invasive direct coronary artery bypass) procedure, which uses the smaller thoracotomy incision but does not involve coronary stenting.",
+      "keyTerms": [
+        "types",
+        "coronary",
+        "hybrid",
+        "hcr",
+        "bypass",
+        "surgery",
+        "artery",
+        "cabg"
+      ],
+      "ptHook": "Em SI, “Hybrid Types” não é só rótulo no mapa — ancore no conceito: Hybrid coronary revascularization (HCR) or hybrid coronary bypass is a relatively new type of heart surgery that provides an alternative to traditional…"
+    },
+    "ib0jfZzukYOZ42AdJqt_W": {
+      "ok": true,
+      "title": "Classes",
+      "wikiTitle": "Class",
+      "url": "https://en.wikipedia.org/wiki/Class",
+      "extract": "A class is generally a group or category defined by some classification.\nClass, Classes, or The Class may refer to:\n\nClass (taxonomy), a taxonomic rank\nClass (knowledge representation), a collection of individuals or objects\nClass (philosophy), an analytical concept used differently from such group phenomena as \"types\" or \"kinds\"\nClass (set theory), a collection of sets that can be unambiguously defined by a property that all its members share\nDrug class, various pharmacological, chemical, and legal classifications of biologically active compounds\nHazard class, a dangerous goods classification\nSocial class, the hierarchical arrangement of individuals in society, usually defined by wealth and occupation",
+      "keyTerms": [
+        "classes",
+        "class",
+        "defined",
+        "classification",
+        "collection",
+        "drug",
+        "group",
+        "hazard"
+      ],
+      "ptHook": "Em SI, “Classes” não é só rótulo no mapa — ancore no conceito: A class is generally a group or category defined by some classification."
+    },
+    "3XrKbK5Od2eoM0BLaS4kU": {
+      "ok": false,
+      "title": "Constructor Params"
+    },
+    "oxzcYXxy2I7GI7nbvFYVa": {
+      "ok": true,
+      "title": "Constructor Overloading",
+      "wikiTitle": "Function overloading",
+      "url": "https://en.wikipedia.org/wiki/Function_overloading",
+      "extract": "In some programming languages, function overloading or method overloading is the ability to create multiple functions of the same name with different implementations. Calls to an overloaded function will run a specific implementation of that function appropriate to the context of the call, allowing one function call to perform different tasks depending on context.",
+      "keyTerms": [
+        "constructor",
+        "function",
+        "call",
+        "calls",
+        "context",
+        "different",
+        "overloading",
+        "ability"
+      ],
+      "ptHook": "Em SI, “Constructor Overloading” não é só rótulo no mapa — ancore no conceito: In some programming languages, function overloading or method overloading is the ability to create multiple functions of the same name with different…"
+    },
+    "RJ7on8WoxrKcXrR3qY5Rs": {
+      "ok": true,
+      "title": "Access Modifiers",
+      "wikiTitle": "Access modifiers",
+      "url": "https://en.wikipedia.org/wiki/Access_modifiers",
+      "extract": "Access modifiers (or access specifiers) are reserved keywords in object-oriented languages that set the accessibility of classes, methods, and other members. Access modifiers are a specific part of programming language syntax used to facilitate the encapsulation of components.\nIn C++, there are only three access modifiers. C# extends the number of them to six, while Java has four access modifiers, but three keywords for this purpose. In Java, having no keyword before defaults to the package-private modifier.\nWhen the class is declared as public, it is accessible to other classes defined in the same package as well as those defined in other packages. This is the most commonly used specifier for classes. However, a class itself cannot be declared as private. If no access specifier is stated, the default access restrictions will be applied. The class will be accessible to other classes in the same package but will be inaccessible to classes outside the package. When we say that a class is inaccessible, it simply means that we cannot create an object of that class or declare a variable of that class type. The protected access specifier too cannot be applied to a class.",
+      "keyTerms": [
+        "access",
+        "class",
+        "classes",
+        "java",
+        "modifiers",
+        "cannot",
+        "package",
+        "specifier"
+      ],
+      "ptHook": "Em SI, “Access Modifiers” não é só rótulo no mapa — ancore no conceito: Access modifiers (or access specifiers) are reserved keywords in object-oriented languages that set the accessibility of classes, methods, and other members."
+    },
+    "tZFWeWHdOUJcCEtHfXH9p": {
+      "ok": false,
+      "title": "Abstract Classes"
+    },
+    "8P0-vb9nlnmz7iC4UvyJZ": {
+      "ok": false,
+      "title": "Inheritance vs Polymorphism"
+    },
+    "aknqutxN2WDQ4RFcT-szM": {
+      "ok": true,
+      "title": "Method Overriding",
+      "wikiTitle": "Method overriding",
+      "url": "https://en.wikipedia.org/wiki/Method_overriding",
+      "extract": "Method overriding, in object-oriented programming, is a language feature that allows a subclass or child class to provide a specific implementation of a method that is already provided by one of its superclasses or parent classes. In addition to providing data-driven algorithm-determined parameters across virtual network interfaces, it also allows for a specific type of polymorphism (subtyping). The implementation in the subclass overrides (replaces) the implementation in the superclass by providing a method that has same name, same parameters or signature, and same return type as the method in the parent class. The version of a method that is executed will be determined by the object that is used to invoke it. If an object of a parent class is used to invoke the method, then the version in the parent class will be executed, but if an object of the subclass is used to invoke the method, then the version in the child class will be executed. This helps in preventing problems associated with differential relay analytics which would otherwise rely on a framework in which method overriding might be obviated. Some languages allow a programmer to prevent a method from being overridden.",
+      "keyTerms": [
+        "overriding",
+        "method",
+        "class",
+        "parent",
+        "executed",
+        "implementation",
+        "invoke",
+        "object"
+      ],
+      "ptHook": "Em SI, “Method Overriding” não é só rótulo no mapa — ancore no conceito: Method overriding, in object-oriented programming, is a language feature that allows a subclass or child class to provide a specific implementation of a…"
+    },
+    "4gaKqNtGLFqpk9WVKZl0v": {
+      "ok": false,
+      "title": "Generics"
+    },
+    "T2-VAVfntouJOoWHpHZ3n": {
+      "ok": true,
+      "title": "Generic Types",
+      "wikiTitle": "Generic programming",
+      "url": "https://en.wikipedia.org/wiki/Generic_programming",
+      "extract": "Generic programming is a style of computer programming in which algorithms are written in terms of data types to-be-specified-later that are then instantiated when needed for specific types provided as parameters. This approach, pioneered in the programming language ML in 1973, permits writing common functions or data types that differ only in the set of types on which they operate when used, thus reducing duplicate code.\nGeneric programming was introduced to the mainstream with Ada in 1977. With templates in C++, generic programming became part of the repertoire of professional library design. The techniques were further improved and parameterized types were introduced in the influential 1994 book Design Patterns.\nNew techniques were introduced by Andrei Alexandrescu in his 2001 book Modern C++ Design: Generic Programming and Design Patterns Applied. Subsequently, D implemented the same ideas.\nSuch software entities are known as generics in Ada, C#, Dart, Delphi, Eiffel, F#, Java, Mojo, Nim, Python, Go, Rust, Swift, TypeScript, and Visual Basic (.NET). They are known as parametric polymorphism in ML, Scala, Julia, and Haskell. (Haskell terminology also uses the term generic for a ",
+      "keyTerms": [
+        "generic",
+        "design",
+        "programming",
+        "types",
+        "ada",
+        "haskell",
+        "patterns",
+        "introduced"
+      ],
+      "ptHook": "Em SI, “Generic Types” não é só rótulo no mapa — ancore no conceito: Generic programming is a style of computer programming in which algorithms are written in terms of data types to-be-specified-later that are then…"
+    },
+    "0NXHAOUYGIwuPwlN7r_B3": {
+      "ok": false,
+      "title": "Generic Constraints"
+    },
+    "TRx3wvWnRdJJf5eL-GBG4": {
+      "ok": true,
+      "title": "Decorators",
+      "wikiTitle": "Decorator",
+      "url": "https://en.wikipedia.org/wiki/Decorator",
+      "extract": "Decorator can refer to:\n\nA house painter and decorator\nInterior design\nDecorator pattern in object-oriented programming\nFunction decorators, in Python\nThe Decorator, a 1920 film starring Oliver Hardy",
+      "keyTerms": [
+        "decorators",
+        "decorator",
+        "function",
+        "hardy",
+        "interior",
+        "oliver",
+        "python",
+        "design"
+      ],
+      "ptHook": "Em SI, “Decorators” não é só rótulo no mapa — ancore no conceito: Decorator can refer to: A house painter and decorator Interior design Decorator pattern in object-oriented programming Function decorators, in Python The…"
+    },
+    "LSwUHfalnk5MgHt21PANb": {
+      "ok": false,
+      "title": "Utility Types"
+    },
+    "gBTem9Dp3IQLAkqGX4fOF": {
+      "ok": false,
+      "title": "Partial"
+    },
+    "E88tHQvARkHURZwGaO02l": {
+      "ok": true,
+      "title": "Pick",
+      "wikiTitle": "Pipeline (software)",
+      "url": "https://en.wikipedia.org/wiki/Pipeline_(software)",
+      "extract": "In software engineering, a pipeline consists of a chain of processing elements (processes, threads, coroutines, functions, etc.), arranged so that the output of each element is the input of the next. The concept is analogous to a physical pipeline. Usually some amount of buffering is provided between consecutive elements. The information that flows in these pipelines is often a stream of records, bytes, or bits, and the elements of a pipeline may be called filters. This is also called the pipe(s) and filters design pattern which is monolithic. Its advantages are simplicity and low cost while its disadvantages are lack of elasticity, fault tolerance and scalability. Connecting elements into a pipeline is analogous to function composition.\nNarrowly speaking, a pipeline is linear and one-directional, though sometimes the term is applied to more general flows. For example, a primarily one-directional pipeline may have some communication in the other direction, known as a return channel or backchannel, as in the lexer hack, or a pipeline may be fully bi-directional. Flows with one-directional trees and directed acyclic graph topologies behave similarly to linear pipelines. The lack of c",
+      "keyTerms": [
+        "pick",
+        "pipeline",
+        "elements",
+        "flows",
+        "its",
+        "one-directional",
+        "analogous",
+        "connecting"
+      ],
+      "ptHook": "Em SI, “Pick” não é só rótulo no mapa — ancore no conceito: In software engineering, a pipeline consists of a chain of processing elements (processes, threads, coroutines, functions, etc.), arranged so that the…"
+    },
+    "yjlxygHl8QONNUrdx-Q0A": {
+      "ok": false,
+      "title": "Omit"
+    },
+    "IuO9-O_DQdDYuAbdGWdgb": {
+      "ok": true,
+      "title": "Readonly",
+      "wikiTitle": "Read-only memory",
+      "url": "https://en.wikipedia.org/wiki/Read-only_memory",
+      "extract": "Read-only memory (ROM) is a form of non-volatile memory used in computers and other electronic devices. Data stored in ROM cannot be electronically modified after the manufacture of the memory device. Read-only memory is useful for storing software that is rarely changed during the life of the system, also known as firmware. Software applications, such as video games, for programmable devices can be distributed as plug-in cartridges containing ROM.\nStrictly speaking, read-only memory refers to hard-wired memory, such as diode matrix or a mask ROM integrated circuit (IC), that cannot be electronically changed after manufacture. Although discrete circuits can be altered in principle, through the addition of bodge wires and the removal or replacement of components, ICs cannot. Correction of errors, or updates to the software, require new devices to be manufactured and to replace the installed device.\nFloating-gate ROM semiconductor memory in the form of erasable programmable read-only memory (EPROM), electrically erasable programmable read-only memory (EEPROM) and flash memory can be erased and re-programmed. But usually, this can only be done at relatively slow speeds, may require sp",
+      "keyTerms": [
+        "readonly",
+        "memory",
+        "rom",
+        "read-only",
+        "software",
+        "cannot",
+        "devices",
+        "programmable"
+      ],
+      "ptHook": "Em SI, “Readonly” não é só rótulo no mapa — ancore no conceito: Read-only memory (ROM) is a form of non-volatile memory used in computers and other electronic devices."
+    },
+    "DRdBmF5Dt_r09LoPOxOuq": {
+      "ok": true,
+      "title": "Record",
+      "wikiTitle": "Record (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Record_(computer_science)",
+      "extract": "In computer science, a record (also called a structure,  struct, user-defined type (UDT), or compound data type) is a composite data structure – a collection of fields, possibly of different data types, typically fixed in number and sequence.\nFor example, a date could be stored as a record containing a numeric year field, a month field represented as a string, and a numeric day-of-month field. A circle record might contain a numeric radius and a center that is a point record containing x and y coordinates.\nNotable applications include the programming language record type and for row-based storage, data organized as a sequence of records, such as a database table, spreadsheet or comma-separated values (CSV) file. In general, a record type value is stored in memory and row-based storage is in mass storage.\nA record type is a data type that describes such values and variables. Most modern programming languages allow the programmer to define new record types. The definition includes specifying the data type of each field and an identifier (name or label) by which it can be accessed.  In type theory, product types (with no field names) are generally preferred due to their simplicity, bu",
+      "keyTerms": [
+        "record",
+        "type",
+        "field",
+        "numeric",
+        "storage",
+        "types",
+        "containing",
+        "csv"
+      ],
+      "ptHook": "Em SI, “Record” não é só rótulo no mapa — ancore no conceito: In computer science, a record (also called a structure, struct, user-defined type (UDT), or compound data type) is a composite data structure – a collection…"
+    },
+    "0fvOXi9gJbEc7etqTggNE": {
+      "ok": false,
+      "title": "Exclude"
+    },
+    "IIAbAzXiVQm1JEi2MTMZN": {
+      "ok": true,
+      "title": "Extract",
+      "wikiTitle": "Extract",
+      "url": "https://en.wikipedia.org/wiki/Extract",
+      "extract": "An extract (essence) is a substance made by extracting a part of a raw material, often by using a solvent such as ethanol, oil or water.  Extracts may be sold as tinctures or absolutes or dried and powdered.\nExtracts are widely used in various industries, such as perfumes, cosmetics, pharmaceuticals, and the food industry, among others.\nThe aromatic principles of many spices, nuts, herbs, fruits, etc., and some flowers, are marketed as extracts, among the best known of true extracts being almond, cinnamon, cloves, ginger, lemon, nutmeg, orange, peppermint, pistachio, rose, spearmint, vanilla, violet, rum, and wintergreen.",
+      "keyTerms": [
+        "extract",
+        "extracts",
+        "absolutes",
+        "almond",
+        "aromatic",
+        "best",
+        "cinnamon",
+        "cloves"
+      ],
+      "ptHook": "Em SI, “Extract” não é só rótulo no mapa — ancore no conceito: An extract (essence) is a substance made by extracting a part of a raw material, often by using a solvent such as ethanol, oil or water."
+    },
+    "_BAZlBEzE7ddr315OeHvl": {
+      "ok": false,
+      "title": "NonNullable"
+    },
+    "a7hl0iMZ-jcUACxqIYVqv": {
+      "ok": true,
+      "title": "Parameters",
+      "wikiTitle": "Parameter",
+      "url": "https://en.wikipedia.org/wiki/Parameter",
+      "extract": "A parameter (from Ancient Greek  παρά (pará) 'beside, subsidiary' and  μέτρον (métron) 'measure'), generally, is any characteristic that can help in defining or classifying a particular system (meaning an event, project, object, situation, etc.). That is, a parameter is an element of a system that is useful, or critical, when identifying the system, or when evaluating its performance, status, condition, etc.\nParameter has more specific meanings within various disciplines, including mathematics, computer programming, engineering, statistics, logic, linguistics, and electronic musical composition.\nIn addition to its technical uses, there are also extended uses, especially in non-scientific contexts, where it is used to mean defining characteristics or boundaries, as in the phrases 'test parameters' or 'game play parameters'.",
+      "keyTerms": [
+        "parameters",
+        "parameter",
+        "ancient",
+        "defining",
+        "etc",
+        "greek",
+        "its",
+        "uses"
+      ],
+      "ptHook": "Em SI, “Parameters” não é só rótulo no mapa — ancore no conceito: A parameter (from Ancient Greek παρά (pará) 'beside, subsidiary' and μέτρον (métron) 'measure'), generally, is any characteristic that can help in defining…"
+    },
+    "On75JR_UkiIlha0_qaSeu": {
+      "ok": true,
+      "title": "ReturnType",
+      "wikiTitle": "Return type",
+      "url": "https://en.wikipedia.org/wiki/Return_type",
+      "extract": "In computer programming, the return type (or result type) defines and constrains the data type of the value returned from a subroutine or method.  In many programming languages (especially statically-typed programming languages such as C, C++, Java) the return type must be explicitly specified when declaring a function.\nIn the C example:\n\nthe return type is int. The program can therefore rely on the method returning a value of type int. Various mechanisms are used for the case where a subroutine does not return any value, e.g., a return type of void is used in some programming languages:",
+      "keyTerms": [
+        "returntype",
+        "type",
+        "return",
+        "programming",
+        "languages",
+        "value",
+        "int",
+        "java"
+      ],
+      "ptHook": "Em SI, “ReturnType” não é só rótulo no mapa — ancore no conceito: In computer programming, the return type (or result type) defines and constrains the data type of the value returned from a subroutine or method."
+    },
+    "izGAjNtrh3BzQt3KiZX0W": {
+      "ok": false,
+      "title": "InstanceType"
+    },
+    "aEhI_9mFWXRIZh1ZxTuzu": {
+      "ok": true,
+      "title": "Awaited",
+      "wikiTitle": "Awaiting Kirin",
+      "url": "https://en.wikipedia.org/wiki/Awaiting_Kirin",
+      "extract": "Awaiting Kirin (麒麟がくる; Kirin ga Kuru) is a 2020 Japanese historical drama television series starring Hiroki Hasegawa as Akechi Mitsuhide, a samurai and general during the Sengoku period. The series is the 59th NHK taiga drama, premiering on January 19, 2020. It is the first regular taiga drama to be fully shot in 4K resolution, as well as the first taiga drama to be composed by a non-Japanese (John R. Graham).",
+      "keyTerms": [
+        "awaited",
+        "drama",
+        "kirin",
+        "taiga",
+        "akechi",
+        "awaiting",
+        "first",
+        "graham"
+      ],
+      "ptHook": "Em SI, “Awaited” não é só rótulo no mapa — ancore no conceito: Awaiting Kirin (麒麟がくる; Kirin ga Kuru) is a 2020 Japanese historical drama television series starring Hiroki Hasegawa as Akechi Mitsuhide, a samurai and…"
+    },
+    "2F7vOL__v9dLBohA263aj": {
+      "ok": true,
+      "title": "Advanced Types",
+      "wikiTitle": "Advanced Telescope for High Energy Astrophysics",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Telescope_for_High_Energy_Astrophysics",
+      "extract": "Advanced Telescope for High-ENergy Astrophysics (Athena) is an X-ray observatory mission selected by European Space Agency (ESA) within its Cosmic Vision program to address the 'Hot and Energetic Universe' scientific theme. The primary goals of the mission are to map hot gas structures, determine their physical properties, and search for supermassive black holes.\nAthena will operate in the energy range of 0.2–12 keV and will offer spectroscopic and imaging capabilities exceeding those of currently operating X-ray telescopes—e.g. the Chandra X-ray Observatory and XMM-Newton—by at least one order of magnitude on multiple different parameters.",
+      "keyTerms": [
+        "types",
+        "x-ray",
+        "athena",
+        "hot",
+        "observatory",
+        "advanced",
+        "agency",
+        "astrophysics"
+      ],
+      "ptHook": "Em SI, “Advanced Types” não é só rótulo no mapa — ancore no conceito: Advanced Telescope for High-ENergy Astrophysics (Athena) is an X-ray observatory mission selected by European Space Agency (ESA) within its Cosmic Vision…"
+    },
+    "VQ-V9qIdKgnpSJg2UnpuB": {
+      "ok": false,
+      "title": "Mapped Types"
+    },
+    "ubGIhi-WLE0EopTYXzmPL": {
+      "ok": true,
+      "title": "Conditional Types",
+      "wikiTitle": "Essential amino acid",
+      "url": "https://en.wikipedia.org/wiki/Essential_amino_acid",
+      "extract": "An essential amino acid, or indispensable amino acid, is an amino acid that cannot be synthesized from scratch by the organism fast enough to supply its demand, and must therefore come from the diet. Of the 21 amino acids common to all life forms, the nine amino acids humans cannot synthesize are valine, isoleucine, leucine, methionine, phenylalanine, tryptophan, threonine, histidine, and lysine.\nSix other amino acids are considered conditionally essential in the human diet, meaning their synthesis can be limited under special pathophysiological conditions, such as prematurity in the infant or individuals in severe catabolic distress. These six are arginine, cysteine, glycine, glutamine, proline, and tyrosine. Six amino acids are non-essential (dispensable) in humans, meaning they can be synthesized in sufficient quantities in the body. These six are alanine, aspartic acid, asparagine, glutamic acid, serine, and selenocysteine (considered the 21st amino acid). Pyrrolysine (considered the 22nd amino acid), which is proteinogenic only in certain microorganisms, is not used by and therefore non-essential for most organisms, including humans.\nThe limiting amino acid is the essential am",
+      "keyTerms": [
+        "types",
+        "conditional",
+        "amino",
+        "acid",
+        "six",
+        "acids",
+        "these",
+        "considered"
+      ],
+      "ptHook": "Em SI, “Conditional Types” não é só rótulo no mapa — ancore no conceito: An essential amino acid, or indispensable amino acid, is an amino acid that cannot be synthesized from scratch by the organism fast enough to supply its…"
+    },
+    "CWzGwvl6NwYCaLYSLIjqQ": {
+      "ok": false,
+      "title": "Literal Types"
+    },
+    "xP25nGw42VqdfZ_9pDMXd": {
+      "ok": false,
+      "title": "Template Literal Types"
+    },
+    "N8xBTJ74xv1E5hSLYZtze": {
+      "ok": true,
+      "title": "Recursive Types",
+      "wikiTitle": "Recursive tree",
+      "url": "https://en.wikipedia.org/wiki/Recursive_tree",
+      "extract": "In graph theory, a recursive tree (i.e., unordered tree) is a labeled, rooted tree. A size-n recursive tree's vertices are labeled by distinct positive integers 1, 2, …, n, where the labels are strictly increasing starting at the root labeled 1. Recursive trees are non-planar, which means that the children of a particular vertex are not ordered; for example, the following two size-3 recursive trees are equivalent: 3/1\\2 = 2/1\\3.\nRecursive trees also appear in literature under the name Increasing Cayley trees.",
+      "keyTerms": [
+        "types",
+        "recursive",
+        "tree",
+        "trees",
+        "increasing",
+        "labeled",
+        "cayley",
+        "appear"
+      ],
+      "ptHook": "Em SI, “Recursive Types” não é só rótulo no mapa — ancore no conceito: In graph theory, a recursive tree (i.e., unordered tree) is a labeled, rooted tree."
+    },
+    "sE9lqkkqwnsVJxTJv37YZ": {
+      "ok": false,
+      "title": "TypeScript Modules"
+    },
+    "EtVwQ4lnWi3IIFHGb2Qib": {
+      "ok": true,
+      "title": "Namespaces",
+      "wikiTitle": "Namespace",
+      "url": "https://en.wikipedia.org/wiki/Namespace",
+      "extract": "In computing, a namespace is a set of signs (names) that are used to identify and refer to objects of various kinds. A namespace ensures that all of a given set of objects have unique names so that they can be easily identified.\nNamespaces are commonly structured as hierarchies to allow reuse on names in different contexts. As an analogy, consider a system of naming people where each person has a given name, as well as a family name shared with their relatives. If the first names of family members are unique only within each family, then each person can be uniquely identified by the combination of first name and family name; there is only one Jane Doe, though there may be many Janes. Within the namespace on the Doe family, just \"Jane\" suffices to unambiguously designate this person, while within the \"global\" namespace of all people, the full name must be used.\nProminent examples for namespaces include file systems, which assign names to files.\nSome programming languages organize their variables and subroutines in namespaces.\nComputer networks and distributed systems assign names to resources, such as computers, printers, websites, and remote files. Operating systems can partition k",
+      "keyTerms": [
+        "namespaces",
+        "names",
+        "family",
+        "name",
+        "doe",
+        "jane",
+        "namespace",
+        "person"
+      ],
+      "ptHook": "Em SI, “Namespaces” não é só rótulo no mapa — ancore no conceito: In computing, a namespace is a set of signs (names) that are used to identify and refer to objects of various kinds."
+    },
+    "k_5y77k8ZZ9_O2WpWXWTY": {
+      "ok": false,
+      "title": "Ambient Modules"
+    },
+    "egQWk1n3p8Pep83yIwCtI": {
+      "ok": false,
+      "title": "External Modules"
+    },
+    "16TT8R4N-9tCfWmPetqMP": {
+      "ok": false,
+      "title": "Namespace Augmentation"
+    },
+    "JQwWeB1gkANSYfQmH69Bs": {
+      "ok": false,
+      "title": "Global Augmentation"
+    },
+    "RqZaWGxxNRItBhVwWKysc": {
+      "ok": true,
+      "title": "Ecosystem",
+      "wikiTitle": "Ecosystem",
+      "url": "https://en.wikipedia.org/wiki/Ecosystem",
+      "extract": "An ecosystem (or ecological system) is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are linked together through nutrient cycles and energy flows.\nEcosystems are controlled by external and internal factors. External factors—including climate—control the ecosystem's structure, but are not influenced by it. By contrast, internal factors control and are controlled by ecosystem processes; these include decomposition, the types of species present, root competition, shading, disturbance, and succession. While external factors generally determine which resource inputs an ecosystem has, their availability within the ecosystem is controlled by internal factors. Ecosystems are dynamic, subject to periodic disturbances and always in the process of recovering from past disturbances. The tendency of an ecosystem to remain close to its equilibrium state, is termed its resistance. Its capacity to absorb disturbance and reorganize, while undergoing change so as to retain essentially the same function, structure, identity, is termed its ecological resilience. \nEcosystems can be studied through a variety of approaches—theoretical studies,",
+      "keyTerms": [
+        "ecosystem",
+        "ecosystems",
+        "factors",
+        "its",
+        "external",
+        "controlled",
+        "internal",
+        "control"
+      ],
+      "ptHook": "Em SI, “Ecosystem” não é só rótulo no mapa — ancore no conceito: An ecosystem (or ecological system) is a system formed by organisms in interaction with their environment, where the biotic and abiotic components are…"
+    },
+    "fU8Vnw1DobM4iXl1Tq6EK": {
+      "ok": false,
+      "title": "Formatting"
+    },
+    "8PcAPOrKisKRYPWamz4nV": {
+      "ok": true,
+      "title": "Linting",
+      "wikiTitle": "Programming style",
+      "url": "https://en.wikipedia.org/wiki/Programming_style",
+      "extract": "Programming style, also known as coding style, refers to conventions and patterns used in writing source code, resulting in a consistent and readable codebase. These conventions often encompass aspects such as indentation, naming conventions, capitalization, and comments. Consistent programming style is generally considered beneficial for code readability and maintainability, particularly in collaborative environments.\nMaintaining a consistent style across a codebase can improve readability and ease of software maintenance. It allows developers to quickly understand code written by others and reduces the likelihood of errors during modifications. Adhering to standardized coding guidelines ensures that teams follow a uniform approach, making the codebase easier to manage and scale. Many organizations and open-source projects adopt specific coding standards to facilitate collaboration and reduce cognitive load.\nStyle guidelines can be formalized in documents known as coding conventions, which dictate specific formatting and naming rules. These conventions may be prescribed by official standards for a programming language or developed internally within a team or project. For example, ",
+      "keyTerms": [
+        "linting",
+        "style",
+        "conventions",
+        "coding",
+        "consistent",
+        "programming",
+        "these",
+        "code"
+      ],
+      "ptHook": "Em SI, “Linting” não é só rótulo no mapa — ancore no conceito: Programming style, also known as coding style, refers to conventions and patterns used in writing source code, resulting in a consistent and readable codebase."
+    },
+    "PCX3KcvMUW3mmQEepLTXp": {
+      "ok": false,
+      "title": "Useful Packages"
+    },
+    "I5uwfej5XMwR2N2gpBILh": {
+      "ok": false,
+      "title": "Build Tools"
+    }
+  }
+}

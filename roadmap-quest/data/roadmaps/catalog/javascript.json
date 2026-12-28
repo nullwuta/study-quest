@@ -1,0 +1,766 @@
+{
+  "ok": true,
+  "slug": "javascript",
+  "title": "JavaScript Roadmap",
+  "type": "skill",
+  "topics": [
+    {
+      "id": "JSjeM8qnBg4onXq9mn5gB",
+      "title": "var",
+      "kind": "subtopic",
+      "y": -28.769570629170403
+    },
+    {
+      "id": "kDRa9G3pMp0Cb0mqYUawM",
+      "title": "let",
+      "kind": "subtopic",
+      "y": -28.769570629170403
+    },
+    {
+      "id": "q85z6x1Lc-yLWepwtIT2_",
+      "title": "const",
+      "kind": "subtopic",
+      "y": -28.769570629170403
+    },
+    {
+      "id": "UBB-8hUcwo4Mfd0cmEcdA",
+      "title": "What is JavaScript",
+      "kind": "subtopic",
+      "y": 4.230429370829597
+    },
+    {
+      "id": "BqbAWt--Guqex-rrb4ZUv",
+      "title": "Variable Declarations",
+      "kind": "subtopic",
+      "y": 43.2304293708296
+    },
+    {
+      "id": "l-GKzcsBNA0r6Jax8hwnP",
+      "title": "History of JavaScript",
+      "kind": "subtopic",
+      "y": 57.2304293708296
+    },
+    {
+      "id": "6khAD6mzZ9S96JJuC5_j6",
+      "title": "Introduction to JavaScript",
+      "kind": "topic",
+      "y": 75.2304293708296
+    },
+    {
+      "id": "Lb5jLF91WO5V5CWpifciW",
+      "title": "Hoisting",
+      "kind": "subtopic",
+      "y": 96.2304293708296
+    },
+    {
+      "id": "SFPsWnVpZBAw3_re7op4h",
+      "title": "JavaScript Versions",
+      "kind": "subtopic",
+      "y": 110.2304293708296
+    },
+    {
+      "id": "kvActjpU4FUJdrmuFoFEe",
+      "title": "All about Variables",
+      "kind": "topic",
+      "y": 129.2304293708296
+    },
+    {
+      "id": "HfieG3v3wnmpZDfNwEJvZ",
+      "title": "Variable Naming Rules",
+      "kind": "subtopic",
+      "y": 149.2304293708296
+    },
+    {
+      "id": "uXsWIUUxtc4H_iRx3uZv0",
+      "title": "How to run JavaScript",
+      "kind": "subtopic",
+      "y": 163.2304293708296
+    },
+    {
+      "id": "7iMJuaB7yKlSIbT4dBe5L",
+      "title": "Variable Scopes",
+      "kind": "subtopic",
+      "y": 202.2304293708296
+    },
+    {
+      "id": "0I6dJE0ygXPGjeRAe8AtT",
+      "title": "Object Prototype",
+      "kind": "subtopic",
+      "y": 241.73042937082948
+    },
+    {
+      "id": "uqEzHYx13Y2EpvTTRzykn",
+      "title": "Block",
+      "kind": "subtopic",
+      "y": 267.7304293708296
+    },
+    {
+      "id": "YMT7O6lrMSMtNo0EnmsnQ",
+      "title": "Function",
+      "kind": "subtopic",
+      "y": 267.7304293708296
+    },
+    {
+      "id": "oC4o6GLEES_nUgCJu9Q6I",
+      "title": "Global",
+      "kind": "subtopic",
+      "y": 267.7304293708296
+    },
+    {
+      "id": "Xge6eru1hRGobnOEHLZqv",
+      "title": "Prototypal Inheritance",
+      "kind": "subtopic",
+      "y": 294.73042937082954
+    },
+    {
+      "id": "1RcwBHU3jzx0YxxUGZic4",
+      "title": "string",
+      "kind": "subtopic",
+      "y": 303.23042937082954
+    },
+    {
+      "id": "ZLs0NKM0lrnOy5ATDhlk0",
+      "title": "undefined",
+      "kind": "subtopic",
+      "y": 303.23042937082954
+    },
+    {
+      "id": "GZ_SXsWmP7AsXRTc4WUMw",
+      "title": "number",
+      "kind": "subtopic",
+      "y": 356.23042937082954
+    },
+    {
+      "id": "6lUF0neW1piiP1RsaVxEX",
+      "title": "bigint",
+      "kind": "subtopic",
+      "y": 356.23042937082954
+    },
+    {
+      "id": "xe8HZ8Mt1fK8yJMcDPYHJ",
+      "title": "Object",
+      "kind": "subtopic",
+      "y": 375.2304293708296
+    },
+    {
+      "id": "D95ndkkwmT5X_HqboEn6E",
+      "title": "Built-in Objects",
+      "kind": "subtopic",
+      "y": 375.2304293708296
+    },
+    {
+      "id": "-jbPPuEXacBR0d0CWPHgd",
+      "title": "Data Types",
+      "kind": "topic",
+      "y": 400.2304293708296
+    },
+    {
+      "id": "b1HvkoWA2t4kt8mS6FySm",
+      "title": "boolean",
+      "kind": "subtopic",
+      "y": 409.23042937082954
+    },
+    {
+      "id": "CxyNyFMuTLS3owtRMgClD",
+      "title": "null",
+      "kind": "subtopic",
+      "y": 409.23042937082954
+    },
+    {
+      "id": "RRACLQ6-aopkxImIp3Toc",
+      "title": "typeof operator",
+      "kind": "subtopic",
+      "y": 428.2304293708296
+    },
+    {
+      "id": "bFNvtHp97OzKnPJgr7WaH",
+      "title": "JSON",
+      "kind": "subtopic",
+      "y": 439.2304293708296
+    },
+    {
+      "id": "Xc0jL4rafpI-ixIaAxo9O",
+      "title": "Map",
+      "kind": "subtopic",
+      "y": 457.7304293708296
+    },
+    {
+      "id": "R6ICrk6vjoBxx5nRGo4Jg",
+      "title": "Symbol",
+      "kind": "subtopic",
+      "y": 462.23042937082954
+    },
+    {
+      "id": "6icsjC4aisDgPWasVuCOt",
+      "title": "Weak Map",
+      "kind": "subtopic",
+      "y": 510.7304293708296
+    },
+    {
+      "id": "JwLGAuSOTyZ5BHSqeBDU6",
+      "title": "Structured Data",
+      "kind": "subtopic",
+      "y": 510.7304293708296
+    },
+    {
+      "id": "sciU68E13mcfL577y6Vim",
+      "title": "Set",
+      "kind": "subtopic",
+      "y": 563.7304293708296
+    },
+    {
+      "id": "rhJrrqkRqy2Qw_he4SPGz",
+      "title": "Keyed Collections",
+      "kind": "subtopic",
+      "y": 564.7304293708296
+    },
+    {
+      "id": "_Bo2YZqZ_gY35SLPML4T6",
+      "title": "Type Conversion vs Coercion",
+      "kind": "subtopic",
+      "y": 587.2304293708296
+    },
+    {
+      "id": "DSFzj61N9ojz29mjExhVa",
+      "title": "Weak Set",
+      "kind": "subtopic",
+      "y": 616.7304293708296
+    },
+    {
+      "id": "XPmBieVCXvL3WbWkYRoKr",
+      "title": "Type Casting",
+      "kind": "topic",
+      "y": 640.2304293708296
+    },
+    {
+      "id": "pP42K_eH4RCdUdUS8BJlP",
+      "title": "Implicit Type Casting",
+      "kind": "subtopic",
+      "y": 640.2304293708296
+    },
+    {
+      "id": "ADarwihuI2nBq1C3U7-Zr",
+      "title": "Data Structures",
+      "kind": "topic",
+      "y": 640.2304293708296
+    },
+    {
+      "id": "1xhjrRN-Rfekei2JwwU7Y",
+      "title": "Explicit Type Casting",
+      "kind": "subtopic",
+      "y": 693.2304293708296
+    },
+    {
+      "id": "8X1mdQ3NDBVOZZWBbAFRE",
+      "title": "Typed Arrays",
+      "kind": "subtopic",
+      "y": 713.063720703125
+    },
+    {
+      "id": "lBOGoHZrmnIRatvryDwTm",
+      "title": "Indexed Collections",
+      "kind": "subtopic",
+      "y": 742.2304293708296
+    },
+    {
+      "id": "NZedBxG9B9TRVOf2QE2yL",
+      "title": "Arrays",
+      "kind": "subtopic",
+      "y": 766.063720703125
+    },
+    {
+      "id": "RonBj1htt6jnBt3W7zoTA",
+      "title": "==",
+      "kind": "subtopic",
+      "y": 781.063720703125
+    },
+    {
+      "id": "lJwcc6JoUIQoiQ6FkV2KW",
+      "title": "===",
+      "kind": "subtopic",
+      "y": 781.063720703125
+    },
+    {
+      "id": "ATma3bLKdmWY_WTsPIKxh",
+      "title": "Object.is",
+      "kind": "subtopic",
+      "y": 781.063720703125
+    },
+    {
+      "id": "23Xa6q5VvRVlzc6Dx8vST",
+      "title": "Equality Comparisons",
+      "kind": "topic",
+      "y": 794.563720703125
+    },
+    {
+      "id": "2M211rcaPSWbZ-sPoSEVR",
+      "title": "for",
+      "kind": "subtopic",
+      "y": 826.2304293708296
+    },
+    {
+      "id": "4oHFzn7R7xLxfuLpsJjr-",
+      "title": "break / continue",
+      "kind": "subtopic",
+      "y": 826.9735702358665
+    },
+    {
+      "id": "57lO_3uxJaWsFXS-0J1AK",
+      "title": "do...while",
+      "kind": "subtopic",
+      "y": 879.2304293708296
+    },
+    {
+      "id": "FBz6h_AmTJBXoBN-a38a5",
+      "title": "for...of loop",
+      "kind": "subtopic",
+      "y": 879.9735702358665
+    },
+    {
+      "id": "9-MpHmzK_IiCi6IcvAlGM",
+      "title": "while",
+      "kind": "subtopic",
+      "y": 932.2304293708296
+    },
+    {
+      "id": "cq3vvFZoNnAAZJ6oEBUwb",
+      "title": "for...in loop",
+      "kind": "subtopic",
+      "y": 932.9735702358665
+    },
+    {
+      "id": "PLallt_T33W6bUEn0Hc3W",
+      "title": "isLooselyEqual",
+      "kind": "subtopic",
+      "y": 934.063720703125
+    },
+    {
+      "id": "640mk-m5mB90Mme-7jcXV",
+      "title": "Conditional Operators",
+      "kind": "subtopic",
+      "y": 982.6210062954669
+    },
+    {
+      "id": "pcILon_Jjm2_XS10iUJ0E",
+      "title": "isStrictlyEqual",
+      "kind": "subtopic",
+      "y": 987.063720703125
+    },
+    {
+      "id": "YD-2l_amfqqqCdtc_Zdzo",
+      "title": "Loops and Iterations",
+      "kind": "topic",
+      "y": 1013.063720703125
+    },
+    {
+      "id": "6_8EwyZY2jBkZr7xnfRY3",
+      "title": "Comma Operators",
+      "kind": "subtopic",
+      "y": 1035.621006295467
+    },
+    {
+      "id": "fL3B2hkTgMb0oEwMiWJtK",
+      "title": "SameValueZero",
+      "kind": "subtopic",
+      "y": 1041.063720703125
+    },
+    {
+      "id": "k9rSR-YQ8B_iRcXNm2btP",
+      "title": "Unary Operators",
+      "kind": "subtopic",
+      "y": 1088.621006295467
+    },
+    {
+      "id": "ndbDXAx6bL4lZmpXv16Y_",
+      "title": "if...else",
+      "kind": "subtopic",
+      "y": 1094.9435228468967
+    },
+    {
+      "id": "H_QlcUlavKKfcNK8CYAvb",
+      "title": "Switch",
+      "kind": "subtopic",
+      "y": 1094.9435228468967
+    },
+    {
+      "id": "nfMrC0eoXZl72H4o3VFEP",
+      "title": "SameValue",
+      "kind": "subtopic",
+      "y": 1096.063720703125
+    },
+    {
+      "id": "IvBtUzIGnkgGXrJjqmjf4",
+      "title": "Assignment Operators",
+      "kind": "subtopic",
+      "y": 1142.3694458007812
+    },
+    {
+      "id": "ttCsd2_H2SuRivCjGv1OX",
+      "title": "Conditional Statements",
+      "kind": "subtopic",
+      "y": 1172.3588589383112
+    },
+    {
+      "id": "3tckJ2Sci7z-sNx9jx9eF",
+      "title": "Control Flow",
+      "kind": "topic",
+      "y": 1194.2304293708296
+    },
+    {
+      "id": "_6vZa43gWjxO2OcD1iCCQ",
+      "title": "Expressions & Operators",
+      "kind": "topic",
+      "y": 1194.2304293708296
+    },
+    {
+      "id": "-v4_V4UuoZSgUk2sqOCim",
+      "title": "Comparison Operators",
+      "kind": "subtopic",
+      "y": 1195.3694458007812
+    },
+    {
+      "id": "34TKGxV9YziOWMh9rT_KE",
+      "title": "Exceptional Handling",
+      "kind": "subtopic",
+      "y": 1226.3588589383112
+    },
+    {
+      "id": "0PK1NwlgkNe2Vf-We4uLH",
+      "title": "Arithmetic Operators",
+      "kind": "subtopic",
+      "y": 1248.3694458007812
+    },
+    {
+      "id": "8X8mRl-puL0Lp43dO5mha",
+      "title": "Default Params",
+      "kind": "subtopic",
+      "y": 1286.3694458007812
+    },
+    {
+      "id": "-_6q0bIjQrvAaCWrVkASO",
+      "title": "Rest",
+      "kind": "subtopic",
+      "y": 1286.3694458007812
+    },
+    {
+      "id": "ghjNJW67Wj5L5QK46xwL-",
+      "title": "Bitwise Operators",
+      "kind": "subtopic",
+      "y": 1301.3694458007812
+    },
+    {
+      "id": "ReGIniyLYl5hGExchrJd2",
+      "title": "throw statement",
+      "kind": "subtopic",
+      "y": 1303.7725047650335
+    },
+    {
+      "id": "bo4SvzU4BrPl3c99zW7Y5",
+      "title": "Logical Operators",
+      "kind": "subtopic",
+      "y": 1354.3694458007812
+    },
+    {
+      "id": "rbjEZe5vxCJ8reI1oZ-jf",
+      "title": "try/catch/finally",
+      "kind": "subtopic",
+      "y": 1356.7725047650335
+    },
+    {
+      "id": "R1D4fsZliHv7wIo8Tj-kp",
+      "title": "Function Parameters",
+      "kind": "subtopic",
+      "y": 1362.3694458007812
+    },
+    {
+      "id": "udoz0DZi7f-vm30dSnYKu",
+      "title": "BigInt Operators",
+      "kind": "subtopic",
+      "y": 1407.3694458007812
+    },
+    {
+      "id": "-z-4VTaC3tOThqChgyoMs",
+      "title": "Error Objects",
+      "kind": "subtopic",
+      "y": 1409.7725047650335
+    },
+    {
+      "id": "fr0NChxMXLpJizyMhXcXS",
+      "title": "Arrow Functions",
+      "kind": "subtopic",
+      "y": 1415.3694458007812
+    },
+    {
+      "id": "c38b6t5f17Zg2O2yg3eFP",
+      "title": "String Operators",
+      "kind": "subtopic",
+      "y": 1460.3694458007812
+    },
+    {
+      "id": "k8bJH9qydZm8I9rhH7rXw",
+      "title": "Functions",
+      "kind": "topic",
+      "y": 1468.3694458007812
+    },
+    {
+      "id": "YZlCoPvZuX5MmpLOTj5d4",
+      "title": "IIFEs",
+      "kind": "subtopic",
+      "y": 1468.3694458007812
+    },
+    {
+      "id": "YJGhhFuWmFvhRKOg6nwON",
+      "title": "Recursion",
+      "kind": "subtopic",
+      "y": 1518.3694458007812
+    },
+    {
+      "id": "QLC7bW-qHskLH2HOA-Sko",
+      "title": "arguments object",
+      "kind": "subtopic",
+      "y": 1521.3694458007812
+    },
+    {
+      "id": "q7b5iMJ1Lfka5A-K-YcaN",
+      "title": "Lexical Scoping",
+      "kind": "subtopic",
+      "y": 1571.3694458007812
+    },
+    {
+      "id": "ISNzEYtrWe2v0R7Xfl5k-",
+      "title": "Scope & Function Stack",
+      "kind": "subtopic",
+      "y": 1574.3694458007812
+    },
+    {
+      "id": "bhuGtcyqPFKu-900aESYz",
+      "title": "DOM APIs",
+      "kind": "topic",
+      "y": 1578.3694458007812
+    },
+    {
+      "id": "itS6B12I8I1KNCPvc0KCQ",
+      "title": "Closures",
+      "kind": "subtopic",
+      "y": 1624.3694458007812
+    },
+    {
+      "id": "s8wUJivWmetysJ8bt9FBC",
+      "title": "Built-in Functions",
+      "kind": "subtopic",
+      "y": 1627.3694458007812
+    },
+    {
+      "id": "Xw8lb0xCWKmNs4KZfhBUy",
+      "title": "Strict Mode",
+      "kind": "topic",
+      "y": 1686.3694458007812
+    },
+    {
+      "id": "3E5MuxPvEJU-dwgTrbQAR",
+      "title": "in a method",
+      "kind": "subtopic",
+      "y": 1686.3694458007812
+    },
+    {
+      "id": "PJSdqvh5OBwPCNpn3q_S5",
+      "title": "Callback Hell",
+      "kind": "subtopic",
+      "y": 1694.3694458007812
+    },
+    {
+      "id": "_bs5NNHVdHLWGBmpYwHMi",
+      "title": "Event Loop",
+      "kind": "subtopic",
+      "y": 1708.3694458007812
+    },
+    {
+      "id": "azsXq6Y5iCvQDgTWZpWQ3",
+      "title": "in a function",
+      "kind": "subtopic",
+      "y": 1739.3694458007812
+    },
+    {
+      "id": "D8oGY7pdviRByaz6c9sU6",
+      "title": "Callbacks",
+      "kind": "subtopic",
+      "y": 1770.2304293708296
+    },
+    {
+      "id": "fm2CuL1IZp3hnrLrPUX7U",
+      "title": "Using (this) keyword",
+      "kind": "topic",
+      "y": 1792.3694458007812
+    },
+    {
+      "id": "qps2Mdm-lwa4Wr0IxKm0C",
+      "title": "using it alone",
+      "kind": "subtopic",
+      "y": 1792.3694458007812
+    },
+    {
+      "id": "sFOqx6_7poVIVuXhJVY0E",
+      "title": "Asynchronous JavaScript",
+      "kind": "topic",
+      "y": 1793.8694458007812
+    },
+    {
+      "id": "yXSF5gGST7l2X-4z1g0d_",
+      "title": "Promises",
+      "kind": "subtopic",
+      "y": 1823.2304293708296
+    },
+    {
+      "id": "JVbEBtVrTTFnTF3_yUIAC",
+      "title": "in event handlers",
+      "kind": "subtopic",
+      "y": 1845.3694458007812
+    },
+    {
+      "id": "EAN6DCiCfSq04R4vKgZ0q",
+      "title": "Function Borrowing",
+      "kind": "subtopic",
+      "y": 1869.8694458007812
+    },
+    {
+      "id": "wXypuqEmFLIubx-QQvDIr",
+      "title": "setTimeout",
+      "kind": "subtopic",
+      "y": 1874.2304293708296
+    },
+    {
+      "id": "P0190rTm2wLQmCzWOKour",
+      "title": "in arrow functions",
+      "kind": "subtopic",
+      "y": 1898.3694458007812
+    },
+    {
+      "id": "Dn872mgexmxoLtbkIgIgz",
+      "title": "async/await",
+      "kind": "subtopic",
+      "y": 1898.8694458007812
+    },
+    {
+      "id": "p2NhSwPYMtRiPRHjPaqmX",
+      "title": "Explicit Binding",
+      "kind": "subtopic",
+      "y": 1922.8694458007812
+    },
+    {
+      "id": "jaC3XXudd7OBKwwCpoPFf",
+      "title": "setInterval",
+      "kind": "subtopic",
+      "y": 1927.2304293708296
+    },
+    {
+      "id": "LiuhBE7dIlkoWkthSoCsa",
+      "title": "XMLHTTPRequest",
+      "kind": "subtopic",
+      "y": 1965.8694458007812
+    },
+    {
+      "id": "4EXeGkOpfAViB9Uo4zL6O",
+      "title": "CommonJS",
+      "kind": "subtopic",
+      "y": 1969.2304293708296
+    },
+    {
+      "id": "gsyY3Oa3Jf0W5K_lyqBYO",
+      "title": "call",
+      "kind": "subtopic",
+      "y": 1996.3694458007812
+    },
+    {
+      "id": "-BtF34cEzI6J8sZCDRlRE",
+      "title": "apply",
+      "kind": "subtopic",
+      "y": 1996.3694458007812
+    },
+    {
+      "id": "dbercnxXVTJXMpYSDNGb2",
+      "title": "bind",
+      "kind": "subtopic",
+      "y": 1996.3694458007812
+    },
+    {
+      "id": "kL5rfWxXe4J44ENru1uJS",
+      "title": "Fetch",
+      "kind": "subtopic",
+      "y": 2018.8694458007812
+    },
+    {
+      "id": "jLNmYeo20Mbu4WRvVgvwU",
+      "title": "ESM",
+      "kind": "subtopic",
+      "y": 2022.2304293708296
+    },
+    {
+      "id": "q6vciQb_Jk-Up16Pk5NeE",
+      "title": "Working with APIs",
+      "kind": "topic",
+      "y": 2098.2304293708294
+    },
+    {
+      "id": "F_Lrj0F7UXriqJ0mhwxCy",
+      "title": "Classes",
+      "kind": "topic",
+      "y": 2098.2304293708294
+    },
+    {
+      "id": "TZ8XGdykSJjKBjX6Nivwo",
+      "title": "Iterators and Generators",
+      "kind": "topic",
+      "y": 2098.2304293708294
+    },
+    {
+      "id": "hLnJlwnECFbVMeFpH0M5Q",
+      "title": "Modules in JavaScript",
+      "kind": "topic",
+      "y": 2098.2304293708294
+    },
+    {
+      "id": "MatU4SthAAhByJ40XdZQn",
+      "title": "Memory Management",
+      "kind": "topic",
+      "y": 2200.2304293708294
+    },
+    {
+      "id": "rc5WzBBOm2cus-rQl8EOE",
+      "title": "Using Browser DevTools",
+      "kind": "topic",
+      "y": 2200.2304293708294
+    },
+    {
+      "id": "dhEtcgv7G9fNV-AUNJdWk",
+      "title": "Debugging Issues",
+      "kind": "subtopic",
+      "y": 2200.7304293708294
+    },
+    {
+      "id": "BA_ArmZMnVMaL_zl3W3Pt",
+      "title": "Debugging Memory Leaks",
+      "kind": "subtopic",
+      "y": 2253.7304293708294
+    },
+    {
+      "id": "ZR2WfH1cerA-V_kaPwRvm",
+      "title": "Memory Lifecycle",
+      "kind": "subtopic",
+      "y": 2279.385077050813
+    },
+    {
+      "id": "ECxISKUAU7js_JsfSHzud",
+      "title": "Debugging Performance",
+      "kind": "subtopic",
+      "y": 2306.7304293708294
+    },
+    {
+      "id": "KKyX8N4lTgN0w-Khm6Ztq",
+      "title": "Garbage Collection",
+      "kind": "subtopic",
+      "y": 2332.385077050813
+    }
+  ],
+  "resourceType": "roadmap",
+  "resourceId": "javascript"
+}

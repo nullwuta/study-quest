@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "xpPerCorrect": 15,
+  "xpPerfectBonus": 40,
+  "questions": {
+    "foundations-core-concepts-data": {
+      "prompt": "Um número sozinho, sem unidade nem origem — o que é?",
+      "options": ["Dado", "Informação", "Conhecimento", "Sabedoria"],
+      "answer": 0,
+      "explain": "Sem contexto é dado bruto. Informação exige contexto e relevância."
+    },
+    "foundations-core-concepts-information": {
+      "prompt": "Qual característica a informação precisa ter para valer numa decisão?",
+      "options": [
+        "Ser o mais longo relatório possível",
+        "Relevância (e idealmente precisão/tempestividade)",
+        "Estar só na cabeça de quem resolveu",
+        "Ignorar a pergunta de negócio"
+      ],
+      "answer": 1,
+      "explain": "Informação responde a uma pergunta com contexto, precisão e relevância."
+    },
+    "foundations-core-concepts-knowledge": {
+      "prompt": "Qual a diferença prática entre relatório (informação) e saber o que fazer (conhecimento)?",
+      "options": [
+        "Não há diferença",
+        "Conhecimento aplica informação com experiência/padrão de ação",
+        "Relatório já é conhecimento automático",
+        "Conhecimento é só dado bruto"
+      ],
+      "answer": 1,
+      "explain": "Conhecimento = informação + experiência → regra de ação."
+    },
+    "foundations-core-concepts-systems": {
+      "prompt": "Por que olhar só o código às vezes falha ao consertar o sistema?",
+      "options": [
+        "Porque o sistema inclui pessoas, processos e dados além do software",
+        "Porque código nunca tem bug",
+        "Porque hardware não importa",
+        "Porque redes são irrelevantes"
+      ],
+      "answer": 0,
+      "explain": "SI é sociotécnico: partes interligadas com um objetivo."
+    },
+    "foundations-core-concepts-processes": {
+      "prompt": "O que você perde se pular o as-is e já pedir tela pronta?",
+      "options": [
+        "Nada — acelera a entrega",
+        "O entendimento do fluxo atual e dos problemas reais",
+        "Só documentação legal",
+        "Apenas o design visual"
+      ],
+      "answer": 1,
+      "explain": "As-is revela o processo real antes de desenhar o to-be."
+    },
+    "foundations-core-concepts-feedback": {
+      "prompt": "O que é feedback num ciclo de trabalho?",
+      "options": [
+        "Só elogio do gerente",
+        "Informação que volta e ajusta o próximo ciclo",
+        "Apagar os logs",
+        "Ignorar o usuário final"
+      ],
+      "answer": 1,
+      "explain": "Feedback fecha o loop e corrige o sistema."
+    },
+    "foundations-core-concepts-boundaries": {
+      "prompt": "Por que “faz tudo” costuma ser cheiro de fronteira mal definida?",
+      "options": [
+        "Porque o escopo/responsabilidade não está claro",
+        "Porque o time é grande demais",
+        "Porque não existe hardware",
+        "Porque Git não foi criado"
+      ],
+      "answer": 0,
+      "explain": "Fronteiras definem o que entra/sai do sistema e quem responde por quê."
+    },
+    "foundations-system-types-open-systems": {
+      "prompt": "Cite o que caracteriza um sistema aberto:",
+      "options": [
+        "Troca entrada/saída com o ambiente",
+        "Zero interação externa",
+        "Só hardware sem rede",
+        "Sem processos"
+      ],
+      "answer": 0,
+      "explain": "Sistemas abertos trocam matéria, energia ou informação com o ambiente."
+    },
+    "foundations-system-types-closed-systems": {
+      "prompt": "Por que tratar produção como sistema fechado gera surpresa no go-live?",
+      "options": [
+        "Porque o mundo real manda entradas que o modelo ignorou",
+        "Porque go-live não precisa de testes",
+        "Porque usuários não usam o sistema",
+        "Porque rede nunca falha"
+      ],
+      "answer": 0,
+      "explain": "Produção é aberta: usuários, integrações e falhas externas existem."
+    },
+    "foundations-system-types-sociotechnical-systems": {
+      "prompt": "Quando o problema não é o bug, e sim o jeito de trabalhar — o que está em jogo?",
+      "options": [
+        "Dimensão sociotécnica (pessoas + processo + tech)",
+        "Só o compilador",
+        "Só o CSS",
+        "Só o DNS"
+      ],
+      "answer": 0,
+      "explain": "Sistemas sociotécnicos unem tecnologia e organização."
+    },
+    "foundations-system-types-transaction-processing-systems": {
+      "prompt": "TPS é mais sobre…",
+      "options": [
+        "Registrar o agora (transações operacionais)",
+        "Analisar o trimestre estratégico",
+        "Desenhar UI de marketing",
+        "Treinar modelo de IA"
+      ],
+      "answer": 0,
+      "explain": "TPS captura e processa transações do dia a dia."
+    },
+    "foundations-system-types-management-information-systems": {
+      "prompt": "Por que um bom TPS não elimina a necessidade de MIS?",
+      "options": [
+        "MIS resume e informa gestão a partir dos dados operacionais",
+        "MIS substitui o banco de dados",
+        "MIS só serve para jogos",
+        "TPS já entrega estratégia sozinho"
+      ],
+      "answer": 0,
+      "explain": "TPS = operação; MIS = informação gerencial."
+    },
+    "foundations-system-types-decision-support-systems": {
+      "prompt": "Qual decisão exige cenário, não só relatório estático?",
+      "options": [
+        "Escolher entre opções com simulação/what-if (DSS)",
+        "Contar linhas de um CSV",
+        "Mudar a cor do botão",
+        "Reiniciar o roteador"
+      ],
+      "answer": 0,
+      "explain": "DSS apoia decisões semi-estruturadas com modelos e cenários."
+    },
+    "foundations-system-types-enterprise-systems": {
+      "prompt": "Qual risco de cada time ter sua própria planilha “oficial”?",
+      "options": [
+        "Versões divergentes e falta de fonte única da verdade",
+        "Mais segurança",
+        "Menos trabalho",
+        "Integração automática perfeita"
+      ],
+      "answer": 0,
+      "explain": "Sistemas empresariais buscam dados e processos integrados."
+    },
+    "foundations-information-system-components-hardware": {
+      "prompt": "Cite um limite de hardware que pode afetar uma entrega:",
+      "options": [
+        "CPU/RAM/disco insuficientes para a carga",
+        "Nome do repositório",
+        "Cor do logo",
+        "Idioma do README"
+      ],
+      "answer": 0,
+      "explain": "Hardware é um dos componentes clássicos de SI."
+    },
+    "foundations-information-system-components-software": {
+      "prompt": "Por que o sistema não é só o repositório Git?",
+      "options": [
+        "Inclui dados, pessoas, processos, rede e hardware em operação",
+        "Porque Git é illegal",
+        "Porque não existe branch main",
+        "Porque CSS não versiona"
+      ],
+      "answer": 0,
+      "explain": "Software é parte — não o sistema inteiro."
+    },
+    "foundations-information-system-components-data": {
+      "prompt": "O que acontece se o software estiver certo e o cadastro estiver sujo?",
+      "options": [
+        "Decisões e fluxos saem errados mesmo com código ok",
+        "Nada — software ignora dados",
+        "A rede corrige sozinha",
+        "O hardware limpa os dados"
+      ],
+      "answer": 0,
+      "explain": "Qualidade de dados é componente crítico."
+    },
+    "foundations-information-system-components-networks": {
+      "prompt": "O que quebra se a integração depender de rede e a rede cair?",
+      "options": [
+        "O fluxo ponta a ponta que usa essa integração",
+        "Só o tema visual",
+        "Nada — tudo é local",
+        "Apenas o mouse"
+      ],
+      "answer": 0,
+      "explain": "Redes conectam componentes e parceiros do SI."
+    },
+    "foundations-information-system-components-people": {
+      "prompt": "Por que pessoas são componente de SI?",
+      "options": [
+        "Operam, decidem e dão sentido ao sistema",
+        "Só atrapalham o deploy",
+        "Não interagem com dados",
+        "Podem ser substituídas por CSS"
+      ],
+      "answer": 0,
+      "explain": "Sem pessoas, o sistema não entrega valor."
+    },
+    "foundations-information-system-components-procedures": {
+      "prompt": "Qual passo do ciclo que ainda existe só na cabeça é um risco?",
+      "options": [
+        "Processo tácito — difícil de repetir, treinar e auditar",
+        "Processo documentado e versionado",
+        "Checklist compartilhado",
+        "Playbook revisado"
+      ],
+      "answer": 0,
+      "explain": "Processos explícitos tornam o SI repetível."
+    },
+    "foundations-information-system-components-governance": {
+      "prompt": "Quem pode dizer não a um deploy no seu contexto representa…",
+      "options": [
+        "Governança (regras, papéis e controles)",
+        "Só o designer",
+        "Só o DNS",
+        "Ninguém — deploy é sempre livre"
+      ],
+      "answer": 0,
+      "explain": "Governança define quem decide, audita e bloqueia riscos."
+    }
+  }
+}

@@ -1,0 +1,1379 @@
+{
+  "slug": "vibe-coding",
+  "title": "Vibe Coding",
+  "type": "skill",
+  "order": [
+    "lzHnwx_3gftRZbstk6INB",
+    "LkLQ8GjBXDuw1XsrE4Cjj",
+    "wr5ddjutC-fX_ixysTHaT",
+    "hzeEo8COf2l07iu5EdlFo",
+    "Xsl8mx6J182TxPPtNP471",
+    "MWhoqhNnBaoeCdN_8i15k",
+    "eX9-1I_hC2zwJNiBYXFu6",
+    "5WogJrcXhNXewsXzSAME7",
+    "Ubk4GN0Z4XlDJ3EbRXdxg",
+    "pfgsxuQ-D7dTMPNWKG9OY",
+    "GC4vVcOcFWE1RByD-sd4G",
+    "6GvIXEzWbSD8q6Qt-BsHP",
+    "0ZJrFxKo5HyD9OgzG5LWp",
+    "mHChjJd39ofwPBS-v_sQY",
+    "q5lkCO_uGmkcJopjltg8j",
+    "4bJRhuZzVc32x2Y0gGGrh",
+    "2omItZjkVFW9kMiNXdt-h",
+    "eMMFaVwsxY2tVE9uWz5qT"
+  ],
+  "nodes": {
+    "lzHnwx_3gftRZbstk6INB": {
+      "title": "What is vibe coding?",
+      "kind": "topic",
+      "summary": "“What is vibe coding?” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “What is vibe coding?” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “What is vibe coding?”",
+        "Nomear o risco se “What is vibe coding?” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “What is vibe coding?” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “What is vibe coding?” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “What is vibe coding?” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “What is vibe coding?”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “What is vibe coding?”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap vibe-coding, “What is vibe coding?” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “What is vibe coding?”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “What is vibe coding?”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Vibe coding tutorial: Build your first app with Claude Code",
+          "url": "https://roadmap.sh/vibe-coding/tutorial",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Vibe Coding Best Practices: How To Get Consistent Results",
+          "url": "https://roadmap.sh/vibe-coding/best-practices",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "The 10 Best Vibe Coding Tools in 2026: Our Choices",
+          "url": "https://roadmap.sh/vibe-coding/best-tools",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "LkLQ8GjBXDuw1XsrE4Cjj": {
+      "title": "The vibe coder mindset",
+      "kind": "topic",
+      "summary": "“The vibe coder mindset” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “The vibe coder mindset” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “The vibe coder mindset”",
+        "Nomear o risco se “The vibe coder mindset” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “The vibe coder mindset” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “The vibe coder mindset” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “The vibe coder mindset”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “The vibe coder mindset”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “The vibe coder mindset” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “The vibe coder mindset” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“The vibe coder mindset” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “The vibe coder mindset”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “The vibe coder mindset”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Vibe Coding Best Practices: How To Get Consistent Results",
+          "url": "https://roadmap.sh/vibe-coding/best-practices",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "The Unbearable Lightness of Coding",
+          "url": "https://towardsdatascience.com/the-unbearable-lightness-of-coding/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "5OWurmg41tI",
+          "title": "What is Vibe Coding?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=5OWurmg41tI",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "wr5ddjutC-fX_ixysTHaT": {
+      "title": "Claude Code",
+      "kind": "subtopic",
+      "summary": "“Claude Code” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Claude Code” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Claude Code”",
+        "Nomear o risco se “Claude Code” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Claude Code” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Claude Code” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Claude Code” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Claude Code” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Claude Code” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Claude Code”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Claude Code”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Claude Code Roadmap",
+          "url": "https://roadmap.sh/claude-code",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Claude Code Overview",
+          "url": "https://code.claude.com/docs/en/overview",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Vibe coding tutorial: Build your first app with Claude Code",
+          "url": "https://roadmap.sh/vibe-coding/tutorial",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Claude Code vs OpenCode: Which Coding Agent Fits You?",
+          "url": "https://roadmap.sh/claude-code/vs-opencode",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hzeEo8COf2l07iu5EdlFo": {
+      "title": "Gemini",
+      "kind": "subtopic",
+      "summary": "“Gemini” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Gemini” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Gemini”",
+        "Nomear o risco se “Gemini” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Gemini” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Gemini” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Gemini” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Gemini”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Gemini”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap vibe-coding, “Gemini” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Gemini”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Gemini”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Google Gemini",
+          "url": "https://gemini.google.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Google's Gemini Documentation",
+          "url": "https://workspace.google.com/solutions/ai/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "_fuimO6ErKI",
+          "title": "Welcome to the Gemini era",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=_fuimO6ErKI",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Xsl8mx6J182TxPPtNP471": {
+      "title": "Devin",
+      "kind": "subtopic",
+      "summary": "“Devin” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Devin” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Devin”",
+        "Nomear o risco se “Devin” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Devin” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Devin” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Devin” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Devin”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Devin”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap vibe-coding, “Devin” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Devin”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Devin”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Devin Docs",
+          "url": "https://docs.devin.ai/get-started/devin-intro",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "GFlFABWeqDc",
+          "title": "Devin AI Is the Future of Coding… Full Tutorial",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=GFlFABWeqDc",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "X533xEtOEDo",
+          "title": "Devin AI Tutorial - 2026 | How to Use Devin AI? (Step-by-step Guide)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=X533xEtOEDo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "MWhoqhNnBaoeCdN_8i15k": {
+      "title": "Grok Build",
+      "kind": "subtopic",
+      "summary": "“Grok Build” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Grok Build” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Grok Build”",
+        "Nomear o risco se “Grok Build” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Grok Build” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Grok Build” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Grok Build”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Grok Build”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Grok Build” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Grok Build” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Grok Build” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Grok Build”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Grok Build”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://docs.grok.com/build/agents-window/get-started/quickstart",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Terminal UI overview",
+          "url": "https://docs.grok.com/build/overview",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "3289vhOUdKA",
+          "title": "Cursor AI Tutorial for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=3289vhOUdKA",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "ocMOZpuAMw4",
+          "title": "Cursor Tutorial for Beginners (AI Code Editor)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=ocMOZpuAMw4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "eX9-1I_hC2zwJNiBYXFu6": {
+      "title": "v0",
+      "kind": "subtopic",
+      "summary": "“v0” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “v0” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “v0”",
+        "Nomear o risco se “v0” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “v0” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “v0” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “v0” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “v0” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “v0” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “v0”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “v0”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "v0",
+          "url": "https://v0.app/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Transforming how you work with v0 - Vercel",
+          "url": "https://vercel.com/blog/transforming-how-you-work-with-v0",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "cyFVtaLy-bA",
+          "title": "Build a fullstack app in 7 minutes with v0 (Figma to code)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=cyFVtaLy-bA",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "41SR07p243Q",
+          "title": "How To Use v0 by Vercel For Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=41SR07p243Q",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5WogJrcXhNXewsXzSAME7": {
+      "title": "Lovable",
+      "kind": "subtopic",
+      "summary": "“Lovable” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Lovable” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Lovable”",
+        "Nomear o risco se “Lovable” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Lovable” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Lovable” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Lovable”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Lovable”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Lovable” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Lovable” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Lovable” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Lovable”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Lovable”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Lovable",
+          "url": "https://lovable.dev",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "What is Lovable AI? A Deep Dive into the Builder | UI Bakery Blog",
+          "url": "https://uibakery.io/blog/what-is-lovable-ai",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "How I Built and Deployed an App in 2 days with Lovable, Supabase, and Netlify",
+          "url": "https://towardsdatascience.com/how-i-built-and-deployed-an-app-in-2-days-with-lovable-supabase-and-netlify/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "rqvtLxwMklo",
+          "title": "Master Lovable In 24 Minutes",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=rqvtLxwMklo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "mOak_imYmqU",
+          "title": "Master Lovable AI in 20 Minutes (NEW 2.0 UPDATE)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=mOak_imYmqU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Ubk4GN0Z4XlDJ3EbRXdxg": {
+      "title": "Copilot",
+      "kind": "subtopic",
+      "summary": "“Copilot” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Copilot” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Copilot”",
+        "Nomear o risco se “Copilot” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Copilot” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Copilot” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Copilot” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Copilot”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Copilot”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap vibe-coding, “Copilot” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Copilot”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Copilot”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GitHub Copilot Docs",
+          "url": "https://docs.github.com/en/copilot",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Tutorials",
+          "url": "https://docs.github.com/en/copilot/tutorials",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "n0NlxUyA7FI",
+          "title": "Getting started with GitHub Copilot | Tutorial",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=n0NlxUyA7FI",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "pfgsxuQ-D7dTMPNWKG9OY": {
+      "title": "Plan before you Code",
+      "kind": "topic",
+      "summary": "“Plan before you Code” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Plan before you Code” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Plan before you Code”",
+        "Nomear o risco se “Plan before you Code” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Plan before you Code” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Plan before you Code” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Plan before you Code” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Plan before you Code” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Plan before you Code” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Plan before you Code”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Plan before you Code”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "From vibe coding to vibe planning",
+          "url": "https://tessl.io/blog/from-vibe-coding-to-vibe-planning/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Advance Planning for AI Project Evaluation",
+          "url": "https://towardsdatascience.com/advance-planning-for-ai-project-evaluation/?utm_source=roadmap&utm_medium=Referral&utm_campaign=TDS+roadmap+integration",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "B4uD9z6i_IU",
+          "title": "Vibe Planning: The Smarter Way to Code with AI Agents",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=B4uD9z6i_IU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "GC4vVcOcFWE1RByD-sd4G": {
+      "title": "Tech Stack and Coding",
+      "kind": "topic",
+      "summary": "“Tech Stack and Coding” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Tech Stack and Coding” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Tech Stack and Coding”",
+        "Nomear o risco se “Tech Stack and Coding” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Tech Stack and Coding” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Tech Stack and Coding” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Tech Stack and Coding” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Tech Stack and Coding” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Tech Stack and Coding” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Tech Stack and Coding”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Tech Stack and Coding”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Web Frameworks 2026: Future-Proofing Enterprise Tech Stack - DEV Community",
+          "url": "https://dev.to/devin-rosario/web-frameworks-2026-future-proofing-enterprise-tech-stack-4l03",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "The 2025 Tech Stack Shake-Up: Why Next.js, Python and Postgres Are Taking Over - DEV Community",
+          "url": "https://dev.to/usman_awan/the-2025-tech-stack-shake-up-why-nextjs-python-postgres-are-taking-over-the-world-4d6p",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "TypeScript, Python, and the AI Feedback Loop Changing Software Development - GitHub Blog",
+          "url": "https://github.blog/news-insights/octoverse/typescript-python-and-the-ai-feedback-loop-changing-software-development/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6GvIXEzWbSD8q6Qt-BsHP": {
+      "title": "Prompting Best Practices",
+      "kind": "topic",
+      "summary": "“Prompting Best Practices” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Prompting Best Practices” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Prompting Best Practices”",
+        "Nomear o risco se “Prompting Best Practices” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Prompting Best Practices” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Prompting Best Practices” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Prompting Best Practices” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Prompting Best Practices” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Prompting Best Practices” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Prompting Best Practices”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Prompting Best Practices”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Prompt Engineering Roadmap",
+          "url": "https://roadmap.sh/prompt-engineering",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Vibe Coding Like A Pro",
+          "url": "https://leonnicholls.medium.com/vibe-coding-like-a-pro-de18aa1a0cce",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "How LLMs Work",
+          "url": "https://roadmap.sh/courses/how-llms-work",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "zYGDpG-pTho",
+          "title": "RAG vs Fine-Tuning vs Prompt Engineering: Optimizing AI Models",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=zYGDpG-pTho",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "oFtTodDCbkE",
+          "title": "7 Things AI Coding Agents Get Wrong (Because You Let Them)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=oFtTodDCbkE",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "0ZJrFxKo5HyD9OgzG5LWp": {
+      "title": "Context",
+      "kind": "topic",
+      "summary": "“Context” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Context” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Context”",
+        "Nomear o risco se “Context” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Context” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Context” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Context”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Context” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Context”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Context” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Context” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Context”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Context”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Effective context engineering for AI agents",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Context Engineering Best Practices for AI-Powered Dev Teams - Packmind",
+          "url": "https://packmind.com/context-engineering-ai-coding/context-engineering-best-practices/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Complete Guide to Context Engineering for Coding Agents - Latitude",
+          "url": "https://latitude.so/blog/context-engineering-guide-coding-agents",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mHChjJd39ofwPBS-v_sQY": {
+      "title": "Debugging",
+      "kind": "topic",
+      "summary": "“Debugging” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Debugging” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Debugging”",
+        "Nomear o risco se “Debugging” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Debugging” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Debugging” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Debugging” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Debugging”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Debugging”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap vibe-coding, “Debugging” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Debugging”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Debugging”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "10 Debugging Techniques and How AI Is Changing the Game - WeAreBrain",
+          "url": "https://wearebrain.com/blog/10-effective-debugging-techniques-for-developers/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "AI-First Debugging: Tools and Techniques for Faster Root Cause Analysis - LogRocket",
+          "url": "https://blog.logrocket.com/ai-debugging/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "2h8WSChA1-o",
+          "title": "Vibe Coding Debugging: The Only Tutorial You Need for 10X Fast Debugging",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=2h8WSChA1-o",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "q5lkCO_uGmkcJopjltg8j": {
+      "title": "Master Version Control",
+      "kind": "topic",
+      "summary": "“Master Version Control” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Master Version Control” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Master Version Control”",
+        "Nomear o risco se “Master Version Control” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Master Version Control” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Master Version Control” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Master Version Control” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Master Version Control” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Master Version Control” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Master Version Control”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Master Version Control”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Git Guardian: Why Version Control is Non-Negotiable in Vibe Coding",
+          "url": "https://verityai.co/blog/vibe-coding-version-control",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Version Control in the Age of AI - Tower Blog",
+          "url": "https://www.git-tower.com/blog/version-control-in-the-age-of-ai",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "qUE-nVUrpq4",
+          "title": "Vibe Coding Course 7 – Version Control Basics (Git)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=qUE-nVUrpq4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4bJRhuZzVc32x2Y0gGGrh": {
+      "title": "Testing",
+      "kind": "topic",
+      "summary": "“Testing” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Testing” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Testing”",
+        "Nomear o risco se “Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Testing” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Testing” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Testing” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Testing” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Test-Driven Development with AI - Builder.io",
+          "url": "https://www.builder.io/blog/test-driven-development-ai",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Stop Vibe Coding Your Unit Tests - Andy Gallagher",
+          "url": "https://www.andy-gallagher.com/blog/stop-vibe-coding-your-unit-tests/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2omItZjkVFW9kMiNXdt-h": {
+      "title": "Security Best Practices",
+      "kind": "topic",
+      "summary": "“Security Best Practices” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Security Best Practices” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Security Best Practices”",
+        "Nomear o risco se “Security Best Practices” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Security Best Practices” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Security Best Practices” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Security Best Practices” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Security Best Practices” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Security Best Practices” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Security Best Practices”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Security Best Practices”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Passing the Security Vibe Check: The Dangers of Vibe Coding",
+          "url": "https://www.databricks.com/blog/passing-security-vibe-check-dangers-vibe-coding",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "How to secure AI-coded (vibe coded) applications",
+          "url": "https://dev.to/zvone187/how-to-secure-ai-coded-vibe-coded-applications-18ge",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Vibe Coding Security: Risks and Best Practices - Legit Security",
+          "url": "https://www.legitsecurity.com/aspm-knowledge-base/vibe-coding-security",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "How LLMs Work",
+          "url": "https://roadmap.sh/courses/how-llms-work",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "eMMFaVwsxY2tVE9uWz5qT": {
+      "title": "Codex",
+      "kind": "subtopic",
+      "summary": "“Codex” no roadmap Vibe Coding. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Codex” em uma frase no contexto de Vibe Coding",
+        "Dar um exemplo concreto do seu ciclo com “Codex”",
+        "Nomear o risco se “Codex” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Codex” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Codex” (roadmap vibe-coding). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Codex”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Codex”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Codex” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Codex” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Codex” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Codex”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Codex”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Codex Docs",
+          "url": "https://developers.openai.com/codex",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Claude Code or Codex? How to Pick the Right AI Agent",
+          "url": "https://roadmap.sh/claude-code/vs-codex",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/vibe-coding",
+          "url": "https://roadmap.sh/vibe-coding"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "",
+          "title": "Codex Crash Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/playlist?list=PL4cUxeGkcC9iDBeA8IyR1IE1kl4w5IDEG",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=67%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T03:34:12.565795+00:00"
+}

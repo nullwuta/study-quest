@@ -1,0 +1,1551 @@
+{
+  "slug": "information-systems-m21g9",
+  "title": "Information Systems",
+  "sections": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "unlockedByDefault": true,
+      "topics": [
+        {
+          "id": "foundations-core-concepts",
+          "title": "Core Concepts",
+          "children": [
+            {
+              "id": "foundations-core-concepts-data",
+              "title": "Data"
+            },
+            {
+              "id": "foundations-core-concepts-information",
+              "title": "Information"
+            },
+            {
+              "id": "foundations-core-concepts-knowledge",
+              "title": "Knowledge"
+            },
+            {
+              "id": "foundations-core-concepts-systems",
+              "title": "Systems"
+            },
+            {
+              "id": "foundations-core-concepts-processes",
+              "title": "Processes"
+            },
+            {
+              "id": "foundations-core-concepts-feedback",
+              "title": "Feedback"
+            },
+            {
+              "id": "foundations-core-concepts-boundaries",
+              "title": "Boundaries"
+            }
+          ]
+        },
+        {
+          "id": "foundations-system-types",
+          "title": "System Types",
+          "children": [
+            {
+              "id": "foundations-system-types-open-systems",
+              "title": "Open Systems"
+            },
+            {
+              "id": "foundations-system-types-closed-systems",
+              "title": "Closed Systems"
+            },
+            {
+              "id": "foundations-system-types-sociotechnical-systems",
+              "title": "Sociotechnical Systems"
+            },
+            {
+              "id": "foundations-system-types-transaction-processing-systems",
+              "title": "Transaction Processing Systems"
+            },
+            {
+              "id": "foundations-system-types-management-information-systems",
+              "title": "Management Information Systems"
+            },
+            {
+              "id": "foundations-system-types-decision-support-systems",
+              "title": "Decision Support Systems"
+            },
+            {
+              "id": "foundations-system-types-enterprise-systems",
+              "title": "Enterprise Systems"
+            }
+          ]
+        },
+        {
+          "id": "foundations-information-system-components",
+          "title": "Information System Components",
+          "children": [
+            {
+              "id": "foundations-information-system-components-hardware",
+              "title": "Hardware"
+            },
+            {
+              "id": "foundations-information-system-components-software",
+              "title": "Software"
+            },
+            {
+              "id": "foundations-information-system-components-data",
+              "title": "Data"
+            },
+            {
+              "id": "foundations-information-system-components-networks",
+              "title": "Networks"
+            },
+            {
+              "id": "foundations-information-system-components-people",
+              "title": "People"
+            },
+            {
+              "id": "foundations-information-system-components-procedures",
+              "title": "Procedures"
+            },
+            {
+              "id": "foundations-information-system-components-governance",
+              "title": "Governance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organizational-context",
+      "title": "Organizational Context",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "organizational-context-business-fundamentals",
+          "title": "Business Fundamentals",
+          "children": [
+            {
+              "id": "organizational-context-business-fundamentals-organizational-structures",
+              "title": "Organizational Structures"
+            },
+            {
+              "id": "organizational-context-business-fundamentals-business-functions",
+              "title": "Business Functions"
+            },
+            {
+              "id": "organizational-context-business-fundamentals-business-processes",
+              "title": "Business Processes"
+            },
+            {
+              "id": "organizational-context-business-fundamentals-value-chains",
+              "title": "Value Chains"
+            },
+            {
+              "id": "organizational-context-business-fundamentals-stakeholders",
+              "title": "Stakeholders"
+            },
+            {
+              "id": "organizational-context-business-fundamentals-organizational-culture",
+              "title": "Organizational Culture"
+            },
+            {
+              "id": "organizational-context-business-fundamentals-competitive-strategy",
+              "title": "Competitive Strategy"
+            }
+          ]
+        },
+        {
+          "id": "organizational-context-process-analysis",
+          "title": "Process Analysis",
+          "children": [
+            {
+              "id": "organizational-context-process-analysis-process-mapping",
+              "title": "Process Mapping"
+            },
+            {
+              "id": "organizational-context-process-analysis-workflow-analysis",
+              "title": "Workflow Analysis"
+            },
+            {
+              "id": "organizational-context-process-analysis-process-modeling",
+              "title": "Process Modeling"
+            },
+            {
+              "id": "organizational-context-process-analysis-bottleneck-analysis",
+              "title": "Bottleneck Analysis"
+            },
+            {
+              "id": "organizational-context-process-analysis-performance-measures",
+              "title": "Performance Measures"
+            },
+            {
+              "id": "organizational-context-process-analysis-process-improvement",
+              "title": "Process Improvement"
+            },
+            {
+              "id": "organizational-context-process-analysis-business-process-management",
+              "title": "Business Process Management"
+            }
+          ]
+        },
+        {
+          "id": "organizational-context-requirements-discovery",
+          "title": "Requirements Discovery",
+          "children": [
+            {
+              "id": "organizational-context-requirements-discovery-stakeholder-interviews",
+              "title": "Stakeholder Interviews"
+            },
+            {
+              "id": "organizational-context-requirements-discovery-workshops",
+              "title": "Workshops"
+            },
+            {
+              "id": "organizational-context-requirements-discovery-surveys",
+              "title": "Surveys"
+            },
+            {
+              "id": "organizational-context-requirements-discovery-observation",
+              "title": "Observation"
+            },
+            {
+              "id": "organizational-context-requirements-discovery-document-analysis",
+              "title": "Document Analysis"
+            },
+            {
+              "id": "organizational-context-requirements-discovery-user-stories",
+              "title": "User Stories"
+            },
+            {
+              "id": "organizational-context-requirements-discovery-requirements-traceability",
+              "title": "Requirements Traceability"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-management",
+      "title": "Data Management",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "data-management-data-fundamentals",
+          "title": "Data Fundamentals",
+          "children": [
+            {
+              "id": "data-management-data-fundamentals-data-types",
+              "title": "Data Types"
+            },
+            {
+              "id": "data-management-data-fundamentals-data-models",
+              "title": "Data Models"
+            },
+            {
+              "id": "data-management-data-fundamentals-metadata",
+              "title": "Metadata"
+            },
+            {
+              "id": "data-management-data-fundamentals-data-quality",
+              "title": "Data Quality"
+            },
+            {
+              "id": "data-management-data-fundamentals-data-lifecycle",
+              "title": "Data Lifecycle"
+            },
+            {
+              "id": "data-management-data-fundamentals-data-ownership",
+              "title": "Data Ownership"
+            },
+            {
+              "id": "data-management-data-fundamentals-master-data",
+              "title": "Master Data"
+            }
+          ]
+        },
+        {
+          "id": "data-management-database-concepts",
+          "title": "Database Concepts",
+          "children": [
+            {
+              "id": "data-management-database-concepts-relational-databases",
+              "title": "Relational Databases"
+            },
+            {
+              "id": "data-management-database-concepts-tables-and-relationships",
+              "title": "Tables and Relationships"
+            },
+            {
+              "id": "data-management-database-concepts-keys-and-constraints",
+              "title": "Keys and Constraints"
+            },
+            {
+              "id": "data-management-database-concepts-normalization",
+              "title": "Normalization"
+            },
+            {
+              "id": "data-management-database-concepts-transactions",
+              "title": "Transactions"
+            },
+            {
+              "id": "data-management-database-concepts-indexes",
+              "title": "Indexes"
+            },
+            {
+              "id": "data-management-database-concepts-query-languages",
+              "title": "Query Languages"
+            }
+          ]
+        },
+        {
+          "id": "data-management-data-architecture",
+          "title": "Data Architecture",
+          "children": [
+            {
+              "id": "data-management-data-architecture-operational-databases",
+              "title": "Operational Databases"
+            },
+            {
+              "id": "data-management-data-architecture-data-warehouses",
+              "title": "Data Warehouses"
+            },
+            {
+              "id": "data-management-data-architecture-data-lakes",
+              "title": "Data Lakes"
+            },
+            {
+              "id": "data-management-data-architecture-data-integration",
+              "title": "Data Integration"
+            },
+            {
+              "id": "data-management-data-architecture-data-pipelines",
+              "title": "Data Pipelines"
+            },
+            {
+              "id": "data-management-data-architecture-data-governance",
+              "title": "Data Governance"
+            },
+            {
+              "id": "data-management-data-architecture-data-catalogs",
+              "title": "Data Catalogs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systems-analysis",
+      "title": "Systems Analysis",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "systems-analysis-analysis-techniques",
+          "title": "Analysis Techniques",
+          "children": [
+            {
+              "id": "systems-analysis-analysis-techniques-scope-definition",
+              "title": "Scope Definition"
+            },
+            {
+              "id": "systems-analysis-analysis-techniques-feasibility-analysis",
+              "title": "Feasibility Analysis"
+            },
+            {
+              "id": "systems-analysis-analysis-techniques-root-cause-analysis",
+              "title": "Root Cause Analysis"
+            },
+            {
+              "id": "systems-analysis-analysis-techniques-context-diagrams",
+              "title": "Context Diagrams"
+            },
+            {
+              "id": "systems-analysis-analysis-techniques-data-flow-diagrams",
+              "title": "Data Flow Diagrams"
+            },
+            {
+              "id": "systems-analysis-analysis-techniques-use-case-modeling",
+              "title": "Use Case Modeling"
+            },
+            {
+              "id": "systems-analysis-analysis-techniques-gap-analysis",
+              "title": "Gap Analysis"
+            }
+          ]
+        },
+        {
+          "id": "systems-analysis-requirements-engineering",
+          "title": "Requirements Engineering",
+          "children": [
+            {
+              "id": "systems-analysis-requirements-engineering-functional-requirements",
+              "title": "Functional Requirements"
+            },
+            {
+              "id": "systems-analysis-requirements-engineering-nonfunctional-requirements",
+              "title": "Nonfunctional Requirements"
+            },
+            {
+              "id": "systems-analysis-requirements-engineering-constraints",
+              "title": "Constraints"
+            },
+            {
+              "id": "systems-analysis-requirements-engineering-acceptance-criteria",
+              "title": "Acceptance Criteria"
+            },
+            {
+              "id": "systems-analysis-requirements-engineering-prioritization",
+              "title": "Prioritization"
+            },
+            {
+              "id": "systems-analysis-requirements-engineering-validation",
+              "title": "Validation"
+            },
+            {
+              "id": "systems-analysis-requirements-engineering-change-management",
+              "title": "Change Management"
+            }
+          ]
+        },
+        {
+          "id": "systems-analysis-systems-modeling",
+          "title": "Systems Modeling",
+          "children": [
+            {
+              "id": "systems-analysis-systems-modeling-entity-relationship-diagrams",
+              "title": "Entity Relationship Diagrams"
+            },
+            {
+              "id": "systems-analysis-systems-modeling-process-models",
+              "title": "Process Models"
+            },
+            {
+              "id": "systems-analysis-systems-modeling-state-diagrams",
+              "title": "State Diagrams"
+            },
+            {
+              "id": "systems-analysis-systems-modeling-sequence-diagrams",
+              "title": "Sequence Diagrams"
+            },
+            {
+              "id": "systems-analysis-systems-modeling-system-context-models",
+              "title": "System Context Models"
+            },
+            {
+              "id": "systems-analysis-systems-modeling-interface-models",
+              "title": "Interface Models"
+            },
+            {
+              "id": "systems-analysis-systems-modeling-architecture-views",
+              "title": "Architecture Views"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "system-design",
+      "title": "System Design",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "system-design-design-principles",
+          "title": "Design Principles",
+          "children": [
+            {
+              "id": "system-design-design-principles-modularity",
+              "title": "Modularity"
+            },
+            {
+              "id": "system-design-design-principles-abstraction",
+              "title": "Abstraction"
+            },
+            {
+              "id": "system-design-design-principles-cohesion",
+              "title": "Cohesion"
+            },
+            {
+              "id": "system-design-design-principles-coupling",
+              "title": "Coupling"
+            },
+            {
+              "id": "system-design-design-principles-scalability",
+              "title": "Scalability"
+            },
+            {
+              "id": "system-design-design-principles-reliability",
+              "title": "Reliability"
+            },
+            {
+              "id": "system-design-design-principles-maintainability",
+              "title": "Maintainability"
+            }
+          ]
+        },
+        {
+          "id": "system-design-architecture-patterns",
+          "title": "Architecture Patterns",
+          "children": [
+            {
+              "id": "system-design-architecture-patterns-client-server",
+              "title": "Client Server"
+            },
+            {
+              "id": "system-design-architecture-patterns-layered-architecture",
+              "title": "Layered Architecture"
+            },
+            {
+              "id": "system-design-architecture-patterns-service-oriented-architecture",
+              "title": "Service-Oriented Architecture"
+            },
+            {
+              "id": "system-design-architecture-patterns-microservices",
+              "title": "Microservices"
+            },
+            {
+              "id": "system-design-architecture-patterns-event-driven-architecture",
+              "title": "Event-Driven Architecture"
+            },
+            {
+              "id": "system-design-architecture-patterns-cloud-native-architecture",
+              "title": "Cloud-Native Architecture"
+            },
+            {
+              "id": "system-design-architecture-patterns-hybrid-architecture",
+              "title": "Hybrid Architecture"
+            }
+          ]
+        },
+        {
+          "id": "system-design-user-experience",
+          "title": "User Experience",
+          "children": [
+            {
+              "id": "system-design-user-experience-user-research",
+              "title": "User Research"
+            },
+            {
+              "id": "system-design-user-experience-personas",
+              "title": "Personas"
+            },
+            {
+              "id": "system-design-user-experience-information-architecture",
+              "title": "Information Architecture"
+            },
+            {
+              "id": "system-design-user-experience-interaction-design",
+              "title": "Interaction Design"
+            },
+            {
+              "id": "system-design-user-experience-accessibility",
+              "title": "Accessibility"
+            },
+            {
+              "id": "system-design-user-experience-prototyping",
+              "title": "Prototyping"
+            },
+            {
+              "id": "system-design-user-experience-usability-testing",
+              "title": "Usability Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "software-development",
+      "title": "Software Development",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "software-development-development-lifecycle",
+          "title": "Development Lifecycle",
+          "children": [
+            {
+              "id": "software-development-development-lifecycle-planning",
+              "title": "Planning"
+            },
+            {
+              "id": "software-development-development-lifecycle-analysis",
+              "title": "Analysis"
+            },
+            {
+              "id": "software-development-development-lifecycle-design",
+              "title": "Design"
+            },
+            {
+              "id": "software-development-development-lifecycle-implementation",
+              "title": "Implementation"
+            },
+            {
+              "id": "software-development-development-lifecycle-testing",
+              "title": "Testing"
+            },
+            {
+              "id": "software-development-development-lifecycle-deployment",
+              "title": "Deployment"
+            },
+            {
+              "id": "software-development-development-lifecycle-maintenance",
+              "title": "Maintenance"
+            }
+          ]
+        },
+        {
+          "id": "software-development-development-practices",
+          "title": "Development Practices",
+          "children": [
+            {
+              "id": "software-development-development-practices-version-control",
+              "title": "Version Control"
+            },
+            {
+              "id": "software-development-development-practices-code-reviews",
+              "title": "Code Reviews"
+            },
+            {
+              "id": "software-development-development-practices-continuous-integration",
+              "title": "Continuous Integration"
+            },
+            {
+              "id": "software-development-development-practices-continuous-delivery",
+              "title": "Continuous Delivery"
+            },
+            {
+              "id": "software-development-development-practices-agile-methods",
+              "title": "Agile Methods"
+            },
+            {
+              "id": "software-development-development-practices-devops-practices",
+              "title": "DevOps Practices"
+            },
+            {
+              "id": "software-development-development-practices-documentation",
+              "title": "Documentation"
+            }
+          ]
+        },
+        {
+          "id": "software-development-application-integration",
+          "title": "Application Integration",
+          "children": [
+            {
+              "id": "software-development-application-integration-application-programming-interfaces",
+              "title": "Application Programming Interfaces"
+            },
+            {
+              "id": "software-development-application-integration-message-queues",
+              "title": "Message Queues"
+            },
+            {
+              "id": "software-development-application-integration-event-streams",
+              "title": "Event Streams"
+            },
+            {
+              "id": "software-development-application-integration-data-exchange-formats",
+              "title": "Data Exchange Formats"
+            },
+            {
+              "id": "software-development-application-integration-identity-integration",
+              "title": "Identity Integration"
+            },
+            {
+              "id": "software-development-application-integration-service-contracts",
+              "title": "Service Contracts"
+            },
+            {
+              "id": "software-development-application-integration-integration-testing",
+              "title": "Integration Testing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "infrastructure-computing-platforms",
+          "title": "Computing Platforms",
+          "children": [
+            {
+              "id": "infrastructure-computing-platforms-operating-systems",
+              "title": "Operating Systems"
+            },
+            {
+              "id": "infrastructure-computing-platforms-servers",
+              "title": "Servers"
+            },
+            {
+              "id": "infrastructure-computing-platforms-virtual-machines",
+              "title": "Virtual Machines"
+            },
+            {
+              "id": "infrastructure-computing-platforms-containers",
+              "title": "Containers"
+            },
+            {
+              "id": "infrastructure-computing-platforms-storage-systems",
+              "title": "Storage Systems"
+            },
+            {
+              "id": "infrastructure-computing-platforms-cloud-platforms",
+              "title": "Cloud Platforms"
+            },
+            {
+              "id": "infrastructure-computing-platforms-edge-computing",
+              "title": "Edge Computing"
+            }
+          ]
+        },
+        {
+          "id": "infrastructure-networks",
+          "title": "Networks",
+          "children": [
+            {
+              "id": "infrastructure-networks-network-models",
+              "title": "Network Models"
+            },
+            {
+              "id": "infrastructure-networks-routing",
+              "title": "Routing"
+            },
+            {
+              "id": "infrastructure-networks-switching",
+              "title": "Switching"
+            },
+            {
+              "id": "infrastructure-networks-wireless-networks",
+              "title": "Wireless Networks"
+            },
+            {
+              "id": "infrastructure-networks-network-services",
+              "title": "Network Services"
+            },
+            {
+              "id": "infrastructure-networks-network-monitoring",
+              "title": "Network Monitoring"
+            },
+            {
+              "id": "infrastructure-networks-connectivity-planning",
+              "title": "Connectivity Planning"
+            }
+          ]
+        },
+        {
+          "id": "infrastructure-cloud-services",
+          "title": "Cloud Services",
+          "children": [
+            {
+              "id": "infrastructure-cloud-services-infrastructure-services",
+              "title": "Infrastructure Services"
+            },
+            {
+              "id": "infrastructure-cloud-services-platform-services",
+              "title": "Platform Services"
+            },
+            {
+              "id": "infrastructure-cloud-services-software-services",
+              "title": "Software Services"
+            },
+            {
+              "id": "infrastructure-cloud-services-cloud-deployment-models",
+              "title": "Cloud Deployment Models"
+            },
+            {
+              "id": "infrastructure-cloud-services-resource-provisioning",
+              "title": "Resource Provisioning"
+            },
+            {
+              "id": "infrastructure-cloud-services-cost-management",
+              "title": "Cost Management"
+            },
+            {
+              "id": "infrastructure-cloud-services-service-level-agreements",
+              "title": "Service-Level Agreements"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "security-and-privacy",
+      "title": "Security and Privacy",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "security-and-privacy-security-fundamentals",
+          "title": "Security Fundamentals",
+          "children": [
+            {
+              "id": "security-and-privacy-security-fundamentals-confidentiality",
+              "title": "Confidentiality"
+            },
+            {
+              "id": "security-and-privacy-security-fundamentals-integrity",
+              "title": "Integrity"
+            },
+            {
+              "id": "security-and-privacy-security-fundamentals-availability",
+              "title": "Availability"
+            },
+            {
+              "id": "security-and-privacy-security-fundamentals-identity-management",
+              "title": "Identity Management"
+            },
+            {
+              "id": "security-and-privacy-security-fundamentals-access-control",
+              "title": "Access Control"
+            },
+            {
+              "id": "security-and-privacy-security-fundamentals-encryption",
+              "title": "Encryption"
+            },
+            {
+              "id": "security-and-privacy-security-fundamentals-security-awareness",
+              "title": "Security Awareness"
+            }
+          ]
+        },
+        {
+          "id": "security-and-privacy-risk-management",
+          "title": "Risk Management",
+          "children": [
+            {
+              "id": "security-and-privacy-risk-management-threat-identification",
+              "title": "Threat Identification"
+            },
+            {
+              "id": "security-and-privacy-risk-management-vulnerability-assessment",
+              "title": "Vulnerability Assessment"
+            },
+            {
+              "id": "security-and-privacy-risk-management-risk-analysis",
+              "title": "Risk Analysis"
+            },
+            {
+              "id": "security-and-privacy-risk-management-risk-treatment",
+              "title": "Risk Treatment"
+            },
+            {
+              "id": "security-and-privacy-risk-management-security-controls",
+              "title": "Security Controls"
+            },
+            {
+              "id": "security-and-privacy-risk-management-incident-response",
+              "title": "Incident Response"
+            },
+            {
+              "id": "security-and-privacy-risk-management-business-continuity",
+              "title": "Business Continuity"
+            }
+          ]
+        },
+        {
+          "id": "security-and-privacy-privacy-and-compliance",
+          "title": "Privacy and Compliance",
+          "children": [
+            {
+              "id": "security-and-privacy-privacy-and-compliance-privacy-principles",
+              "title": "Privacy Principles"
+            },
+            {
+              "id": "security-and-privacy-privacy-and-compliance-data-protection",
+              "title": "Data Protection"
+            },
+            {
+              "id": "security-and-privacy-privacy-and-compliance-consent-management",
+              "title": "Consent Management"
+            },
+            {
+              "id": "security-and-privacy-privacy-and-compliance-records-retention",
+              "title": "Records Retention"
+            },
+            {
+              "id": "security-and-privacy-privacy-and-compliance-regulatory-requirements",
+              "title": "Regulatory Requirements"
+            },
+            {
+              "id": "security-and-privacy-privacy-and-compliance-audit-readiness",
+              "title": "Audit Readiness"
+            },
+            {
+              "id": "security-and-privacy-privacy-and-compliance-ethical-data-use",
+              "title": "Ethical Data Use"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enterprise-systems",
+      "title": "Enterprise Systems",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "enterprise-systems-enterprise-applications",
+          "title": "Enterprise Applications",
+          "children": [
+            {
+              "id": "enterprise-systems-enterprise-applications-enterprise-resource-planning",
+              "title": "Enterprise Resource Planning"
+            },
+            {
+              "id": "enterprise-systems-enterprise-applications-customer-relationship-management",
+              "title": "Customer Relationship Management"
+            },
+            {
+              "id": "enterprise-systems-enterprise-applications-supply-chain-management",
+              "title": "Supply Chain Management"
+            },
+            {
+              "id": "enterprise-systems-enterprise-applications-human-resource-systems",
+              "title": "Human Resource Systems"
+            },
+            {
+              "id": "enterprise-systems-enterprise-applications-content-management-systems",
+              "title": "Content Management Systems"
+            },
+            {
+              "id": "enterprise-systems-enterprise-applications-collaboration-platforms",
+              "title": "Collaboration Platforms"
+            },
+            {
+              "id": "enterprise-systems-enterprise-applications-service-management-systems",
+              "title": "Service Management Systems"
+            }
+          ]
+        },
+        {
+          "id": "enterprise-systems-enterprise-architecture",
+          "title": "Enterprise Architecture",
+          "children": [
+            {
+              "id": "enterprise-systems-enterprise-architecture-business-architecture",
+              "title": "Business Architecture"
+            },
+            {
+              "id": "enterprise-systems-enterprise-architecture-data-architecture",
+              "title": "Data Architecture"
+            },
+            {
+              "id": "enterprise-systems-enterprise-architecture-application-architecture",
+              "title": "Application Architecture"
+            },
+            {
+              "id": "enterprise-systems-enterprise-architecture-technology-architecture",
+              "title": "Technology Architecture"
+            },
+            {
+              "id": "enterprise-systems-enterprise-architecture-architecture-principles",
+              "title": "Architecture Principles"
+            },
+            {
+              "id": "enterprise-systems-enterprise-architecture-capability-mapping",
+              "title": "Capability Mapping"
+            },
+            {
+              "id": "enterprise-systems-enterprise-architecture-architecture-governance",
+              "title": "Architecture Governance"
+            }
+          ]
+        },
+        {
+          "id": "enterprise-systems-enterprise-integration",
+          "title": "Enterprise Integration",
+          "children": [
+            {
+              "id": "enterprise-systems-enterprise-integration-system-interoperability",
+              "title": "System Interoperability"
+            },
+            {
+              "id": "enterprise-systems-enterprise-integration-shared-data-services",
+              "title": "Shared Data Services"
+            },
+            {
+              "id": "enterprise-systems-enterprise-integration-enterprise-service-bus",
+              "title": "Enterprise Service Bus"
+            },
+            {
+              "id": "enterprise-systems-enterprise-integration-api-management",
+              "title": "API Management"
+            },
+            {
+              "id": "enterprise-systems-enterprise-integration-identity-federation",
+              "title": "Identity Federation"
+            },
+            {
+              "id": "enterprise-systems-enterprise-integration-legacy-integration",
+              "title": "Legacy Integration"
+            },
+            {
+              "id": "enterprise-systems-enterprise-integration-integration-governance",
+              "title": "Integration Governance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "analytics-and-decision-support",
+      "title": "Analytics and Decision Support",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "analytics-and-decision-support-business-intelligence",
+          "title": "Business Intelligence",
+          "children": [
+            {
+              "id": "analytics-and-decision-support-business-intelligence-reporting",
+              "title": "Reporting"
+            },
+            {
+              "id": "analytics-and-decision-support-business-intelligence-dashboards",
+              "title": "Dashboards"
+            },
+            {
+              "id": "analytics-and-decision-support-business-intelligence-key-performance-indicators",
+              "title": "Key Performance Indicators"
+            },
+            {
+              "id": "analytics-and-decision-support-business-intelligence-data-visualization",
+              "title": "Data Visualization"
+            },
+            {
+              "id": "analytics-and-decision-support-business-intelligence-olap",
+              "title": "OLAP"
+            },
+            {
+              "id": "analytics-and-decision-support-business-intelligence-self-service-analytics",
+              "title": "Self-Service Analytics"
+            },
+            {
+              "id": "analytics-and-decision-support-business-intelligence-performance-monitoring",
+              "title": "Performance Monitoring"
+            }
+          ]
+        },
+        {
+          "id": "analytics-and-decision-support-decision-support",
+          "title": "Decision Support",
+          "children": [
+            {
+              "id": "analytics-and-decision-support-decision-support-decision-models",
+              "title": "Decision Models"
+            },
+            {
+              "id": "analytics-and-decision-support-decision-support-scenario-analysis",
+              "title": "Scenario Analysis"
+            },
+            {
+              "id": "analytics-and-decision-support-decision-support-forecasting",
+              "title": "Forecasting"
+            },
+            {
+              "id": "analytics-and-decision-support-decision-support-optimization",
+              "title": "Optimization"
+            },
+            {
+              "id": "analytics-and-decision-support-decision-support-decision-trees",
+              "title": "Decision Trees"
+            },
+            {
+              "id": "analytics-and-decision-support-decision-support-expert-systems",
+              "title": "Expert Systems"
+            },
+            {
+              "id": "analytics-and-decision-support-decision-support-decision-governance",
+              "title": "Decision Governance"
+            }
+          ]
+        },
+        {
+          "id": "analytics-and-decision-support-artificial-intelligence",
+          "title": "Artificial Intelligence",
+          "children": [
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-machine-learning",
+              "title": "Machine Learning"
+            },
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-natural-language-processing",
+              "title": "Natural Language Processing"
+            },
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-generative-ai",
+              "title": "Generative AI"
+            },
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-predictive-analytics",
+              "title": "Predictive Analytics"
+            },
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-model-evaluation",
+              "title": "Model Evaluation"
+            },
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-responsible-ai",
+              "title": "Responsible AI"
+            },
+            {
+              "id": "analytics-and-decision-support-artificial-intelligence-ai-governance",
+              "title": "AI Governance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "project-and-service-management",
+      "title": "Project and Service Management",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "project-and-service-management-project-management",
+          "title": "Project Management",
+          "children": [
+            {
+              "id": "project-and-service-management-project-management-project-scope",
+              "title": "Project Scope"
+            },
+            {
+              "id": "project-and-service-management-project-management-work-breakdown-structures",
+              "title": "Work Breakdown Structures"
+            },
+            {
+              "id": "project-and-service-management-project-management-scheduling",
+              "title": "Scheduling"
+            },
+            {
+              "id": "project-and-service-management-project-management-budgeting",
+              "title": "Budgeting"
+            },
+            {
+              "id": "project-and-service-management-project-management-risk-management",
+              "title": "Risk Management"
+            },
+            {
+              "id": "project-and-service-management-project-management-stakeholder-management",
+              "title": "Stakeholder Management"
+            },
+            {
+              "id": "project-and-service-management-project-management-project-evaluation",
+              "title": "Project Evaluation"
+            }
+          ]
+        },
+        {
+          "id": "project-and-service-management-agile-delivery",
+          "title": "Agile Delivery",
+          "children": [
+            {
+              "id": "project-and-service-management-agile-delivery-scrum",
+              "title": "Scrum"
+            },
+            {
+              "id": "project-and-service-management-agile-delivery-kanban",
+              "title": "Kanban"
+            },
+            {
+              "id": "project-and-service-management-agile-delivery-iteration-planning",
+              "title": "Iteration Planning"
+            },
+            {
+              "id": "project-and-service-management-agile-delivery-backlog-management",
+              "title": "Backlog Management"
+            },
+            {
+              "id": "project-and-service-management-agile-delivery-retrospectives",
+              "title": "Retrospectives"
+            },
+            {
+              "id": "project-and-service-management-agile-delivery-product-ownership",
+              "title": "Product Ownership"
+            },
+            {
+              "id": "project-and-service-management-agile-delivery-delivery-metrics",
+              "title": "Delivery Metrics"
+            }
+          ]
+        },
+        {
+          "id": "project-and-service-management-it-service-management",
+          "title": "IT Service Management",
+          "children": [
+            {
+              "id": "project-and-service-management-it-service-management-service-strategy",
+              "title": "Service Strategy"
+            },
+            {
+              "id": "project-and-service-management-it-service-management-service-design",
+              "title": "Service Design"
+            },
+            {
+              "id": "project-and-service-management-it-service-management-service-transition",
+              "title": "Service Transition"
+            },
+            {
+              "id": "project-and-service-management-it-service-management-service-operation",
+              "title": "Service Operation"
+            },
+            {
+              "id": "project-and-service-management-it-service-management-incident-management",
+              "title": "Incident Management"
+            },
+            {
+              "id": "project-and-service-management-it-service-management-problem-management",
+              "title": "Problem Management"
+            },
+            {
+              "id": "project-and-service-management-it-service-management-change-enablement",
+              "title": "Change Enablement"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "implementation-and-operations",
+      "title": "Implementation and Operations",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "implementation-and-operations-system-implementation",
+          "title": "System Implementation",
+          "children": [
+            {
+              "id": "implementation-and-operations-system-implementation-solution-configuration",
+              "title": "Solution Configuration"
+            },
+            {
+              "id": "implementation-and-operations-system-implementation-data-migration",
+              "title": "Data Migration"
+            },
+            {
+              "id": "implementation-and-operations-system-implementation-user-acceptance-testing",
+              "title": "User Acceptance Testing"
+            },
+            {
+              "id": "implementation-and-operations-system-implementation-deployment-planning",
+              "title": "Deployment Planning"
+            },
+            {
+              "id": "implementation-and-operations-system-implementation-cutover-strategies",
+              "title": "Cutover Strategies"
+            },
+            {
+              "id": "implementation-and-operations-system-implementation-user-training",
+              "title": "User Training"
+            },
+            {
+              "id": "implementation-and-operations-system-implementation-adoption-support",
+              "title": "Adoption Support"
+            }
+          ]
+        },
+        {
+          "id": "implementation-and-operations-system-operations",
+          "title": "System Operations",
+          "children": [
+            {
+              "id": "implementation-and-operations-system-operations-monitoring",
+              "title": "Monitoring"
+            },
+            {
+              "id": "implementation-and-operations-system-operations-capacity-planning",
+              "title": "Capacity Planning"
+            },
+            {
+              "id": "implementation-and-operations-system-operations-backup-and-recovery",
+              "title": "Backup and Recovery"
+            },
+            {
+              "id": "implementation-and-operations-system-operations-patch-management",
+              "title": "Patch Management"
+            },
+            {
+              "id": "implementation-and-operations-system-operations-configuration-management",
+              "title": "Configuration Management"
+            },
+            {
+              "id": "implementation-and-operations-system-operations-service-desk",
+              "title": "Service Desk"
+            },
+            {
+              "id": "implementation-and-operations-system-operations-operational-documentation",
+              "title": "Operational Documentation"
+            }
+          ]
+        },
+        {
+          "id": "implementation-and-operations-reliability-engineering",
+          "title": "Reliability Engineering",
+          "children": [
+            {
+              "id": "implementation-and-operations-reliability-engineering-availability-objectives",
+              "title": "Availability Objectives"
+            },
+            {
+              "id": "implementation-and-operations-reliability-engineering-resilience",
+              "title": "Resilience"
+            },
+            {
+              "id": "implementation-and-operations-reliability-engineering-fault-tolerance",
+              "title": "Fault Tolerance"
+            },
+            {
+              "id": "implementation-and-operations-reliability-engineering-disaster-recovery",
+              "title": "Disaster Recovery"
+            },
+            {
+              "id": "implementation-and-operations-reliability-engineering-observability",
+              "title": "Observability"
+            },
+            {
+              "id": "implementation-and-operations-reliability-engineering-service-level-objectives",
+              "title": "Service-Level Objectives"
+            },
+            {
+              "id": "implementation-and-operations-reliability-engineering-post-incident-reviews",
+              "title": "Post-Incident Reviews"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "governance-and-strategy",
+      "title": "Governance and Strategy",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "governance-and-strategy-it-governance",
+          "title": "IT Governance",
+          "children": [
+            {
+              "id": "governance-and-strategy-it-governance-decision-rights",
+              "title": "Decision Rights"
+            },
+            {
+              "id": "governance-and-strategy-it-governance-policy-management",
+              "title": "Policy Management"
+            },
+            {
+              "id": "governance-and-strategy-it-governance-control-frameworks",
+              "title": "Control Frameworks"
+            },
+            {
+              "id": "governance-and-strategy-it-governance-performance-oversight",
+              "title": "Performance Oversight"
+            },
+            {
+              "id": "governance-and-strategy-it-governance-portfolio-management",
+              "title": "Portfolio Management"
+            },
+            {
+              "id": "governance-and-strategy-it-governance-vendor-management",
+              "title": "Vendor Management"
+            },
+            {
+              "id": "governance-and-strategy-it-governance-assurance",
+              "title": "Assurance"
+            }
+          ]
+        },
+        {
+          "id": "governance-and-strategy-digital-strategy",
+          "title": "Digital Strategy",
+          "children": [
+            {
+              "id": "governance-and-strategy-digital-strategy-strategic-alignment",
+              "title": "Strategic Alignment"
+            },
+            {
+              "id": "governance-and-strategy-digital-strategy-digital-transformation",
+              "title": "Digital Transformation"
+            },
+            {
+              "id": "governance-and-strategy-digital-strategy-technology-roadmaps",
+              "title": "Technology Roadmaps"
+            },
+            {
+              "id": "governance-and-strategy-digital-strategy-innovation-management",
+              "title": "Innovation Management"
+            },
+            {
+              "id": "governance-and-strategy-digital-strategy-investment-planning",
+              "title": "Investment Planning"
+            },
+            {
+              "id": "governance-and-strategy-digital-strategy-benefits-realization",
+              "title": "Benefits Realization"
+            },
+            {
+              "id": "governance-and-strategy-digital-strategy-change-leadership",
+              "title": "Change Leadership"
+            }
+          ]
+        },
+        {
+          "id": "governance-and-strategy-ethics-and-sustainability",
+          "title": "Ethics and Sustainability",
+          "children": [
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-responsible-technology",
+              "title": "Responsible Technology"
+            },
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-algorithmic-fairness",
+              "title": "Algorithmic Fairness"
+            },
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-digital-accessibility",
+              "title": "Digital Accessibility"
+            },
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-environmental-impact",
+              "title": "Environmental Impact"
+            },
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-sustainable-procurement",
+              "title": "Sustainable Procurement"
+            },
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-workforce-impacts",
+              "title": "Workforce Impacts"
+            },
+            {
+              "id": "governance-and-strategy-ethics-and-sustainability-professional-conduct",
+              "title": "Professional Conduct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "advanced-topics",
+      "title": "Advanced Topics",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "advanced-topics-research-and-evaluation",
+          "title": "Research and Evaluation",
+          "children": [
+            {
+              "id": "advanced-topics-research-and-evaluation-research-design",
+              "title": "Research Design"
+            },
+            {
+              "id": "advanced-topics-research-and-evaluation-case-studies",
+              "title": "Case Studies"
+            },
+            {
+              "id": "advanced-topics-research-and-evaluation-surveys-and-experiments",
+              "title": "Surveys and Experiments"
+            },
+            {
+              "id": "advanced-topics-research-and-evaluation-system-evaluation",
+              "title": "System Evaluation"
+            },
+            {
+              "id": "advanced-topics-research-and-evaluation-technology-adoption",
+              "title": "Technology Adoption"
+            },
+            {
+              "id": "advanced-topics-research-and-evaluation-impact-assessment",
+              "title": "Impact Assessment"
+            },
+            {
+              "id": "advanced-topics-research-and-evaluation-evidence-based-practice",
+              "title": "Evidence-Based Practice"
+            }
+          ]
+        },
+        {
+          "id": "advanced-topics-emerging-systems",
+          "title": "Emerging Systems",
+          "children": [
+            {
+              "id": "advanced-topics-emerging-systems-internet-of-things",
+              "title": "Internet of Things"
+            },
+            {
+              "id": "advanced-topics-emerging-systems-digital-twins",
+              "title": "Digital Twins"
+            },
+            {
+              "id": "advanced-topics-emerging-systems-blockchain-applications",
+              "title": "Blockchain Applications"
+            },
+            {
+              "id": "advanced-topics-emerging-systems-autonomous-systems",
+              "title": "Autonomous Systems"
+            },
+            {
+              "id": "advanced-topics-emerging-systems-spatial-computing",
+              "title": "Spatial Computing"
+            },
+            {
+              "id": "advanced-topics-emerging-systems-quantum-information-systems",
+              "title": "Quantum Information Systems"
+            },
+            {
+              "id": "advanced-topics-emerging-systems-human-centered-ai",
+              "title": "Human-Centered AI"
+            }
+          ]
+        },
+        {
+          "id": "advanced-topics-capstone-practice",
+          "title": "Capstone Practice",
+          "children": [
+            {
+              "id": "advanced-topics-capstone-practice-problem-framing",
+              "title": "Problem Framing"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-stakeholder-analysis",
+              "title": "Stakeholder Analysis"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-solution-proposal",
+              "title": "Solution Proposal"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-prototype-development",
+              "title": "Prototype Development"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-evaluation-plan",
+              "title": "Evaluation Plan"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-implementation-roadmap",
+              "title": "Implementation Roadmap"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-presentation-and-reflection",
+              "title": "Presentation and Reflection"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-business-analysis",
+              "title": "Business Analysis"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-database-management",
+              "title": "Database Management"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-cybersecurity",
+              "title": "Cybersecurity"
+            },
+            {
+              "id": "advanced-topics-capstone-practice-data-analytics",
+              "title": "Data Analytics"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "syncedAt": "2026-12-16T20:56:31.111480+00:00",
+  "sourceTitle": "Information Systems",
+  "term": "information system"
+}

@@ -1,0 +1,446 @@
+{
+  "sectionId": "infrastructure",
+  "nodes": {
+    "infrastructure-computing-platforms-operating-systems": {
+      "summary": "O sistema operacional é o software de base que gerencia processador, memória, disco, dispositivos e permissões, e oferece serviços comuns aos programas. Sem ele, cada aplicação teria de falar direto com o hardware. Escolher e manter o SO certo define ciclo de atualização, contas de usuário e o que pode ou não rodar na máquina.",
+      "learn": [
+        "Identificar o papel do SO: recursos, processos, arquivos e permissões",
+        "Relacionar a escolha do SO com o tipo de carga e com o ciclo de patches",
+        "Verificar serviço, usuário e atualização pendente antes de culpar o aplicativo"
+      ],
+      "example": "Os totens de senha do aeroporto rodavam um Windows antigo sem atualização. Depois da troca para a imagem corporativa, a impressora de senhas parou: faltava o driver no novo SO e a conta do totem não tinha permissão na pasta da fila. O suporte corrigiu driver e política, não o layout da tela de senha.",
+      "jobBridge": "No próximo chamado de “o sistema não abre”, confira versão do SO, permissão da conta e atualização pendente antes de alterar o aplicativo de negócio.",
+      "check": "Por que a impressora de senhas do totem falhou depois da troca do sistema operacional?",
+      "quiz": {
+        "prompt": "Após atualizar o SO do totem, a tela de senha abre, mas a impressora não imprime. O que o sistema operacional tem a ver com isso?",
+        "correct": "O SO gerencia driver, permissão e fila; sem isso o programa não alcança o dispositivo",
+        "wrong": [
+          "Trocar o layout da tela de senha, porque driver e permissão são detalhe da aplicação",
+          "Reinstalar só o navegador do totem, sem olhar a conta nem o driver",
+          "Ignorar a imagem nova do SO e culpar apenas o cabo de rede da impressora"
+        ],
+        "explain": "O SO medeia hardware e programas. Driver e permissão são serviços do sistema, não detalhe cosmético da aplicação."
+      }
+    },
+    "infrastructure-computing-platforms-servers": {
+      "summary": "Um servidor é o computador ou o software que oferece dado, recurso ou serviço a outros computadores, os clientes. Essa relação é o modelo cliente-servidor: o cliente pede, o servidor responde. Arquivo, impressão, aplicação e banco costumam morar em papéis de servidor distintos, com capacidade e disponibilidade pensadas para muitos clientes ao mesmo tempo.",
+      "learn": [
+        "Distinguir o papel do servidor e o do cliente no fluxo do serviço",
+        "Relacionar o tipo de servidor com o recurso compartilhado: arquivo, impressão, aplicação ou dado",
+        "Avaliar se o serviço aguenta vários clientes simultâneos e o que acontece se o servidor cair"
+      ],
+      "example": "Na clínica Horizonte, as recepcionistas abrem prontuário no navegador. O servidor de aplicação atende as estações; o de arquivos guarda os PDFs de exame. Quando o servidor de arquivos reinicia sem aviso, o prontuário abre, mas o anexo some. O problema não era o PC da recepção: era o papel daquele servidor.",
+      "jobBridge": "No próximo mapa de sistemas, escreva qual máquina ou serviço é servidor, quem são os clientes e qual recurso cada cliente pede.",
+      "check": "Por que o prontuário abria e o PDF de exame sumia quando o servidor de arquivos da clínica reiniciou?",
+      "quiz": {
+        "prompt": "As estações da clínica pedem página ao servidor de aplicação e PDF ao servidor de arquivos. O que caracteriza o servidor nesse arranjo?",
+        "correct": "Ele oferece um recurso compartilhado aos clientes; se o papel de arquivos cai, o anexo deixa de ser servido",
+        "wrong": [
+          "Qualquer notebook da recepção, mesmo sem atender pedido de outra estação",
+          "O navegador da recepcionista, que só exibe a página e não guarda o PDF",
+          "O cabo da sala, que transporta o quadro mas não oferece o arquivo de exame"
+        ],
+        "explain": "No modelo cliente-servidor, o servidor presta o serviço. Cada papel — aplicação, arquivo — atende um pedido diferente do cliente."
+      }
+    },
+    "infrastructure-computing-platforms-virtual-machines": {
+      "summary": "Uma máquina virtual emula um computador completo: processador, memória, disco e um sistema operacional próprio, isolado das outras VMs pelo hipervisor. Várias VMs cabem no mesmo hardware físico, cada uma com seu SO e seu ciclo de patch. VM não é container: ela carrega um sistema inteiro, não só o espaço de usuário de um aplicativo.",
+      "learn": [
+        "Explicar que a VM apresenta um computador virtual com SO próprio",
+        "Relacionar hipervisor, isolamento e compartilhamento do hardware físico",
+        "Distinguir VM de container: a VM virtualiza a máquina; o container compartilha o kernel do hospedeiro"
+      ],
+      "example": "O laboratório da faculdade tinha três servidores físicos: um para o portal, um para o banco legado em Windows Server e um para um Linux de pesquisa. Com um hipervisor, os três viraram VMs no mesmo equipamento. O banco continuou com o próprio Windows e o próprio patch; a pesquisa não ganhou acesso ao disco do portal.",
+      "jobBridge": "Se alguém propuser “colocar tudo numa VM”, pergunte se a carga precisa de SO próprio e isolamento de máquina. Se só o processo do app precisa ser empacotado, isso é conversa de container, não de VM.",
+      "check": "Por que o banco legado do laboratório continuou com Windows próprio depois de virar máquina virtual?",
+      "quiz": {
+        "prompt": "O laboratório consolida portal, banco Windows e Linux de pesquisa no mesmo hardware, cada um com seu SO. Qual tecnologia descreve isso?",
+        "correct": "Máquinas virtuais: cada carga ganha um computador virtual com sistema operacional isolado pelo hipervisor",
+        "wrong": [
+          "Containers, porque container sempre instala um Windows completo dentro de si",
+          "Um único processo compartilhando o mesmo kernel, sem SO convidado",
+          "Apenas pastas no disco do notebook do professor"
+        ],
+        "explain": "VM virtualiza a máquina inteira e carrega SO convidado. Container isola processos no kernel do hospedeiro e não substitui um Windows completo só por ser “leve”."
+      }
+    },
+    "infrastructure-computing-platforms-containers": {
+      "summary": "Container é virtualização em nível de sistema operacional: o kernel do hospedeiro isola processos em espaços de usuário separados. A imagem empacota o aplicativo e suas bibliotecas, sobe em segundos e compartilha o kernel. Container não é uma VM: não traz um sistema operacional convidado completo nem o mesmo grau de isolamento de máquina.",
+      "learn": [
+        "Descrever o container como isolamento de processos no kernel do hospedeiro",
+        "Empacotar aplicativo e dependências numa imagem reproduzível",
+        "Distinguir container de VM: kernel compartilhado versus computador virtual com SO próprio"
+      ],
+      "example": "A API de checkout da loja Maré sobe a partir de uma imagem com o runtime e as bibliotecas certas. No notebook do desenvolvedor e no cluster, o mesmo digest da imagem inicia em poucos segundos. Não há um Windows ou um Linux convidado por API: o kernel do hospedeiro isola o processo. Um bug de kernel, porém, afeta o hospedeiro inteiro, não só “uma maquininha”.",
+      "jobBridge": "Ao empacotar um serviço, declare imagem, porta e o que fica de fora do container. Se a carga exigir outro kernel ou isolamento de máquina, não force container no lugar de VM.",
+      "check": "Por que a API da Maré inicia em segundos sem carregar um sistema operacional convidado completo?",
+      "quiz": {
+        "prompt": "A API de checkout precisa subir igual no notebook e no cluster, sem instalar um SO completo por instância. O que o container oferece?",
+        "correct": "Isolamento de processos no kernel do hospedeiro, com imagem do app e das bibliotecas",
+        "wrong": [
+          "Um computador virtual com Windows próprio e hipervisor dedicado por API",
+          "Apenas um atalho na área de trabalho, sem isolamento",
+          "Substituição do sistema operacional do servidor por uma planilha"
+        ],
+        "explain": "Container virtualiza o espaço de usuário e compartilha o kernel. VM é que entrega máquina virtual com SO convidado."
+      }
+    },
+    "infrastructure-computing-platforms-storage-systems": {
+      "summary": "Armazenamento é a retenção de dados digitais em mídia e sistemas: disco local, SAN, NAS, objeto, fita. Capacidade, IOPS, latência, redundância e ciclo de vida importam tanto quanto o espaço livre. Nem todo dado merece o mesmo volume: transação quente e arquivo morto pedem classes diferentes.",
+      "learn": [
+        "Classificar o dado por desempenho, retenção e criticidade",
+        "Escolher o tipo de armazenamento coerente com acesso e recuperação",
+        "Verificar redundância e restauração, não só o tamanho em terabytes"
+      ],
+      "example": "O PACS da radiologia grava o exame do dia em SSD de alta IOPS, porque o laudo abre dezenas de fatias ao mesmo tempo. Depois de 90 dias, o estudo vai para um arquivo de objeto mais barato. Os notebooks da recepção usam disco local só para o sistema; o exame nunca mora no C: da secretária.",
+      "jobBridge": "No próximo pedido de “mais disco”, pergunte se o problema é capacidade, IOPS, retenção ou backup. Disco cheio e disco lento são decisões diferentes.",
+      "check": "Por que o exame do dia da radiologia fica em SSD e o estudo antigo vai para armazenamento de objeto?",
+      "quiz": {
+        "prompt": "O laudo precisa abrir fatias rápido; exames com mais de 90 dias quase não são lidos. Como pensar o armazenamento?",
+        "correct": "Dado quente em volume de alto IOPS; dado frio em classe mais barata, com retenção e restauração definidas",
+        "wrong": [
+          "Guardar o exame do dia só no disco local de cada estação de laudo",
+          "Colocar tudo no volume mais barato, mesmo com o laudo abrindo dezenas de fatias",
+          "Usar um único disco sem redundância, porque capacidade em terabytes basta"
+        ],
+        "explain": "Sistema de armazenamento combina desempenho, custo, retenção e recuperação. Um único disco lento ou o HD do usuário não atende o PACS."
+      }
+    },
+    "infrastructure-computing-platforms-cloud-platforms": {
+      "summary": "Plataforma de nuvem é o ambiente do provedor onde a organização consome um pool elástico de recursos pela rede, com autoatendimento: contas, regiões, identidade, rede e serviços gerenciados. A responsabilidade é compartilhada: o provedor opera a base; o cliente configura o que coloca em cima. Nuvem aqui é o lugar e o modelo de consumo, não ainda a escolha entre pública, privada, híbrida ou comunitária.",
+      "learn": [
+        "Descrever a nuvem como pool sob demanda, elástico e acessado pela rede",
+        "Separar o que o provedor opera do que a organização ainda configura e protege",
+        "Escolher região, conta e identidade antes de subir a primeira carga"
+      ],
+      "example": "A universidade Serra Azul deixa de comprar um rack para o portal de matrícula. Abre uma conta na plataforma de nuvem, escolhe a região mais próxima do campus, cria grupos de identidade e sobe o portal no período de inscrição. Em março desliga a capacidade extra. O provedor cuida do datacenter; a universidade ainda cuida de senha, dado de aluno e configuração do portal.",
+      "jobBridge": "Antes de “ir para a nuvem”, anote conta, região, quem administra identidade e o que continua sendo responsabilidade sua mesmo com o datacenter do provedor.",
+      "check": "O que a universidade ainda precisa proteger depois de colocar o portal de matrícula na plataforma de nuvem?",
+      "quiz": {
+        "prompt": "A universidade aluga capacidade elástica numa plataforma, em vez de comprar rack para a matrícula. O que caracteriza essa plataforma de nuvem?",
+        "correct": "Pool sob demanda pela rede, com autoatendimento; o provedor opera a base e o cliente ainda configura e protege a carga",
+        "wrong": [
+          "A plataforma assume senha de aluno e conteúdo do portal, sem responsabilidade da universidade",
+          "Nuvem significa apenas um HD externo no laboratório",
+          "Escolher nuvem pública, privada ou híbrida é a única decisão; região e conta não importam"
+        ],
+        "explain": "Plataforma de nuvem entrega recursos elásticos com autoatendimento e responsabilidade compartilhada. Modelo de implantação (pública, privada, híbrida, comunitária) é outra pergunta."
+      }
+    },
+    "infrastructure-computing-platforms-edge-computing": {
+      "summary": "Computação de borda leva processamento e armazenamento para perto da origem do dado — fábrica, loja, veículo, câmera — em vez de mandar tudo a um datacenter distante. O ganho é latência, continuidade quando o link cai e menos tráfego bruto. A borda complementa a nuvem central; não a substitui para consolidação e análise longa.",
+      "learn": [
+        "Identificar decisão que não pode esperar a ida e volta até a região central",
+        "Processar localmente o que é urgente e enviar à nuvem só o resumo necessário",
+        "Planejar o que acontece na borda se o link com o datacenter cair"
+      ],
+      "example": "Na linha da metalúrgica, a câmera precisa rejeitar peça trincada em 20 ms. Mandar cada quadro à região de nuvem a 80 ms de distância atrasaria a esteira. Um nó na fábrica classifica a imagem, aciona o desvio e só envia à nuvem o recorte da peça rejeitada e o total do turno.",
+      "jobBridge": "Se um sensor ou câmera exige resposta em milissegundos ou precisa seguir sem o link, desenhe o que roda na borda e o que sobe depois para a nuvem central.",
+      "check": "Por que a classificação da peça trincada roda no nó da fábrica, e não só na região distante?",
+      "quiz": {
+        "prompt": "A câmera da esteira precisa rejeitar peça em 20 ms, e o caminho até a nuvem leva 80 ms. O que a computação de borda faz?",
+        "correct": "Processa a decisão perto da câmera e envia à nuvem só o resultado e o resumo",
+        "wrong": [
+          "Manda todos os quadros brutos à região distante e espera a esteira parar",
+          "Desliga a câmera, porque borda é o mesmo que apagar o dado local",
+          "Substitui qualquer datacenter, inclusive o relatório mensal consolidado"
+        ],
+        "explain": "Borda reduz latência e tráfego ao processar perto da origem. Análise longa e consolidação ainda cabem no centro."
+      }
+    },
+    "infrastructure-networks-network-models": {
+      "summary": "Modelos de rede, como o OSI e o TCP/IP, partem a comunicação em camadas: do cabo e do rádio até a aplicação. Cada camada oferece serviço à de cima e esconde o detalhe da de baixo. Na operação, o modelo serve para localizar a falha: enlace, endereço, transporte ou aplicação — em vez de dizer só que “a internet caiu”.",
+      "learn": [
+        "Nomear a camada em que um sintoma provavelmente mora",
+        "Usar o modelo para ordenar o diagnóstico, da base até a aplicação",
+        "Separar falha de enlace, de endereço, de nome e de aplicação no mesmo chamado"
+      ],
+      "example": "Um usuário da prefeitura diz que “a internet caiu”. O técnico testa o cabo e a porta (enlace), vê IP e gateway (rede), consulta o DNS do portal interno (aplicação/nome). O cabo estava bom; o servidor de nomes não respondia. Sem o modelo, alguém teria trocado o switch da sala inteira.",
+      "jobBridge": "No próximo chamado de conectividade, anote o sintoma e a camada que você vai testar primeiro. Suba de camada só quando a de baixo estiver sã.",
+      "check": "Em qual camada estava a falha quando o cabo da prefeitura estava bom e o portal interno não resolvia o nome?",
+      "quiz": {
+        "prompt": "O usuário diz que a internet caiu. Cabo e IP estão ok; o nome do portal interno não resolve. Para que serve o modelo em camadas?",
+        "correct": "Para localizar o problema na camada de nomes/aplicação, sem trocar hardware de enlace por palpite",
+        "wrong": [
+          "Para obrigar a troca de todos os cabos sempre que um site não abre",
+          "Para substituir o endereço IP por um desenho decorativo",
+          "Para afirmar que toda falha de rede é sempre da aplicação de folha de pagamento"
+        ],
+        "explain": "O modelo em camadas organiza o diagnóstico. Sintoma de nome com enlace e IP saudáveis não se resolve trocando switch."
+      }
+    },
+    "infrastructure-networks-routing": {
+      "summary": "Roteamento é a escolha do caminho para o tráfego entre redes diferentes. O roteador consulta a tabela, decide o próximo salto e encaminha o pacote rumo ao destino. Rotas estáticas e protocolos dinâmicos atualizam essa tabela. Roteamento não é switching: o switch encaminha quadros dentro da mesma rede local; o roteador liga redes.",
+      "learn": [
+        "Identificar quando o destino está em outra rede e precisa de gateway",
+        "Ler rota, próximo salto e métrica na tabela de roteamento",
+        "Distinguir roteamento entre redes de switching dentro da LAN"
+      ],
+      "example": "O campus tem a VLAN dos alunos em 10.10.0.0/16 e a VPN até o sistema acadêmico na nuvem. O pacote do laboratório sai para o gateway, o roteador escolhe o túnel como próximo salto e só então o tráfego deixa a rede local. Se a rota do túnel some, o aluno ainda imprime na sala, mas não abre o acadêmico.",
+      "jobBridge": "Quando um destino “de outra rede” falhar, confira gateway, rota e próximo salto. Não trate isso como problema de porta de switch da mesma LAN.",
+      "check": "Por que o aluno ainda imprime na sala quando a rota do túnel até o sistema acadêmico some?",
+      "quiz": {
+        "prompt": "O laboratório imprime na rede local, mas não alcança o sistema na nuvem. A tabela do roteador perdeu a rota do túnel. Qual função falhou?",
+        "correct": "Roteamento: escolher caminho e próximo salto entre redes diferentes",
+        "wrong": [
+          "Switching: encaminhar quadro pelo endereço MAC na mesma LAN da impressora",
+          "Só o DNS da impressora, porque rota e túnel não participam do acesso à nuvem",
+          "O sistema operacional do notebook, que substitui a tabela de rotas"
+        ],
+        "explain": "Roteamento liga redes e decide o próximo salto. Impressão local pode seguir no switch mesmo com a rota inter-redes quebrada."
+      }
+    },
+    "infrastructure-networks-switching": {
+      "summary": "Switching encaminha quadros dentro da rede local. O switch aprende em qual porta está cada endereço MAC e envia o quadro só para o destino, em vez de inundar todas as portas como um hub antigo. VLANs separam domínios de broadcast no mesmo equipamento. Switching não escolhe caminho entre redes: isso é papel do roteador.",
+      "learn": [
+        "Explicar o encaminhamento por tabela MAC dentro da LAN",
+        "Relacionar porta, VLAN e domínio de broadcast",
+        "Distinguir switching local de roteamento entre redes"
+      ],
+      "example": "No andar da contabilidade, o PC da Ana envia um arquivo ao PC do Bruno. O switch já aprendeu o MAC do Bruno na porta 12 e encaminha o quadro só para essa porta. O PC da recepção, em outra VLAN, não vê esse tráfego. Para sair à internet, o quadro ainda precisa chegar ao gateway: o switch não escolhe a rota até o provedor.",
+      "jobBridge": "Se dois equipamentos da mesma sala não se falam, olhe porta, VLAN e tabela MAC. Se o destino é outra rede, o próximo passo é roteamento, não “mais um switch”.",
+      "check": "Por que o arquivo da Ana chega só ao Bruno, e não a todas as portas do andar?",
+      "quiz": {
+        "prompt": "Dois PCs da mesma VLAN trocam arquivo. O switch já conhece o MAC de destino. O que o switching faz?",
+        "correct": "Encaminha o quadro só para a porta do destino, dentro da rede local",
+        "wrong": [
+          "Escolhe o caminho até a nuvem consultando a tabela de rotas da internet",
+          "Converte o endereço IP em nome de domínio",
+          "Substitui o roteador e decide o próximo salto entre filiais"
+        ],
+        "explain": "Switching opera na LAN com endereços MAC. Caminho entre redes e próximo salto são roteamento."
+      }
+    },
+    "infrastructure-networks-wireless-networks": {
+      "summary": "Redes sem fio levam dados sem cabo — Wi-Fi, celular — e exigem desenho de cobertura, capacidade, roaming e segurança. O meio é compartilhado e sofre interferência; potência demais ou canal repetido piora o desempenho. Um ponto de acesso no corredor não garante leitura estável no fundo do galpão.",
+      "learn": [
+        "Mapear cobertura e capacidade no local real de uso, não só na planta vazia",
+        "Planejar canais, roaming e autenticação dos clientes sem fio",
+        "Tratar queda de sinal e saturação como problemas distintos"
+      ],
+      "example": "No galpão da distribuidora, os coletores perdem o Wi-Fi no corredor 12, atrás das prateleiras metálicas. Há sinal forte no escritório e quase nenhum no fundo. A equipe mede o local, instala um ponto de acesso no teto do corredor, separa o canal do escritório e exige autenticação corporativa nos coletores.",
+      "jobBridge": "Antes de “colocar mais Wi-Fi”, meça cobertura no ponto de trabalho, veja interferência e confirme como o cliente autentica. Sinal no corredor da TI não prova cobertura no galpão.",
+      "check": "Por que o sinal forte no escritório da distribuidora não resolvia a queda dos coletores no corredor 12?",
+      "quiz": {
+        "prompt": "Os coletores caem atrás das prateleiras metálicas, embora o escritório tenha Wi-Fi forte. O que o desenho da rede sem fio precisa cobrir?",
+        "correct": "Cobertura e capacidade no local de uso, com canal, roaming e autenticação adequados",
+        "wrong": [
+          "Apenas a senha do Wi-Fi do escritório, sem medir o galpão",
+          "Trocar o protocolo de roteamento da matriz, porque metal não afeta rádio",
+          "Desligar a autenticação para o coletor “pegar qualquer rede”"
+        ],
+        "explain": "Rede sem fio depende de cobertura real, capacidade e segurança. Sinal em outro cômodo e rede aberta não resolvem o corredor metálico."
+      }
+    },
+    "infrastructure-networks-network-services": {
+      "summary": "Serviços de rede são aplicações que a própria infraestrutura oferece: DNS para nomes, DHCP para endereço, NTP para hora, diretório para contas, entre outros. Sem eles, o computador até tem cabo e IP, mas não acha o servidor pelo nome, não recebe configuração ou registra log com hora errada. São o “encanamento” que as aplicações assumem como dado.",
+      "learn": [
+        "Relacionar o sintoma ao serviço: nome, endereço, hora ou identidade",
+        "Verificar se o cliente recebe DHCP, resolve DNS e sincroniza relógio",
+        "Tratar falha de serviço de rede como incidente de infraestrutura, não como bug da tela"
+      ],
+      "example": "Os notebooks novos da escola recebem IP pelo DHCP e navegam em sites públicos. O sistema de notas, porém, usa o nome notas.escola.local e não abre. O serviço DNS interno estava parado; o resolvedor público não conhece esse nome. Religar o DNS interno restaurou o sistema sem mexer no cadastro de notas.",
+      "jobBridge": "Se “tem internet” mas o sistema interno pelo nome falha, teste DHCP, DNS e hora antes de reabrir o chamado no fornecedor da aplicação.",
+      "check": "Por que os notebooks da escola navegavam em sites públicos e mesmo assim não abriam notas.escola.local?",
+      "quiz": {
+        "prompt": "Há IP via DHCP e a web pública funciona. O sistema interno pelo nome local falha. Qual serviço de rede está em falta?",
+        "correct": "DNS interno, que traduz o nome notas.escola.local para o endereço do servidor",
+        "wrong": [
+          "DHCP, porque receber IP já garante que o nome interno resolve",
+          "O switch da sala, que deveria traduzir notas.escola.local no lugar do DNS",
+          "NTP, porque a hora errada impediria só o sistema de notas e não a web pública"
+        ],
+        "explain": "DHCP entrega endereço; DNS traduz nome. Web pública pode funcionar com resolvedor externo enquanto o nome interno fica sem resposta."
+      }
+    },
+    "infrastructure-networks-network-monitoring": {
+      "summary": "Monitoramento de rede observa enlaces, equipamentos e serviços de forma contínua, mede atraso, perda e saturação, e alerta quando algo degrada ou cai. O objetivo é saber antes do usuário — ou com evidência, quando ele liga. Gráfico e alarme sem dono viram ruído; monitoramento útil tem limiar, destinatário e o que fazer em seguida.",
+      "learn": [
+        "Escolher o que medir: disponibilidade, uso do enlace, erro e latência",
+        "Definir limiar e quem recebe o alerta",
+        "Usar o histórico para distinguir pico pontual de enlace saturado recorrente"
+      ],
+      "example": "Às 18h o gráfico SNMP do enlace da filial Centro passa de 90% todos os dias úteis, com aumento de perda. O alerta chega ao plantão às 17h50, antes da fila de reclamações. O histórico mostra que o pico é o fechamento de caixa, não uma queda aleatória. A equipe planeja capacidade; não troca o switch por reflexo.",
+      "jobBridge": "No próximo enlace crítico, confirme se há métrica, limiar e destinatário. Se o usuário foi o primeiro sensor, o monitoramento ainda não cobre aquele ponto.",
+      "check": "O que o histórico do enlace da filial Centro mostrou sobre o pico das 18h?",
+      "quiz": {
+        "prompt": "O enlace da filial satura às 18h em dias úteis. O alerta chega antes das reclamações. Qual é o papel do monitoramento?",
+        "correct": "Medir e alertar a degradação com histórico, para agir antes ou com evidência no chamado",
+        "wrong": [
+          "Substituir o planejamento de capacidade por um print isolado",
+          "Esperar o usuário ligar, porque gráfico de rede não serve à operação",
+          "Reiniciar o switch toda hora, sem olhar uso nem perda"
+        ],
+        "explain": "Monitoramento dá visibilidade contínua e alerta acionável. Sem métrica, a operação só reage ao grito do usuário."
+      }
+    },
+    "infrastructure-networks-connectivity-planning": {
+      "summary": "Planejamento de conectividade dimensiona como os pontos se ligam: cobertura, capacidade de banda, caminhos redundantes e o que acontece se um enlace cair. Olha distância, meio (fibra, rádio, celular de backup), crescimento de usuários e tráfego entre sites. Não é a definição genérica de rede de computadores; é o plano de alcance, folga e sobrevivência da ligação.",
+      "learn": [
+        "Levantar pontos, distância, tráfego esperado e horário de pico",
+        "Dimensionar banda, cobertura e um caminho reserva para o enlace crítico",
+        "Registrar o que degrada se o meio principal cair e quanto tempo o backup aguenta"
+      ],
+      "example": "A rede de farmácias abre um depósito a 40 km da matriz. O plano prevê duas fibras de operadoras distintas, 200 Mb/s para o espelho de estoque no pico da manhã, Wi-Fi cobrindo 12 mil m² de corredor e um 4G de backup que segura só o coletor e o caixa, não a câmera. Sem esse plano, um único rádio no telhado deixaria o depósito cego na primeira chuva forte.",
+      "jobBridge": "Antes de ligar um site novo, escreva capacidade no pico, cobertura dos postos de trabalho, segundo caminho e o que o backup não consegue carregar.",
+      "check": "O que o 4G de backup do depósito consegue manter se as duas fibras falharem, segundo o plano?",
+      "quiz": {
+        "prompt": "O depósito novo fica a 40 km, com pico de estoque de manhã e 12 mil m² de galpão. O que o planejamento de conectividade precisa definir?",
+        "correct": "Banda no pico, cobertura do galpão, redundância de enlace e o limite do backup",
+        "wrong": [
+          "Só a definição de que rede é um conjunto de computadores que se comunicam",
+          "A cor do cabo no rack, sem medir distância nem tráfego",
+          "Um único rádio sem backup, porque qualquer meio serve para qualquer carga"
+        ],
+        "explain": "Conectividade planejada é capacidade, cobertura e redundância. Definição genérica de rede e um único meio frágil não ligam um depósito de 40 km com segurança."
+      }
+    },
+    "infrastructure-cloud-services-infrastructure-services": {
+      "summary": "IaaS (infraestrutura como serviço) aluga computação, armazenamento, rede e virtualização. O provedor opera o datacenter e o hipervisor; o cliente ainda instala e atualiza o sistema operacional, o middleware e a aplicação. É o modelo mais próximo de “ter o servidor”, sem comprar o hardware. IaaS não é PaaS nem SaaS: você continua responsável pelo SO.",
+      "learn": [
+        "Reconhecer IaaS como aluguel de VM, disco e rede, com SO a cargo do cliente",
+        "Listar o que o provedor opera e o que ainda é patch, firewall e backup seus",
+        "Distinguir IaaS de PaaS (plataforma pronta) e de SaaS (aplicativo pronto)"
+      ],
+      "example": "A contabilidade Prisma aluga três VMs na nuvem para o ERP legado. A equipe instala o Linux, aplica patch de segurança, configura o firewall da instância e o backup do disco. O provedor troca o hardware com defeito; ninguém da Prisma entra no datacenter. Eles não entregaram só o código: ainda administram o sistema operacional.",
+      "jobBridge": "Se a proposta for IaaS, deixe explícito quem aplica patch no SO, quem faz backup do disco e quem responde se a VM for exposta. Alugar a máquina não transfere essa operação.",
+      "check": "O que a Prisma ainda administra nas VMs alugadas, mesmo com o hardware no provedor?",
+      "quiz": {
+        "prompt": "A empresa aluga VMs, instala o Linux e aplica os próprios patches. Qual modelo de serviço é esse?",
+        "correct": "IaaS: infraestrutura alugada; o cliente ainda gerencia sistema operacional e o que roda em cima",
+        "wrong": [
+          "SaaS, porque qualquer coisa na nuvem já é aplicativo pronto no navegador",
+          "PaaS, porque o provedor publicaria o ERP sem a empresa ver o SO",
+          "Somente compra de rack físico, já que VM alugada não é serviço de nuvem"
+        ],
+        "explain": "IaaS entrega máquina virtual, disco e rede. PaaS esconde o SO; SaaS entrega o aplicativo. Patch de Linux na VM continua com o cliente."
+      }
+    },
+    "infrastructure-cloud-services-platform-services": {
+      "summary": "PaaS (plataforma como serviço) oferece o ambiente para publicar e executar a aplicação: runtime, banco gerenciado, fila, escala. O provedor cuida de sistema operacional, patch da plataforma e, em geral, da disponibilidade do motor. O cliente entrega código e configuração. PaaS fica entre IaaS (você cuida do SO) e SaaS (você só usa o software pronto).",
+      "learn": [
+        "Reconhecer PaaS como plataforma gerenciada para implantar a aplicação",
+        "Separar o que o time configura (código, variável, escala) do que o provedor opera (SO, runtime)",
+        "Distinguir PaaS de IaaS e de SaaS na hora de escolher o modelo"
+      ],
+      "example": "O time da startup Folha Ágil publica a API de holerite numa plataforma gerenciada. Envia o pacote, define a variável do banco e a regra de escala. Não instala Linux, não aplica patch do motor do PostgreSQL e não entra em SSH para atualizar o runtime. Se precisasse escolher versão do kernel, estaria de volta ao IaaS.",
+      "jobBridge": "Antes de aceitar PaaS, confirme que o runtime suportado serve à aplicação e que o time abre mão de administrar o SO. Se a carga exige kernel ou agente próprio, IaaS pode ser o modelo certo.",
+      "check": "O que o time da Folha Ágil deixa de fazer ao publicar a API na plataforma gerenciada?",
+      "quiz": {
+        "prompt": "A equipe envia o código, configura o banco gerenciado e não aplica patch de sistema operacional. Qual modelo é esse?",
+        "correct": "PaaS: a plataforma executa a aplicação; o provedor opera SO e runtime",
+        "wrong": [
+          "IaaS, porque PaaS obriga a instalar o Linux em cada publicação",
+          "SaaS, porque a equipe ainda escreve e publica a própria API",
+          "Apenas um container no notebook, sem serviço de plataforma"
+        ],
+        "explain": "PaaS entrega o ambiente de execução. IaaS deixaria o SO com o cliente; SaaS entregaria um aplicativo pronto, não a API que o time desenvolve."
+      }
+    },
+    "infrastructure-cloud-services-software-services": {
+      "summary": "SaaS (software como serviço) entrega o aplicativo pronto: o provedor opera infraestrutura, plataforma e o próprio software. O cliente acessa em geral pelo navegador, configura regras de negócio e dados, e não administra servidor. SaaS não é IaaS nem PaaS: você não publica o seu binário; você usa o produto do fornecedor.",
+      "learn": [
+        "Reconhecer SaaS como aplicativo operado pelo provedor, usado pelo cliente",
+        "Listar o que ainda é responsabilidade local: conta, dado, configuração e integração",
+        "Distinguir SaaS de PaaS e de IaaS quando a conversa for “usar nuvem”"
+      ],
+      "example": "O financeiro da cooperativa usa a folha de pagamento SaaS no navegador. A analista cadastra rubricas e alíquotas; o fornecedor atualiza o cálculo legal e mantém os servidores. Ninguém na cooperativa aplica patch no SO nem publica código. O risco que sobra é permissão de usuário, exportação de dado e o contrato de uso.",
+      "jobBridge": "Ao adotar um SaaS, registre quem administra usuários, onde o dado mora e como ele sai se o contrato acabar. Não abra chamado de “reiniciar o servidor” de um software que você não opera.",
+      "check": "O que a cooperativa ainda controla na folha SaaS, se o fornecedor opera servidores e atualização legal?",
+      "quiz": {
+        "prompt": "O financeiro usa a folha no navegador; o fornecedor atualiza o cálculo e opera os servidores. Qual modelo é esse?",
+        "correct": "SaaS: aplicativo pronto, operado pelo provedor; o cliente configura e usa",
+        "wrong": [
+          "IaaS, porque a analista precisaria instalar o sistema operacional da folha",
+          "PaaS, porque a cooperativa publica o próprio código no runtime do fornecedor",
+          "Somente planilha local, já que SaaS exige hardware na sala da cooperativa"
+        ],
+        "explain": "SaaS entrega o software em uso. IaaS e PaaS entram quando a organização ainda opera máquina ou publica a própria aplicação."
+      }
+    },
+    "infrastructure-cloud-services-cloud-deployment-models": {
+      "summary": "Modelos de implantação de nuvem descrevem quem compartilha a infraestrutura: pública (vários clientes no provedor), privada (uso exclusivo de uma organização), híbrida (combinação ligada de privada e pública) e comunitária (uso exclusivo de um grupo com requisitos comuns). Isso não é a definição genérica de computação em nuvem, nem a escolha entre IaaS, PaaS e SaaS.",
+      "learn": [
+        "Classificar a carga como pública, privada, híbrida ou comunitária pelo critério de compartilhamento e controle",
+        "Justificar o modelo com dado, regulação e necessidade de estouro de capacidade",
+        "Separar modelo de implantação (quem usa a nuvem) de modelo de serviço (IaaS, PaaS, SaaS)"
+      ],
+      "example": "O banco Rio Claro mantém o livro-razão numa nuvem privada no próprio datacenter. No fechamento do trimestre, estoura o processamento de risco para uma nuvem pública, por um link dedicado: isso é híbrido. Já o consórcio de três hospitais compartilha uma nuvem comunitária só entre eles, com a mesma regra de prontuário. Cada caso responde “quem pode habitar essa nuvem?”, não “o que é nuvem?”.",
+      "jobBridge": "Na próxima decisão de nuvem, escreva o modelo de implantação com uma frase: pública, privada, híbrida ou comunitária, e por que o dado pode ou não compartilhar infraestrutura.",
+      "check": "Por que o estouro do banco Rio Claro para a nuvem pública, com o razão na privada, é modelo híbrido?",
+      "quiz": {
+        "prompt": "O razão fica numa nuvem de uso exclusivo do banco; o pico de risco vai a um provedor público por link dedicado. Qual modelo de implantação é esse?",
+        "correct": "Híbrido: combina nuvem privada e pública ligadas para a mesma organização",
+        "wrong": [
+          "Só a definição ISO de computação em nuvem, sem dizer quem compartilha a infraestrutura",
+          "Comunitária, porque banco e provedor público formam um consórcio de hospitais",
+          "SaaS, porque modelo de implantação e modelo de serviço são a mesma escolha"
+        ],
+        "explain": "Implantação classifica pública, privada, híbrida ou comunitária. Definição genérica de nuvem e IaaS/PaaS/SaaS respondem outras perguntas."
+      }
+    },
+    "infrastructure-cloud-services-resource-provisioning": {
+      "summary": "Provisionamento aloca computação, armazenamento e rede para a carga ter o que precisa, na hora certa. Na nuvem isso costuma ser automático: modelo, script ou política cria e destrói recursos. Provisionar demais gera custo ocioso; provisionar de menos gera fila e erro no pico. O pedido precisa dizer quantidade, tamanho, rede e quando desfazer.",
+      "learn": [
+        "Traduzir a demanda da carga em quantidade e tamanho de recurso",
+        "Provisionar com procedimento repetível, inclusive rede e identidade",
+        "Desprovisionar ou reduzir quando o pico passar"
+      ],
+      "example": "Na semana da matrícula, o portal da faculdade precisa de seis instâncias da aplicação e mais 200 GB de disco a partir de domingo. A equipe aplica o modelo na sexta, testa o balanceador e, na sexta seguinte, volta para duas instâncias. Deixar as seis ligadas o semestre inteiro pagaria capacidade de uma semana de pico.",
+      "jobBridge": "No próximo pico conhecido, escreva o que provisionar, quando ligar e quando desligar. Recurso criado sem data de volta vira custo permanente.",
+      "check": "Por que a faculdade volta a duas instâncias na sexta seguinte à matrícula?",
+      "quiz": {
+        "prompt": "A matrícula dura uma semana e pede seis instâncias e disco extra. O que o provisionamento bem feito inclui?",
+        "correct": "Alocar a capacidade antes do pico e reduzir depois, com procedimento repetível",
+        "wrong": [
+          "Deixar seis instâncias o ano todo, porque provisionar não se desfaz",
+          "Esperar o portal cair na segunda para então pedir hardware por e-mail",
+          "Aumentar só o papel de parede das VMs, sem CPU, disco nem rede"
+        ],
+        "explain": "Provisionar é alocar o recurso certo no tempo certo e devolver o que o pico não exige mais."
+      }
+    },
+    "infrastructure-cloud-services-cost-management": {
+      "summary": "Gestão de custo em nuvem acompanha o gasto e o ajusta ao valor de negócio: dimensionar de novo, reservar capacidade previsível, desligar o que está ocioso e etiquetar quem consome. A fatura elástica pune recurso esquecido ligado. Custo não é só “negociar desconto”; é ligar cada real a uma carga e a um dono.",
+      "learn": [
+        "Identificar recurso ocioso, superdimensionado ou sem dono na fatura",
+        "Aplicar desligamento, rightsizing ou reserva conforme o padrão de uso",
+        "Atribuir o gasto a um sistema ou time para a decisão não ficar anônima"
+      ],
+      "example": "O laboratório de visão computacional deixou quatro instâncias com GPU ligadas no fim de semana, sem treino rodando. A fatura de segunda mostrou o pico. A gestão de custo passou a desligar as GPUs às 20h, reduziu o tipo da instância de exploração e reservou só a máquina do serviço que fica 24 horas no ar.",
+      "jobBridge": "Na próxima fatura, marque o recurso mais caro sem uso no fim de semana e proponha desligar, reduzir ou reservar, com o nome do dono da carga.",
+      "check": "Qual ação cortou o gasto das GPUs do laboratório sem derrubar o serviço que fica 24 horas no ar?",
+      "quiz": {
+        "prompt": "Quatro GPUs ficaram ligadas no fim de semana sem treino. O serviço 24 horas precisa continuar. O que a gestão de custo faz?",
+        "correct": "Desliga o ocioso, redimensiona o que está grande demais e reserva só a capacidade estável",
+        "wrong": [
+          "Mantém as quatro GPUs ligadas, porque capacidade ociosa não entra na fatura",
+          "Desliga também o serviço 24 horas para zerar a conta do mês",
+          "Reserva as quatro GPUs o ano todo, mesmo sem treino no fim de semana"
+        ],
+        "explain": "Custo em nuvem segue o que permanece provisionado. Ociosidade e superdimensionamento se corrigem com desligamento, rightsizing e reserva — não com desligar o que o negócio precisa."
+      }
+    },
+    "infrastructure-cloud-services-service-level-agreements": {
+      "summary": "SLA (acordo de nível de serviço) é o compromisso entre provedor e cliente sobre disponibilidade, prazo de atendimento, desempenho e, em geral, crédito ou penalidade se a meta falhar. Mede o serviço contratado, não o formato do payload de uma API. Sem métrica e janela claras, “alta disponibilidade” vira conversa sem consequência.",
+      "learn": [
+        "Ler a meta de disponibilidade, o horário coberto e o tempo de restauração",
+        "Confrontar o incidente medido com a janela e a exclusão previstas no acordo",
+        "Calcular se há crédito ou penalidade e o que o cliente precisa registrar como evidência"
+      ],
+      "example": "O contrato de hospedagem do portal da prefeitura promete 99,9% no mês e restauração em até 4 horas. Em novembro o portal ficou 3 horas fora numa terça, dentro da janela coberta. A meta mensal ainda fechou; o prazo de restauração foi cumprido. Já um chamado de API com campo errado não se resolve com SLA de uptime: isso é defeito de interface, outro acordo.",
+      "jobBridge": "Ao revisar um contrato de infraestrutura, extraia meta, janela, exclusões e evidência exigida. Não use o SLA de disponibilidade para discutir campo de JSON.",
+      "check": "O incidente de 3 horas em novembro estourou o prazo de restauração de 4 horas do portal da prefeitura?",
+      "quiz": {
+        "prompt": "O contrato promete 99,9% e restauração em 4 horas. O portal ficou 3 horas fora na janela coberta. O que o SLA permite concluir?",
+        "correct": "O prazo de restauração foi cumprido; é preciso ainda confrontar o total do mês com a meta de 99,9%",
+        "wrong": [
+          "Qualquer minuto fora sempre gera multa, mesmo dentro do prazo e da meta",
+          "SLA descreve operações, payload e versão da API, não disponibilidade",
+          "Basta o fornecedor dizer que o serviço é “estável”, sem métrica nem janela"
+        ],
+        "explain": "SLA de infraestrutura mede nível de serviço: disponibilidade, prazo, evidência e consequência. Contrato de interface de API é outro assunto."
+      }
+    }
+  }
+}

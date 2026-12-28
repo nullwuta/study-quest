@@ -1,0 +1,264 @@
+{
+  "version": 1,
+  "xpPass": 120,
+  "passRatio": 1,
+  "projects": [
+    {
+      "id": "proj-raciocinio-logico-proposicoes",
+      "afterSectionId": "raciocinio-logico-proposicoes",
+      "title": "Conferir a regra do caixa",
+      "eyebrow": "Mini-projeto · proposicoes",
+      "scenario": "A papelaria Norte libera material só com pagamento e nome na lista. Hoje o pagamento do aluno Rui entrou e o nome não está na lista. A atendente quer liberar mesmo assim.",
+      "goal": "Classifique as frases e diga se a liberação vale.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "prop",
+          "label": "Frase que é proposição",
+          "type": "tokens",
+          "hint": "A que pode ser conferida",
+          "placeholder": "pagamento entrou"
+        },
+        {
+          "id": "ordem",
+          "label": "Frase que é ordem",
+          "type": "tokens",
+          "hint": "Não é verdadeira nem falsa",
+          "placeholder": "libere o material"
+        },
+        {
+          "id": "conectivo",
+          "label": "Conectivo da regra",
+          "type": "choice",
+          "options": [
+            {
+              "value": "e",
+              "label": "E: as duas condições"
+            },
+            {
+              "value": "ou",
+              "label": "Ou: basta uma"
+            },
+            {
+              "value": "nao",
+              "label": "Não: inverte uma frase"
+            }
+          ]
+        },
+        {
+          "id": "vale",
+          "label": "A liberação de Rui vale?",
+          "type": "choice",
+          "options": [
+            {
+              "value": "nao",
+              "label": "Não, falta o nome na lista"
+            },
+            {
+              "value": "sim",
+              "label": "Sim, o pagamento basta"
+            },
+            {
+              "value": "talvez",
+              "label": "Sim, se a fila estiver vazia"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "prop": {
+          "anyOf": [
+            [
+              "pagamento",
+              "pago",
+              "pagamento entrou"
+            ],
+            [
+              "lista",
+              "nome"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "ordem": {
+          "anyOf": [
+            [
+              "libere",
+              "liberar",
+              "entregue",
+              "entregar"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "conectivo": {
+          "equals": "e"
+        },
+        "vale": {
+          "equals": "nao"
+        }
+      }
+    },
+    {
+      "id": "proj-raciocinio-logico-argumentos",
+      "afterSectionId": "raciocinio-logico-argumentos",
+      "title": "Separar o argumento do atraso",
+      "eyebrow": "Mini-projeto · argumentos",
+      "scenario": "O exame do hospital Santa Rita atrasou. A coordenação conclui que o laboratório errou. A coleta saiu 40 minutos tarde e o transporte interno não foi conferido.",
+      "goal": "Marque premissa, conclusão e a falha do argumento.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "conclusao",
+          "label": "Conclusão da coordenação",
+          "type": "tokens",
+          "hint": "O que ela quer sustentar",
+          "placeholder": "laboratorio errou"
+        },
+        {
+          "id": "faltou",
+          "label": "Premissa que faltou",
+          "type": "tokens",
+          "hint": "Etapa não conferida",
+          "placeholder": "coleta, transporte"
+        },
+        {
+          "id": "falacia",
+          "label": "Falha principal",
+          "type": "choice",
+          "options": [
+            {
+              "value": "salto",
+              "label": "Conclusão maior do que as premissas mostradas"
+            },
+            {
+              "value": "valido",
+              "label": "Argumento já válido e completo"
+            },
+            {
+              "value": "tabela",
+              "label": "Falta só uma tabela-verdade"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "conclusao": {
+          "anyOf": [
+            [
+              "laboratorio",
+              "laboratório",
+              "lab"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "faltou": {
+          "anyOf": [
+            [
+              "coleta"
+            ],
+            [
+              "transporte",
+              "interno"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "falacia": {
+          "equals": "salto"
+        }
+      }
+    },
+    {
+      "id": "proj-raciocinio-logico-quantificadores",
+      "afterSectionId": "raciocinio-logico-quantificadores",
+      "title": "Todo pedido e um contraexemplo",
+      "eyebrow": "Mini-projeto · quantificadores",
+      "scenario": "A loja Aurora diz: todo pedido pago gera nota. A auditoria achou o pedido 19 pago e sem nota. Depois pediu prova de que existe falha, sem transformar o caso em regra da cidade inteira.",
+      "goal": "Use universal, existencial e inferência na venda 28 da farmácia.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "universal",
+          "label": "O que o pedido 19 faz com o “todo”",
+          "type": "choice",
+          "options": [
+            {
+              "value": "derruba",
+              "label": "Derruba o universal"
+            },
+            {
+              "value": "confirma",
+              "label": "Confirma o universal"
+            },
+            {
+              "value": "irrelevante",
+              "label": "Não mexe na regra"
+            }
+          ]
+        },
+        {
+          "id": "existe",
+          "label": "O que o 19 prova",
+          "type": "tokens",
+          "hint": "Existencial",
+          "placeholder": "existe pedido sem nota"
+        },
+        {
+          "id": "nao",
+          "label": "O que o 19 não prova",
+          "type": "tokens",
+          "hint": "Não generalize",
+          "placeholder": "todos os pedidos"
+        }
+      ],
+      "answer": {
+        "universal": {
+          "equals": "derruba"
+        },
+        "existe": {
+          "anyOf": [
+            [
+              "existe",
+              "algum",
+              "pelo menos"
+            ],
+            [
+              "sem nota",
+              "semnota",
+              "nota"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "nao": {
+          "anyOf": [
+            [
+              "todos",
+              "todo",
+              "cidade",
+              "inteira"
+            ]
+          ],
+          "minGroups": 1
+        }
+      }
+    }
+  ]
+}

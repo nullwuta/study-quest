@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "xpPerCorrect": 15,
+  "xpPerfectBonus": 40,
+  "xpTopicPass": 45,
+  "questions": {
+    "leitura-producao-textos-leitura-leitura-base-ideia-principal": {
+      "scenario": "O aviso da clínica Horizonte diz que a ala B fecha às 18h, que o estoque de luvas caiu e que visitas saem às 17h. A ideia principal do recado da portaria é o horário de saída das visitas, não o estoque.",
+      "prompt": "O recado da portaria mistura fechamento da ala, estoque de luvas e saída das visitas. Qual é a ideia principal desse recado?",
+      "options": [
+        "A ala B fecha às 18h",
+        "A clínica inteira muda de endereço",
+        "As visitas saem às 17h",
+        "O estoque de luvas da farmácia caiu"
+      ],
+      "answer": 2,
+      "explain": "O recado da portaria organiza a saída das visitas. Os outros dados pertencem a outros avisos."
+    },
+    "leitura-producao-textos-leitura-leitura-base-inferencia-leitura": {
+      "scenario": "O relatório da padaria Trigo Vivo diz que o forno parou às 6h10 e que os pães da vitrine acabaram às 6h40. Dá para inferir que a reposição da manhã falhou. Não dá para inferir que a farinha acabou, porque o texto não fala de estoque.",
+      "prompt": "O forno da Trigo Vivo parou às 6h10 e a vitrine esvaziou às 6h40. Qual inferência o texto sustenta?",
+      "options": [
+        "O caixa da padaria fechou mais cedo",
+        "A vitrine esvaziou por falta de clientes",
+        "A reposição da manhã falhou depois da parada do forno",
+        "A farinha do estoque acabou na madrugada"
+      ],
+      "answer": 2,
+      "explain": "A inferência usa a parada do forno e o esvaziamento da vitrine. Estoque de farinha não aparece no texto."
+    },
+    "leitura-producao-textos-leitura-leitura-base-genero-textual": {
+      "scenario": "A escola Aurora mandou uma ata da reunião e um bilhete pedindo autorização de passeio. A ata registra o que foi decidido. O bilhete pede uma assinatura. Ler o bilhete como ata faz a família procurar debate onde há um pedido.",
+      "prompt": "A Aurora enviou a ata da reunião e o bilhete do passeio. O que muda na leitura do bilhete?",
+      "options": [
+        "A ata pede assinatura da família no mesmo prazo",
+        "O bilhete pede uma ação; a ata registra uma decisão",
+        "Os dois textos são atas, porque saíram da escola",
+        "O bilhete substitui a ata e apaga a reunião"
+      ],
+      "answer": 1,
+      "explain": "Gênero segue o propósito. Bilhete de autorização e ata de reunião pedem leituras diferentes."
+    },
+    "leitura-producao-textos-leitura-leitura-base-publico-proposito": {
+      "scenario": "O laboratório do Santa Rita escreveu o mesmo laudo para o médico e para a família. O médico precisa do valor e da unidade. A família precisa saber se o exame alterou e qual o próximo passo. Um texto só não serve aos dois.",
+      "prompt": "O Santa Rita mandou à família o laudo escrito para o médico. O que faltou definir?",
+      "options": [
+        "Um texto ainda mais longo, com todos os códigos",
+        "A troca do laudo por uma ata de reunião",
+        "A retirada da unidade do valor medido",
+        "O público e a decisão que esse leitor precisa tomar"
+      ],
+      "answer": 3,
+      "explain": "Família e médico leem para decidir coisas diferentes. Sem público e propósito, o texto serve mal aos dois."
+    },
+    "leitura-producao-textos-producao-producao-base-tese": {
+      "scenario": "A transportadora Vale pediu um texto sobre a rota 12. O rascunho abriu com “vamos falar de atraso”. A tese útil é: o atraso da rota 12 nasceu na conferência do galpão, não no trânsito.",
+      "prompt": "O rascunho da Vale abre com “vamos falar de atraso”. O que falta para haver tese?",
+      "options": [
+        "A lista de todos os temas da transportadora",
+        "A retirada de qualquer causa do texto",
+        "Uma posição com recorte, como a causa do atraso da rota 12",
+        "Um título maior, sem dizer o que se defende"
+      ],
+      "answer": 2,
+      "explain": "Tese defende uma posição. Nomear o tema deixa o texto sem eixo."
+    },
+    "leitura-producao-textos-producao-producao-base-paragrafo": {
+      "scenario": "O relatório da Horizonte misturou, no mesmo parágrafo, a fila da manhã e a troca do elevador. A fila é um assunto; o elevador é outro. O leitor não sabe qual ponto o bloco defende.",
+      "prompt": "O relatório da Horizonte junta fila da manhã e troca do elevador no mesmo parágrafo. O que o bloco perdeu?",
+      "options": [
+        "Uma ideia só, com frases que sustentam esse ponto",
+        "Um parágrafo ainda maior, com os dois assuntos",
+        "A obrigação de não usar ponto final",
+        "A tese do elevador escondida na fila"
+      ],
+      "answer": 0,
+      "explain": "Parágrafo desenvolve uma ideia. Dois assuntos no mesmo bloco quebram o eixo."
+    },
+    "leitura-producao-textos-producao-producao-base-coesao": {
+      "scenario": "A ata da Aurora diz: “Lia pediu o prazo. Ele foi negado.” Não fica claro se ele é o prazo ou outro pedido. “Por isso o passeio saiu” também falha, porque a frase anterior falava da mensalidade.",
+      "prompt": "A ata diz: Lia pediu o prazo. Ele foi negado. Qual falha de coesão aparece?",
+      "options": [
+        "A frase tem verbo no passado",
+        "O pronome ele não deixa claro o referente",
+        "A ata usou ponto final entre as frases",
+        "O nome Lia apareceu no começo"
+      ],
+      "answer": 1,
+      "explain": "Coesão pede referente recuperável. Sem isso, o leitor não sabe o que foi negado."
+    },
+    "leitura-producao-textos-producao-producao-base-coerencia": {
+      "scenario": "O comunicado da oficina sul diz que não há pastilha de freio e, no parágrafo seguinte, oferece troca imediata da peça. As frases estão corretas isoladas. Juntas, o texto não se sustenta.",
+      "prompt": "A oficina diz que não há pastilha e, em seguida, oferece troca imediata da peça. Qual é o problema?",
+      "options": [
+        "O texto usou parágrafo curto demais",
+        "A oficina não pode falar de peça",
+        "As duas afirmações não cabem no mesmo texto",
+        "Falta um pronome entre as duas frases"
+      ],
+      "answer": 2,
+      "explain": "Coerência olha o conjunto. Amarração gramatical não salva duas afirmações que se desmentem."
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resumo": {
+      "scenario": "A ata da Vale tem três páginas sobre a rota 12. O resumo cabe em cinco linhas: atraso na conferência, dois volumes sem canhoto e nova conferência na sexta. “A equipe foi negligente” não entra no resumo.",
+      "prompt": "Você vai resumir a ata da rota 12. Qual frase fica de fora do resumo?",
+      "options": [
+        "A equipe foi negligente e precisa ser trocada",
+        "A conferência atrasou a saída da rota 12",
+        "Dois volumes ficaram sem canhoto",
+        "A nova conferência ficou para sexta"
+      ],
+      "answer": 0,
+      "explain": "Resumo guarda o que o texto disse. Julgamento e proposta são outro gênero."
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resenha": {
+      "scenario": "A escola Aurora pediu resenha do manual de matrícula. O texto precisa dizer o que o manual cobre e só então julgar se a família consegue seguir o passo a passo. “Não gostei” sem critério não fecha a resenha.",
+      "prompt": "A Aurora pediu resenha do manual de matrícula. Qual entrega cumpre o gênero?",
+      "options": [
+        "Reescrever o manual inteiro como ata",
+        "Dizer o que o manual cobre e julgar se a família consegue segui-lo",
+        "Copiar o sumário do manual sem juízo",
+        "Dizer só que não gostou, sem critério"
+      ],
+      "answer": 1,
+      "explain": "Resenha apresenta e julga com critério. Resumo e opinião solta não fecham esse gênero."
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-relatorio": {
+      "scenario": "O relatório da rota 12 diz: 18 volumes saíram, 2 sem canhoto, conferência das 7h. A frase “o motorista foi descuidado” não é fato observado. O limite é: só a rota 12 da manhã foi conferida.",
+      "prompt": "O texto da rota 12 mistura contagem, horário e juízo sobre o motorista. O que o relatório deve guardar?",
+      "options": [
+        "Uma resenha do manual da transportadora",
+        "Um resumo sem número e sem fonte",
+        "Os 18 volumes, os 2 sem canhoto e o horário da conferência",
+        "O juízo de que o motorista foi descuidado"
+      ],
+      "answer": 2,
+      "explain": "Relatório registra fato conferido. Juízo sobre a pessoa não é observação."
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-revisao-texto": {
+      "scenario": "O comunicado da Horizonte passou pelo corretor e manteve a tese errada: dizia que a ala fechava às 17h, quando o combinado era 18h. A grafia estava limpa. A revisão de conteúdo não aconteceu.",
+      "prompt": "O corretor limpou a grafia e o comunicado da Horizonte ainda dizia 17h no lugar de 18h. O que a revisão deixou passar?",
+      "options": [
+        "A obrigação de aumentar o texto",
+        "O fato central do texto, antes da grafia",
+        "Um acento que o corretor já tinha visto",
+        "A troca do comunicado por uma resenha"
+      ],
+      "answer": 1,
+      "explain": "Revisão começa pelo conteúdo. Grafia limpa não corrige horário errado."
+    }
+  },
+  "topics": {
+    "leitura-producao-textos-leitura-base": {
+      "title": "Ler com critério",
+      "questions": [
+        {
+          "scenario": "O aviso da clínica Horizonte diz que a ala B fecha às 18h, que o estoque de luvas caiu e que visitas saem às 17h. A ideia principal do recado da portaria é o horário de saída das visitas, não o estoque.",
+          "prompt": "O recado da portaria mistura fechamento da ala, estoque de luvas e saída das visitas. Qual é a ideia principal desse recado?",
+          "options": [
+            "A ala B fecha às 18h",
+            "A clínica inteira muda de endereço",
+            "As visitas saem às 17h",
+            "O estoque de luvas da farmácia caiu"
+          ],
+          "answer": 2,
+          "explain": "O recado da portaria organiza a saída das visitas. Os outros dados pertencem a outros avisos.",
+          "id": "leitura-producao-textos-leitura-base::c0"
+        },
+        {
+          "scenario": "O relatório da padaria Trigo Vivo diz que o forno parou às 6h10 e que os pães da vitrine acabaram às 6h40. Dá para inferir que a reposição da manhã falhou. Não dá para inferir que a farinha acabou, porque o texto não fala de estoque.",
+          "prompt": "O forno da Trigo Vivo parou às 6h10 e a vitrine esvaziou às 6h40. Qual inferência o texto sustenta?",
+          "options": [
+            "O caixa da padaria fechou mais cedo",
+            "A vitrine esvaziou por falta de clientes",
+            "A reposição da manhã falhou depois da parada do forno",
+            "A farinha do estoque acabou na madrugada"
+          ],
+          "answer": 2,
+          "explain": "A inferência usa a parada do forno e o esvaziamento da vitrine. Estoque de farinha não aparece no texto.",
+          "id": "leitura-producao-textos-leitura-base::c1"
+        },
+        {
+          "scenario": "A escola Aurora mandou uma ata da reunião e um bilhete pedindo autorização de passeio. A ata registra o que foi decidido. O bilhete pede uma assinatura. Ler o bilhete como ata faz a família procurar debate onde há um pedido.",
+          "prompt": "A Aurora enviou a ata da reunião e o bilhete do passeio. O que muda na leitura do bilhete?",
+          "options": [
+            "A ata pede assinatura da família no mesmo prazo",
+            "O bilhete pede uma ação; a ata registra uma decisão",
+            "Os dois textos são atas, porque saíram da escola",
+            "O bilhete substitui a ata e apaga a reunião"
+          ],
+          "answer": 1,
+          "explain": "Gênero segue o propósito. Bilhete de autorização e ata de reunião pedem leituras diferentes.",
+          "id": "leitura-producao-textos-leitura-base::c2"
+        }
+      ]
+    },
+    "leitura-producao-textos-producao-base": {
+      "title": "Escrever com eixo",
+      "questions": [
+        {
+          "scenario": "A transportadora Vale pediu um texto sobre a rota 12. O rascunho abriu com “vamos falar de atraso”. A tese útil é: o atraso da rota 12 nasceu na conferência do galpão, não no trânsito.",
+          "prompt": "O rascunho da Vale abre com “vamos falar de atraso”. O que falta para haver tese?",
+          "options": [
+            "A lista de todos os temas da transportadora",
+            "A retirada de qualquer causa do texto",
+            "Uma posição com recorte, como a causa do atraso da rota 12",
+            "Um título maior, sem dizer o que se defende"
+          ],
+          "answer": 2,
+          "explain": "Tese defende uma posição. Nomear o tema deixa o texto sem eixo.",
+          "id": "leitura-producao-textos-producao-base::c0"
+        },
+        {
+          "scenario": "O relatório da Horizonte misturou, no mesmo parágrafo, a fila da manhã e a troca do elevador. A fila é um assunto; o elevador é outro. O leitor não sabe qual ponto o bloco defende.",
+          "prompt": "O relatório da Horizonte junta fila da manhã e troca do elevador no mesmo parágrafo. O que o bloco perdeu?",
+          "options": [
+            "Uma ideia só, com frases que sustentam esse ponto",
+            "Um parágrafo ainda maior, com os dois assuntos",
+            "A obrigação de não usar ponto final",
+            "A tese do elevador escondida na fila"
+          ],
+          "answer": 0,
+          "explain": "Parágrafo desenvolve uma ideia. Dois assuntos no mesmo bloco quebram o eixo.",
+          "id": "leitura-producao-textos-producao-base::c1"
+        },
+        {
+          "scenario": "A ata da Aurora diz: “Lia pediu o prazo. Ele foi negado.” Não fica claro se ele é o prazo ou outro pedido. “Por isso o passeio saiu” também falha, porque a frase anterior falava da mensalidade.",
+          "prompt": "A ata diz: Lia pediu o prazo. Ele foi negado. Qual falha de coesão aparece?",
+          "options": [
+            "A frase tem verbo no passado",
+            "O pronome ele não deixa claro o referente",
+            "A ata usou ponto final entre as frases",
+            "O nome Lia apareceu no começo"
+          ],
+          "answer": 1,
+          "explain": "Coesão pede referente recuperável. Sem isso, o leitor não sabe o que foi negado.",
+          "id": "leitura-producao-textos-producao-base::c2"
+        }
+      ]
+    },
+    "leitura-producao-textos-textos-trabalho-base": {
+      "title": "Formas de entrega",
+      "questions": [
+        {
+          "scenario": "A ata da Vale tem três páginas sobre a rota 12. O resumo cabe em cinco linhas: atraso na conferência, dois volumes sem canhoto e nova conferência na sexta. “A equipe foi negligente” não entra no resumo.",
+          "prompt": "Você vai resumir a ata da rota 12. Qual frase fica de fora do resumo?",
+          "options": [
+            "A equipe foi negligente e precisa ser trocada",
+            "A conferência atrasou a saída da rota 12",
+            "Dois volumes ficaram sem canhoto",
+            "A nova conferência ficou para sexta"
+          ],
+          "answer": 0,
+          "explain": "Resumo guarda o que o texto disse. Julgamento e proposta são outro gênero.",
+          "id": "leitura-producao-textos-textos-trabalho-base::c0"
+        },
+        {
+          "scenario": "A escola Aurora pediu resenha do manual de matrícula. O texto precisa dizer o que o manual cobre e só então julgar se a família consegue seguir o passo a passo. “Não gostei” sem critério não fecha a resenha.",
+          "prompt": "A Aurora pediu resenha do manual de matrícula. Qual entrega cumpre o gênero?",
+          "options": [
+            "Reescrever o manual inteiro como ata",
+            "Dizer o que o manual cobre e julgar se a família consegue segui-lo",
+            "Copiar o sumário do manual sem juízo",
+            "Dizer só que não gostou, sem critério"
+          ],
+          "answer": 1,
+          "explain": "Resenha apresenta e julga com critério. Resumo e opinião solta não fecham esse gênero.",
+          "id": "leitura-producao-textos-textos-trabalho-base::c1"
+        },
+        {
+          "scenario": "O relatório da rota 12 diz: 18 volumes saíram, 2 sem canhoto, conferência das 7h. A frase “o motorista foi descuidado” não é fato observado. O limite é: só a rota 12 da manhã foi conferida.",
+          "prompt": "O texto da rota 12 mistura contagem, horário e juízo sobre o motorista. O que o relatório deve guardar?",
+          "options": [
+            "Uma resenha do manual da transportadora",
+            "Um resumo sem número e sem fonte",
+            "Os 18 volumes, os 2 sem canhoto e o horário da conferência",
+            "O juízo de que o motorista foi descuidado"
+          ],
+          "answer": 2,
+          "explain": "Relatório registra fato conferido. Juízo sobre a pessoa não é observação.",
+          "id": "leitura-producao-textos-textos-trabalho-base::c2"
+        }
+      ]
+    }
+  }
+}

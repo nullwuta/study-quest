@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "xpPerCorrect": 15,
+  "xpPerfectBonus": 40,
+  "xpTopicPass": 45,
+  "questions": {
+    "raciocinio-logico-proposicoes-proposicoes-base-proposicao": {
+      "scenario": "Na fila do suporte da clínica Horizonte, Ana lê: “o sistema está lento”. Bruno responde: “não está”. Ninguém definiu o horário nem o tempo de resposta, então a frase ainda não pode ser julgada.",
+      "prompt": "Ana e Bruno discutem se o sistema da Horizonte está lento, sem horário nem tempo medido. O que falta para a frase virar proposição?",
+      "options": [
+        "Um critério que permita dizer se ela é verdadeira ou falsa",
+        "Uma ordem para reiniciar o servidor agora",
+        "A opinião de quem falou mais alto na fila",
+        "Um pedido para trocar o sistema inteiro"
+      ],
+      "answer": 0,
+      "explain": "Proposição admite valor verdadeiro ou falso. Sem horário e medida, o relato continua vago e não pode ser conferido."
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-conectivos": {
+      "scenario": "O caixa da papelaria Norte só libera o material se o pagamento constar e o aluno estiver na lista. O pagamento apareceu, mas o nome não está na lista, então a liberação não vale.",
+      "prompt": "A Norte exige pagamento e nome na lista. O pagamento entrou, o nome não. O que a regra composta diz?",
+      "options": [
+        "O conectivo ou já estava atendido pelo caixa",
+        "A lista de alunos não entra na regra de liberação",
+        "A liberação falha porque o conectivo e pede as duas condições",
+        "Basta o pagamento, porque uma condição verdadeira salva o conjunto"
+      ],
+      "answer": 2,
+      "explain": "Com e, as duas partes precisam valer. Uma condição verdadeira não segura a frase inteira."
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-negacao": {
+      "scenario": "O relatório da transportadora Vale diz: todos os volumes da rota 12 foram entregues. A conferente acha um canhoto em branco da caixa 8. A negação útil é: pelo menos um volume da rota 12 não foi entregue.",
+      "prompt": "O relatório diz que todos os volumes da rota 12 saíram. A caixa 8 está sem canhoto. Qual é a negação correta?",
+      "options": [
+        "Todos os volumes de todas as rotas falharam",
+        "Pelo menos um volume da rota 12 não foi entregue",
+        "Nenhum volume da rota 12 foi entregue",
+        "A rota 12 nunca existiu"
+      ],
+      "answer": 1,
+      "explain": "Negar “todos” pede um contraexemplo. “Nenhum” é outra afirmação, mais forte e ainda não mostrada."
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade": {
+      "scenario": "A loja Aurora só imprime a nota se o pedido estiver pago e o estoque reservado. A tabela tem a linha pago e sem reserva: a nota não sai. A linha sem pagamento e com reserva também não imprime.",
+      "prompt": "A Aurora imprime a nota só com pagamento e reserva. O estoque está reservado e o pagamento não entrou. O que a tabela-verdade marca?",
+      "options": [
+        "Uma linha extra em que o pagamento deixa de importar",
+        "O caso em que a tabela dispensa as duas condições",
+        "A linha em que uma condição falha e a frase composta fica falsa",
+        "A linha em que a reserva sozinha já imprime a nota"
+      ],
+      "answer": 2,
+      "explain": "A tabela mostra cada combinação. Sem pagamento, a conjunção falha mesmo com reserva."
+    },
+    "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao": {
+      "scenario": "No hospital Santa Rita, a coordenação diz: o exame atrasou, então o laboratório errou. Ninguém mostrou que a coleta saiu no horário nem que o transporte interno funcionou.",
+      "prompt": "O exame do Santa Rita atrasou e a coordenação culpa o laboratório. O que falta no argumento?",
+      "options": [
+        "A ordem de arquivar o exame atrasado",
+        "A premissa de que as etapas anteriores saíram no horário",
+        "Uma conclusão nova que ignore o atraso",
+        "A troca do laboratório sem olhar a coleta"
+      ],
+      "answer": 1,
+      "explain": "A conclusão só se sustenta se as premissas cobrirem o caminho do exame. Coleta e transporte ainda não foram conferidos."
+    },
+    "raciocinio-logico-argumentos-argumentos-base-validade": {
+      "scenario": "A regra da escola Aurora diz: se a mensalidade atrasar, o boletim trava. A mensalidade de Lia atrasou. A conclusão “o boletim de Lia trava” é válida. Se a regra não existir de fato, o argumento continua válido e a premissa é que falha.",
+      "prompt": "A regra da Aurora trava o boletim quando a mensalidade atrasa. A de Lia atrasou. O que a validade cobre neste caso?",
+      "options": [
+        "A prova de que a secretaria já conferiu o pagamento",
+        "A garantia de que toda regra da escola é verdadeira",
+        "A troca da premissa pela opinião da família",
+        "Se as premissas valerem, a conclusão do boletim travado segue"
+      ],
+      "answer": 3,
+      "explain": "Validade olha o encaixe entre premissas e conclusão. A verdade da regra é outra checagem."
+    },
+    "raciocinio-logico-argumentos-argumentos-base-falacia": {
+      "scenario": "Depois que a farmácia Vida trocou o leitor de código, três caixas travaram na segunda. O gerente culpa a troca. Ninguém conferiu a atualização da madrugada nem a fila fora do padrão.",
+      "prompt": "Os caixas da Vida travaram depois da troca do leitor. Qual falha o gerente cometeu?",
+      "options": [
+        "Tratou a sequência no tempo como causa já demonstrada",
+        "Pediu o log da atualização da madrugada",
+        "Separou a troca do leitor da fila do dia",
+        "Recusou conclusão enquanto faltava evidência"
+      ],
+      "answer": 0,
+      "explain": "Acontecer depois não basta. A falácia está em saltar da ordem dos fatos para a causa."
+    },
+    "raciocinio-logico-argumentos-argumentos-base-condicional": {
+      "scenario": "O portal da prefeitura diz: se o protocolo for deferido, o alvará sai. O protocolo 88 ainda está em análise e o alvará não saiu. A regra não foi quebrada. Ela quebraria se o protocolo 88 fosse deferido e o alvará continuasse preso.",
+      "prompt": "O protocolo 88 ainda está em análise e o alvará não saiu. A regra diz: se deferido, o alvará sai. O que isso mostra?",
+      "options": [
+        "Análise e deferimento são a mesma condição",
+        "O alvará precisa sair antes de qualquer protocolo",
+        "A condicional ainda não foi derrubada, porque a condição não ocorreu",
+        "A regra falhou porque o alvará ainda não saiu"
+      ],
+      "answer": 2,
+      "explain": "A condicional só quebra quando o antecedente vale e o consequente falha. Protocolo em análise não dispara a promessa."
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-predicado": {
+      "scenario": "No financeiro da escola Aurora, “está pago” aparece solto no e-mail. O pedido 10 tem baixa; o pedido 11 não. Sem o número do pedido, o predicado não fecha.",
+      "prompt": "O e-mail da Aurora diz só “está pago”. O pedido 10 tem baixa e o 11 não. O que falta?",
+      "options": [
+        "Dizer de qual pedido o predicado está falando",
+        "Trocar o predicado por uma ordem de cobrança",
+        "Tratar os dois pedidos como o mesmo objeto",
+        "Apagar o status porque a frase já parece completa"
+      ],
+      "answer": 0,
+      "explain": "Predicado se aplica a um objeto. Sem o pedido, verdadeiro e falso ficam misturados."
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal": {
+      "scenario": "A regra da loja Aurora diz: todo pedido pago gera nota. O pedido 19 está pago e a nota não saiu. Um caso basta para derrubar o universal.",
+      "prompt": "A Aurora afirma que todo pedido pago gera nota. O pedido 19 está pago e sem nota. O que isso faz com a regra?",
+      "options": [
+        "Mantém a regra, porque a maioria dos pedidos gerou nota",
+        "Troca o todo por uma média do dia",
+        "Exige que todos os pedidos da cidade falhem juntos",
+        "Derruba o universal, porque um contraexemplo basta"
+      ],
+      "answer": 3,
+      "explain": "Quantificador universal fala de cada objeto do recorte. Um pedido pago sem nota já contradiz o todo."
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial": {
+      "scenario": "A auditoria da Aurora pede: mostre que existe pedido pago sem nota. A analista acha o pedido 19. Isso prova o existencial. Não prova que a loja inteira falhou.",
+      "prompt": "A auditoria pede um pedido pago sem nota. A analista acha o 19. O que ficou provado?",
+      "options": [
+        "Todo pedido da Aurora está sem nota",
+        "Nenhum pedido pago existe na loja",
+        "A regra universal da loja continua intacta",
+        "Existe pelo menos um pedido pago sem nota"
+      ],
+      "answer": 3,
+      "explain": "O existencial se fecha com um caso. Ele não vira afirmação sobre todos os pedidos."
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-inferencia": {
+      "scenario": "A Aurora aceitou: todo pedido pago gera nota. O pedido 22 está pago. Inferir que a nota do 22 deve sair é o passo. Se a regra tiver exceção de cortesia, a inferência muda.",
+      "prompt": "A regra diz que todo pedido pago gera nota. O pedido 22 está pago. Qual é a inferência?",
+      "options": [
+        "O pedido 22 pode ficar sem nota porque outros já saíram",
+        "A regra deixa de valer quando um pedido novo entra",
+        "Basta o número 22, sem olhar se o pagamento ocorreu",
+        "A nota do pedido 22 deve sair, se a regra e o pagamento valerem"
+      ],
+      "answer": 3,
+      "explain": "A inferência aplica a regra aceita ao caso. Sem o pagamento, o passo não dispara."
+    }
+  },
+  "topics": {
+    "raciocinio-logico-proposicoes-base": {
+      "title": "Frase e valor",
+      "questions": [
+        {
+          "scenario": "Na fila do suporte da clínica Horizonte, Ana lê: “o sistema está lento”. Bruno responde: “não está”. Ninguém definiu o horário nem o tempo de resposta, então a frase ainda não pode ser julgada.",
+          "prompt": "Ana e Bruno discutem se o sistema da Horizonte está lento, sem horário nem tempo medido. O que falta para a frase virar proposição?",
+          "options": [
+            "Um critério que permita dizer se ela é verdadeira ou falsa",
+            "Uma ordem para reiniciar o servidor agora",
+            "A opinião de quem falou mais alto na fila",
+            "Um pedido para trocar o sistema inteiro"
+          ],
+          "answer": 0,
+          "explain": "Proposição admite valor verdadeiro ou falso. Sem horário e medida, o relato continua vago e não pode ser conferido.",
+          "id": "raciocinio-logico-proposicoes-base::c0"
+        },
+        {
+          "scenario": "O caixa da papelaria Norte só libera o material se o pagamento constar e o aluno estiver na lista. O pagamento apareceu, mas o nome não está na lista, então a liberação não vale.",
+          "prompt": "A Norte exige pagamento e nome na lista. O pagamento entrou, o nome não. O que a regra composta diz?",
+          "options": [
+            "O conectivo ou já estava atendido pelo caixa",
+            "A lista de alunos não entra na regra de liberação",
+            "A liberação falha porque o conectivo e pede as duas condições",
+            "Basta o pagamento, porque uma condição verdadeira salva o conjunto"
+          ],
+          "answer": 2,
+          "explain": "Com e, as duas partes precisam valer. Uma condição verdadeira não segura a frase inteira.",
+          "id": "raciocinio-logico-proposicoes-base::c1"
+        },
+        {
+          "scenario": "O relatório da transportadora Vale diz: todos os volumes da rota 12 foram entregues. A conferente acha um canhoto em branco da caixa 8. A negação útil é: pelo menos um volume da rota 12 não foi entregue.",
+          "prompt": "O relatório diz que todos os volumes da rota 12 saíram. A caixa 8 está sem canhoto. Qual é a negação correta?",
+          "options": [
+            "Todos os volumes de todas as rotas falharam",
+            "Pelo menos um volume da rota 12 não foi entregue",
+            "Nenhum volume da rota 12 foi entregue",
+            "A rota 12 nunca existiu"
+          ],
+          "answer": 1,
+          "explain": "Negar “todos” pede um contraexemplo. “Nenhum” é outra afirmação, mais forte e ainda não mostrada.",
+          "id": "raciocinio-logico-proposicoes-base::c2"
+        }
+      ]
+    },
+    "raciocinio-logico-argumentos-base": {
+      "title": "Premissa e conclusão",
+      "questions": [
+        {
+          "scenario": "No hospital Santa Rita, a coordenação diz: o exame atrasou, então o laboratório errou. Ninguém mostrou que a coleta saiu no horário nem que o transporte interno funcionou.",
+          "prompt": "O exame do Santa Rita atrasou e a coordenação culpa o laboratório. O que falta no argumento?",
+          "options": [
+            "A ordem de arquivar o exame atrasado",
+            "A premissa de que as etapas anteriores saíram no horário",
+            "Uma conclusão nova que ignore o atraso",
+            "A troca do laboratório sem olhar a coleta"
+          ],
+          "answer": 1,
+          "explain": "A conclusão só se sustenta se as premissas cobrirem o caminho do exame. Coleta e transporte ainda não foram conferidos.",
+          "id": "raciocinio-logico-argumentos-base::c0"
+        },
+        {
+          "scenario": "A regra da escola Aurora diz: se a mensalidade atrasar, o boletim trava. A mensalidade de Lia atrasou. A conclusão “o boletim de Lia trava” é válida. Se a regra não existir de fato, o argumento continua válido e a premissa é que falha.",
+          "prompt": "A regra da Aurora trava o boletim quando a mensalidade atrasa. A de Lia atrasou. O que a validade cobre neste caso?",
+          "options": [
+            "A prova de que a secretaria já conferiu o pagamento",
+            "A garantia de que toda regra da escola é verdadeira",
+            "A troca da premissa pela opinião da família",
+            "Se as premissas valerem, a conclusão do boletim travado segue"
+          ],
+          "answer": 3,
+          "explain": "Validade olha o encaixe entre premissas e conclusão. A verdade da regra é outra checagem.",
+          "id": "raciocinio-logico-argumentos-base::c1"
+        },
+        {
+          "scenario": "Depois que a farmácia Vida trocou o leitor de código, três caixas travaram na segunda. O gerente culpa a troca. Ninguém conferiu a atualização da madrugada nem a fila fora do padrão.",
+          "prompt": "Os caixas da Vida travaram depois da troca do leitor. Qual falha o gerente cometeu?",
+          "options": [
+            "Tratou a sequência no tempo como causa já demonstrada",
+            "Pediu o log da atualização da madrugada",
+            "Separou a troca do leitor da fila do dia",
+            "Recusou conclusão enquanto faltava evidência"
+          ],
+          "answer": 0,
+          "explain": "Acontecer depois não basta. A falácia está em saltar da ordem dos fatos para a causa.",
+          "id": "raciocinio-logico-argumentos-base::c2"
+        }
+      ]
+    },
+    "raciocinio-logico-quantificadores-base": {
+      "title": "Todo e algum",
+      "questions": [
+        {
+          "scenario": "No financeiro da escola Aurora, “está pago” aparece solto no e-mail. O pedido 10 tem baixa; o pedido 11 não. Sem o número do pedido, o predicado não fecha.",
+          "prompt": "O e-mail da Aurora diz só “está pago”. O pedido 10 tem baixa e o 11 não. O que falta?",
+          "options": [
+            "Dizer de qual pedido o predicado está falando",
+            "Trocar o predicado por uma ordem de cobrança",
+            "Tratar os dois pedidos como o mesmo objeto",
+            "Apagar o status porque a frase já parece completa"
+          ],
+          "answer": 0,
+          "explain": "Predicado se aplica a um objeto. Sem o pedido, verdadeiro e falso ficam misturados.",
+          "id": "raciocinio-logico-quantificadores-base::c0"
+        },
+        {
+          "scenario": "A regra da loja Aurora diz: todo pedido pago gera nota. O pedido 19 está pago e a nota não saiu. Um caso basta para derrubar o universal.",
+          "prompt": "A Aurora afirma que todo pedido pago gera nota. O pedido 19 está pago e sem nota. O que isso faz com a regra?",
+          "options": [
+            "Mantém a regra, porque a maioria dos pedidos gerou nota",
+            "Troca o todo por uma média do dia",
+            "Exige que todos os pedidos da cidade falhem juntos",
+            "Derruba o universal, porque um contraexemplo basta"
+          ],
+          "answer": 3,
+          "explain": "Quantificador universal fala de cada objeto do recorte. Um pedido pago sem nota já contradiz o todo.",
+          "id": "raciocinio-logico-quantificadores-base::c1"
+        },
+        {
+          "scenario": "A auditoria da Aurora pede: mostre que existe pedido pago sem nota. A analista acha o pedido 19. Isso prova o existencial. Não prova que a loja inteira falhou.",
+          "prompt": "A auditoria pede um pedido pago sem nota. A analista acha o 19. O que ficou provado?",
+          "options": [
+            "Todo pedido da Aurora está sem nota",
+            "Nenhum pedido pago existe na loja",
+            "A regra universal da loja continua intacta",
+            "Existe pelo menos um pedido pago sem nota"
+          ],
+          "answer": 3,
+          "explain": "O existencial se fecha com um caso. Ele não vira afirmação sobre todos os pedidos.",
+          "id": "raciocinio-logico-quantificadores-base::c2"
+        }
+      ]
+    }
+  }
+}

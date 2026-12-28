@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "schema": "study-topics",
+  "studyId": "raciocinio-logico",
+  "nodes": {
+    "raciocinio-logico-proposicoes-proposicoes-base-proposicao": {
+      "title": "Proposição",
+      "sectionId": "raciocinio-logico-proposicoes",
+      "topicId": "raciocinio-logico-proposicoes-base",
+      "summary": "Proposição é a frase que pode ser verdadeira ou falsa. “O chamado 441 está aberto” vale como proposição; “feche o chamado” é ordem e não entra nesse teste. Sem esse recorte, a equipe discute opinião como se fosse fato verificável. O raciocínio começa quando alguém consegue dizer o que tornaria a frase falsa.",
+      "learn": [
+        "Separar frase que admite verdadeiro ou falso de ordem, pergunta ou desejo",
+        "Reescrever um relato vago até ele poder ser conferido",
+        "Apontar o fato que tornaria a proposição falsa"
+      ],
+      "example": "Na fila do suporte da clínica Horizonte, Ana lê: “o sistema está lento”. Bruno responde: “não está”. Ninguém definiu o horário nem o tempo de resposta, então a frase ainda não pode ser julgada.",
+      "jobBridge": "Antes de discutir a causa, reescreva o relato como frase conferível: horário, tela e tempo medido.",
+      "check": "Por que “o sistema está lento” ainda não funciona como proposição na fila da Horizonte?",
+      "videos": [
+        {
+          "videoId": "Yb8CRWhdrlU",
+          "title": "Ways for a Proposition to Be True",
+          "channel": "RiggX",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=Yb8CRWhdrlU",
+          "why": "local · Proposição"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Proposition",
+          "url": "https://en.wikipedia.org/wiki/Proposition",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "logical proposition true or false statement"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Proposition",
+        "url": "https://en.wikipedia.org/wiki/Proposition",
+        "extract": "Propositions are the meanings of declarative sentences, objects of beliefs, and bearers of truth values. A proposition is what sentences with the same meaning have in common, such as the English \"Snow is white\" and the German \"Schnee ist weiß\". Similarly, propositions explain that different people can share a belief by being directed at the same content. True propositions describe the world as it is, while false ones fail to do so. Researchers distinguish types of propositions by their informational content and mode of assertion, such as the contrasts between affirmative and negative propositions, between universal and existential propositions, and between categorical and conditional propositions. Many theories of the nature and roles of propositions have been proposed. Realists argue that propositions form part of reality, while anti-realists treat them as useful fictions or reject any talk of propositions. Non-reductive realists understand propositions as a unique kind of entity, whereas reductive realists analyze them in terms of other entities. One proposal sees them as sets of possible worlds, reflecting the idea that understanding a proposition involves grasping the circumstances under which it would be true. A different suggestion focuses on the individuals and concepts to which a proposition refers, defining propositions as structured entities composed of these constituents. Other accounts characterize propositions as specific kinds of properties, relations, or states of affairs. Philosophers also debate whether propositions are abstract objects outside space and time, psychological entities dependent on mental activity, or linguistic entities grounded in language. Paradoxes challenge the different theories of propositions, such as the liar paradox. The study of propositions has its roots in ancient philosophy, with influential contributions from Aristotle and the Stoics, and later from William of Ockham, Gottlob Frege, and Bertrand Russell. Propositions are relevant to many fields. Logicians examine their logical form and inferential patterns as the premises and conclusions of arguments. Linguists investigate propositions as the meanings of declarative sentences and explore how natural language encodes this information, including the issues of ambiguity, vagueness, and context sensitivity. In psychology and philosophy of mind, researchers analyze how the mind deals with propositions, studying propositional attitudes such as belief, desire, and intention."
+      },
+      "lessonQuiz": {
+        "prompt": "Ana e Bruno discutem se o sistema da Horizonte está lento, sem horário nem tempo medido. O que falta para a frase virar proposição?",
+        "correct": "Um critério que permita dizer se ela é verdadeira ou falsa",
+        "wrong": [
+          "Uma ordem para reiniciar o servidor agora",
+          "A opinião de quem falou mais alto na fila",
+          "Um pedido para trocar o sistema inteiro"
+        ],
+        "explain": "Proposição admite valor verdadeiro ou falso. Sem horário e medida, o relato continua vago e não pode ser conferido."
+      }
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-conectivos": {
+      "title": "Conectivos lógicos",
+      "sectionId": "raciocinio-logico-proposicoes",
+      "topicId": "raciocinio-logico-proposicoes-base",
+      "summary": "Conectivo lógico junta proposições e muda o valor do conjunto. “E” só é verdadeiro quando as duas partes valem; “ou” pede pelo menos uma; “não” inverte. No chamado, “o boleto foi pago e o pedido foi liberado” cai se qualquer uma das duas falhar. Ler o conectivo evita tratar duas condições como se fossem a mesma.",
+      "learn": [
+        "Identificar e, ou e não numa regra de atendimento",
+        "Dizer quando a frase composta fica falsa",
+        "Separar duas condições que o texto juntou com um conectivo"
+      ],
+      "example": "O caixa da papelaria Norte só libera o material se o pagamento constar e o aluno estiver na lista. O pagamento apareceu, mas o nome não está na lista, então a liberação não vale.",
+      "jobBridge": "Na próxima regra de liberação, marque cada condição e o conectivo antes de dizer que o pedido passou.",
+      "check": "Por que o material da Norte não sai, mesmo com o pagamento confirmado?",
+      "videos": [
+        {
+          "videoId": "nJKvd6qaDak",
+          "title": "Logical Connectives: Negation, Conjunction, Disjunction, Conditional, Biconditional, Logic",
+          "channel": "Anyeong Math Seyo",
+          "duration": "~15m",
+          "url": "https://www.youtube.com/watch?v=nJKvd6qaDak",
+          "why": "local · Conectivos lógicos"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Logical connective",
+          "url": "https://en.wikipedia.org/wiki/Logical_connective",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "logical connectives negation conjunction disjunction"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Logical connective",
+        "url": "https://en.wikipedia.org/wiki/Logical_connective",
+        "extract": "In logic, a logical connective (also called a logical operator, sentential connective, or sentential operator) is an operator that combines or modifies one or more logical variables or formulas, similarly to how arithmetic connectives like + and − combine or negate arithmetic expressions. For instance, in the syntax of propositional logic, the binary connective ∨ (meaning \"or\") can be used to join the two logical formulas P and Q, producing the complex formula P∨Q. Unlike in algebra, there are many symbols in use for each logical connective. The table \"Logical connectives\" shows examples. Common connectives include negation, disjunction, conjunction, implication, and equivalence. In standard systems of classical logic, these connectives are interpreted as truth functions, though they receive a variety of alternative interpretations in nonclassical logics. Their classical interpretations are similar to the meanings of natural language expressions such as English \"not\", \"or\", \"and\", and \"if\", but not identical. Discrepancies between natural language connectives and those of classical logic have motivated nonclassical approaches to natural language meaning."
+      },
+      "lessonQuiz": {
+        "prompt": "A Norte exige pagamento e nome na lista. O pagamento entrou, o nome não. O que a regra composta diz?",
+        "correct": "A liberação falha porque o conectivo e pede as duas condições",
+        "wrong": [
+          "Basta o pagamento, porque uma condição verdadeira salva o conjunto",
+          "O conectivo ou já estava atendido pelo caixa",
+          "A lista de alunos não entra na regra de liberação"
+        ],
+        "explain": "Com e, as duas partes precisam valer. Uma condição verdadeira não segura a frase inteira."
+      }
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-negacao": {
+      "title": "Negação",
+      "sectionId": "raciocinio-logico-proposicoes",
+      "topicId": "raciocinio-logico-proposicoes-base",
+      "summary": "Negar uma proposição produz a frase que é verdadeira exatamente quando a original é falsa. Negar “todos os pedidos saíram” não é “nenhum saiu”; é “pelo menos um não saiu”. A negação mal feita cria um falso contrário e a equipe discute a frase errada. Escrever a negação mostra o que precisaria acontecer para derrubar o relato.",
+      "learn": [
+        "Escrever a negação de uma frase de operação",
+        "Evitar trocar “todos” por “nenhum” quando a negação pede “algum não”",
+        "Usar a negação para testar se o relato original se sustenta"
+      ],
+      "example": "O relatório da transportadora Vale diz: todos os volumes da rota 12 foram entregues. A conferente acha um canhoto em branco da caixa 8. A negação útil é: pelo menos um volume da rota 12 não foi entregue.",
+      "jobBridge": "Quando alguém afirmar “todos”, procure o contraexemplo e escreva a negação com “pelo menos um não”.",
+      "check": "Qual frase nega de verdade o relatório da rota 12 da Vale?",
+      "videos": [
+        {
+          "videoId": "7Hcnj2u-kfE",
+          "title": "Negation of a Statement | Don't Memorise",
+          "channel": "Sri Chaitanya Academy NEET",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=7Hcnj2u-kfE",
+          "why": "local · Negação"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Negation",
+          "url": "https://en.wikipedia.org/wiki/Negation",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "logical negation of a statement"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Negation",
+        "url": "https://en.wikipedia.org/wiki/Negation",
+        "extract": "In logic, negation, also called the logical not or logical complement, is an operation that takes a proposition P to another proposition \"not P\", written ¬P, ∼P, P′ or P‾. It is interpreted intuitively as being true when P is false, and false when P is true. For example, if P is \"The dog runs\", then \"not P\" is \"The dog does not run\". An operand of a negation is called a negand or negatum. Negation is a unary logical connective. It may furthermore be applied not only to propositions, but also to notions, truth values, or semantic values more generally. In classical logic, negation is normally identified with the truth function that takes truth to falsity (and vice versa). In intuitionistic logic, according to the Brouwer–Heyting–Kolmogorov interpretation, the negation of a proposition P is the proposition whose proofs are the refutations of P."
+      },
+      "lessonQuiz": {
+        "prompt": "O relatório diz que todos os volumes da rota 12 saíram. A caixa 8 está sem canhoto. Qual é a negação correta?",
+        "correct": "Pelo menos um volume da rota 12 não foi entregue",
+        "wrong": [
+          "Nenhum volume da rota 12 foi entregue",
+          "A rota 12 nunca existiu",
+          "Todos os volumes de todas as rotas falharam"
+        ],
+        "explain": "Negar “todos” pede um contraexemplo. “Nenhum” é outra afirmação, mais forte e ainda não mostrada."
+      }
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade": {
+      "title": "Tabela-verdade",
+      "sectionId": "raciocinio-logico-proposicoes",
+      "topicId": "raciocinio-logico-proposicoes-base",
+      "summary": "Tabela-verdade lista cada combinação de valores e o resultado da frase composta. Ela tira a discussão do feeling: ou a linha acontece, ou não. Com duas proposições há quatro linhas; cada conectivo pinta essas linhas de um jeito. Montar a tabela mostra em qual caso a regra de negócio quebra.",
+      "learn": [
+        "Montar as linhas possíveis de duas proposições",
+        "Preencher o resultado de e, ou e não em cada linha",
+        "Apontar a linha em que a regra de atendimento falha"
+      ],
+      "example": "A loja Aurora só imprime a nota se o pedido estiver pago e o estoque reservado. A tabela tem a linha pago e sem reserva: a nota não sai. A linha sem pagamento e com reserva também não imprime.",
+      "jobBridge": "Antes de automatizar uma regra com duas condições, escreva as quatro linhas e marque onde a ação acontece.",
+      "check": "Em qual linha da Aurora a nota deixa de ser impressa, mesmo com o estoque reservado?",
+      "videos": [
+        {
+          "videoId": "vPG5c-RJtog",
+          "title": "84. OCR GCSE (J277) 2.4 Applying logical operators in truth tables",
+          "channel": "Craig'n'Dave",
+          "duration": "~7m",
+          "url": "https://www.youtube.com/watch?v=vPG5c-RJtog",
+          "why": "local · Tabela-verdade"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Truth table",
+          "url": "https://en.wikipedia.org/wiki/Truth_table",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "truth table logical operators tutorial classroom"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Truth table",
+        "url": "https://en.wikipedia.org/wiki/Truth_table",
+        "extract": "A truth table is a mathematical table used in logic—specifically in connection with Boolean algebra, Boolean functions, and propositional calculus—which sets out the functional values of logical expressions on each of their functional arguments, that is, for each combination of values taken by their logical variables. In particular, truth tables can be used to show whether a propositional expression is true for all legitimate input values, that is, logically valid. A truth table has one column for each input variable (for example, A and B), and one final column showing the result of the logical operation that the table represents (for example, A XOR B). Each row of the truth table contains one possible configuration of the input variables (for instance, A=true, B=false), and the result of the operation for those values. A proposition's truth table is a graphical representation of its truth function. The truth function can be more useful for mathematical purposes, although the same information is encoded in both. Ludwig Wittgenstein is generally credited with inventing and popularizing the truth table in his Tractatus Logico-Philosophicus, which was completed in 1918 and published in 1921. Such a system was also independently proposed in 1921 by Emil Leon Post."
+      },
+      "lessonQuiz": {
+        "prompt": "A Aurora imprime a nota só com pagamento e reserva. O estoque está reservado e o pagamento não entrou. O que a tabela-verdade marca?",
+        "correct": "A linha em que uma condição falha e a frase composta fica falsa",
+        "wrong": [
+          "A linha em que a reserva sozinha já imprime a nota",
+          "Uma linha extra em que o pagamento deixa de importar",
+          "O caso em que a tabela dispensa as duas condições"
+        ],
+        "explain": "A tabela mostra cada combinação. Sem pagamento, a conjunção falha mesmo com reserva."
+      }
+    },
+    "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao": {
+      "title": "Premissa e conclusão",
+      "sectionId": "raciocinio-logico-argumentos",
+      "topicId": "raciocinio-logico-argumentos-base",
+      "summary": "Argumento junta premissas e uma conclusão. Premissa é o que se toma como ponto de partida; conclusão é o que se pretende sustentar. “O pedido atrasou, então o fornecedor falhou” esconde a premissa de que só o fornecedor atrasa. Separar as peças mostra o que ainda precisa ser provado.",
+      "learn": [
+        "Marcar o que é premissa e o que é conclusão num relato",
+        "Achar a premissa escondida que o texto pulou",
+        "Recusar conclusão que não se apoia nas premissas dadas"
+      ],
+      "example": "No hospital Santa Rita, a coordenação diz: o exame atrasou, então o laboratório errou. Ninguém mostrou que a coleta saiu no horário nem que o transporte interno funcionou.",
+      "jobBridge": "Quando ouvir “então”, escreva as premissas em linhas separadas e veja qual delas ainda não foi mostrada.",
+      "check": "Qual premissa o Santa Rita pulou ao culpar o laboratório?",
+      "videos": [
+        {
+          "videoId": "NUetb_Tsz2E",
+          "title": "What Is an Argument? | Premises & Conclusions Explained",
+          "channel": "Let's Get Logical",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=NUetb_Tsz2E",
+          "why": "local · Premissa e conclusão"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Premise",
+          "url": "https://en.wikipedia.org/wiki/Premise",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "premise and conclusion in a logical argument"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Premise",
+        "url": "https://en.wikipedia.org/wiki/Premise",
+        "extract": "A premise is a proposition offered to support a conclusion. Premises are true or false statements that act as the starting points of arguments by presenting reasons to substantiate or refute assertions. Each argument is made up of a set of premises together with a conclusion. For example, the premises \"all men are mortal\" and \"Socrates is a man\" lead to the conclusion \"Socrates is mortal.\" In ordinary language, premises can appear in the middle of a passage, often marked by indicator words, such as since and because. In formal logic, a common approach is to write each premise on a separate line, known as standard form. Different types of premises are distinguished by their form of expression, their role in arguments, and their content. Explicit premises are overtly stated, whereas implicit premises are tacitly assumed without appearing in the text, often involving uncontroversial common-sense information shared by speaker and audience. Independent premises present distinct reasons, providing separate support for the conclusion. They contrast with dependent premises, which only work in combination. Other distinctions concern whether premises appear as first or intermediate steps in arguments, whether they are affirmative or negative, whether they refer to specific entities or make general claims, whether they are descriptive or normative, and what internal structure they have. The role of premises in arguments is typically either to preserve truth when drawing a conclusion, or to transfer justification from accepted statements to the claim for which one is arguing. To succeed, premises must be true or justified and must be relevant to the conclusion. The premises of deductively valid arguments provide the strongest support: if the premises are true, then the conclusion cannot be false. The premises of non-deductive arguments aim to make the conclusion more reasonable or increase its probability, such as inductive, abductive, and analogical arguments. Defective arguments, called fallacies, can often arise from faulty premises. For example, premises may contain false information, confuse the audience with irrelevant details, or use ambiguous terms that mislead by shifting meaning. Premises are central to many fields, including logic, argumentation theory, mathematics, philosophy, science, and law."
+      },
+      "lessonQuiz": {
+        "prompt": "O exame do Santa Rita atrasou e a coordenação culpa o laboratório. O que falta no argumento?",
+        "correct": "A premissa de que as etapas anteriores saíram no horário",
+        "wrong": [
+          "Uma conclusão nova que ignore o atraso",
+          "A troca do laboratório sem olhar a coleta",
+          "A ordem de arquivar o exame atrasado"
+        ],
+        "explain": "A conclusão só se sustenta se as premissas cobrirem o caminho do exame. Coleta e transporte ainda não foram conferidos."
+      }
+    },
+    "raciocinio-logico-argumentos-argumentos-base-validade": {
+      "title": "Validade",
+      "sectionId": "raciocinio-logico-argumentos",
+      "topicId": "raciocinio-logico-argumentos-base",
+      "summary": "Argumento válido é aquele em que a conclusão segue das premissas. Validade não garante que as premissas sejam verdadeiras no mundo. Se as premissas forem aceitas, a conclusão válida não pode falhar. Separar validade de verdade evita aceitar um raciocínio só porque a conclusão parece familiar.",
+      "learn": [
+        "Dizer se a conclusão segue das premissas dadas",
+        "Separar argumento válido de premissa verdadeira",
+        "Mostrar um caso em que premissa falsa ainda forma argumento válido"
+      ],
+      "example": "A regra da escola Aurora diz: se a mensalidade atrasar, o boletim trava. A mensalidade de Lia atrasou. A conclusão “o boletim de Lia trava” é válida. Se a regra não existir de fato, o argumento continua válido e a premissa é que falha.",
+      "jobBridge": "Ao revisar uma decisão, pergunte primeiro se a conclusão segue e só depois se cada premissa é verdadeira no caso.",
+      "check": "Por que a conclusão sobre o boletim de Lia pode ser válida mesmo se a regra da Aurora estiver errada?",
+      "videos": [
+        {
+          "videoId": "p7tCr12RpKI",
+          "title": "EVALUATING Arguments: VALIDITY, TRUTH, Soundness, Persuasion",
+          "channel": "Melisa Vivanco",
+          "duration": "~4m",
+          "url": "https://www.youtube.com/watch?v=p7tCr12RpKI",
+          "why": "local · Validade"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Validity (logic)",
+          "url": "https://en.wikipedia.org/wiki/Validity_(logic)",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "logical validity of an argument premises conclusion"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Validity (logic)",
+        "url": "https://en.wikipedia.org/wiki/Validity_(logic)",
+        "extract": "In logic, specifically in deductive reasoning, an argument is valid if and only if it takes a form that makes it impossible for the premises to be true and the conclusion nevertheless to be false. It is not required for a valid argument to have premises that are actually true, but to have premises that, if they were true, would guarantee the truth of the argument's conclusion. Valid arguments must be clearly expressed by means of sentences called well-formed formulas (also called wffs or simply formulas). The validity of an argument can be tested, proved or disproved, and depends on its logical form."
+      },
+      "lessonQuiz": {
+        "prompt": "A regra da Aurora trava o boletim quando a mensalidade atrasa. A de Lia atrasou. O que a validade cobre neste caso?",
+        "correct": "Se as premissas valerem, a conclusão do boletim travado segue",
+        "wrong": [
+          "A prova de que a secretaria já conferiu o pagamento",
+          "A garantia de que toda regra da escola é verdadeira",
+          "A troca da premissa pela opinião da família"
+        ],
+        "explain": "Validade olha o encaixe entre premissas e conclusão. A verdade da regra é outra checagem."
+      }
+    },
+    "raciocinio-logico-argumentos-argumentos-base-falacia": {
+      "title": "Falácia",
+      "sectionId": "raciocinio-logico-argumentos",
+      "topicId": "raciocinio-logico-argumentos-base",
+      "summary": "Falácia é o argumento que parece convincente e não sustenta a conclusão. Atacar a pessoa, generalizar um caso ou inverter a condição são falhas comuns. “O sistema caiu depois da troca, então a troca causou a queda” confunde sequência com causa. Nomear a falácia devolve a conversa para a evidência.",
+      "learn": [
+        "Apontar onde o argumento salta da evidência para a conclusão",
+        "Separar sequência no tempo de causa demonstrada",
+        "Reformular a conclusão para o tamanho da evidência"
+      ],
+      "example": "Depois que a farmácia Vida trocou o leitor de código, três caixas travaram na segunda. O gerente culpa a troca. Ninguém conferiu a atualização da madrugada nem a fila fora do padrão.",
+      "jobBridge": "Quando alguém disser “depois disso, então por causa disso”, liste as outras mudanças do mesmo intervalo.",
+      "check": "Por que a queda dos caixas da Vida ainda não prova que o leitor novo causou a falha?",
+      "videos": [
+        {
+          "videoId": "wwUe7T2OKQE",
+          "title": "19 Common Fallacies, Explained.",
+          "channel": "Jared Henderson",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=wwUe7T2OKQE",
+          "why": "local · Falácia"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Fallacy",
+          "url": "https://en.wikipedia.org/wiki/Fallacy",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "logical fallacy examples in arguments"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Fallacy",
+        "url": "https://en.wikipedia.org/wiki/Fallacy",
+        "extract": "A fallacy is the use of invalid or otherwise faulty reasoning in the construction of an argument that may appear to be well-reasoned if unnoticed. The term was introduced in the Western intellectual tradition by the Aristotelian De Sophisticis Elenchis. Fallacies in reasoning may be invoked intentionally to manipulate or persuade by deception, unintentionally because of human limitations such as carelessness, cognitive or social biases and ignorance, or potentially due to the limitations of language and understanding of language. These delineations include not only the ignorance of the right reasoning standard but also the ignorance of relevant properties of the context. For instance, the soundness of legal arguments depends on the context in which they are made. A fallacy does not necessarily lead to a false conclusion: it may accidentally be a result of invalid reasoning. An example is the fallacy of affirming the consequent. Fallacies are commonly divided into \"formal\" and \"informal\". A formal fallacy is a flaw in the structure of a deductive argument that renders the argument invalid, while an informal fallacy originates in an error in reasoning other than an improper logical form. Arguments containing informal fallacies may be formally valid, but still fallacious. A special case is a mathematical fallacy, an intentionally invalid mathematical proof with a concealed, or subtle, error. Mathematical fallacies are typically crafted and exhibited for educational purposes, usually taking the form of false proofs of obvious contradictions."
+      },
+      "lessonQuiz": {
+        "prompt": "Os caixas da Vida travaram depois da troca do leitor. Qual falha o gerente cometeu?",
+        "correct": "Tratou a sequência no tempo como causa já demonstrada",
+        "wrong": [
+          "Pediu o log da atualização da madrugada",
+          "Separou a troca do leitor da fila do dia",
+          "Recusou conclusão enquanto faltava evidência"
+        ],
+        "explain": "Acontecer depois não basta. A falácia está em saltar da ordem dos fatos para a causa."
+      }
+    },
+    "raciocinio-logico-argumentos-argumentos-base-condicional": {
+      "title": "Condicional",
+      "sectionId": "raciocinio-logico-argumentos",
+      "topicId": "raciocinio-logico-argumentos-base",
+      "summary": "A condicional “se P, então Q” falha só quando P é verdadeiro e Q é falso. Ela não diz que Q causa P, nem que P sempre acontece. “Se o pagamento entrar, o pedido libera” continua verdadeira enquanto o pagamento não entrou e o pedido segue parado. Inverter a frase cria outra regra.",
+      "learn": [
+        "Marcar o único caso que derruba uma condicional",
+        "Recusar a inversão automática de se P então Q",
+        "Ler uma regra de sistema como condicional, não como causa solta"
+      ],
+      "example": "O portal da prefeitura diz: se o protocolo for deferido, o alvará sai. O protocolo 88 ainda está em análise e o alvará não saiu. A regra não foi quebrada. Ela quebraria se o protocolo 88 fosse deferido e o alvará continuasse preso.",
+      "jobBridge": "Ao testar uma regra “se então”, procure o caso em que a condição ocorreu e o resultado prometido não veio.",
+      "check": "Quando a regra do alvará da prefeitura realmente falha?",
+      "videos": [
+        {
+          "videoId": "2Vl5AR6Vjk8",
+          "title": "Logic 101 (#9): Conditional (If-Then) Statements",
+          "channel": "William Spaniel",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=2Vl5AR6Vjk8",
+          "why": "local · Condicional"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Material conditional",
+          "url": "https://en.wikipedia.org/wiki/Material_conditional",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "if then material conditional logic"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Material conditional",
+        "url": "https://en.wikipedia.org/wiki/Material_conditional",
+        "extract": "The material conditional (also known as material implication) is a binary operation commonly used in logic. When the conditional symbol → is interpreted as material implication, a formula P→Q is true unless P is true and Q is false. Material implication is used in all the basic systems of classical logic as well as some nonclassical logics. It is assumed as a model of correct conditional reasoning within mathematics and serves as the basis for commands in many programming languages. However, many logics replace material implication with other operators such as the strict conditional and the variably strict conditional. Due to the paradoxes of material implication and related problems, material implication is not generally considered a viable analysis of conditional sentences in natural language."
+      },
+      "lessonQuiz": {
+        "prompt": "O protocolo 88 ainda está em análise e o alvará não saiu. A regra diz: se deferido, o alvará sai. O que isso mostra?",
+        "correct": "A condicional ainda não foi derrubada, porque a condição não ocorreu",
+        "wrong": [
+          "A regra falhou porque o alvará ainda não saiu",
+          "Análise e deferimento são a mesma condição",
+          "O alvará precisa sair antes de qualquer protocolo"
+        ],
+        "explain": "A condicional só quebra quando o antecedente vale e o consequente falha. Protocolo em análise não dispara a promessa."
+      }
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-predicado": {
+      "title": "Predicado",
+      "sectionId": "raciocinio-logico-quantificadores",
+      "topicId": "raciocinio-logico-quantificadores-base",
+      "summary": "Predicado é a propriedade que se afirma de um objeto. “Está pago” vira predicado quando se diz de qual pedido se fala. Sem o objeto, a frase não pode ser conferida. Trocar o objeto muda o valor: o pedido 10 pode estar pago e o 11 não.",
+      "learn": [
+        "Separar a propriedade do objeto a que ela se aplica",
+        "Conferir o predicado num registro específico",
+        "Evitar frase solta que não diz de quem se fala"
+      ],
+      "example": "No financeiro da escola Aurora, “está pago” aparece solto no e-mail. O pedido 10 tem baixa; o pedido 11 não. Sem o número do pedido, o predicado não fecha.",
+      "jobBridge": "Quando ler um status solto, amarre a propriedade ao identificador do registro antes de decidir.",
+      "check": "Por que “está pago” no e-mail da Aurora ainda não fecha o predicado?",
+      "videos": [
+        {
+          "videoId": "GUnwZOciTy8",
+          "title": "Predicate | Discrete Math",
+          "channel": "Computational Alchemy",
+          "duration": "~7m",
+          "url": "https://www.youtube.com/watch?v=GUnwZOciTy8",
+          "why": "local · Predicado"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Predicate (logic)",
+          "url": "https://en.wikipedia.org/wiki/Predicate_(logic)",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "predicate in mathematical logic property of objects"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Predicate (logic)",
+        "url": "https://en.wikipedia.org/wiki/Predicate_(logic)",
+        "extract": "In logic, a predicate is a non-logical symbol that represents a property or a relation, though, formally, does not need to represent anything at all. For instance, in the first-order formula P(a), the symbol P is a predicate that applies to the individual constant a which evaluates to either true or false. Similarly, in the formula R(a,b), the symbol R is a predicate that applies to the individual constants a and b. Predicates are considered a primitive notion of first-order and higher-order logic, and are therefore not defined in terms of other more basic concepts. The term derives from the grammatical term \"predicate\", meaning a word or phrase that represents a property or relation. In the semantics of logic, predicates are interpreted as relations. For instance, in a standard semantics for first-order logic, the formula R(a,b) would be true on an interpretation if the entities denoted by a and b stand in the relation denoted by R. Since predicates are non-logical symbols, they can denote different relations depending on the interpretation given to them. While first-order logic only includes predicates that apply to individual objects, other logics may allow predicates that apply to collections of objects defined by other predicates. Strictly speaking, a predicate does not need to be given any interpretation, so long as its syntactic properties are well-defined. For example, equality may be understood solely through its reflexive and substitution properties (cf. Equality (mathematics) § Axioms). Other properties can be derived from these, and they are sufficient for proving theorems in mathematics. Similarly, set membership can be understood solely through the axioms of Zermelo–Fraenkel set theory."
+      },
+      "lessonQuiz": {
+        "prompt": "O e-mail da Aurora diz só “está pago”. O pedido 10 tem baixa e o 11 não. O que falta?",
+        "correct": "Dizer de qual pedido o predicado está falando",
+        "wrong": [
+          "Trocar o predicado por uma ordem de cobrança",
+          "Tratar os dois pedidos como o mesmo objeto",
+          "Apagar o status porque a frase já parece completa"
+        ],
+        "explain": "Predicado se aplica a um objeto. Sem o pedido, verdadeiro e falso ficam misturados."
+      }
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal": {
+      "title": "Quantificador universal",
+      "sectionId": "raciocinio-logico-quantificadores",
+      "topicId": "raciocinio-logico-quantificadores-base",
+      "summary": "O quantificador universal afirma algo de todos os objetos do recorte. “Todo pedido pago gera nota” cai com um único contraexemplo. O recorte precisa estar dito: todos os pedidos de hoje, desta loja, deste tipo. Sem recorte, “todo” vira exagero.",
+      "learn": [
+        "Delimitar o conjunto de que o “todo” fala",
+        "Procurar um contraexemplo dentro desse conjunto",
+        "Reescrever a regra quando o contraexemplo aparecer"
+      ],
+      "example": "A regra da loja Aurora diz: todo pedido pago gera nota. O pedido 19 está pago e a nota não saiu. Um caso basta para derrubar o universal.",
+      "jobBridge": "Diante de uma regra com “todo”, busque um registro do mesmo recorte que não cumpra a propriedade.",
+      "check": "Por que o pedido 19 sozinho derruba a regra universal da Aurora?",
+      "videos": [
+        {
+          "videoId": "eZCfyZWu2tA",
+          "title": "CC 111   Universal Quantification | Part 1",
+          "channel": "Ms. Dar",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=eZCfyZWu2tA",
+          "why": "local · Quantificador universal"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Universal quantification",
+          "url": "https://en.wikipedia.org/wiki/Universal_quantification",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "universal quantification for all logic"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Universal quantification",
+        "url": "https://en.wikipedia.org/wiki/Universal_quantification",
+        "extract": "In mathematical logic, a universal quantification is a type of quantifier, a logical constant which is interpreted as \"given any\", \"for all\", \"for every\", or \"given an arbitrary element\". It expresses that a predicate can be satisfied by every member of a domain of discourse. In other words, it is the predication of a property or relation to every member of the domain. It asserts that a predicate within the scope of a universal quantifier is true of every value of a predicate variable. It is usually denoted by the turned A (∀) logical operator symbol, which, when used together with a predicate variable, is called a universal quantifier (\"∀x\", \"∀(x)\", or sometimes by \"(x)\" alone). Universal quantification is distinct from existential quantification (\"there exists\"), which only asserts that the property or relation holds for at least one member of the domain. The universal quantifier is encoded as U+2200 ∀ FOR ALL in Unicode, and as \\forall in LaTeX and related formula editors."
+      },
+      "lessonQuiz": {
+        "prompt": "A Aurora afirma que todo pedido pago gera nota. O pedido 19 está pago e sem nota. O que isso faz com a regra?",
+        "correct": "Derruba o universal, porque um contraexemplo basta",
+        "wrong": [
+          "Mantém a regra, porque a maioria dos pedidos gerou nota",
+          "Troca o todo por uma média do dia",
+          "Exige que todos os pedidos da cidade falhem juntos"
+        ],
+        "explain": "Quantificador universal fala de cada objeto do recorte. Um pedido pago sem nota já contradiz o todo."
+      }
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial": {
+      "title": "Quantificador existencial",
+      "sectionId": "raciocinio-logico-quantificadores",
+      "topicId": "raciocinio-logico-quantificadores-base",
+      "summary": "O quantificador existencial afirma que pelo menos um objeto do recorte tem a propriedade. “Existe pedido pago sem nota” se prova com um caso e se derruba só se nenhum caso aparecer. Um exemplo não autoriza dizer “todos”. Achar o objeto certo fecha a frase.",
+      "learn": [
+        "Provar um “existe” com um objeto do recorte",
+        "Separar existência de afirmação universal",
+        "Dizer o que faltaria para negar o existencial"
+      ],
+      "example": "A auditoria da Aurora pede: mostre que existe pedido pago sem nota. A analista acha o pedido 19. Isso prova o existencial. Não prova que a loja inteira falhou.",
+      "jobBridge": "Quando o pedido for “existe algum”, registre o identificador do caso e não generalize para o lote inteiro.",
+      "check": "O que o pedido 19 prova, e o que ele ainda não prova, na auditoria da Aurora?",
+      "videos": [
+        {
+          "videoId": "bO0R8H6H0u4",
+          "title": "1.4.3 There Exists Quantifier || Logic || Discrete Math",
+          "channel": "Luvreet Sangha",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=bO0R8H6H0u4",
+          "why": "local · Quantificador existencial"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Existential quantification",
+          "url": "https://en.wikipedia.org/wiki/Existential_quantification",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "existential quantification there exists logic"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Existential quantification",
+        "url": "https://en.wikipedia.org/wiki/Existential_quantification",
+        "extract": "In predicate logic, an existential quantification is a type of quantifier which asserts the existence of an object with a given property. It is usually denoted by the logical operator symbol ∃, which, when used together with a predicate variable, is called an existential quantifier (\"∃x\" or \"∃(x)\" or \"(∃x)\"), read as \"there exists\", \"there is at least one\", or \"for some\". Existential quantification is distinct from universal quantification (\"for all\"), which asserts that the property or relation holds for all members of the domain. Some sources use the term existentialization to refer to existential quantification. Quantification in general is covered in the article on quantification (logic). The existential quantifier is encoded as U+2203 ∃ THERE EXISTS in Unicode, and as \\exists in LaTeX and related formula editors."
+      },
+      "lessonQuiz": {
+        "prompt": "A auditoria pede um pedido pago sem nota. A analista acha o 19. O que ficou provado?",
+        "correct": "Existe pelo menos um pedido pago sem nota",
+        "wrong": [
+          "Todo pedido da Aurora está sem nota",
+          "Nenhum pedido pago existe na loja",
+          "A regra universal da loja continua intacta"
+        ],
+        "explain": "O existencial se fecha com um caso. Ele não vira afirmação sobre todos os pedidos."
+      }
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-inferencia": {
+      "title": "Inferência",
+      "sectionId": "raciocinio-logico-quantificadores",
+      "topicId": "raciocinio-logico-quantificadores-base",
+      "summary": "Inferência é o passo que tira uma conclusão a partir do que já foi aceito. Inferir não é chutar o próximo fato; é mostrar por que ele segue. Se a premissa muda, a conclusão inferida precisa ser revista. Registrar o passo deixa outra pessoa repetir o raciocínio.",
+      "learn": [
+        "Escrever o passo que liga premissa aceita e conclusão",
+        "Rever a conclusão quando uma premissa cai",
+        "Separar inferência de palpite sem apoio"
+      ],
+      "example": "A Aurora aceitou: todo pedido pago gera nota. O pedido 22 está pago. Inferir que a nota do 22 deve sair é o passo. Se a regra tiver exceção de cortesia, a inferência muda.",
+      "jobBridge": "Antes de agir, escreva a premissa usada e a conclusão inferida numa linha cada.",
+      "check": "Qual passo liga a regra da Aurora ao pedido 22?",
+      "videos": [
+        {
+          "videoId": "nkE_s2gdhZs",
+          "title": "Example: Drawing Conclusions from Predicate Statements",
+          "channel": "Justin Ryan",
+          "duration": "~4m",
+          "url": "https://www.youtube.com/watch?v=nkE_s2gdhZs",
+          "why": "local · Inferência"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Inference",
+          "url": "https://en.wikipedia.org/wiki/Inference",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "logical inference drawing a conclusion from premises"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Inference",
+        "url": "https://en.wikipedia.org/wiki/Inference",
+        "extract": "Inferences are steps in logical reasoning, moving from premises to logical consequences. Inference is traditionally divided into deduction and induction, a distinction that dates at least to Aristotle (300s BC). A third type of inference, abduction, has been proposed, notably by Charles Sanders Peirce. Deduction is inference deriving logical conclusions from premises known or assumed to be true, with the laws of valid inference being studied in logic. Induction is inference from particular evidence to a universal conclusion. Abduction seeks neither logical certainty nor a universal conclusion but a \"best explanation\" based on likelihood given the evidence. Various fields study how inference is done in practice. Human inference (i.e. how humans draw conclusions) is traditionally studied within the fields of logic, argumentation studies, and cognitive psychology; artificial intelligence researchers develop automated inference systems to emulate human inference."
+      },
+      "lessonQuiz": {
+        "prompt": "A regra diz que todo pedido pago gera nota. O pedido 22 está pago. Qual é a inferência?",
+        "correct": "A nota do pedido 22 deve sair, se a regra e o pagamento valerem",
+        "wrong": [
+          "O pedido 22 pode ficar sem nota porque outros já saíram",
+          "A regra deixa de valer quando um pedido novo entra",
+          "Basta o número 22, sem olhar se o pagamento ocorreu"
+        ],
+        "explain": "A inferência aplica a regra aceita ao caso. Sem o pagamento, o passo não dispara."
+      }
+    }
+  }
+}

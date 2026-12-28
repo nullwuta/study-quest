@@ -1,0 +1,96 @@
+{
+  "curateVersion": 3,
+  "quizVersion": 10,
+  "counts": {
+    "siLeaves": 298,
+    "factsOk": 298,
+    "videosWeak": 0,
+    "quizLeaks": 0,
+    "genericQuizzes": 0,
+    "projects": 15,
+    "ok": 19,
+    "warn": 0,
+    "fail": 0
+  },
+  "OK": [
+    {
+      "msg": "Facts OK em todas as 298 folhas SI",
+      "detail": "seeded≈44"
+    },
+    {
+      "msg": "Summaries com substância (≥80 chars)",
+      "detail": ""
+    },
+    {
+      "msg": "Todas as aulas SI com ≥3 learn tips",
+      "detail": ""
+    },
+    {
+      "msg": "Todas as aulas SI com link Wikipedia",
+      "detail": ""
+    },
+    {
+      "msg": "Campo source presente em todas as aulas SI",
+      "detail": ""
+    },
+    {
+      "msg": "Vídeo em todas as aulas SI",
+      "detail": ""
+    },
+    {
+      "msg": "Vídeos alinhados ao título/termos",
+      "detail": ""
+    },
+    {
+      "msg": "Quiz em 298 aulas SI",
+      "detail": "pack v10"
+    },
+    {
+      "msg": "0 leaks enunciado↔resposta (aulas SI)",
+      "detail": ""
+    },
+    {
+      "msg": "Índices answer válidos",
+      "detail": ""
+    },
+    {
+      "msg": "Opções distintas",
+      "detail": ""
+    },
+    {
+      "msg": "Todo quiz de aula tem enunciado (scenario)",
+      "detail": ""
+    },
+    {
+      "msg": "Respostas de quiz ancoradas no conteúdo da aula",
+      "detail": ""
+    },
+    {
+      "msg": "Bancos de bloco OK (42 tópicos)",
+      "detail": ""
+    },
+    {
+      "msg": "Cada bloco tem ≥3 perguntas",
+      "detail": ""
+    },
+    {
+      "msg": "1 desafio por seção da jornada (15)",
+      "detail": ""
+    },
+    {
+      "msg": "Desafios SI com factAnchors (fontes livres)",
+      "detail": ""
+    },
+    {
+      "msg": "Desafios com answer[] por campo (validação oculta)",
+      "detail": ""
+    },
+    {
+      "msg": "Campos choice dos desafios têm options",
+      "detail": ""
+    }
+  ],
+  "WARN": [],
+  "FAIL": [],
+  "samples": {}
+}

@@ -1,0 +1,446 @@
+{
+  "sectionId": "software-development",
+  "nodes": {
+    "software-development-development-lifecycle-planning": {
+      "summary": "O planejamento de um projeto de software define o que será entregue, em que ordem, com quais pessoas e em quanto tempo. Inclui escopo, cronograma (muitas vezes um gráfico de Gantt), riscos e pontos de decisão. Sem esse plano, a equipe mistura prazos de negócio com tarefas técnicas e descobre o atraso só no fim.",
+      "learn": [
+        "Listar o escopo, as exclusões e as entregas da primeira versão do sistema",
+        "Montar um cronograma com dependências, marcos e responsáveis",
+        "Registrar riscos de prazo, pessoas-chave e o critério para declarar o projeto iniciado"
+      ],
+      "example": "A clínica Vida Plena quer um portal de agendamento em doze semanas. A recepção só pode ceder duas enfermeiras nas terças, o fornecedor de exames entra na semana 4 e o convênio exige relatório a partir de 1º de março. O gerente espalha essas datas num Gantt e marca a integração com o laboratório como caminho crítico.",
+      "jobBridge": "Na próxima reunião de kickoff, escreva numa página o que entra na primeira versão, o que fica de fora, quem decide mudança de prazo e a data do primeiro marco revisável.",
+      "check": "Qual marco do projeto da clínica depende da disponibilidade das enfermeiras e do fornecedor de exames?",
+      "quiz": {
+        "prompt": "A clínica tem doze semanas, duas enfermeiras só às terças e um relatório obrigatório em 1º de março. O que o planejamento precisa fixar primeiro?",
+        "correct": "Escopo da primeira versão, dependências das pessoas-chave e o marco do relatório, com datas no cronograma",
+        "wrong": [
+          "Começar pelo desenho das telas e deixar o marco do relatório sem data",
+          "Codificar o calendário já na semana 1 e tratar o fornecedor de exames como detalhe posterior",
+          "Aceitar qualquer mudança de escopo sem rever o caminho crítico do Gantt"
+        ],
+        "explain": "Planejamento ordena escopo, pessoas, dependências e marcos. Ferramenta e código vêm depois que o caminho crítico e as restrições reais estão no cronograma."
+      }
+    },
+    "software-development-development-lifecycle-analysis": {
+      "summary": "A análise de software decompõe o problema: quem usa o sistema, quais regras valem, quais dados entram e saem, e o que o sistema atual já faz. O resultado são requisitos e um modelo do domínio, não um palpite de tela. Sem análise, o time constrói a solução errada com muito capricho.",
+      "learn": [
+        "Separar o problema em atores, regras, dados e restrições",
+        "Distinguir o que o usuário pediu do que o processo realmente precisa",
+        "Registrar requisitos verificáveis e perguntas ainda abertas"
+      ],
+      "example": "Na rede Pão da Esquina, o caixa trava só no sábado de manhã, quando a padaria e o hortifruti usam o mesmo cupom de desconto. A analista entrevista os dois caixas, lê a regra do cupom no regulamento e descobre que o sistema grava o desconto na mesma linha de estoque. O pedido original era só “comprar um caixa mais rápido”.",
+      "jobBridge": "Antes de aceitar um pedido de “sistema novo”, decomponha o caso: atores, regra de negócio, dado compartilhado e evidência de que o problema ocorre só em certo horário ou canal.",
+      "check": "Por que o pedido de um caixa mais rápido não descrevia o problema real do cupom no sábado?",
+      "quiz": {
+        "prompt": "O caixa da padaria trava no sábado porque dois setores compartilham a mesma linha de cupom. Qual é o trabalho de análise?",
+        "correct": "Decompor o fluxo, a regra do cupom e o dado compartilhado até ficar claro o requisito correto",
+        "wrong": [
+          "Trocar o computador do caixa sem ler a regra do desconto",
+          "Pedir ao desenvolvedor que copie a tela do concorrente",
+          "Adiar qualquer conversa com os caixas até a homologação"
+        ],
+        "explain": "Análise parte o problema em pedaços observáveis — quem, regra, dado, horário — para o requisito deixar de ser um palpite de hardware."
+      }
+    },
+    "software-development-development-lifecycle-design": {
+      "summary": "O design traduz os requisitos em uma proposta de solução: módulos, interfaces, modelo de dados, fluxos de tela e tratamento de falha. É a decisão de como o sistema vai se encaixar, ainda no papel ou em diagrama. Um bom design deixa claro o que cada parte faz e o que acontece se um vizinho falhar.",
+      "learn": [
+        "Desenhar módulos, responsabilidades e o dado que atravessa cada fronteira",
+        "Especificar identificadores, estados e o que ocorre quando uma operação falha",
+        "Revisar se o desenho cobre o requisito sem inventar tela ou tabela desnecessária"
+      ],
+      "example": "A biblioteca municipal precisa de empréstimo, reserva e multa. O designer define um identificador único de exemplar no catálogo, três estados (disponível, reservado, emprestado) e a regra de que a multa só nasce depois da data de devolução. A tela da atendente só mostra o botão de empréstimo se o estado permitir.",
+      "jobBridge": "No próximo pedido de funcionalidade, desenhe os módulos, o identificador compartilhado e o estado de erro antes de abrir o editor de código.",
+      "check": "Qual identificador e quais estados o design da biblioteca usa para ligar empréstimo, reserva e multa?",
+      "quiz": {
+        "prompt": "A biblioteca vai construir empréstimo, reserva e multa sobre o mesmo acervo. O que o design precisa decidir agora?",
+        "correct": "O identificador do exemplar, os estados do item e a regra que impede empréstimo de um livro reservado",
+        "wrong": [
+          "O nome comercial do aplicativo nas lojas de celular",
+          "A cor do botão de login, sem modelo de dados",
+          "O contrato de disponibilidade do provedor de internet da prefeitura"
+        ],
+        "explain": "Design define a forma da solução: dados, estados, fronteiras e regras. Identidade visual e SLA de operadora não substituem o desenho do sistema."
+      }
+    },
+    "software-development-development-lifecycle-implementation": {
+      "summary": "A implementação transforma o design em software ou configuração que realmente executa: código, integrações, parâmetros e scripts. Também inclui juntar módulos e deixar o pacote pronto para teste. Implementar não é só “escrever função”; é fazer o desenho virar comportamento observável.",
+      "learn": [
+        "Traduzir o desenho em código ou configuração com o comportamento acordado",
+        "Integrar os módulos pelas interfaces definidas, sem atalho escondido",
+        "Deixar build, flags e dados de exemplo prontos para a equipe de teste"
+      ],
+      "example": "No e-commerce Norte Peças, o design pedia um webhook de PIX e uma feature flag para o cashback da segunda-feira. A desenvolvedora implementa o handler, grava o pedido como pago só após a confirmação do banco e liga a flag só no ambiente de teste. O time de QA já consegue disparar um pagamento falso na sexta.",
+      "jobBridge": "Na próxima tarefa de código, implemente o fluxo do design, inclusive o caso de confirmação atrasada, e entregue com flag e dados para o teste reproduzir o cenário.",
+      "check": "O que precisa estar funcionando no ambiente de teste para o QA validar o PIX e o cashback da Norte Peças?",
+      "quiz": {
+        "prompt": "O design do e-commerce pede webhook de PIX e flag de cashback. O que conta como implementação concluída para o teste?",
+        "correct": "Handler que só marca o pedido pago após confirmação, flag controlável e dados para o QA disparar o cenário",
+        "wrong": [
+          "Um diagrama novo do webhook, sem código executável",
+          "Publicar a flag ligada em produção no domingo sem teste",
+          "Documentar o SLA do banco e não alterar o pedido"
+        ],
+        "explain": "Implementação entrega comportamento executável alinhado ao design, integrado e pronto para ser exercitado. Diagrama, publicação precipitada e contrato comercial não substituem o código."
+      }
+    },
+    "software-development-development-lifecycle-testing": {
+      "summary": "O teste de software exercita o sistema para achar defeitos e mostrar, com evidência, se os critérios de aceite foram atendidos. Combina casos felizes, limites e falhas. Passar no teste não é “clicar uma vez na tela”; é registrar o que foi coberto e o que ainda é risco.",
+      "learn": [
+        "Escrever casos a partir dos critérios de aceite, inclusive limites e erros",
+        "Executar o sistema e comparar o resultado com o esperado, com evidência",
+        "Classificar o defeito e impedir a liberação enquanto o aceite crítico falhar"
+      ],
+      "example": "O banco de sangue do hospital exige lote válido, estoque nunca negativo e liberação com duas assinaturas. A testadora monta casos com lote vencido, saída maior que o saldo e liberação com uma só assinatura. O build novo recusa o lote vencido, mas ainda permite estoque −1; a liberação fica bloqueada.",
+      "jobBridge": "Na próxima história, escreva três casos: caminho feliz, limite e falha de regra. Só marque pronto se a evidência mostrar o critério de aceite, não só a tela abrindo.",
+      "check": "Qual defeito do banco de sangue impede a liberação mesmo com o lote vencido já recusado?",
+      "quiz": {
+        "prompt": "O banco de sangue recusa lote vencido, mas o teste ainda consegue gravar estoque −1. O que o teste deve concluir?",
+        "correct": "Há defeito de regra crítica; a evidência do estoque negativo bloqueia a liberação",
+        "wrong": [
+          "O sistema está pronto, porque o caso de lote vencido já passou",
+          "Anotar o −1 como melhoria futura e liberar, pois a tela de saída abriu",
+          "Repetir só o teste unitário da função de login, sem o caso de saldo"
+        ],
+        "explain": "Teste busca defeito e junta evidência contra o aceite. Uma regra crítica falhando impede a liberação, mesmo que outros casos tenham passado."
+      }
+    },
+    "software-development-development-lifecycle-deployment": {
+      "summary": "A implantação coloca uma versão testada em um ambiente — homologação ou produção — com corte planejado, checagens de fumaça e caminho de volta. Inclui quem autoriza a janela, o que validar nos primeiros minutos e como reverter. Publicar arquivos no servidor sem esse plano deixa o negócio no escuro se algo falhar.",
+      "learn": [
+        "Planejar janela, responsável, ordem dos passos e critério de corte",
+        "Executar checagens de fumaça logo após a publicação",
+        "Ter rollback ensaiado e um sinal claro para acioná-lo"
+      ],
+      "example": "A folha de pagamento da metalúrgica Atlas entra na sexta às 22h. O plano publica o motor novo, gera holerite de três funcionários de teste e exige conferência do líquido até 22h20. Se o INSS sair zerado, a equipe restaura a versão anterior antes da madrugada, ainda com o backup da sexta à tarde.",
+      "jobBridge": "Na próxima publicação, escreva a janela, as três checagens de fumaça e o comando ou procedimento de rollback. Não declare a implantação feita só porque o arquivo chegou ao servidor.",
+      "check": "Qual resultado da fumaça da folha Atlas obriga o rollback ainda na janela de sexta?",
+      "quiz": {
+        "prompt": "A folha Atlas publica às 22h e a fumaça mostra INSS zerado nos três holerites de teste. O que o plano de implantação manda fazer?",
+        "correct": "Acionar o rollback dentro da janela e restaurar a versão anterior antes de liberar a folha real",
+        "wrong": [
+          "Manter a versão nova, porque o arquivo já chegou ao servidor de produção",
+          "Pedir aos funcionários que confiram o próprio holerite na segunda",
+          "Republicar o mesmo pacote de novo, sem restaurar a versão anterior"
+        ],
+        "explain": "Implantação inclui corte, fumaça e volta. Arquivo publicado com cálculo errado na fumaça é sinal para reverter, não para “ver na segunda”."
+      }
+    },
+    "software-development-development-lifecycle-maintenance": {
+      "summary": "A manutenção de software começa depois da entrada em produção e costuma ser a fase mais longa. Ela corrige defeitos, adapta o sistema a leis e ambientes novos e melhora desempenho ou clareza interna. Não é um produto de CMMS de fábrica: é o trabalho contínuo sobre o próprio software em uso.",
+      "learn": [
+        "Classificar o pedido como correção, adaptação, melhoria ou prevenção",
+        "Avaliar impacto em produção, dados e usuários antes de alterar o código",
+        "Registrar a mudança, o teste de regressão e o que o usuário precisa saber depois do ajuste"
+      ],
+      "example": "Seis meses depois do go-live, a Receita exige o XML da nota fiscal no leiaute 4.0, e o varejo Sol Nascente ainda arredonda o ICMS para baixo em um centavo. A equipe de manutenção troca o gerador de XML, corrige o arredondamento e reprocessa as notas da semana com um plano de comunicação ao fiscal.",
+      "jobBridge": "No próximo chamado pós-produção, classifique se é defeito, mudança legal ou melhoria. Estime impacto, cubra regressão e só então altere o sistema em uso.",
+      "check": "Por que o ajuste do leiaute 4.0 e o arredondamento do ICMS são manutenção de software, e não um projeto novo do zero?",
+      "quiz": {
+        "prompt": "O ERP do Sol Nascente já está em produção. Chegou leiaute fiscal novo e um defeito de arredondamento do ICMS. Que fase é essa?",
+        "correct": "Manutenção de software: adaptar à regra nova e corrigir o defeito no sistema em uso",
+        "wrong": [
+          "Planejamento inicial, porque o código nunca deveria mudar depois do go-live",
+          "Compra de um CMMS para abrir ordem de serviço da empilhadeira",
+          "Só redesenhar o logotipo da nota, sem tocar no XML nem no cálculo"
+        ],
+        "explain": "Manutenção cobre correção e adaptação depois da produção. CMMS de ativos físicos e mudança cosmética não resolvem leiaute fiscal nem defeito de cálculo."
+      }
+    },
+    "software-development-development-practices-version-control": {
+      "summary": "O controle de versão registra a história dos arquivos para a equipe colaborar, revisar diferenças e voltar atrás com segurança. No Git, cada mudança vira um commit; ramos isolam trabalho paralelo. Sem isso, duas pessoas sobrescrevem o mesmo arquivo e ninguém sabe o que foi para produção.",
+      "learn": [
+        "Registrar mudanças em commits pequenos com mensagem que explique o porquê",
+        "Trabalhar em ramo, comparar o diff e integrar sem perder o trabalho do colega",
+        "Recuperar uma versão anterior quando uma alteração ruim já foi compartilhada"
+      ],
+      "example": "Dois analistas da prefeitura editam a mesma migração SQL da folha. No pendrive, a segunda gravação apaga a primeira. No repositório Git, cada um trabalha num ramo; o merge mostra o conflito na coluna de adicionais e os dois combinam o script final antes do commit na linha principal.",
+      "jobBridge": "No próximo ajuste compartilhado, crie um ramo, faça commits curtos e revise o diff. Se o colega também mexeu no mesmo arquivo, resolva o conflito no repositório, não copiando pasta.",
+      "check": "Como o Git impediu que a segunda migração SQL da prefeitura apagasse o trabalho da primeira analista?",
+      "quiz": {
+        "prompt": "Duas pessoas alteram a mesma migração SQL. Uma salva por cima da outra numa pasta compartilhada. O que o controle de versão muda?",
+        "correct": "Cada mudança fica em commit e ramo; o conflito aparece no merge e pode ser resolvido sem perder história",
+        "wrong": [
+          "O Git escolhe sozinho o arquivo mais novo e descarta o outro sem aviso",
+          "Controle de versão só serve para guardar PDF de contrato",
+          "Basta mandar o arquivo por e-mail com a data no nome"
+        ],
+        "explain": "Controle de versão guarda história, ramos e diffs. Pasta compartilhada e e-mail não mostram conflito nem permitem voltar com segurança."
+      }
+    },
+    "software-development-development-practices-code-reviews": {
+      "summary": "A revisão de código é uma prática de qualidade em que outra pessoa examina a alteração antes ou logo depois de ela entrar na linha principal. O revisor busca defeito, risco de segurança, clareza e aderência ao combinado. Não é auditoria de gosto pessoal: é um par de olhos no que o autor já não enxerga.",
+      "learn": [
+        "Ler o diff inteiro contra o objetivo da tarefa, não só o estilo",
+        "Apontar defeito, risco ou falta de teste com comentário acionável",
+        "Só aprovar quando o risco relevante estiver tratado ou explicitamente aceito"
+      ],
+      "example": "No portal do aluno, o pull request do estagiário monta a consulta SQL concatenando o parâmetro digitado na busca. A revisora recusa o merge, mostra o risco de injeção e pede parâmetro vinculado mais um teste com aspas no nome do curso. O autor corrige e a revisão fecha no mesmo dia.",
+      "jobBridge": "Na próxima revisão, procure dado vindo do usuário, regra de negócio e teste ausente. Escreva o comentário com o risco e o que precisa mudar para aprovar.",
+      "check": "Por que a concatenação do parâmetro de busca no SQL do portal do aluno impede a aprovação?",
+      "quiz": {
+        "prompt": "O pull request da busca do portal monta SQL com o texto digitado pelo aluno. O que a revisão de código deve fazer?",
+        "correct": "Recusar o merge, explicar o risco de injeção e pedir consulta parametrizada com teste",
+        "wrong": [
+          "Aprovar, porque o nome da variável está em inglês",
+          "Pedir só para trocar a cor do botão de busca",
+          "Ignorar o diff e revisar apenas o slide da sprint"
+        ],
+        "explain": "Revisão examina o código em busca de defeito e risco. Estética e slide não substituem a leitura do diff que chega ao banco."
+      }
+    },
+    "software-development-development-practices-continuous-integration": {
+      "summary": "Integração contínua (CI) junta as mudanças no repositório compartilhado com frequência — em geral várias vezes ao dia — e verifica automaticamente se o código combinado ainda compila e passa nos testes. O objetivo é manter a linha principal utilizável. CI responde “o conjunto ainda está são?”. Entrega contínua é outra prática: deixar o software sempre pronto para ir a um ambiente.",
+      "learn": [
+        "Integrar o próprio ramo na linha principal com frequência, em pedaços pequenos",
+        "Disparar build e testes automáticos a cada integração",
+        "Tratar o build vermelho como prioridade: a linha principal precisa voltar a ficar sã"
+      ],
+      "example": "No time do aplicativo de estacionamento, cada push na linha principal dispara compilação e testes unitários. Às 10h14 um import quebrado deixa o build vermelho em quatro minutos. A autora corrige antes do almoço. Ninguém espera a sexta para descobrir que o código dos três desenvolvedores não junta.",
+      "jobBridge": "No próximo commit, integre cedo e olhe o pipeline de CI. Se o build da linha principal quebrar, corrija isso antes de abrir tarefa nova.",
+      "check": "O que a CI do aplicativo de estacionamento descobriu às 10h14 que a espera até sexta esconderia?",
+      "quiz": {
+        "prompt": "O time integra várias vezes ao dia e o pipeline acusa import quebrado em minutos. Qual prática está em jogo?",
+        "correct": "Integração contínua: juntar mudanças com frequência e manter a linha principal compilando e testada",
+        "wrong": [
+          "Entrega contínua, porque qualquer build verde já publica sozinho na loja de aplicativos",
+          "Só revisão de código manual, sem build automático",
+          "Implantação única no fim do ano, depois de juntar todos os ramos"
+        ],
+        "explain": "CI integra e verifica o conjunto. CD cuida de deixar a versão pronta para liberar. Build vermelho rápido é sinal de CI saudável, não de publicação automática em produção."
+      }
+    },
+    "software-development-development-practices-continuous-delivery": {
+      "summary": "Entrega contínua (CD) mantém o software em ciclos curtos e sempre em estado de poder ser liberado com segurança. O pipeline constrói, testa e prepara a versão para os ambientes; a ida a produção pode exigir um clique humano. CD pressupõe CI saudável, mas vai além: o artefato já está empacotado e ensaiado para sair.",
+      "learn": [
+        "Gerar um artefato versionado e repetível a partir da linha principal",
+        "Promover a mesma versão pelos ambientes com testes de cada estágio",
+        "Deixar a decisão de ir a produção como um passo controlado, não como uma montagem manual de última hora"
+      ],
+      "example": "O catálogo mobile da livraria Aurora gera um pacote a cada tag. O pipeline instala essa mesma build na homologação e roda o fluxo de compra de ponta a ponta. A analista de produto clica para enviar à loja só quando o preço da promoção fecha. Ninguém recompila “do zero” no notebook na hora do envio.",
+      "jobBridge": "No próximo release, confirme que a versão promovida é o artefato do pipeline, não um build local. Registre quem autoriza o passo de produção e quais testes o estágio anterior já passou.",
+      "check": "Por que a livraria Aurora não recompila o aplicativo no notebook na hora de enviar à loja?",
+      "quiz": {
+        "prompt": "O pipeline da livraria gera um pacote versionado, instala em homologação e só depois alguém autoriza a loja. Qual prática é essa?",
+        "correct": "Entrega contínua: o software fica sempre liberável; a publicação em produção pode ser um clique controlado",
+        "wrong": [
+          "Apenas integração contínua, porque CI já publica sozinha em todas as lojas",
+          "Manutenção corretiva de um defeito antigo de estoque",
+          "Planejamento de Gantt sem pipeline nem artefato"
+        ],
+        "explain": "CD deixa a versão pronta e repetível para liberar. CI só garante que a linha principal integra e testa. Produção pode continuar exigindo autorização humana."
+      }
+    },
+    "software-development-development-practices-agile-methods": {
+      "summary": "Métodos ágeis são abordagens de desenvolvimento que valorizam software funcionando, colaboração com o cliente e resposta a mudança, conforme o Manifesto Ágil. O trabalho avança em ciclos curtos, com feedback real de uso. Ágil não é ausência de plano: é replanejar com evidência, não com esperança.",
+      "learn": [
+        "Quebrar o trabalho em incrementos pequenos que alguém possa usar ou avaliar",
+        "Coletar feedback no fim do ciclo e reordenar o que ainda não foi feito",
+        "Tornar visível o que está pronto, o que travou e a decisão de mudar o plano"
+      ],
+      "example": "A secretaria de saúde pede um sistema de vacinação. Na primeira sprint de duas semanas, as enfermeiras usam um protótipo da fila e dizem que a lista de espera importa mais do que o relatório gerencial. O time entrega a lista de espera na sprint seguinte e empurra o relatório, com o aceite da coordenadora.",
+      "jobBridge": "No próximo ciclo, combine um incremento demonstrável e uma conversa de feedback com quem usa. Se a prioridade mudar com evidência, registre a nova ordem no backlog.",
+      "check": "Qual feedback das enfermeiras mudou a ordem da sprint seguinte no sistema de vacinação?",
+      "quiz": {
+        "prompt": "Depois de duas semanas, as enfermeiras pedem lista de espera antes do relatório gerencial. O que um método ágil faz com isso?",
+        "correct": "Usa o feedback para reordenar o backlog e entrega o incremento que o uso mostrou ser mais urgente",
+        "wrong": [
+          "Mantém o relatório até o fim do ano, porque o plano inicial não pode mudar",
+          "Cancela as sprints e volta a escrever um documento único de mil páginas",
+          "Pede à equipe que trabalhe sem incremento, só com reuniões"
+        ],
+        "explain": "Ágil entrega valor em ciclos e incorpora mudança com base em uso real. Plano congelado e documento sem software ignoram o feedback."
+      }
+    },
+    "software-development-development-practices-devops-practices": {
+      "summary": "DevOps aproxima desenvolvimento e operação: a mesma cadeia cuida de construir, entregar e manter o sistema no ar, com automação e responsabilidade compartilhada. Inclui pipeline, observabilidade, ambientes reproduzíveis e plantão. Não é só instalar uma ferramenta de CI; é o time que escreve o serviço também responder pelo comportamento em produção.",
+      "learn": [
+        "Automatizar construção, teste e publicação do serviço que o time desenvolve",
+        "Acompanhar saúde em produção com métrica, log e alerta acionável",
+        "Tratar incidente e mudança de infraestrutura como trabalho do mesmo fluxo, não como chamado jogado para “o outro time”"
+      ],
+      "example": "A equipe da farmácia Rede Bem escreve a API de estoque, declara o cluster de homologação em código e atende o plantão da madrugada. Quando o alerta de fila de receitas dispara às 2h, quem corrige é o mesmo grupo que conhece o último deploy. O chamado não atravessa três setores até alguém achar o log.",
+      "jobBridge": "No próximo serviço, combine o passo de publicação, um alerta simples de erro e quem atende se esse alerta tocar. Desenvolvimento e operação precisam caber na mesma conversa.",
+      "check": "Por que o alerta de fila da farmácia Rede Bem é atendido por quem fez o último deploy?",
+      "quiz": {
+        "prompt": "A equipe que escreve a API da farmácia também publica, observa o alerta e atende a madrugada. O que isso caracteriza?",
+        "correct": "Prática DevOps: desenvolvimento e operação compartilham entrega, automação e responsabilidade pelo serviço no ar",
+        "wrong": [
+          "Só desenho de tela, sem pipeline nem plantão",
+          "Entrega do código a um setor que não pode ver log nem métrica",
+          "Compra de servidores sem combinar quem corrige o serviço"
+        ],
+        "explain": "DevOps integra construir e operar. Separar quem escreve de quem sofre o incidente, sem automação nem visibilidade, é o arranjo que a prática tenta superar."
+      }
+    },
+    "software-development-development-practices-documentation": {
+      "summary": "Documentação de software é o texto ou diagrama que explica como o sistema funciona, como usá-lo e como operá-lo. Pode estar no código, num guia de usuário, num contrato de API ou num runbook de plantão. Documentação útil responde a uma pergunta real no momento da tarefa; pasta morta de 2019 não opera o incidente de hoje.",
+      "learn": [
+        "Identificar o público: usuário, desenvolvedor ou quem opera o serviço",
+        "Escrever o passo mínimo que permite executar a tarefa sem adivinhar",
+        "Atualizar o documento quando o comportamento do sistema mudar"
+      ],
+      "example": "Às 2h o plantão da cooperativa vê “fila PIX travada”. O runbook de uma página diz: conferir o consumidor, olhar a profundidade da fila, pausar novos débitos e acionar o banco. O manual de 40 páginas de 2019 descreve a tela antiga de cadastro e não menciona a fila. O plantonista resolve pelo runbook.",
+      "jobBridge": "Na próxima mudança de comportamento, atualize o runbook ou o guia do usuário no mesmo dia. Se a pessoa de plantão não achar o passo em um minuto, a documentação ainda não serve.",
+      "check": "Qual documento permitiu ao plantão da cooperativa destravar a fila PIX às 2h?",
+      "quiz": {
+        "prompt": "O plantão precisa destravar a fila PIX. Há um manual antigo de cadastro e um runbook de uma página com os passos atuais. O que a documentação útil prioriza?",
+        "correct": "O runbook atualizado que diz o que conferir, o que pausar e quem acionar no incidente",
+        "wrong": [
+          "O manual de 2019, porque é mais grosso e impressiona na auditoria",
+          "Nenhum texto: o código-fonte sozinho basta para o plantonista de madrugada",
+          "Um slide de marketing com a visão da cooperativa"
+        ],
+        "explain": "Documentação serve um público e uma tarefa. Runbook curto e atual supera manual velho, código sem contexto ou material de marketing na hora do incidente."
+      }
+    },
+    "software-development-application-integration-application-programming-interfaces": {
+      "summary": "Uma API é a interface pela qual um programa oferece serviço a outro programa: operações, entradas, saídas e erros combinados. O consumidor não precisa conhecer o interior do provedor; precisa do contrato da chamada. API bem usada reduz tela improvisada e cópia de banco entre sistemas.",
+      "learn": [
+        "Identificar a operação, os parâmetros e o formato da resposta",
+        "Tratar sucesso e erro da chamada no sistema consumidor",
+        "Evitar acesso direto ao banco alheio quando existe operação publicada"
+      ],
+      "example": "A loja virtual Casa Norte consulta o frete chamando GET /tarifas?cep=01310-100&peso=2.4. A transportadora devolve JSON com três opções e prazos. A loja mostra as opções no checkout e, se a API responder 503, oferece retirada na loja em vez de inventar um valor de frete.",
+      "jobBridge": "Na próxima integração, liste a operação, os campos obrigatórios e o que o seu sistema faz se a API falhar. Não leia a tabela do outro sistema “porque é mais rápido”.",
+      "check": "O que a loja Casa Norte faz quando a API de frete responde 503 no checkout?",
+      "quiz": {
+        "prompt": "A loja precisa do preço de frete. A transportadora publica GET /tarifas com CEP e peso. Qual é o uso correto da API?",
+        "correct": "Chamar a operação publicada, ler o JSON de opções e tratar o erro sem gravar frete inventado",
+        "wrong": [
+          "Abrir o banco da transportadora e copiar a tabela de tarifas toda noite",
+          "Pedir ao cliente que ligue para a transportadora e digite o valor",
+          "Usar sempre o mesmo frete fixo, mesmo com a API disponível"
+        ],
+        "explain": "API é o canal combinado entre programas. Acesso direto ao banco alheio e valor inventado quebram o contrato e a consistência do frete."
+      }
+    },
+    "software-development-application-integration-message-queues": {
+      "summary": "Uma fila de mensagens guarda pedidos de trabalho para que produtores e consumidores andem em ritmos diferentes. Quem publica não espera o e-mail, a nota ou o estoque terminarem na mesma requisição. A fila absorve pico e isola falha: se um consumidor cai, a mensagem espera em vez de perder o pedido.",
+      "learn": [
+        "Publicar um trabalho na fila em vez de chamar todos os destinos na hora",
+        "Fazer o consumidor processar, confirmar e tratar reentrega sem duplicar efeito",
+        "Observar profundidade da fila e mensagens mortas quando o consumo atrasa"
+      ],
+      "example": "No checkout da loja Prisma, o pagamento confirmado publica “pedido-pago”. Os serviços de e-mail, estoque e nota fiscal consomem cada um a sua cópia. Na terça o emissor de nota cai por duas horas; os pedidos continuam confirmados e as notas saem quando o consumidor volta.",
+      "jobBridge": "Se um fluxo dispara três efeitos depois de um pagamento, publique o evento ou o comando numa fila e deixe cada efeito ter o próprio consumidor. Registre o que acontece se um deles ficar fora do ar.",
+      "check": "Por que os pedidos da Prisma continuaram confirmados enquanto o emissor de nota ficou duas horas fora?",
+      "quiz": {
+        "prompt": "O pagamento confirma, mas o emissor de nota está fora do ar. O e-mail e o estoque ainda precisam andar. O que a fila permite?",
+        "correct": "O pedido segue confirmado; a mensagem da nota espera e é processada quando o consumidor volta",
+        "wrong": [
+          "Cancelar o pagamento, porque todos os efeitos precisam terminar na mesma requisição",
+          "Gravar a nota direto no banco do cliente, sem consumidor",
+          "Desligar o checkout até o emissor voltar, para não usar fila"
+        ],
+        "explain": "Fila desacopla ritmos e isola falha. O produtor não deve travar o pedido porque um consumidor posterior caiu."
+      }
+    },
+    "software-development-application-integration-event-streams": {
+      "summary": "Um fluxo de eventos publica fatos do domínio em sequência, de forma contínua, para vários consumidores reagirem no próprio ritmo. Diferente de uma fila de trabalho com um único dono da mensagem, o fluxo guarda o histórico: outro sistema pode ler de um ponto anterior e reconstruir visão. É a espinha da integração orientada a eventos.",
+      "learn": [
+        "Nomear o fato de negócio publicado, com identificador e instante",
+        "Deixar cada consumidor ler o mesmo fluxo no próprio deslocamento",
+        "Reprocessar a partir de um ponto do histórico quando um consumidor atrasar ou precisar reconstruir dados"
+      ],
+      "example": "O centro de distribuição Horizonte publica “estoque-ajustado” a cada contagem. A vitrine, o painel de BI e o robô de reposição leem o mesmo fluxo. O BI ficou parado no fim de semana; na segunda retoma o deslocamento de sexta e atualiza o gráfico sem pedir um arquivo extra ao depósito.",
+      "jobBridge": "Quando vários sistemas precisam reagir ao mesmo fato e alguém pode atrasar, publique o evento no fluxo com chave e horário. Cada consumidor guarda até onde leu.",
+      "check": "Como o BI da Horizonte se atualizou na segunda sem um arquivo extra do depósito?",
+      "quiz": {
+        "prompt": "Vitrine, BI e reposição precisam do mesmo fato de estoque, e o BI pode atrasar. Qual desenho combina com fluxo de eventos?",
+        "correct": "Publicar o fato uma vez no fluxo; cada consumidor lê no próprio deslocamento e o atrasado retoma o histórico",
+        "wrong": [
+          "Mandar um e-mail só para o BI e ignorar vitrine e reposição",
+          "Apagar o evento depois do primeiro leitor, para ninguém reler",
+          "Travar a contagem do depósito até os três sistemas confirmarem na hora"
+        ],
+        "explain": "Fluxo de eventos guarda a sequência e permite vários leitores independentes. Apagar após o primeiro leitor ou exigir confirmação síncrona de todos quebra esse modelo."
+      }
+    },
+    "software-development-application-integration-data-exchange-formats": {
+      "summary": "Formato de troca de dados é o acordo de como a informação sai de um sistema e entra em outro: JSON, XML, CSV, EDI, CNAB e o esquema que diz quais campos são obrigatórios. Trocar dados exige transformar o que é nativo na origem para o que o destino consegue ler, sem perder chave de negócio. Formato errado gera arquivo “importado” com metade dos registros.",
+      "learn": [
+        "Identificar o formato e o esquema que origem e destino aceitam",
+        "Mapear campos, tipos, datas e identificadores sem perder a chave de negócio",
+        "Rejeitar ou sinalizar registro que não passa no esquema, em vez de gravar lixo"
+      ],
+      "example": "O banco parceiro ainda envia retorno de cobrança em CNAB 240. O microsserviço interno de baixas só lê JSON. O conversor lê cada segmento, preserva o nosso número e a data de crédito, e gera um JSON por título. Linha com nosso número vazio vai para o arquivo de rejeição, não para a baixa automática.",
+      "jobBridge": "Na próxima troca de arquivo ou mensagem, escreva o de-para: campo de origem, campo de destino, tipo e o que fazer se a chave vier vazia.",
+      "check": "Por que o conversor da cobrança preserva o nosso número ao transformar CNAB 240 em JSON?",
+      "quiz": {
+        "prompt": "O banco entrega CNAB 240 e o serviço de baixas só lê JSON. O que a troca de dados precisa garantir?",
+        "correct": "Converter o leiaute preservando nosso número e data, e rejeitar registro sem chave",
+        "wrong": [
+          "Importar o arquivo como texto livre, sem esquema nem rejeição",
+          "Pedir ao banco que acesse direto a tabela interna de títulos",
+          "Trocar o formato só no nome do arquivo, mantendo o conteúdo CNAB"
+        ],
+        "explain": "Formato de troca exige leiaute, mapeamento e validação. Renomear arquivo ou gravar texto sem chave não torna o dado consumível."
+      }
+    },
+    "software-development-application-integration-identity-integration": {
+      "summary": "Integração de identidade liga os aplicativos a um provedor compartilhado para a pessoa entrar uma vez e o acesso ser governado no centro. O sistema deixa de manter senha própria isolada e passa a confiar no token ou na asserção do provedor. Saída de funcionário então fecha o acesso em todos os apps ligados, não só no e-mail.",
+      "learn": [
+        "Apontar o aplicativo para o provedor de identidade da organização",
+        "Mapear grupos ou papéis do provedor para permissões do sistema",
+        "Remover senha local quando o login federado estiver estável"
+      ],
+      "example": "O novo CRM da indústria Metal Forte não ganha tabela de senha. O vendedor entra com a conta corporativa no Entra ID; o grupo “comercial-sul” vira permissão de carteira da região. Quando alguém é desligado no diretório, o CRM recusa o token no mesmo dia, sem chamado para “apagar usuário no CRM”.",
+      "jobBridge": "No próximo sistema interno, pergunte se ele pode autenticar no provedor da empresa. Liste o grupo que concede acesso e o que acontece no desligamento.",
+      "check": "O que acontece no CRM da Metal Forte quando o vendedor é desligado no diretório corporativo?",
+      "quiz": {
+        "prompt": "O CRM novo poderia ter senha própria, mas a empresa já tem diretório corporativo. O que a integração de identidade recomenda?",
+        "correct": "Entrar pelo provedor compartilhado, mapear grupos a permissões e encerrar acesso no desligamento central",
+        "wrong": [
+          "Criar outra senha por sistema e anotar no caderno da recepção",
+          "Deixar o CRM sem login, porque identidade é só assunto de rede",
+          "Copiar a base de senhas do e-mail para uma planilha semanal"
+        ],
+        "explain": "Identidade integrada centraliza autenticação e ciclo de vida do acesso. Senha local paralela e planilha de senhas quebram o governo do desligamento."
+      }
+    },
+    "software-development-application-integration-service-contracts": {
+      "summary": "Contrato de serviço, nesta aula, é o acordo de interface entre sistemas: quais operações existem, qual payload entra e sai, quais erros são devolvidos, qual a versão e quem é o dono da API. Não é acordo de nível de serviço (SLA) de disponibilidade — isso pertence à infraestrutura. Sem contrato de interface, o consumidor inventa campo e o provedor quebra o cliente na próxima publicação.",
+      "learn": [
+        "Listar operações, campos obrigatórios, tipos e exemplos de payload",
+        "Definir erros, códigos e a política de versão da interface",
+        "Nomear o dono do contrato e o rito para mudar campo sem surpresa"
+      ],
+      "example": "O time de faturamento publica a OpenAPI v2 de POST /faturas: corpo com clienteId, itens e vencimento; respostas 201, 422 com lista de campos e 409 se a fatura já existir. O CRM precisa de um campo “centroCusto”. O dono da API exige v2.1 documentada; o CRM não envia o campo novo só em produção.",
+      "jobBridge": "Antes de integrar dois sistemas, abra o contrato: operação, payload, erros, versão e dono. Se faltar algum desses cinco, a integração ainda não está combinada.",
+      "check": "Por que o CRM não pode enviar centroCusto em produção antes da v2.1 documentada da API de faturas?",
+      "quiz": {
+        "prompt": "O CRM quer um campo novo no POST /faturas. O provedor já publica operações, payload, erros e versão. O que o contrato de serviço exige?",
+        "correct": "Acordar o campo no contrato versionado, com o dono da API, antes do consumidor usá-lo",
+        "wrong": [
+          "Assinar só um SLA de 99,9% de disponibilidade e ignorar o payload",
+          "O CRM gravar direto na tabela de faturas, sem operação publicada",
+          "Mudar o JSON em produção sem versão, porque o nome do campo é óbvio"
+        ],
+        "explain": "Contrato de serviço define a interface: operações, payload, erros, versão e dono. SLA de disponibilidade é outro acordo; acesso direto à tabela e campo surpresa quebram o consumidor."
+      }
+    },
+    "software-development-application-integration-integration-testing": {
+      "summary": "Teste de integração verifica se módulos ou serviços funcionam juntos: chamada, dado, tempo e contrato na fronteira. Testes unitários podem passar em cada peça e ainda assim o conjunto falhar no webhook, na fila ou no tipo do campo. O foco é a conversa entre as partes, não o detalhe interno de uma função.",
+      "learn": [
+        "Montar o cenário com as peças reais ou com dublês fiéis da fronteira",
+        "Exercitar o fluxo ponta a ponta: pedido, resposta, efeito no vizinho",
+        "Registrar falha de contrato, tempo ou ordem, mesmo que cada unidade tenha passado"
+      ],
+      "example": "O pedido da loja Orla reserva estoque, cobra no sandbox do adquirente e espera o webhook. Cada serviço, sozinho, passa nos testes unitários. No teste de integração, o webhook chega depois do tempo limite do pedido e o estoque fica reservado sem cobrança. O defeito só aparece com as três peças juntas.",
+      "jobBridge": "Na próxima integração, escreva um caso que atravesse pelo menos dois sistemas ou módulos e confira o efeito no vizinho. Unidade verde não declara a fronteira pronta.",
+      "check": "Qual falha da loja Orla só apareceu quando pedido, adquirente e estoque rodaram juntos?",
+      "quiz": {
+        "prompt": "Cada serviço da Orla passa no teste unitário, mas no fluxo conjunto o webhook atrasa e o estoque fica preso. O que o teste de integração precisa cobrir?",
+        "correct": "O fluxo entre pedido, cobrança e estoque, inclusive tempo e efeito colateral na fronteira",
+        "wrong": [
+          "Só a função que soma o total do carrinho, isolada",
+          "Apenas a cor do botão de pagar",
+          "O SLA comercial do adquirente, sem executar o webhook"
+        ],
+        "explain": "Integração testa a conversa entre as partes. Unidade isolada e documento comercial não mostram estoque preso quando o webhook atrasa."
+      }
+    }
+  }
+}

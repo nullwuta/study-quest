@@ -1,0 +1,94 @@
+{
+  "slug": "leitura-producao-textos",
+  "title": "Leitura e Produção de Textos",
+  "sourceKind": "local",
+  "sections": [
+    {
+      "id": "leitura-producao-textos-leitura",
+      "title": "Leitura",
+      "unlockedByDefault": true,
+      "topics": [
+        {
+          "id": "leitura-producao-textos-leitura-base",
+          "title": "Ler com critério",
+          "children": [
+            {
+              "id": "leitura-producao-textos-leitura-leitura-base-ideia-principal",
+              "title": "Ideia principal"
+            },
+            {
+              "id": "leitura-producao-textos-leitura-leitura-base-inferencia-leitura",
+              "title": "Inferência na leitura"
+            },
+            {
+              "id": "leitura-producao-textos-leitura-leitura-base-genero-textual",
+              "title": "Gênero textual"
+            },
+            {
+              "id": "leitura-producao-textos-leitura-leitura-base-publico-proposito",
+              "title": "Público e propósito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leitura-producao-textos-producao",
+      "title": "Produção",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "leitura-producao-textos-producao-base",
+          "title": "Escrever com eixo",
+          "children": [
+            {
+              "id": "leitura-producao-textos-producao-producao-base-tese",
+              "title": "Tese"
+            },
+            {
+              "id": "leitura-producao-textos-producao-producao-base-paragrafo",
+              "title": "Parágrafo"
+            },
+            {
+              "id": "leitura-producao-textos-producao-producao-base-coesao",
+              "title": "Coesão"
+            },
+            {
+              "id": "leitura-producao-textos-producao-producao-base-coerencia",
+              "title": "Coerência"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leitura-producao-textos-textos-trabalho",
+      "title": "Textos do trabalho",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "leitura-producao-textos-textos-trabalho-base",
+          "title": "Formas de entrega",
+          "children": [
+            {
+              "id": "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resumo",
+              "title": "Resumo"
+            },
+            {
+              "id": "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resenha",
+              "title": "Resenha"
+            },
+            {
+              "id": "leitura-producao-textos-textos-trabalho-textos-trabalho-base-relatorio",
+              "title": "Relatório"
+            },
+            {
+              "id": "leitura-producao-textos-textos-trabalho-textos-trabalho-base-revisao-texto",
+              "title": "Revisão de texto"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

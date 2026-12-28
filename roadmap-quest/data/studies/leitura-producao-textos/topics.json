@@ -1,0 +1,631 @@
+{
+  "version": 1,
+  "schema": "study-topics",
+  "studyId": "leitura-producao-textos",
+  "nodes": {
+    "leitura-producao-textos-leitura-leitura-base-ideia-principal": {
+      "title": "Ideia principal",
+      "sectionId": "leitura-producao-textos-leitura",
+      "topicId": "leitura-producao-textos-leitura-base",
+      "summary": "Ideia principal é o ponto que o texto quer sustentar, não o detalhe mais chamativo. Um parágrafo pode trazer números, nomes e exemplos; a ideia principal diz o que fazer com eles. Quem copia o detalhe e perde o ponto responde outra pergunta. Ler começa por dizer, numa frase, o que o texto afirma.",
+      "learn": [
+        "Escrever numa frase o ponto que o texto sustenta",
+        "Separar detalhe de apoio da ideia principal",
+        "Conferir se a frase escolhida cobre o parágrafo inteiro"
+      ],
+      "example": "O aviso da clínica Horizonte diz que a ala B fecha às 18h, que o estoque de luvas caiu e que visitas saem às 17h. A ideia principal do recado da portaria é o horário de saída das visitas, não o estoque.",
+      "jobBridge": "Depois de ler um aviso, escreva a ideia principal numa frase antes de encaminhar o texto.",
+      "check": "No recado da portaria da Horizonte, qual é a ideia principal e qual detalhe não pode ocupá-la?",
+      "videos": [
+        {
+          "videoId": "mpG7Izsb9ec",
+          "title": "Identificando a IDEIA CENTRAL do texto",
+          "channel": "Daniel Dantas",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=mpG7Izsb9ec",
+          "why": "local · Ideia principal"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Reading comprehension",
+          "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "ideia principal do texto português"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Reading comprehension",
+        "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+        "extract": "Reading comprehension is the ability to process written text, understand its meaning, and to integrate with what the reader already knows.< Reading comprehension relies on two abilities that are connected to each other: word reading and language comprehension. Comprehension specifically is a \"creative, multifaceted process\" that is dependent upon four language skills: phonology, syntax, semantics, and pragmatics. Reading comprehension is beyond basic literacy alone, which is the ability to decipher characters and words at all. The opposite of reading comprehension is called functional illiteracy. Reading comprehension occurs on a gradient or spectrum, rather than being yes/no (all-or-nothing). In education it is measured in standardized tests that report which percentile a reader's ability falls into, as compared with other readers' ability. Some of the fundamental skills required in efficient reading comprehension are the ability to: know the meaning of words, understand the meaning of a word from a discourse context, follow the organization of a passage and to identify antecedents and references in it, draw inferences from a passage about its contents, identify the main thought of a passage, ask questions about the text, answer questions asked in a passage, visualize the text, recall prior knowledge connected to text, recognize confusion or attention problems, recognize the literary devices or propositional structures used in a passage and determine its tone, understand the situational mood (agents, objects, temporal and spatial reference points, casual and intentional inflections, etc.) conveyed for assertions, questioning, commanding, refraining, etc., and determine the writer's purpose, intent, and point of view, and draw inferences about the writer (discourse-semantics). Comprehension skills that can be applied as well as taught to all reading situations include: Summarizing Sequencing Inferencing Comparing and contrasting Drawing conclusions Self-questioning Problem-solving Relating background knowledge Distinguishing between fact and opinion Finding the main idea, important facts, and supporting details. There are many reading strategies to use in improving reading comprehension and inferences, these include improving one's vocabulary, critical text analysis (intertextuality, actual events vs. narration of events, etc.), and practising deep reading. The ability to comprehend text is influenced by the readers' skills and their ability to process information. If word recognition is difficult, students tend to use too much of their processing capacity to read individual words which interferes with their ability to comprehend what is read."
+      },
+      "lessonQuiz": {
+        "prompt": "O recado da portaria mistura fechamento da ala, estoque de luvas e saída das visitas. Qual é a ideia principal desse recado?",
+        "correct": "As visitas saem às 17h",
+        "wrong": [
+          "O estoque de luvas da farmácia caiu",
+          "A ala B fecha às 18h",
+          "A clínica inteira muda de endereço"
+        ],
+        "explain": "O recado da portaria organiza a saída das visitas. Os outros dados pertencem a outros avisos."
+      }
+    },
+    "leitura-producao-textos-leitura-leitura-base-inferencia-leitura": {
+      "title": "Inferência na leitura",
+      "sectionId": "leitura-producao-textos-leitura",
+      "topicId": "leitura-producao-textos-leitura-base",
+      "summary": "Inferência na leitura tira o que o texto deixa implícito, sem inventar um fato novo. O texto diz que a fila dobrou e que o caixa 2 fechou; inferir que a espera cresceu por falta de caixa pede apoio nesses dois dados. Inferência sem âncora vira opinião. A frase inferida precisa poder ser apontada no texto.",
+      "learn": [
+        "Ligar dois dados do texto para chegar a uma conclusão implícita",
+        "Apontar as frases que sustentam a inferência",
+        "Recusar conclusão que o texto não apoia"
+      ],
+      "example": "O relatório da padaria Trigo Vivo diz que o forno parou às 6h10 e que os pães da vitrine acabaram às 6h40. Dá para inferir que a reposição da manhã falhou. Não dá para inferir que a farinha acabou, porque o texto não fala de estoque.",
+      "jobBridge": "Ao inferir, cite as duas frases do texto que sustentam o passo e risque o que o texto não diz.",
+      "check": "O que o relatório da Trigo Vivo permite inferir, e o que ele não permite?",
+      "videos": [
+        {
+          "videoId": "SiD92VsOnog",
+          "title": "INFERÊNCIA | Interpretação de texto",
+          "channel": "Mônica Fernandes",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=SiD92VsOnog",
+          "why": "local · Inferência na leitura"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Reading comprehension",
+          "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "inferência na leitura texto implícito"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Reading comprehension",
+        "url": "https://en.wikipedia.org/wiki/Reading_comprehension",
+        "extract": "Reading comprehension is the ability to process written text, understand its meaning, and to integrate with what the reader already knows.< Reading comprehension relies on two abilities that are connected to each other: word reading and language comprehension. Comprehension specifically is a \"creative, multifaceted process\" that is dependent upon four language skills: phonology, syntax, semantics, and pragmatics. Reading comprehension is beyond basic literacy alone, which is the ability to decipher characters and words at all. The opposite of reading comprehension is called functional illiteracy. Reading comprehension occurs on a gradient or spectrum, rather than being yes/no (all-or-nothing). In education it is measured in standardized tests that report which percentile a reader's ability falls into, as compared with other readers' ability. Some of the fundamental skills required in efficient reading comprehension are the ability to: know the meaning of words, understand the meaning of a word from a discourse context, follow the organization of a passage and to identify antecedents and references in it, draw inferences from a passage about its contents, identify the main thought of a passage, ask questions about the text, answer questions asked in a passage, visualize the text, recall prior knowledge connected to text, recognize confusion or attention problems, recognize the literary devices or propositional structures used in a passage and determine its tone, understand the situational mood (agents, objects, temporal and spatial reference points, casual and intentional inflections, etc.) conveyed for assertions, questioning, commanding, refraining, etc., and determine the writer's purpose, intent, and point of view, and draw inferences about the writer (discourse-semantics). Comprehension skills that can be applied as well as taught to all reading situations include: Summarizing Sequencing Inferencing Comparing and contrasting Drawing conclusions Self-questioning Problem-solving Relating background knowledge Distinguishing between fact and opinion Finding the main idea, important facts, and supporting details. There are many reading strategies to use in improving reading comprehension and inferences, these include improving one's vocabulary, critical text analysis (intertextuality, actual events vs. narration of events, etc.), and practising deep reading. The ability to comprehend text is influenced by the readers' skills and their ability to process information. If word recognition is difficult, students tend to use too much of their processing capacity to read individual words which interferes with their ability to comprehend what is read."
+      },
+      "lessonQuiz": {
+        "prompt": "O forno da Trigo Vivo parou às 6h10 e a vitrine esvaziou às 6h40. Qual inferência o texto sustenta?",
+        "correct": "A reposição da manhã falhou depois da parada do forno",
+        "wrong": [
+          "A farinha do estoque acabou na madrugada",
+          "O caixa da padaria fechou mais cedo",
+          "A vitrine esvaziou por falta de clientes"
+        ],
+        "explain": "A inferência usa a parada do forno e o esvaziamento da vitrine. Estoque de farinha não aparece no texto."
+      }
+    },
+    "leitura-producao-textos-leitura-leitura-base-genero-textual": {
+      "title": "Gênero textual",
+      "sectionId": "leitura-producao-textos-leitura",
+      "topicId": "leitura-producao-textos-leitura-base",
+      "summary": "Gênero textual é a forma combinada de um texto: e-mail, ata, receita, notícia. Cada gênero pede uma leitura e uma escrita diferentes. Uma ata registra decisão; um anúncio pede ação. Tratar todo texto como se fosse o mesmo gênero faz a pessoa procurar conclusão onde só há instrução.",
+      "learn": [
+        "Nomear o gênero de um texto pelo propósito",
+        "Dizer o que esse gênero registra e o que ele não faz",
+        "Escolher a leitura adequada ao gênero recebido"
+      ],
+      "example": "A escola Aurora mandou uma ata da reunião e um bilhete pedindo autorização de passeio. A ata registra o que foi decidido. O bilhete pede uma assinatura. Ler o bilhete como ata faz a família procurar debate onde há um pedido.",
+      "jobBridge": "Antes de responder, escreva o gênero do texto e a ação que ele pede.",
+      "check": "Por que o bilhete de passeio da Aurora não deve ser lido como ata?",
+      "videos": [
+        {
+          "videoId": "qNDreTc3w0s",
+          "title": "Gêneros Textuais: Aprenda de forma FÁCIL E RÁPIDA!",
+          "channel": "Toda Matéria",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=qNDreTc3w0s",
+          "why": "local · Gênero textual"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Gênero textual",
+          "url": "https://pt.wikipedia.org/wiki/G%C3%AAnero_textual",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "gênero textual o que é"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Gênero textual",
+        "url": "https://pt.wikipedia.org/wiki/G%C3%AAnero_textual",
+        "extract": "Gênero (português brasileiro) ou género (português europeu) textual, um conceito diferente de gênero literário, se refere a um número abundante de textos orais e escritos que se caracterizam por sua estrutura e função comunicativa. Os gêneros textuais são compostos por um ou mais tipos textuais, tendo geralmente um tipo textual predominante. São exemplos de gêneros textuais: o romance, o artigo de opinião, a notícia, a receita culinária, o diário, a bula de remédio, o debate, o anúncio publicitário, a dissertação argumentativa, a crônica, a palestra, o cardápio, o seminário, entre outros."
+      },
+      "lessonQuiz": {
+        "prompt": "A Aurora enviou a ata da reunião e o bilhete do passeio. O que muda na leitura do bilhete?",
+        "correct": "O bilhete pede uma ação; a ata registra uma decisão",
+        "wrong": [
+          "Os dois textos são atas, porque saíram da escola",
+          "O bilhete substitui a ata e apaga a reunião",
+          "A ata pede assinatura da família no mesmo prazo"
+        ],
+        "explain": "Gênero segue o propósito. Bilhete de autorização e ata de reunião pedem leituras diferentes."
+      }
+    },
+    "leitura-producao-textos-leitura-leitura-base-publico-proposito": {
+      "title": "Público e propósito",
+      "sectionId": "leitura-producao-textos-leitura",
+      "topicId": "leitura-producao-textos-leitura-base",
+      "summary": "Público é quem vai ler; propósito é o que o texto precisa conseguir com essa pessoa. O mesmo fato muda de forma se o leitor é o técnico, a família ou o caixa. Texto sem público definido acumula detalhe que ninguém usa. Antes de escrever, diga quem lê e o que essa pessoa precisa decidir.",
+      "learn": [
+        "Nomear o leitor de um texto de trabalho",
+        "Dizer a decisão que esse leitor precisa tomar",
+        "Cortar detalhe que não serve a esse leitor"
+      ],
+      "example": "O laboratório do Santa Rita escreveu o mesmo laudo para o médico e para a família. O médico precisa do valor e da unidade. A família precisa saber se o exame alterou e qual o próximo passo. Um texto só não serve aos dois.",
+      "jobBridge": "No próximo texto, escreva no topo o leitor e a decisão esperada, e corte o que não ajuda essa decisão.",
+      "check": "Por que o laudo único do Santa Rita falha para a família?",
+      "videos": [
+        {
+          "videoId": "bXO8jEVQssA",
+          "title": "Audience, Purpose & Genre",
+          "channel": "Caitlin Foley",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=bXO8jEVQssA",
+          "why": "local · Público e propósito"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Audience",
+          "url": "https://en.wikipedia.org/wiki/Audience",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "writing for audience and purpose"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Audience",
+        "url": "https://en.wikipedia.org/wiki/Audience",
+        "extract": "An audience is a group of people who participate in a show or encounter a work of art, literature (in which they are called \"readers\"), theatre, music (in which they are called \"listeners\"), video games (in which they are called \"players\"), or academics in any medium. Audience members participate in different ways in different kinds of art. Some events invite overt audience participation and others allow only modest clapping and criticism. Media audience studies are now a recognized part of the curriculum. Audience theory offers scholarly insight into audiences and their relationship with different forms of art. These insights help explain how audiences influence and respond to media. Mass media includes films, video games, radio shows, software (and hardware), and other formats, all of which can be shaped by audience reviews and recommendations. In the age of easy internet participation and citizen journalism, professional creators share space, and sometimes attention with the public. American journalist Jeff Jarvis said, \"Give the people control of media, they will use it. The corollary: Don't give the people control of media, and you will lose. Whenever citizens can exercise control, they will.\" Tom Curley, President of the Associated Press, similarly said, \"The users are deciding what the point of their engagement will be — what application, what device, what time, what place.\""
+      },
+      "lessonQuiz": {
+        "prompt": "O Santa Rita mandou à família o laudo escrito para o médico. O que faltou definir?",
+        "correct": "O público e a decisão que esse leitor precisa tomar",
+        "wrong": [
+          "Um texto ainda mais longo, com todos os códigos",
+          "A troca do laudo por uma ata de reunião",
+          "A retirada da unidade do valor medido"
+        ],
+        "explain": "Família e médico leem para decidir coisas diferentes. Sem público e propósito, o texto serve mal aos dois."
+      }
+    },
+    "leitura-producao-textos-producao-producao-base-tese": {
+      "title": "Tese",
+      "sectionId": "leitura-producao-textos-producao",
+      "topicId": "leitura-producao-textos-producao-base",
+      "summary": "Tese é a frase que o texto vai defender. Ela diz a posição e o recorte, não o tema solto. “Atraso de pedido” é tema; “o atraso da rota 12 vem da conferência, não da estrada” é tese. Sem tese, cada parágrafo puxa para um lado.",
+      "learn": [
+        "Transformar um tema em tese com posição e recorte",
+        "Conferir se os parágrafos seguintes defendem essa frase",
+        "Recusar tese que só nomeia o assunto"
+      ],
+      "example": "A transportadora Vale pediu um texto sobre a rota 12. O rascunho abriu com “vamos falar de atraso”. A tese útil é: o atraso da rota 12 nasceu na conferência do galpão, não no trânsito.",
+      "jobBridge": "Antes do primeiro parágrafo, escreva a tese numa frase e use essa frase para cortar o que não a defende.",
+      "check": "Por que “vamos falar de atraso” ainda não é tese no texto da Vale?",
+      "videos": [
+        {
+          "videoId": "BHr3jR7Bm3E",
+          "title": "Writing a Thesis Statement - Breaking Down the 5 Paragraph Essay",
+          "channel": "Breaking English",
+          "duration": "~13m",
+          "url": "https://www.youtube.com/watch?v=BHr3jR7Bm3E",
+          "why": "local · Tese"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Thesis statement",
+          "url": "https://en.wikipedia.org/wiki/Thesis_statement",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "thesis statement in a paragraph or essay"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Thesis statement",
+        "url": "https://en.wikipedia.org/wiki/Thesis_statement",
+        "extract": "A thesis statement is a statement of one's core argument, the main idea(s), and/or a concise summary of an essay, research paper, etc. It is usually expressed in one or two sentences near the beginning of a paper, and may be reiterated elsewhere, such as in the conclusion. In some contexts, such as in the British educational system, a thesis statement is generally considered synonymous with one's argument."
+      },
+      "lessonQuiz": {
+        "prompt": "O rascunho da Vale abre com “vamos falar de atraso”. O que falta para haver tese?",
+        "correct": "Uma posição com recorte, como a causa do atraso da rota 12",
+        "wrong": [
+          "Um título maior, sem dizer o que se defende",
+          "A lista de todos os temas da transportadora",
+          "A retirada de qualquer causa do texto"
+        ],
+        "explain": "Tese defende uma posição. Nomear o tema deixa o texto sem eixo."
+      }
+    },
+    "leitura-producao-textos-producao-producao-base-paragrafo": {
+      "title": "Parágrafo",
+      "sectionId": "leitura-producao-textos-producao",
+      "topicId": "leitura-producao-textos-producao-base",
+      "summary": "Parágrafo desenvolve uma ideia. A primeira frase costuma dizer o ponto; as seguintes sustentam com fato, exemplo ou contraste. Misturar duas ideias no mesmo bloco obriga o leitor a separar o que o texto não separou. Quebrar o parágrafo no lugar certo devolve o eixo.",
+      "learn": [
+        "Abrir o parágrafo com a ideia que ele desenvolve",
+        "Manter as frases seguintes no mesmo ponto",
+        "Separar um parágrafo novo quando a ideia muda"
+      ],
+      "example": "O relatório da Horizonte misturou, no mesmo parágrafo, a fila da manhã e a troca do elevador. A fila é um assunto; o elevador é outro. O leitor não sabe qual ponto o bloco defende.",
+      "jobBridge": "Ao revisar, marque a ideia de cada parágrafo e corte a frase que abre outro assunto.",
+      "check": "Por que o parágrafo da Horizonte precisa ser partido?",
+      "videos": [
+        {
+          "videoId": "lMRTtUrSFOc",
+          "title": "How to Write a Paragraph",
+          "channel": "Amal Mansour",
+          "duration": "~4m",
+          "url": "https://www.youtube.com/watch?v=lMRTtUrSFOc",
+          "why": "local · Parágrafo"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Paragraph",
+          "url": "https://en.wikipedia.org/wiki/Paragraph",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "how to write a paragraph topic sentence"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Paragraph",
+        "url": "https://en.wikipedia.org/wiki/Paragraph",
+        "extract": "A paragraph is a self-contained unit of discourse in writing dealing with a particular point or idea, or starting a line of dialogue. Though not required by the orthographic conventions of any language with a writing system, paragraphs are a conventional means of organizing extended segments of prose. The word paragraph ultimately derives from Ancient Greek: παράγραφος (parágraphos), meaning \"to written beside\"."
+      },
+      "lessonQuiz": {
+        "prompt": "O relatório da Horizonte junta fila da manhã e troca do elevador no mesmo parágrafo. O que o bloco perdeu?",
+        "correct": "Uma ideia só, com frases que sustentam esse ponto",
+        "wrong": [
+          "Um parágrafo ainda maior, com os dois assuntos",
+          "A obrigação de não usar ponto final",
+          "A tese do elevador escondida na fila"
+        ],
+        "explain": "Parágrafo desenvolve uma ideia. Dois assuntos no mesmo bloco quebram o eixo."
+      }
+    },
+    "leitura-producao-textos-producao-producao-base-coesao": {
+      "title": "Coesão",
+      "sectionId": "leitura-producao-textos-producao",
+      "topicId": "leitura-producao-textos-producao-base",
+      "summary": "Coesão é o amarre visível entre as frases: pronome, conectivo, repetição controlada. “Ele atrasou” só funciona se o texto já disse quem é ele. Conectivo como “por isso” promete causa; se a frase anterior não traz a causa, o amarre mente. Revisar coesão é seguir o fio sem adivinhar.",
+      "learn": [
+        "Conferir se cada pronome tem referente claro",
+        "Usar conectivo que corresponda à relação entre as frases",
+        "Reescrever a frase em que o leitor precisa adivinhar o sujeito"
+      ],
+      "example": "A ata da Aurora diz: “Lia pediu o prazo. Ele foi negado.” Não fica claro se ele é o prazo ou outro pedido. “Por isso o passeio saiu” também falha, porque a frase anterior falava da mensalidade.",
+      "jobBridge": "Na revisão, circule cada pronome e cada “por isso” e escreva ao lado a que frase eles se ligam.",
+      "check": "Por que “ele foi negado” falha na ata da Aurora?",
+      "videos": [
+        {
+          "videoId": "e6pn8BwWpAA",
+          "title": "Cohesion| Connectors| Personal Pronouns|Definite Article",
+          "channel": "Discuss and Discover With Dr. Imran",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=e6pn8BwWpAA",
+          "why": "local · Coesão"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Cohesion (linguistics)",
+          "url": "https://en.wikipedia.org/wiki/Cohesion_(linguistics)",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "cohesion in writing pronouns connectives"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Cohesion (linguistics)",
+        "url": "https://en.wikipedia.org/wiki/Cohesion_(linguistics)",
+        "extract": "Cohesion is the grammatical and lexical linking within a text or sentence that holds a text together and gives it meaning. It is related to the broader concept of coherence. There are two main types of cohesion: grammatical cohesion: based on structural content lexical cohesion: based on lexical content and background knowledge. A cohesive text is created in many different ways. In Cohesion in English, M.A.K. Halliday and Ruqaiya Hasan identify five general categories of cohesive devices that create coherence in texts: reference, ellipsis, substitution, lexical cohesion and conjunction."
+      },
+      "lessonQuiz": {
+        "prompt": "A ata diz: Lia pediu o prazo. Ele foi negado. Qual falha de coesão aparece?",
+        "correct": "O pronome ele não deixa claro o referente",
+        "wrong": [
+          "A ata usou ponto final entre as frases",
+          "O nome Lia apareceu no começo",
+          "A frase tem verbo no passado"
+        ],
+        "explain": "Coesão pede referente recuperável. Sem isso, o leitor não sabe o que foi negado."
+      }
+    },
+    "leitura-producao-textos-producao-producao-base-coerencia": {
+      "title": "Coerência",
+      "sectionId": "leitura-producao-textos-producao",
+      "topicId": "leitura-producao-textos-producao-base",
+      "summary": "Coerência é o sentido do texto como conjunto. Frases podem estar amarradas e ainda se contradizer. “O estoque acabou” e, duas linhas depois, “há peça de sobra” quebram a coerência mesmo com pronomes certos. O leitor precisa de um mundo estável ao longo do texto.",
+      "learn": [
+        "Achar contradição entre duas partes do mesmo texto",
+        "Manter tempo, causa e quantidade estáveis",
+        "Reescrever o trecho que desmente o ponto anterior"
+      ],
+      "example": "O comunicado da oficina sul diz que não há pastilha de freio e, no parágrafo seguinte, oferece troca imediata da peça. As frases estão corretas isoladas. Juntas, o texto não se sustenta.",
+      "jobBridge": "Antes de enviar, leia o texto procurando uma frase que desmente outra, mesmo que cada uma pareça bem escrita.",
+      "check": "Por que o comunicado da oficina sul é incoerente?",
+      "videos": [
+        {
+          "videoId": "ou68fZHKaf8",
+          "title": "Coherence in Writing",
+          "channel": "Mometrix Academy",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=ou68fZHKaf8",
+          "why": "local · Coerência"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Coherence (linguistics)",
+          "url": "https://en.wikipedia.org/wiki/Coherence_(linguistics)",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "coherence in writing consistent meaning"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Coherence (linguistics)",
+        "url": "https://en.wikipedia.org/wiki/Coherence_(linguistics)",
+        "extract": "Coherence in linguistics is what makes a text semantically meaningful. It is especially dealt with in text linguistics. Coherence is achieved through syntactic features such as the use of deictic, anaphoric and cataphoric elements or a logical tense structure, and semantic features such as presuppositions and implications connected to general world knowledge. Robert De Beaugrande and Wolfgang U. Dressler define coherence as a \"continuity of senses\" and \"the mutual access and relevance within a configuration of concepts and relations\". Thereby a textual world is created that does not have to comply to the real world. But within this textual world the arguments also have to be connected logically so that the reader/hearer can produce coherence. \"Continuity of senses\" implies a link between cohesion and the theory of Schemata initially proposed by F. C. Bartlett in 1932 which creates further implications for the notion of a \"text\". Schemata, subsequently distinguished into Formal and Content Schemata (in the field of TESOL) are the ways in which the world is organized in our minds. In other words, they are mental frameworks for the organization of information about the world. It can thus be assumed that a text is not always one because the existence of coherence is not always a given. On the contrary, coherence is relevant because of its dependence upon each individual's content and formal schemata."
+      },
+      "lessonQuiz": {
+        "prompt": "A oficina diz que não há pastilha e, em seguida, oferece troca imediata da peça. Qual é o problema?",
+        "correct": "As duas afirmações não cabem no mesmo texto",
+        "wrong": [
+          "Falta um pronome entre as duas frases",
+          "O texto usou parágrafo curto demais",
+          "A oficina não pode falar de peça"
+        ],
+        "explain": "Coerência olha o conjunto. Amarração gramatical não salva duas afirmações que se desmentem."
+      }
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resumo": {
+      "title": "Resumo",
+      "sectionId": "leitura-producao-textos-textos-trabalho",
+      "topicId": "leitura-producao-textos-textos-trabalho-base",
+      "summary": "Resumo reapresenta o texto de origem com as ideias centrais, sem opinião nova. Ele corta exemplo secundário e mantém o eixo. Copiar frases soltas não resume; reescrever com as próprias palavras, fiel ao original, resume. Quem inclui julgamento já saiu do resumo.",
+      "learn": [
+        "Reescrever o eixo do texto sem copiar o original inteiro",
+        "Cortar detalhe que não muda a ideia central",
+        "Deixar opinião e proposta fora do resumo"
+      ],
+      "example": "A ata da Vale tem três páginas sobre a rota 12. O resumo cabe em cinco linhas: atraso na conferência, dois volumes sem canhoto e nova conferência na sexta. “A equipe foi negligente” não entra no resumo.",
+      "jobBridge": "Depois de ler um texto longo, escreva o resumo em até cinco linhas e risque qualquer julgamento seu.",
+      "check": "O que pode entrar no resumo da ata da Vale, e o que deve ficar de fora?",
+      "videos": [
+        {
+          "videoId": "ZoXnn9ar52Q",
+          "title": "How to write a summary about a text | Step-by-step tips with an example",
+          "channel": "SchoolHabits",
+          "duration": "~19m",
+          "url": "https://www.youtube.com/watch?v=ZoXnn9ar52Q",
+          "why": "local · Resumo"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Abstract (summary)",
+          "url": "https://en.wikipedia.org/wiki/Abstract_(summary)",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "how to write a summary of a text"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Abstract (summary)",
+        "url": "https://en.wikipedia.org/wiki/Abstract_(summary)",
+        "extract": "An abstract is a brief summary of a research article, thesis, review, conference proceeding, or any in-depth analysis of a particular subject and is often used to help the reader quickly ascertain the paper's purpose. When used, an abstract always appears at the beginning of a manuscript or typescript, acting as the point-of-entry for any given academic paper or patent application. Abstracting and indexing services for various academic disciplines are aimed at compiling a body of literature for that particular subject. The terms précis or synopsis are used in some publications to refer to the same thing that other publications might call an \"abstract\". In management reports, an executive summary usually contains more information (and often more sensitive information) than the abstract does."
+      },
+      "lessonQuiz": {
+        "prompt": "Você vai resumir a ata da rota 12. Qual frase fica de fora do resumo?",
+        "correct": "A equipe foi negligente e precisa ser trocada",
+        "wrong": [
+          "A conferência atrasou a saída da rota 12",
+          "Dois volumes ficaram sem canhoto",
+          "A nova conferência ficou para sexta"
+        ],
+        "explain": "Resumo guarda o que o texto disse. Julgamento e proposta são outro gênero."
+      }
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resenha": {
+      "title": "Resenha",
+      "sectionId": "leitura-producao-textos-textos-trabalho",
+      "topicId": "leitura-producao-textos-textos-trabalho-base",
+      "summary": "Resenha apresenta a obra e toma posição sobre ela. Primeiro o leitor precisa saber do que se trata; depois vem o juízo, com critério. Resenha sem apresentação vira opinião solta. Resenha sem juízo vira resumo. O critério precisa aparecer: clareza, evidência, utilidade.",
+      "learn": [
+        "Apresentar o texto antes de julgá-lo",
+        "Declarar o critério do juízo",
+        "Separar resenha de resumo"
+      ],
+      "example": "A escola Aurora pediu resenha do manual de matrícula. O texto precisa dizer o que o manual cobre e só então julgar se a família consegue seguir o passo a passo. “Não gostei” sem critério não fecha a resenha.",
+      "jobBridge": "Na próxima resenha, escreva duas frases de apresentação e uma frase de juízo com o critério usado.",
+      "check": "Por que “não gostei do manual” ainda não é resenha?",
+      "videos": [
+        {
+          "videoId": "4abnt_Gcx0U",
+          "title": "How to write a critical review  / Academic Writing",
+          "channel": "Academic English UK",
+          "duration": "~10m",
+          "url": "https://www.youtube.com/watch?v=4abnt_Gcx0U",
+          "why": "local · Resenha"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Book review",
+          "url": "https://en.wikipedia.org/wiki/Book_review",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "how to write a critical review of a text"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Book review",
+        "url": "https://en.wikipedia.org/wiki/Book_review",
+        "extract": "A book review as a research technique refers to the critical analysis and evaluation of a published work to assess its content, purpose, relevance, and contribution to a particular field of study. Books can be reviewed for printed periodicals, magazines, and newspapers, as school work, or for book websites on the Internet. A book review's length may vary from a single paragraph to a substantial essay. Such a review may evaluate the book based on personal taste. Reviewers may use the occasion of a book review for an extended essay that can be closely or loosely related to the subject of the book, or to promulgate their ideas on the topic of a fiction or non-fiction work. Beyond their function as literary commentary, book reviews are recognized in information science for providing descriptive depth that exceeds standard bibliographic records. In digital library systems, the integration of book review content into discovery layers supports resource identification and improves search accuracy by bridging formal classification with user-centered language. Some journals are devoted to book reviews, and reviews are indexed in databases such as the Book Review Index and Kirkus Reviews; but many more book reviews can be found in newspaper and scholarly databases such as Arts and Humanities Citation Index, Social Sciences Citation Index, and discipline-specific databases."
+      },
+      "lessonQuiz": {
+        "prompt": "A Aurora pediu resenha do manual de matrícula. Qual entrega cumpre o gênero?",
+        "correct": "Dizer o que o manual cobre e julgar se a família consegue segui-lo",
+        "wrong": [
+          "Copiar o sumário do manual sem juízo",
+          "Dizer só que não gostou, sem critério",
+          "Reescrever o manual inteiro como ata"
+        ],
+        "explain": "Resenha apresenta e julga com critério. Resumo e opinião solta não fecham esse gênero."
+      }
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-relatorio": {
+      "title": "Relatório",
+      "sectionId": "leitura-producao-textos-textos-trabalho",
+      "topicId": "leitura-producao-textos-textos-trabalho-base",
+      "summary": "Relatório registra o que foi observado, com fato, fonte e limite. Ele não vende uma tese como a resenha, nem corta tanto quanto o resumo. Número sem origem e opinião sem marca enfraquecem o relatório. Quem lê precisa conseguir voltar ao registro.",
+      "learn": [
+        "Separar fato observado de interpretação",
+        "Indicar de onde veio cada número",
+        "Dizer o limite do que foi conferido"
+      ],
+      "example": "O relatório da rota 12 diz: 18 volumes saíram, 2 sem canhoto, conferência das 7h. A frase “o motorista foi descuidado” não é fato observado. O limite é: só a rota 12 da manhã foi conferida.",
+      "jobBridge": "No próximo relatório, marque cada número com a fonte e escreva o que ficou de fora da conferência.",
+      "check": "Qual frase do texto da rota 12 não pertence ao relatório?",
+      "videos": [
+        {
+          "videoId": "O6dmC2t0GFE",
+          "title": "Informational Report Writing PART ONE // How to write a Factual Report",
+          "channel": "The Touring Teacher",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=O6dmC2t0GFE",
+          "why": "local · Relatório"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Report",
+          "url": "https://en.wikipedia.org/wiki/Report",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "how to write a factual report structure"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Report",
+        "url": "https://en.wikipedia.org/wiki/Report",
+        "extract": "A report is a document or a statement that presents information in an organized format for a specific audience and purpose. Although summaries of reports may be delivered orally, complete reports are usually given in the form of written documents. Typically reports relay information that was found or observed. The credible report enhances the previous beliefs while dishonest information can question the agency preparing the report. Reports from IPCC as IPCC reports, World Health Report and Global Gender Gap Report from World Economic Forums are few examples of reports highlighting important worldly affairs."
+      },
+      "lessonQuiz": {
+        "prompt": "O texto da rota 12 mistura contagem, horário e juízo sobre o motorista. O que o relatório deve guardar?",
+        "correct": "Os 18 volumes, os 2 sem canhoto e o horário da conferência",
+        "wrong": [
+          "O juízo de que o motorista foi descuidado",
+          "Uma resenha do manual da transportadora",
+          "Um resumo sem número e sem fonte"
+        ],
+        "explain": "Relatório registra fato conferido. Juízo sobre a pessoa não é observação."
+      }
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-revisao-texto": {
+      "title": "Revisão de texto",
+      "sectionId": "leitura-producao-textos-textos-trabalho",
+      "topicId": "leitura-producao-textos-textos-trabalho-base",
+      "summary": "Revisão relê o texto para corrigir eixo, corte, coesão e fato. Não é só caçar acento. Primeiro se confere se a tese e o público ainda estão de pé; depois vêm frase, pontuação e grafia. Revisar no mesmo minuto da escrita esconde falha que outra leitura vê.",
+      "learn": [
+        "Revisar primeiro o eixo e o público, depois a frase",
+        "Cortar trecho que não serve à tese",
+        "Conferir fato e número antes de enviar"
+      ],
+      "example": "O comunicado da Horizonte passou pelo corretor e manteve a tese errada: dizia que a ala fechava às 17h, quando o combinado era 18h. A grafia estava limpa. A revisão de conteúdo não aconteceu.",
+      "jobBridge": "Na revisão, leia uma vez só pelo eixo e pelo fato, e só depois pela grafia.",
+      "check": "Por que o comunicado da Horizonte ainda falhou depois do corretor?",
+      "videos": [
+        {
+          "videoId": "SLPJnS16P7w",
+          "title": "Revising and Editing",
+          "channel": "Mometrix Academy",
+          "duration": "~4m",
+          "url": "https://www.youtube.com/watch?v=SLPJnS16P7w",
+          "why": "local · Revisão de texto"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Revision (writing)",
+          "url": "https://en.wikipedia.org/wiki/Revision_(writing)",
+          "source": "wikipedia",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "revising and editing a written text"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Revision (writing)",
+        "url": "https://en.wikipedia.org/wiki/Revision_(writing)",
+        "extract": "Revision is a process in writing of rearranging, adding, or removing paragraphs, sentences, or words. Writers may revise their writing after a draft is complete or during the composing process. Revision involves many of the strategies known generally as editing but also can entail larger conceptual shifts of purpose and audience as well as content. Within the writing process, revision comes once one has written a draft to work with, so that one can re-see and improve it, iteratively. Working at both deeper and more surface levels a writer can increase the power of the text. In an essay, revision may involve the identification of a thesis, a reconsideration of structure or organization, working at uncovering weaknesses, elaborating evidence and illustrations, or clarifying unclear positions. A factor that distinguishes students from making surface level revisions to macro level revisions, is the amount of time given by teachers. Revision takes time. Many writers go through multiple rounds of revisions before they reach a final draft. Revision is a larger category of writing behaviors than line-editing or proofreading, though writers often make large reorganizations and word-level edits simultaneously. There are theories such as the three-component model hypothesized by Linda Flower and John R. Hayes and James Britton et al.'s model of the writing process as a series of stages described in metaphors of linear growth, conception - incubation - production. Here, a review by the writer or a third party, which often give corrective annotations, is part of the process that leads to the revision stage. Revision of AI-generated drafts has also been studied empirically. In the LAMP corpus, professional writers edited 1,057 large language model-generated creative paragraphs, and the researchers developed a seven-category taxonomy of undesirable features, including clichés and unnecessary exposition. With the onset of AI towards the end of 2022, teachers reported an increase in students' papers becoming more nondescript and generic. AI-revised drafts have been shown to adhere to formulaic writing styles that suppress the natural tone of the student."
+      },
+      "lessonQuiz": {
+        "prompt": "O corretor limpou a grafia e o comunicado da Horizonte ainda dizia 17h no lugar de 18h. O que a revisão deixou passar?",
+        "correct": "O fato central do texto, antes da grafia",
+        "wrong": [
+          "Um acento que o corretor já tinha visto",
+          "A troca do comunicado por uma resenha",
+          "A obrigação de aumentar o texto"
+        ],
+        "explain": "Revisão começa pelo conteúdo. Grafia limpa não corrige horário errado."
+      }
+    }
+  }
+}

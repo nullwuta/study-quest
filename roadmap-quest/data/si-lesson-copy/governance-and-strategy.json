@@ -1,0 +1,446 @@
+{
+  "sectionId": "governance-and-strategy",
+  "nodes": {
+    "governance-and-strategy-it-governance-decision-rights": {
+      "summary": "Direitos de decisão deixam explícito quem decide, quem executa, quem é consultado e quem é informado em temas de TI, como arquitetura, orçamento e mudança. Sem esse mapa, pedidos ficam parados porque várias áreas se julgam donas ou nenhuma assume. RACI é um jeito comum de registrar esses papéis; o valor está na clareza, não no desenho da matriz.",
+      "learn": [
+        "Nomear a decisão em jogo e quem tem autoridade para fechá-la",
+        "Separar quem executa, quem é consultado e quem só precisa ser informado",
+        "Registrar o direito de decisão onde o time consulta antes de reabrir o debate"
+      ],
+      "example": "Na laticínios Campo Belo, marketing, TI e o diretor de operações todos se acham donos da mudança no cadastro de lotes. A alteração espera três semanas porque ninguém sabe quem fecha a regra.",
+      "jobBridge": "Pegue uma decisão de TI que atrasou recentemente e escreva quem decide, quem executa e quem só é consultado.",
+      "check": "O que muda no andamento de uma mudança quando o direito de decisão fica explícito?",
+      "quiz": {
+        "prompt": "A mudança no cadastro de lotes da Campo Belo está parada há três semanas. Marketing, TI e operações opinam, e cada um espera o outro autorizar. O que os direitos de decisão precisam resolver?",
+        "correct": "Quem tem autoridade para fechar a regra do cadastro e quem apenas é consultado",
+        "wrong": [
+          "Qual ferramenta de chamado vai registrar a opinião de cada área",
+          "Um novo comitê em que todos votam de novo a cada reunião",
+          "Deixar a TI decidir sozinha, porque cadastro é sempre assunto técnico"
+        ],
+        "explain": "Direito de decisão tira a mudança da ambiguidade. Sem um dono da decisão, consulta vira espera e ninguém fecha a regra."
+      }
+    },
+    "governance-and-strategy-it-governance-policy-management": {
+      "summary": "Gestão de políticas trata a política como declaração de intenção que precisa de dono, procedimento, comunicação, exceção controlada e revisão. Texto publicado na intranet, sem prática correspondente, não orienta decisão no dia a dia. A política diz o que deve valer; o procedimento diz como a pessoa cumpre isso no trabalho.",
+      "learn": [
+        "Distinguir a política (o que deve valer) do procedimento (como cumprir no trabalho)",
+        "Verificar se a política tem dono, público, data de revisão e caminho de exceção",
+        "Comparar o texto vigente com o comportamento real e apontar a lacuna"
+      ],
+      "example": "A universidade municipal publicou a regra de não compartilhar senha. No laboratório de informática, o login único continua colado no monitor, e ninguém revisa a política desde 2021.",
+      "jobBridge": "Escolha uma política de TI da sua organização e anote dono, procedimento correspondente e se a prática atual a cumpre.",
+      "check": "Por que publicar a política não basta para ela orientar o trabalho?",
+      "quiz": {
+        "prompt": "A universidade tem política contra senha compartilhada, mas o laboratório usa um login único no monitor. Qual ação de gestão de políticas é adequada?",
+        "correct": "Revisar a política, ligá-la a um procedimento praticável e tratar a exceção do laboratório",
+        "wrong": [
+          "Republicar o mesmo texto na intranet e considerar o tema encerrado",
+          "Apagar a política, porque o laboratório já mostrou que ela não funciona",
+          "Trocar só a senha do laboratório, sem dono nem revisão da regra"
+        ],
+        "explain": "Política vive com dono, procedimento e revisão. Texto antigo com prática contrária mostra que a gestão da política parou na publicação."
+      }
+    },
+    "governance-and-strategy-it-governance-control-frameworks": {
+      "summary": "Framework de controles organiza salvaguardas para objetivos de operação, informação confiável e conformidade: acesso, mudança, backup, segregação de função. COBIT, ISO 27001 e controles internos de auditoria são mapas; a organização escolhe e adapta os controles ao seu risco. O framework não é um software: é a estrutura que diz quais controles existem, quem opera e como se evidencia.",
+      "learn": [
+        "Ligar um risco relevante a um controle concreto e à evidência de que ele opera",
+        "Mapear controles existentes contra um framework, apontando lacuna e excesso",
+        "Definir quem executa o controle e com que frequência a evidência é guardada"
+      ],
+      "example": "A seguradora Horizonte precisa mostrar que o acesso ao prontuário financeiro segue papéis, que alteração fica registrada e que há revisão periódica. A auditoria pede o mapa de controles, não a marca do sistema.",
+      "jobBridge": "Escolha um risco de informação da sua área e descreva o controle, o dono e a evidência que provaria que ele funciona.",
+      "check": "O que um framework de controles entrega que a lista de sistemas instalados não entrega?",
+      "quiz": {
+        "prompt": "A auditoria da Horizonte pergunta como o acesso ao prontuário financeiro é controlado. O time responde com o nome do ERP. O que o framework de controles ainda exige?",
+        "correct": "O controle de acesso por papel, o registro de alteração e a evidência da revisão periódica",
+        "wrong": [
+          "A confirmação de que o ERP é de um fornecedor conhecido no mercado",
+          "Um organograma da TI, sem ligar risco, controle e evidência",
+          "A política impressa, mesmo que ninguém revise quem ainda tem acesso"
+        ],
+        "explain": "Framework de controles estrutura salvaguardas e evidências. Nome de sistema não prova que o acesso segue papel nem que a revisão acontece."
+      }
+    },
+    "governance-and-strategy-it-governance-performance-oversight": {
+      "summary": "Supervisão de desempenho em governança de TI acompanha se a TI entrega valor, controla risco e usa recurso de acordo com o que a organização combinou. Conselho, comitê ou patrocinador olham indicadores ligados ao negócio, não só volume de chamados. Sem essa supervisão, a TI reporta esforço e a organização não vê resultado nem exposição.",
+      "learn": [
+        "Escolher indicadores de TI que se liguem a um resultado de negócio ou a um risco",
+        "Preparar um relato de supervisão com desempenho, desvio e decisão pedida",
+        "Distinguir acompanhamento de esforço (horas, tickets) de acompanhamento de resultado"
+      ],
+      "example": "O comitê da holding LogiBrasil recebe 40 páginas de incidentes e nenhum indicador de atraso de entrega. O conselho precisa ver se a TI sustenta o prazo prometido ao cliente.",
+      "jobBridge": "Monte um relato de uma página: um resultado de negócio, o indicador de TI correspondente e o desvio do último período.",
+      "check": "Que tipo de informação o órgão de supervisão precisa para julgar o desempenho da TI?",
+      "quiz": {
+        "prompt": "O conselho da LogiBrasil recebe só a lista de incidentes do mês. Atrasos de entrega cresceram e ninguém relaciona isso aos sistemas. O que a supervisão de desempenho pede?",
+        "correct": "Indicadores de TI ligados ao prazo de entrega e ao risco, com desvio e decisão",
+        "wrong": [
+          "Mais páginas de log técnico, para o conselho analisar servidor por servidor",
+          "Apenas o orçamento gasto, porque desempenho de TI é execução financeira",
+          "Um relato verbal do CIO, sem número ligado ao resultado do negócio"
+        ],
+        "explain": "Supervisão de governança olha desempenho e risco de TI no contexto do negócio. Volume de incidente, sozinho, não mostra se o prazo do cliente está protegido."
+      }
+    },
+    "governance-and-strategy-it-governance-portfolio-management": {
+      "summary": "Gestão de portfólio trata o conjunto de projetos e serviços de TI como uma carteira: prioriza, equilibra risco e capacidade, e interrompe o que não cabe. Um projeto isolado pode parecer urgente e mesmo assim deslocar uma iniciativa mais alinhada. A decisão é coletiva: o que entra, o que espera e o que sai, dado o caixa e o time disponíveis.",
+      "learn": [
+        "Listar iniciativas ativas com benefício esperado, custo, risco e dependência de pessoas",
+        "Comparar o conjunto com a capacidade real de orçamento e de equipe",
+        "Recomendar o que priorizar, o que pausar e o que encerrar, com critério explícito"
+      ],
+      "example": "A rede de escolas Aprender+ tem 11 projetos de TI abertos e orçamento e equipe para quatro. O portal de matrícula, a folha e a segurança do Wi-Fi disputam as mesmas pessoas que um aplicativo de mural.",
+      "jobBridge": "Liste os projetos de TI que você conhece e marque quais caberiam se a capacidade fosse a metade da lista atual.",
+      "check": "Por que aprovar cada projeto isoladamente pode estourar a carteira mesmo com boas justificativas individuais?",
+      "quiz": {
+        "prompt": "A Aprender+ tem 11 projetos e capacidade para quatro. Cada patrocinador defende o seu como urgente. Qual decisão é de gestão de portfólio?",
+        "correct": "Escolher o conjunto que cabe no caixa e no time, pausando o que desloca matrícula, folha e segurança",
+        "wrong": [
+          "Aprovar os 11, porque cada um tem um patrocinador convicto",
+          "Escolher só o projeto mais barato, independente do risco e do benefício",
+          "Deixar cada escola contratar o próprio sistema, sem olhar o conjunto"
+        ],
+        "explain": "Portfólio decide o conjunto. Justificativa individual não cria capacidade; priorizar exige cortar ou pausar o que não cabe."
+      }
+    },
+    "governance-and-strategy-it-governance-vendor-management": {
+      "summary": "Gestão de fornecedor de TI acompanha contrato, nível de serviço, risco e desempenho de quem entrega sistema, nuvem, suporte ou operação terceirizada. Inclui renovação, crédito por descumprimento, dependência e plano de saída. Não se confunde com sistema de contratação de mão de obra temporária; o objeto aqui é o fornecedor que sustenta o serviço de TI.",
+      "learn": [
+        "Extrair do contrato o SLA, a penalidade e o responsável interno pelo acompanhamento",
+        "Medir o desempenho do fornecedor no período e registrar desvio com evidência",
+        "Avaliar risco de dependência e o que a organização faria se o contrato precisasse sair"
+      ],
+      "example": "O hospital terceiriza o PACS de imagens para a RadLink. O contrato promete 99,9% e suporte em 30 minutos; no trimestre o fornecedor atrasou laudos duas vezes e ninguém acionou o crédito previsto.",
+      "jobBridge": "Pegue um contrato de TI vigente e anote SLA, como o desempenho é medido e quem, do lado da organização, cobra o desvio.",
+      "check": "O que a organização precisa acompanhar num fornecedor de TI além da fatura mensal?",
+      "quiz": {
+        "prompt": "A RadLink atrasou laudos duas vezes e o hospital só reclamou por telefone. O contrato prevê crédito por descumprimento. O que a gestão do fornecedor de TI exige?",
+        "correct": "Medir o SLA, registrar o desvio e acionar a cláusula de crédito e o risco de dependência",
+        "wrong": [
+          "Tratar o tema como recrutamento de temporários, porque fornecedor é sempre staffing",
+          "Renovar em silêncio, para não tensionar a relação com quem opera o PACS",
+          "Trocar o PACS no mesmo dia, sem medir o contrato nem o plano de saída"
+        ],
+        "explain": "Gerir fornecedor de TI é contrato, SLA e risco. Reclamação informal deixa o descumprimento sem consequência e a dependência invisível."
+      }
+    },
+    "governance-and-strategy-it-governance-assurance": {
+      "summary": "Assurance é a garantia independente de que controles e informação estão confiáveis: alguém sem interesse na operação verifica se o que se afirma sobre integridade, acesso e relatórios se sustenta. Auditoria interna, revisão externa e testes de controle cumprem esse papel. O time que opera o sistema não é a fonte suficiente dessa garantia.",
+      "learn": [
+        "Separar a afirmação do operador da verificação independente sobre o mesmo controle",
+        "Definir o que precisa ser assegurado: integridade do relatório, acesso, trilha, backup",
+        "Ler o resultado da verificação e tratar achado que mostre informação ou controle não confiável"
+      ],
+      "example": "A cooperativa de crédito pede que a auditoria interna teste se a conciliação da carteira e os relatórios enviados ao conselho ainda são confiáveis, independente da equipe que opera o core bancário.",
+      "jobBridge": "Escolha um relatório que a gestão usa e pergunte quem, fora do time que o produz, verifica se ele está correto.",
+      "check": "Por que a garantia sobre controles e informação precisa vir de quem não opera o processo?",
+      "quiz": {
+        "prompt": "O time do core bancário afirma que a conciliação da carteira está correta. O conselho quer garantia. O que assurance exige nesse caso?",
+        "correct": "Verificação independente de que o controle de conciliação e o relatório são confiáveis",
+        "wrong": [
+          "A palavra do próprio time operador, porque quem conhece o sistema é quem garante",
+          "Um novo dashboard, mesmo sem ninguém de fora conferir os números",
+          "A renovação do contrato do core, que substitui a verificação dos controles"
+        ],
+        "explain": "Assurance é garantia independente. Quem opera pode relatar; a confiança do conselho depende de quem testa o controle sem interesse no resultado."
+      }
+    },
+    "governance-and-strategy-digital-strategy-strategic-alignment": {
+      "summary": "Alinhamento estratégico integra objetivos de negócio e investimentos de TI para que sistemas, dados e projetos sirvam à estratégia, e a estratégia considere o que a TI torna possível. Alinhamento se vê no backlog: o que está sendo feito aponta para a meta declarada. Desalinhamento aparece quando o plano comercial pede um resultado e a TI gasta capacidade em outra direção.",
+      "learn": [
+        "Ligar cada iniciativa relevante de TI a um objetivo de negócio explícito",
+        "Apontar trabalho de TI que consome capacidade sem servir à estratégia atual",
+        "Propor o ajuste: parar, redirecionar ou reformular a iniciativa desalinhada"
+      ],
+      "example": "A metalúrgica declara foco em prazo de entrega. O backlog de TI está cheio de dashboards internos de vaidade, enquanto o apontamento de chão de fábrica segue em papel e atrasa o PCP.",
+      "jobBridge": "Pegue três itens do trabalho de TI que você conhece e ligue cada um a um objetivo de negócio, ou marque como sem ligação clara.",
+      "check": "Como o backlog de TI revela se há alinhamento com a estratégia?",
+      "quiz": {
+        "prompt": "A metalúrgica promete prazo de entrega, mas a TI passa o trimestre em dashboards internos enquanto o chão de fábrica aponta produção em papel. O que o alinhamento estratégico pede?",
+        "correct": "Redirecionar capacidade de TI para o apontamento que sustenta o prazo, e cortar o que não serve à meta",
+        "wrong": [
+          "Manter os dashboards, porque qualquer sistema novo já significa alinhamento",
+          "Pedir à fábrica que se adapte ao backlog atual da TI",
+          "Escrever uma visão de TI sem mudar a ordem do que está sendo feito"
+        ],
+        "explain": "Alinhamento se prova no que a TI faz. Se a meta é prazo e o esforço vai para dashboard, o investimento está fora da estratégia."
+      }
+    },
+    "governance-and-strategy-digital-strategy-digital-transformation": {
+      "summary": "Transformação digital muda produto, serviço ou operação ao redesenhar o trabalho com tecnologia, e não apenas ao digitalizar um documento ou um canal. O resultado aparece quando o cliente ou a equipe passam a operar de outro jeito, com dado, fluxo e responsabilidade novos. Trocar papel por PDF, mantendo a mesma fila e o mesmo retrabalho, é digitalização pontual.",
+      "learn": [
+        "Distinguir digitalizar um artefato de redesenhar o serviço ou a operação",
+        "Descrever o trabalho novo: quem faz o quê, com qual dado, em qual canal",
+        "Apontar o resultado observável da transformação para cliente ou operação"
+      ],
+      "example": "A imobiliária Casa Norte passou o contrato para PDF, mas o corretor ainda leva pasta ao cartório, espera reconhecimento e redigita o mesmo dado no financeiro. O documento mudou de suporte; o serviço não.",
+      "jobBridge": "Escolha um processo que 'foi para o digital' e descreva o que ainda se faz igual ao tempo do papel.",
+      "check": "Qual evidência mostra transformação do serviço, e não só troca de suporte do documento?",
+      "quiz": {
+        "prompt": "A Casa Norte comemora o contrato em PDF. O corretor ainda vai ao cartório com pasta e redigita o negócio no financeiro. Como classificar essa mudança?",
+        "correct": "Digitalização do documento; o serviço e a operação ainda não foram transformados",
+        "wrong": [
+          "Transformação digital completa, porque o contrato deixou de ser papel",
+          "Falha de hardware, porque o cartório não aceita o PDF na impressora",
+          "Sucesso de treinamento, porque o corretor aprendeu a anexar o arquivo"
+        ],
+        "explain": "Transformação digital altera o jeito de operar. PDF com a mesma ida ao cartório e a mesma redigitação mantém o serviço antigo."
+      }
+    },
+    "governance-and-strategy-digital-strategy-technology-roadmaps": {
+      "summary": "Roadmap de tecnologia liga o estado atual, os passos intermediários e o alvo de longo prazo a capacidades concretas: sistemas, dados, integrações e competências. É um plano flexível, revisado quando a regulação, o mercado ou a restrição mudam. Lista de compras sem sequência e sem dependência não orienta o caminho.",
+      "learn": [
+        "Descrever o estado atual, o alvo e pelo menos dois marcos intermediários",
+        "Ordenar capacidades com dependência: o que precisa existir antes do próximo passo",
+        "Marcar o que dispara revisão do roadmap, como prazo regulatório ou mudança de estratégia"
+      ],
+      "example": "A distribuidora de medicamentos precisa de rastreio serializado em 18 meses. O roadmap sai da planilha atual, passa pelo leitor de código no recebimento e chega à integração com o fabricante.",
+      "jobBridge": "Desenhe um roadmap de três horizontes para uma capacidade que sua organização ainda não tem, com uma dependência entre os marcos.",
+      "check": "O que diferencia um roadmap de tecnologia de uma lista de sistemas desejados?",
+      "quiz": {
+        "prompt": "A distribuidora precisa de rastreio serializado em 18 meses. O diretor pede 'comprar um WMS novo' sem dizer o que vem antes. O que o roadmap de tecnologia deve mostrar?",
+        "correct": "Estado atual, marcos com dependência e o alvo, incluindo leitor, dado serializado e integração",
+        "wrong": [
+          "Só o nome do WMS, porque o produto já contém o caminho inteiro",
+          "A data final, sem passos intermediários nem o que precisa existir antes",
+          "Uma lista de tendências do setor, sem ligação com o prazo do rastreio"
+        ],
+        "explain": "Roadmap sequencia capacidades até o alvo. Comprar um sistema sem marcos e dependências deixa o rastreio sem caminho."
+      }
+    },
+    "governance-and-strategy-digital-strategy-innovation-management": {
+      "summary": "Gestão da inovação organiza como ideias entram, são testadas, medidas e, se fizer sentido, escaladas ou encerradas. Combina processo de inovação e gestão da mudança: sem dono, critério e orçamento de experimento, a ideia morre no corredor. Inovação gerida aceita matar um piloto com evidência, em vez de deixar tudo em eterno 'vamos ver'.",
+      "learn": [
+        "Registrar a ideia com problema, hipótese, dono e critério de sucesso do teste",
+        "Conduzir um experimento limitado, com prazo e dado para decidir",
+        "Decidir escalar, ajustar ou encerrar, e comunicar o aprendizado"
+      ],
+      "example": "Na fábrica de móveis, ideias de sensor na linha nascem no cafezinho e somem. Não há dono do piloto, teto de gasto nem critério para parar o teste se o retrabalho não cair.",
+      "jobBridge": "Pegue uma ideia de melhoria da sua área e escreva hipótese, teste de duas semanas e o critério para encerrar ou seguir.",
+      "check": "O que impede uma ideia promissora de virar inovação gerida, mesmo com entusiasmo inicial?",
+      "quiz": {
+        "prompt": "A fábrica de móveis tem várias ideias de sensor, nenhuma com dono nem critério de parada. Qual prática de gestão da inovação falta?",
+        "correct": "Dar dono, hipótese, orçamento de teste e regra para escalar ou encerrar com evidência",
+        "wrong": [
+          "Aprovar todas as ideias de uma vez, para não desmotivar quem sugeriu",
+          "Esperar um fornecedor trazer o produto pronto, sem testar o problema da linha",
+          "Criar um mural de sugestões e considerar a inovação institucionalizada"
+        ],
+        "explain": "Inovação gerida trata ideia como experimento com decisão. Sem dono e critério, a sugestão não vira aprendizado nem mudança."
+      }
+    },
+    "governance-and-strategy-digital-strategy-investment-planning": {
+      "summary": "Planejamento de investimento de TI trata gasto de capital e de longo prazo como decisão de retorno e risco: quanto custa, o que se espera receber, em quanto tempo, e o que acontece se o projeto atrasar ou falhar. Compara alternativas, inclusive manter o sistema atual. Orçamento de custeio do mês não substitui essa conta de investimento.",
+      "learn": [
+        "Estimar custo total, benefício esperado, prazo de retorno e riscos do investimento",
+        "Comparar pelo menos duas alternativas, incluindo a de manter ou evoluir o atual",
+        "Recomendar a decisão com premissas explícitas e o que invalidaria o retorno"
+      ],
+      "example": "O hospital avalia trocar o PACS por R$ 2,4 milhões. A conta precisa incluir implantação, treinamento, risco de parar o laudo e o custo de manter o sistema atual por mais três anos.",
+      "jobBridge": "Escolha um gasto grande de TI e monte a conta: custo, benefício, prazo, risco e a alternativa de não investir agora.",
+      "check": "Por que o preço da licença, sozinho, não decide um investimento de TI?",
+      "quiz": {
+        "prompt": "O hospital compara só o preço da licença do PACS novo com a mensalidade atual. Implantação, risco de parar laudo e vida útil ficaram de fora. O que o planejamento de investimento pede?",
+        "correct": "Custo total, retorno esperado, risco e a comparação com manter o PACS atual",
+        "wrong": [
+          "Aprovar o mais barato na fatura deste mês, independente do risco clínico",
+          "Tratar o PACS como despesa miúda, porque software não é investimento",
+          "Decidir pelo fornecedor com a apresentação mais longa"
+        ],
+        "explain": "Investimento de TI é decisão de capital: retorno e risco no horizonte. Preço de licença ignora implantação, interrupção e a alternativa de não trocar."
+      }
+    },
+    "governance-and-strategy-digital-strategy-benefits-realization": {
+      "summary": "Realização de benefícios acompanha se o investimento em TI produziu o ganho prometido depois da entrega: tempo, custo, qualidade, receita ou risco. Entregar o sistema no prazo não prova o benefício. Sem dono do benefício, medida de linha de base e revisão após o go-live operacional, o projeto 'sucesso' pode não ter mudado o resultado.",
+      "learn": [
+        "Nomear o benefício prometido, a linha de base e como ele será medido depois",
+        "Atribuir um dono de negócio pelo ganho, não só um gerente pela entrega do sistema",
+        "Revisar o benefício no prazo combinado e decidir ajuste se o ganho não apareceu"
+      ],
+      "example": "O CRM da construtora Horizonte foi entregue há um ano. Ninguém mediu se o ciclo de proposta caiu, e o corretor ainda manda a oferta por e-mail pessoal.",
+      "jobBridge": "Pegue um sistema entregue no último ano e escreva o benefício prometido, a medida atual e quem deveria responder por esse ganho.",
+      "check": "Por que sistema entregue no prazo ainda pode ser um investimento sem benefício realizado?",
+      "quiz": {
+        "prompt": "O CRM da construtora foi entregue no prazo e no orçamento. Um ano depois, o ciclo de proposta não foi medido e o corretor segue no e-mail pessoal. O que falta na realização de benefícios?",
+        "correct": "Medir o ganho prometido contra a linha de base e cobrar o dono de negócio pelo uso real",
+        "wrong": [
+          "Nada: prazo e orçamento já provam que o benefício foi realizado",
+          "Um novo projeto de CRM, sem olhar por que o atual não mudou o ciclo",
+          "Declarar o benefício pelo número de licenças compradas"
+        ],
+        "explain": "Benefício se realiza no resultado depois da entrega. Prazo e orçamento medem o projeto; o ciclo de proposta mede o ganho."
+      }
+    },
+    "governance-and-strategy-digital-strategy-change-leadership": {
+      "summary": "Liderança da mudança prepara pessoas, chefias e rotinas para o jeito novo de trabalhar: sentido, patrocínio visível, apoio e remoção de obstáculos. Comunicado único não lidera mudança; quem decide precisa aparecer, ouvir resistência e ajustar o caminho. Sem liderança, a ferramenta entra e a chefia local preserva o processo antigo.",
+      "learn": [
+        "Nomear o patrocinador e o que ele fará de visível nas primeiras semanas",
+        "Identificar chefias locais que sustentam o processo antigo e o apoio de que precisam",
+        "Tratar uma resistência concreta com ajuste de rotina, não só com mais um e-mail"
+      ],
+      "example": "A prefeitura vai aposentar o protocolo em papel. O secretário mandou um e-mail; os chefes de seção ainda exigem carimbo e devolvem o processo digital sem despacho.",
+      "jobBridge": "Numa mudança em curso, anote quem patrocina de fato, qual chefia ainda segura o jeito antigo e um gesto de liderança para esta semana.",
+      "check": "Por que o e-mail do secretário não basta para liderar a aposentadoria do papel?",
+      "quiz": {
+        "prompt": "A prefeitura digitalizou o protocolo. Chefes de seção ainda exigem carimbo e o secretário só enviou um e-mail. O que a liderança da mudança precisa fazer?",
+        "correct": "Patrocínio visível, conversa com as chefias e ajuste da rotina que ainda pede papel",
+        "wrong": [
+          "Repetir o mesmo e-mail, porque a comunicação inicial já cumpriu o papel da liderança",
+          "Punir o primeiro servidor que usar papel, sem apoio às seções",
+          "Esperar o sistema se impor sozinho, já que o protocolo digital está no ar"
+        ],
+        "explain": "Liderança da mudança sustenta o jeito novo com presença e remoção de obstáculo. E-mail sem patrocínio deixa a chefia local manter o carimbo."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-responsible-technology": {
+      "summary": "Tecnologia responsável examina efeitos da decisão técnica sobre pessoas: finalidade, consentimento, dano possível, poder e quem fica de fora. A pergunta não é só se o sistema funciona, e sim se o uso é justificável. Coletar dado 'porque é possível' pode violar expectativa legítima mesmo quando a lei ainda não foi testada no caso.",
+      "learn": [
+        "Declarar a finalidade do uso da tecnologia e o dado mínimo necessário",
+        "Identificar quem pode ser prejudicado e qual dano concreto está em jogo",
+        "Recusar ou redesenhar o uso quando o benefício não justifica o risco à pessoa"
+      ],
+      "example": "O app de saúde municipal quer localização contínua dos cidadãos para 'melhorar campanhas'. A equipe precisa pesar consentimento, finalidade da campanha e o risco de rastrear deslocamento sem necessidade clínica.",
+      "jobBridge": "Pegue uma coleta de dado da sua área e escreva a finalidade, o mínimo necessário e um dano possível se o dado vazar ou for reutilizado.",
+      "check": "Que pergunta ética precisa ser respondida antes de coletar um dado só porque o app consegue coletá-lo?",
+      "quiz": {
+        "prompt": "O app municipal pode ligar localização contínua para campanhas de saúde. Não há consentimento específico nem necessidade clínica desse rastreio. Qual decisão é de tecnologia responsável?",
+        "correct": "Limitar a coleta à finalidade justificada e recusar o rastreio contínuo sem base ética clara",
+        "wrong": [
+          "Ligar a localização, porque o recurso técnico já está disponível no aparelho",
+          "Coletar primeiro e pedir consentimento só se alguém reclamar",
+          "Delegar a decisão ao fornecedor do app, que conhece o produto"
+        ],
+        "explain": "Tecnologia responsável julga finalidade, consentimento e dano. Capacidade técnica de coletar não autoriza rastrear a pessoa."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-algorithmic-fairness": {
+      "summary": "Justiça algorítmica examina se um modelo trata grupos de forma desigual sem justificativa legítima, mesmo quando a acurácia média parece boa. Viés pode vir do dado histórico, do rótulo, da variável substituta ou do uso da pontuação. Medir disparidade, explicar o critério e permitir revisão humana faz parte do desenho, não de um ajuste cosmético depois da reclamação.",
+      "learn": [
+        "Medir o resultado do modelo por grupo relevante, além da acurácia média",
+        "Investigar se uma variável substituta reproduz discriminação de origem, renda ou território",
+        "Definir revisão humana e critério de contestação quando a decisão afeta direito ou acesso"
+      ],
+      "example": "O modelo de crédito da fintech BairroForte aprova bem menos pedidos de um CEP específico. A acurácia média é alta; ninguém mediu a taxa de recusa por território nem o peso do CEP na pontuação.",
+      "jobBridge": "Se você usa ou avalia uma pontuação automática, peça a taxa de decisão favorável por um grupo e compare com a média.",
+      "check": "Por que acurácia média alta não prova que o modelo é justo entre grupos?",
+      "quiz": {
+        "prompt": "O modelo da BairroForte tem acurácia alta, mas recusa muito mais pedidos de um CEP. O time diz que o modelo 'só usa dados'. O que a justiça algorítmica exige?",
+        "correct": "Medir disparidade por grupo, investigar o papel do CEP e abrir revisão das recusas",
+        "wrong": [
+          "Manter o modelo, porque acurácia média alta já demonstra justiça",
+          "Retirar o nome do cliente e considerar o viés resolvido",
+          "Aumentar o limite de crédito de todos, sem olhar a diferença entre CEPs"
+        ],
+        "explain": "Justiça olha distribuição do erro e do benefício. Acurácia média pode esconder recusa sistemática de um território."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-digital-accessibility": {
+      "summary": "Acessibilidade digital remove barreiras para que pessoas com deficiência usem o sistema: teclado, leitor de tela, contraste, legendas, linguagem clara e tempo suficiente. O critério não é a média dos usuários, e sim a conclusão da tarefa por quem depende de outro modo de interação. Portal que só funciona com mouse e cor exclui a matrícula de quem não vê ou não aponta.",
+      "learn": [
+        "Percorrer a tarefa crítica só com teclado e anotar onde o fluxo trava",
+        "Verificar contraste, rótulo de campo e alternativa textual para informação dada só por cor ou imagem",
+        "Corrigir a barreira que impede concluir a tarefa, não só publicar uma declaração de acessibilidade"
+      ],
+      "example": "O portal de matrícula da universidade só avança com mouse, e o status da vaga aparece em vermelho ou verde. Estudante com baixa visão e quem usa leitor de tela não conclui a inscrição.",
+      "jobBridge": "Tente concluir uma tarefa real do sistema que você usa apenas com o teclado e registre o primeiro bloqueio.",
+      "check": "Qual teste simples revela se a tarefa crítica é acessível a quem não usa mouse?",
+      "quiz": {
+        "prompt": "No portal de matrícula, o status da vaga é só cor e o botão de enviar não recebe foco de teclado. Um estudante com leitor de tela não conclui a inscrição. O que a acessibilidade exige?",
+        "correct": "Tornar a tarefa concluível com teclado e leitor, com status também em texto e contraste adequado",
+        "wrong": [
+          "Pedir que o estudante vá ao campus, porque o portal foi feito para a maioria",
+          "Publicar um PDF com as instruções, mantendo o formulário inacessível",
+          "Aumentar o prazo da matrícula, sem mudar o formulário"
+        ],
+        "explain": "Acessibilidade se prova na tarefa concluída. Cor sozinha e botão sem teclado bloqueiam quem não usa mouse ou não distingue as cores."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-environmental-impact": {
+      "summary": "Impacto ambiental de TI inclui energia, refrigeração, ciclo de vida do equipamento, deslocamento evitado ou gerado e o custo de manter capacidade ociosa. Data center, nuvem e parque de notebooks têm pegada; desligar o que não se usa e dimensionar o recurso faz parte da operação responsável. Relatório de sustentabilidade sem medida de consumo não orienta decisão.",
+      "learn": [
+        "Identificar onde o serviço consome energia ou gera resíduo de equipamento",
+        "Medir ou estimar o consumo do recurso ocioso e o efeito de desligar ou consolidar",
+        "Incluir impacto ambiental na decisão de capacidade, compra e descarte"
+      ],
+      "example": "O data center da empresa de streaming deixa um cluster de transcodificação ligado 24h, mesmo fora do pico. A sala esquenta, a conta de energia sobe e ninguém mede o consumo desse cluster ocioso.",
+      "jobBridge": "Observe um equipamento ou ambiente de TI e anote o que fica ligado sem uso e quem poderia autorizar o desligamento.",
+      "check": "Como capacidade ociosa ligada o tempo todo aumenta o impacto ambiental da TI?",
+      "quiz": {
+        "prompt": "O cluster de transcodificação do streaming fica ligado a noite inteira com carga quase zero. A operação só olha se o serviço está no ar. O que a gestão do impacto ambiental pede?",
+        "correct": "Medir o consumo ocioso e desligar ou reduzir o cluster fora do pico, com o serviço protegido",
+        "wrong": [
+          "Ignorar energia, porque impacto ambiental de TI é só o papel da impressora",
+          "Comprar mais servidores para ter folga, sem olhar o consumo do que já está ocioso",
+          "Publicar uma meta verde sem medir o cluster nem mudar a operação"
+        ],
+        "explain": "Impacto ambiental de TI aparece no consumo real. Cluster ocioso 24h gasta energia e refrigeração sem entregar trabalho."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-sustainable-procurement": {
+      "summary": "Compra sustentável avalia o ciclo de vida: preço, consumo, reparo, durabilidade, descarte e condições de trabalho na cadeia, além do menor lance. Valor pelo dinheiro, nesse sentido, inclui o custo de operar e de aposentar o bem. Notebook barato que não se repara e vai cedo ao lixo pode sair mais caro e mais danoso.",
+      "learn": [
+        "Incluir vida útil, reparo, consumo e descarte no critério de compra de TI",
+        "Pedir evidência de origem e de condição de trabalho quando o risco da cadeia for relevante",
+        "Comparar propostas pelo custo do ciclo, não só pelo preço de aquisição"
+      ],
+      "example": "Compras da rede de escolas quer o notebook mais barato. TI sabe que o modelo não tem peça de reposição, gasta mais energia e será descartado em dois anos, enquanto o atual ainda se repara.",
+      "jobBridge": "Numa compra de TI que você acompanhar, acrescente ao critério de preço a vida útil, o reparo e o descarte.",
+      "check": "Por que o menor preço de aquisição pode ser a pior compra no ciclo de vida?",
+      "quiz": {
+        "prompt": "Compras escolhe o notebook 20% mais barato. O modelo não tem peça, consome mais e será lixo em dois anos. O que a compra sustentável muda na decisão?",
+        "correct": "Comparar o custo e o impacto do ciclo de vida, incluindo reparo, energia e descarte",
+        "wrong": [
+          "Manter o menor lance, porque sustentabilidade não entra em compra de TI",
+          "Comprar o mais caro sempre, sem olhar durabilidade nem consumo",
+          "Adiar qualquer compra, porque todo equipamento eletrônico é igualmente danoso"
+        ],
+        "explain": "Compra sustentável olha o ciclo inteiro. Notebook barato e irreparável transfere custo e resíduo para os anos seguintes."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-workforce-impacts": {
+      "summary": "Impacto na força de trabalho examina o que a automação e o novo sistema fazem com tarefas, postos, ritmo e competências. Tecnologia pode eliminar trabalho repetitivo e também criar função de supervisão, exceção e cuidado com o cliente. Ignorar a transição deixa pessoas sem tarefa e a operação sem quem trate o que o sistema não cobre.",
+      "learn": [
+        "Mapear tarefas que o sistema absorve e tarefas novas que surgem com ele",
+        "Identificar quem perde atividade e qual redesenho de função ou requalificação é necessário",
+        "Combinar prazo de transição, treino e critério para o trabalho residual que permanece humano"
+      ],
+      "example": "O banco automatizou a conferência de boletos. Quatorze conferentes perderam a tarefa diária; as exceções e a contestação do cliente ainda precisam de gente, e ninguém redesenhou essas funções.",
+      "jobBridge": "Numa automação que você conhece, liste a tarefa que sumiu, a tarefa nova e quem precisa de treino para o trabalho que ficou.",
+      "check": "O que a organização precisa redesenhar quando a automação tira a tarefa principal de um grupo?",
+      "quiz": {
+        "prompt": "A conferência automática de boletos entrou. Os 14 conferentes ficaram sem a tarefa do dia, e as exceções se acumulam sem dono. O que o impacto na força de trabalho pede?",
+        "correct": "Redesenhar funções para exceção e atendimento, com treino e transição combinados",
+        "wrong": [
+          "Dispensar o grupo no mesmo dia, porque a automação já cobre o processo inteiro",
+          "Manter a conferência manual em paralelo para sempre, sem novo papel",
+          "Ignorar as pessoas, porque impacto de TI se mede só em tempo de processamento"
+        ],
+        "explain": "Automação muda o trabalho. Sem redesenho, some a tarefa antiga e fica descoberta a exceção que o sistema não resolve."
+      }
+    },
+    "governance-and-strategy-ethics-and-sustainability-professional-conduct": {
+      "summary": "Conduta profissional em SI reúne deveres de competência, sigilo, conflito de interesse, honestidade com o dado e respeito a quem usa o sistema. O profissional recusa pedido que viole esses deveres, mesmo quando vem de alguém com poder. Código de ética orienta a decisão quando a pressão do prazo ou da hierarquia empurra para o atalho.",
+      "learn": [
+        "Reconhecer um pedido que fere sigilo, competência ou conflito de interesse",
+        "Recusar ou escalar o pedido com base no dever profissional, registrando o motivo",
+        "Separar pressão de prazo de autorização para quebrar regra de conduta"
+      ],
+      "example": "Um analista da prefeitura foi convidado a 'só olhar' a folha de um vereador fora de qualquer chamado. Não há finalidade de trabalho, e o acesso usaria o privilégio do cargo.",
+      "jobBridge": "Escreva um pedido que você poderia receber e que feriria sigilo ou conflito de interesse, e a frase com que recusaria.",
+      "check": "Por que 'só olhar' um dado fora da finalidade do trabalho já é falha de conduta?",
+      "quiz": {
+        "prompt": "Um vereador pede ao analista da prefeitura que abra a folha de um colega 'só para conferir'. Não há chamado nem finalidade do cargo. O que a conduta profissional exige?",
+        "correct": "Recusar o acesso fora da finalidade e registrar o pedido, protegendo o sigilo da folha",
+        "wrong": [
+          "Abrir a folha, porque o pedido veio de autoridade e 'só olhar' não altera o dado",
+          "Encaminhar a senha do sistema para o vereador consultar sozinho",
+          "Atender o pedido se o prazo da reunião estiver curto"
+        ],
+        "explain": "Conduta profissional protege sigilo e finalidade. Acesso sem chamado e sem dever do cargo usa o privilégio contra a pessoa titular do dado."
+      }
+    }
+  }
+}

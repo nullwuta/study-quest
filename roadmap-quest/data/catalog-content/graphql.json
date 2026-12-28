@@ -1,0 +1,3781 @@
+{
+  "slug": "graphql",
+  "title": "GraphQL",
+  "type": "skill",
+  "order": [
+    "JfXwzkN29UGz17FYHHE3A",
+    "cMfsRtvzvDZZJ0TqeUOxm",
+    "2rlmLn_yQQV-7DpX1qT98",
+    "J5mU0v491qrm-mr1W3Msd",
+    "W_Lg8086ZhrIqtck1sgnb",
+    "6r9XbwlBtHmJrhviG2cTD",
+    "ODQ8zrHc2rsc8PN-APKvz",
+    "2SU4dcaz7zwGsF7g8FjmI",
+    "Pc9H7AcoqJQkWnuhbytyD",
+    "B77yLU4SuRChSjEbmYwc-",
+    "hrpb108R8Gyu3hhzkMYzL",
+    "MnmwccPahqPCzOhqjfbsY",
+    "YZaFEK547FYricfOuANvH",
+    "CehwjrCG_wbUU-TFNCuJn",
+    "jy_91mhFWbpR6sYVbuX1x",
+    "9Q2pGidY-rfkltHq3vChp",
+    "AySlY8AyI6jE-cy-qKKOU",
+    "q9TYEygvUyHourdZIvk8G",
+    "IbEqXlGjsyNLKE9dZrPPk",
+    "RlBc-hWEUOPaEQLTgJa-K",
+    "kJMyRhasBKfBypent3GxK",
+    "CHdzww8_TNfeM6Bp1oTPI",
+    "t6XxFB_lx27kS4FE2_GMH",
+    "lj1WEh4WbfBsoZFYsi1Yz",
+    "jpu0_FAlxtD-H80mPcod5",
+    "HPdntdgTar1T34CZX8Y6y",
+    "U-tLelmNQtR-pUq-sxU_2",
+    "wfOsfb0zSAIdNkwFHfBcw",
+    "tc_rjJZrr2x3bp8mcoQ0F",
+    "d2ikbo4sZq7PmaCi5znkd",
+    "LX9vZpx7yKlf0iR6AtBWz",
+    "59COH3rerJJzKr6vrj4bF",
+    "A54vi3Ao7fBHyTuqoH_it",
+    "iYkHCKTsjtvo40f3eZoet",
+    "72wGg6yP8WnEdmkeKL9vh",
+    "AlJlHZD3_SPoLNaqdM-pB",
+    "VDur5xYBC0LJtQgDrSEyj",
+    "uPpsj2kCdgKsJpmTaw86u",
+    "tbDvQBtLRAcD-xYX9V7Va",
+    "QFUOmJlPkkjpcl1vJxg9h",
+    "sJ1_c3e08aehiqNMbIEEP",
+    "I4wNBXV4xEZ0LWBhv5FwF",
+    "zQHifboRreE4OgJ7GnUlp",
+    "inhjhH-7xJyX8o4DQqErF",
+    "V3bgswBFr1xames3F8S_V",
+    "UYwuUVTeurwODV4_Kdt_W",
+    "v9gVexHfDkpG9z3NL5S-9",
+    "i-zcfN6RNXhA_sb7DcIon",
+    "A-PQ3_FVuCK3Eud75hsdj",
+    "2YLm_S1j_832pb1OGSNaM",
+    "GzwPvLybxTJM96fUhQUOi",
+    "O8k-m6s9B_uXkLsXKVFnL",
+    "G50ZMlmP7Ru5LcFne5Rhu",
+    "Uf8XxJPs7RzKVhlxiQdbB",
+    "jCzrMElTo-c9xGcpPOOPl",
+    "9nVo95gRNGHGIbaJQPH1x",
+    "7szipojhVb2VoL3VcS619",
+    "N-vsu-wvOikuoTbzdgX3X",
+    "Gotb1xtxySCVC5MrnkPSs",
+    "o_VkyoN6DmUUkfl0u0cro",
+    "iTV2H8clmRTOksul4v38p",
+    "datKo3vPDwXoyVskcrdkc",
+    "Ab_ngkf6bmejvcp9okuw6",
+    "D5O7ky5eXwm_Ys1IcFNaq",
+    "WP0Oo_YMfLBlXqDQQtKes",
+    "r3Yf5pxzgSGAckOPr3eSt"
+  ],
+  "nodes": {
+    "JfXwzkN29UGz17FYHHE3A": {
+      "title": "Introduction",
+      "kind": "topic",
+      "summary": "“Introduction” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Introduction” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Introduction”",
+        "Nomear o risco se “Introduction” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Introduction” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Introduction” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Introduction” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Introduction”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Introduction”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap graphql, “Introduction” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Introduction”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Introduction”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to GraphQL",
+          "url": "https://graphql.org/learn/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Getting started with GraphQL",
+          "url": "https://graphql.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "cMfsRtvzvDZZJ0TqeUOxm": {
+      "title": "What is GraphQL",
+      "kind": "subtopic",
+      "summary": "“What is GraphQL” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “What is GraphQL” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “What is GraphQL”",
+        "Nomear o risco se “What is GraphQL” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “What is GraphQL” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “What is GraphQL” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “What is GraphQL”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “What is GraphQL” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “What is GraphQL” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “What is GraphQL”"
+        ],
+        "answer": 2,
+        "explain": "“What is GraphQL” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “What is GraphQL”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “What is GraphQL”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to graphQL",
+          "url": "https://graphql.org/learn/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Tutorial - What is graphQL?",
+          "url": "https://www.howtographql.com/basics/0-introduction/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2rlmLn_yQQV-7DpX1qT98": {
+      "title": "Problems GraphQL Solves",
+      "kind": "subtopic",
+      "summary": "“Problems GraphQL Solves” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Problems GraphQL Solves” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Problems GraphQL Solves”",
+        "Nomear o risco se “Problems GraphQL Solves” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Problems GraphQL Solves” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Problems GraphQL Solves” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Problems GraphQL Solves”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Problems GraphQL Solves” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Problems GraphQL Solves” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Problems GraphQL Solves”"
+        ],
+        "answer": 2,
+        "explain": "“Problems GraphQL Solves” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Problems GraphQL Solves”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Problems GraphQL Solves”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "J5mU0v491qrm-mr1W3Msd": {
+      "title": "Thinking in Graphs",
+      "kind": "subtopic",
+      "summary": "“Thinking in Graphs” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Thinking in Graphs” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Thinking in Graphs”",
+        "Nomear o risco se “Thinking in Graphs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Thinking in Graphs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Thinking in Graphs” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Thinking in Graphs”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Thinking in Graphs” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Thinking in Graphs”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Thinking in Graphs” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Thinking in Graphs” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Thinking in Graphs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Thinking in Graphs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL - Thinking in Graphs",
+          "url": "https://graphql.org/learn/thinking-in-graphs/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "W_Lg8086ZhrIqtck1sgnb": {
+      "title": "GraphQL Queries",
+      "kind": "topic",
+      "summary": "“GraphQL Queries” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL Queries” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL Queries”",
+        "Nomear o risco se “GraphQL Queries” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL Queries” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL Queries” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GraphQL Queries”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “GraphQL Queries” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “GraphQL Queries” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GraphQL Queries”"
+        ],
+        "answer": 2,
+        "explain": "“GraphQL Queries” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL Queries”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL Queries”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What are GraphQL Queries?",
+          "url": "https://graphql.org/learn/queries/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6r9XbwlBtHmJrhviG2cTD": {
+      "title": "GraphQL on Frontend",
+      "kind": "subtopic",
+      "summary": "“GraphQL on Frontend” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL on Frontend” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL on Frontend”",
+        "Nomear o risco se “GraphQL on Frontend” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL on Frontend” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL on Frontend” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “GraphQL on Frontend” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “GraphQL on Frontend” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “GraphQL on Frontend” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL on Frontend”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL on Frontend”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with GraphQL on the frontend",
+          "url": "https://www.howtographql.com/react-apollo/0-introduction/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ODQ8zrHc2rsc8PN-APKvz": {
+      "title": "GraphQL on Backend",
+      "kind": "subtopic",
+      "summary": "“GraphQL on Backend” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL on Backend” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL on Backend”",
+        "Nomear o risco se “GraphQL on Backend” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL on Backend” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL on Backend” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GraphQL on Backend”?",
+        "options": [
+          "Definir critério de pronto e aplicar “GraphQL on Backend” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GraphQL on Backend”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “GraphQL on Backend” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“GraphQL on Backend” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL on Backend”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL on Backend”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How to use GraphQL in Backend?",
+          "url": "https://www.howtographql.com/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2SU4dcaz7zwGsF7g8FjmI": {
+      "title": "What are Queries?",
+      "kind": "subtopic",
+      "summary": "“What are Queries?” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “What are Queries?” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “What are Queries?”",
+        "Nomear o risco se “What are Queries?” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “What are Queries?” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “What are Queries?” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “What are Queries?”?",
+        "options": [
+          "Definir critério de pronto e aplicar “What are Queries?” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “What are Queries?”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “What are Queries?” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“What are Queries?” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “What are Queries?”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “What are Queries?”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction of GraphQL - Query",
+          "url": "https://graphql.org/learn/queries/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Pc9H7AcoqJQkWnuhbytyD": {
+      "title": "Fields",
+      "kind": "subtopic",
+      "summary": "“Fields” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Fields” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Fields”",
+        "Nomear o risco se “Fields” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Fields” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Fields” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Fields” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Fields”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Fields”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap graphql, “Fields” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Fields”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Fields”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL: Types and Fields",
+          "url": "https://graphql.org/learn/queries/#fields",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "B77yLU4SuRChSjEbmYwc-": {
+      "title": "Aliases",
+      "kind": "subtopic",
+      "summary": "“Aliases” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Aliases” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Aliases”",
+        "Nomear o risco se “Aliases” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Aliases” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Aliases” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Aliases” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Aliases” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Aliases” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Aliases”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Aliases”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What are GraphQL Aliases?",
+          "url": "https://graphql.org/learn/queries/#aliases",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hrpb108R8Gyu3hhzkMYzL": {
+      "title": "Arguments",
+      "kind": "subtopic",
+      "summary": "“Arguments” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Arguments” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Arguments”",
+        "Nomear o risco se “Arguments” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Arguments” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Arguments” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Arguments” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Arguments”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Arguments”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap graphql, “Arguments” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Arguments”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Arguments”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL - Arguments",
+          "url": "https://graphql.org/learn/queries/#arguments",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "MnmwccPahqPCzOhqjfbsY": {
+      "title": "Directives",
+      "kind": "subtopic",
+      "summary": "“Directives” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Directives” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Directives”",
+        "Nomear o risco se “Directives” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Directives” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Directives” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Directives”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Directives” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Directives” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Directives”"
+        ],
+        "answer": 2,
+        "explain": "“Directives” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Directives”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Directives”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Directives in GraphQL",
+          "url": "https://graphql.org/learn/queries/#directives",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YZaFEK547FYricfOuANvH": {
+      "title": "Variables",
+      "kind": "subtopic",
+      "summary": "“Variables” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Variables” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Variables”",
+        "Nomear o risco se “Variables” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Variables” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Variables” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Variables”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Variables” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Variables” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Variables”"
+        ],
+        "answer": 2,
+        "explain": "“Variables” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Variables”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Variables”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Intro to Variables in GraphQL",
+          "url": "https://graphql.org/learn/queries/#variables",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL Variables",
+          "url": "https://dgraph.io/docs/graphql/api/variables/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "CehwjrCG_wbUU-TFNCuJn": {
+      "title": "Fragments",
+      "kind": "subtopic",
+      "summary": "“Fragments” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Fragments” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Fragments”",
+        "Nomear o risco se “Fragments” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Fragments” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Fragments” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Fragments” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Fragments” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Fragments” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Fragments”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Fragments”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Intro to Fragments in GraphQL",
+          "url": "https://graphql.org/learn/queries/#fragments",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jy_91mhFWbpR6sYVbuX1x": {
+      "title": "Mutations",
+      "kind": "topic",
+      "summary": "“Mutations” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Mutations” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Mutations”",
+        "Nomear o risco se “Mutations” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Mutations” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Mutations” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Mutations” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Mutations” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Mutations” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Mutations”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Mutations”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Getting started with Mutations",
+          "url": "https://graphql.org/learn/queries/#mutations",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9Q2pGidY-rfkltHq3vChp": {
+      "title": "What are Mutations?",
+      "kind": "subtopic",
+      "summary": "“What are Mutations?” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “What are Mutations?” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “What are Mutations?”",
+        "Nomear o risco se “What are Mutations?” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “What are Mutations?” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “What are Mutations?” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “What are Mutations?” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “What are Mutations?” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “What are Mutations?” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “What are Mutations?”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “What are Mutations?”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Mutations",
+          "url": "https://graphql.org/learn/mutations/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "AySlY8AyI6jE-cy-qKKOU": {
+      "title": "Multiple Fields in Mutation",
+      "kind": "subtopic",
+      "summary": "“Multiple Fields in Mutation” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Multiple Fields in Mutation” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Multiple Fields in Mutation”",
+        "Nomear o risco se “Multiple Fields in Mutation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Multiple Fields in Mutation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Multiple Fields in Mutation” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Multiple Fields in Mutation” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Multiple Fields in Mutation” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Multiple Fields in Mutation” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Multiple Fields in Mutation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Multiple Fields in Mutation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Guide to Multiple fields in mutations",
+          "url": "https://graphql.org/learn/mutations/#multiple-fields-in-mutations",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "q9TYEygvUyHourdZIvk8G": {
+      "title": "Operation Name",
+      "kind": "subtopic",
+      "summary": "“Operation Name” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Operation Name” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Operation Name”",
+        "Nomear o risco se “Operation Name” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Operation Name” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Operation Name” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Operation Name”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Operation Name”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Operation Name” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Operation Name” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Operation Name” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Operation Name”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Operation Name”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Intro to Operation Name",
+          "url": "https://graphql.org/learn/queries/#operation-name",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "IbEqXlGjsyNLKE9dZrPPk": {
+      "title": "Subscriptions",
+      "kind": "topic",
+      "summary": "“Subscriptions” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Subscriptions” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Subscriptions”",
+        "Nomear o risco se “Subscriptions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Subscriptions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Subscriptions” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Subscriptions” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Subscriptions” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Subscriptions” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Subscriptions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Subscriptions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Subscriptions and Live Queries - Real Time with GraphQL",
+          "url": "https://the-guild.dev/blog/subscriptions-and-live-queries-real-time-with-graphql",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "RlBc-hWEUOPaEQLTgJa-K": {
+      "title": "What are Subscriptions",
+      "kind": "subtopic",
+      "summary": "“What are Subscriptions” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “What are Subscriptions” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “What are Subscriptions”",
+        "Nomear o risco se “What are Subscriptions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “What are Subscriptions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “What are Subscriptions” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “What are Subscriptions” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “What are Subscriptions” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “What are Subscriptions” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “What are Subscriptions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “What are Subscriptions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How GraphQL Subscriptions Work?",
+          "url": "https://the-guild.dev/blog/subscriptions-and-live-queries-real-time-with-graphql",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kJMyRhasBKfBypent3GxK": {
+      "title": "Event Based Subscriptions",
+      "kind": "subtopic",
+      "summary": "“Event Based Subscriptions” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Event Based Subscriptions” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Event Based Subscriptions”",
+        "Nomear o risco se “Event Based Subscriptions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Event Based Subscriptions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Event Based Subscriptions” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Event Based Subscriptions” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Event Based Subscriptions” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Event Based Subscriptions” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Event Based Subscriptions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Event Based Subscriptions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Subscriptions Documentation",
+          "url": "https://graphql.org/blog/subscriptions-in-graphql-and-relay/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL Subscriptions",
+          "url": "https://the-guild.dev/blog/subscriptions-and-live-queries-real-time-with-graphql",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "CHdzww8_TNfeM6Bp1oTPI": {
+      "title": "Live Queries",
+      "kind": "subtopic",
+      "summary": "“Live Queries” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Live Queries” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Live Queries”",
+        "Nomear o risco se “Live Queries” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Live Queries” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Live Queries” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Live Queries”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Live Queries”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Live Queries” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Live Queries” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Live Queries” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Live Queries”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Live Queries”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Live Queries",
+          "url": "https://the-guild.dev/blog/collecting-graphql-live-query-resource-identifier-with-graphql-tools",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "t6XxFB_lx27kS4FE2_GMH": {
+      "title": "@defer / @stream directives",
+      "kind": "subtopic",
+      "summary": "“@defer / @stream directives” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “@defer / @stream directives” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “@defer / @stream directives”",
+        "Nomear o risco se “@defer / @stream directives” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “@defer / @stream directives” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “@defer / @stream directives” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “@defer / @stream directives” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “@defer / @stream directives”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “@defer / @stream directives”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap graphql, “@defer / @stream directives” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “@defer / @stream directives”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “@defer / @stream directives”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Defer and Stream in GraphQL",
+          "url": "https://the-guild.dev/graphql/yoga-server/docs/features/defer-stream",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "lj1WEh4WbfBsoZFYsi1Yz": {
+      "title": "Schema",
+      "kind": "topic",
+      "summary": "“Schema” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Schema” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Schema”",
+        "Nomear o risco se “Schema” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Schema” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Schema” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Schema” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Schema”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Schema”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap graphql, “Schema” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Schema”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Schema”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What is Schema?",
+          "url": "https://graphql.org/learn/schema/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jpu0_FAlxtD-H80mPcod5": {
+      "title": "Type System",
+      "kind": "subtopic",
+      "summary": "“Type System” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Type System” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Type System”",
+        "Nomear o risco se “Type System” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Type System” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Type System” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Type System” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Type System” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Type System” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Type System”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Type System”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Type system",
+          "url": "https://graphql.org/learn/schema/#type-system",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HPdntdgTar1T34CZX8Y6y": {
+      "title": "Fields",
+      "kind": "subtopic",
+      "summary": "“Fields” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Fields” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Fields”",
+        "Nomear o risco se “Fields” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Fields” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Fields” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Fields” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Fields” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Fields” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Fields”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Fields”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL: Types and Fields",
+          "url": "https://graphql.org/learn/queries/#fields",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "U-tLelmNQtR-pUq-sxU_2": {
+      "title": "Scalars",
+      "kind": "subtopic",
+      "summary": "“Scalars” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Scalars” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Scalars”",
+        "Nomear o risco se “Scalars” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Scalars” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Scalars” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Scalars” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Scalars”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Scalars”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap graphql, “Scalars” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Scalars”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Scalars”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Scalars in GraphQL",
+          "url": "https://graphql.org/learn/schema/#scalar-types",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "wfOsfb0zSAIdNkwFHfBcw": {
+      "title": "Enums",
+      "kind": "subtopic",
+      "summary": "“Enums” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Enums” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Enums”",
+        "Nomear o risco se “Enums” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Enums” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Enums” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Enums”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Enums” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Enums” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Enums”"
+        ],
+        "answer": 2,
+        "explain": "“Enums” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Enums”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Enums”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What are Enums?",
+          "url": "https://graphql.org/learn/schema/#enumeration-types",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "tc_rjJZrr2x3bp8mcoQ0F": {
+      "title": "Interfaces",
+      "kind": "subtopic",
+      "summary": "“Interfaces” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Interfaces” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Interfaces”",
+        "Nomear o risco se “Interfaces” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Interfaces” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Interfaces” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Interfaces” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Interfaces” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Interfaces” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Interfaces”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Interfaces”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Interfaces",
+          "url": "https://graphql.org/learn/schema/#interfaces",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "d2ikbo4sZq7PmaCi5znkd": {
+      "title": "Lists",
+      "kind": "subtopic",
+      "summary": "“Lists” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Lists” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Lists”",
+        "Nomear o risco se “Lists” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Lists” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Lists” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Lists” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Lists”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Lists”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap graphql, “Lists” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Lists”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Lists”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Lists",
+          "url": "https://graphql.org/learn/schema/#lists-and-non-null",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "LX9vZpx7yKlf0iR6AtBWz": {
+      "title": "Objects",
+      "kind": "subtopic",
+      "summary": "“Objects” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Objects” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Objects”",
+        "Nomear o risco se “Objects” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Objects” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Objects” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Objects” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Objects” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Objects” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Objects”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Objects”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Object Types and Fields",
+          "url": "https://graphql.org/learn/schema/#object-types-and-fields",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Object Types",
+          "url": "https://graphql.org/graphql-js/object-types/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "59COH3rerJJzKr6vrj4bF": {
+      "title": "Unions",
+      "kind": "subtopic",
+      "summary": "“Unions” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Unions” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Unions”",
+        "Nomear o risco se “Unions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Unions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Unions” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Unions”?",
+        "options": [
+          "Marcar Done em “Unions” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Unions” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Unions”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Unions” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Unions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Unions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Union in GraphQL",
+          "url": "https://graphql.org/learn/schema/#union-types",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "A54vi3Ao7fBHyTuqoH_it": {
+      "title": "Arguments",
+      "kind": "subtopic",
+      "summary": "“Arguments” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Arguments” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Arguments”",
+        "Nomear o risco se “Arguments” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Arguments” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Arguments” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Arguments” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Arguments” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Arguments” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Arguments”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Arguments”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Arguments in GraphQL",
+          "url": "https://graphql.org/learn/schema/#arguments",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "iYkHCKTsjtvo40f3eZoet": {
+      "title": "Validation",
+      "kind": "topic",
+      "summary": "“Validation” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Validation” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Validation”",
+        "Nomear o risco se “Validation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Validation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Validation” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Validation” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Validation”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Validation”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap graphql, “Validation” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Validation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Validation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Validation in GraphQL",
+          "url": "https://graphql.org/learn/validation/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "72wGg6yP8WnEdmkeKL9vh": {
+      "title": "Execution",
+      "kind": "topic",
+      "summary": "“Execution” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Execution” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Execution”",
+        "Nomear o risco se “Execution” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Execution” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Execution” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Execution” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Execution” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Execution” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Execution”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Execution”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Execution in GraphQL",
+          "url": "https://graphql.org/learn/execution/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Intro to Execution",
+          "url": "https://graphql.org/graphql-js/execution/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "AlJlHZD3_SPoLNaqdM-pB": {
+      "title": "Root Fields",
+      "kind": "subtopic",
+      "summary": "“Root Fields” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Root Fields” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Root Fields”",
+        "Nomear o risco se “Root Fields” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Root Fields” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Root Fields” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Root Fields” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Root Fields”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Root Fields”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap graphql, “Root Fields” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Root Fields”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Root Fields”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Root Fields",
+          "url": "https://graphql.org/learn/execution/#root-fields-resolvers",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "VDur5xYBC0LJtQgDrSEyj": {
+      "title": "Resolvers",
+      "kind": "subtopic",
+      "summary": "“Resolvers” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Resolvers” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Resolvers”",
+        "Nomear o risco se “Resolvers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Resolvers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Resolvers” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Resolvers”?",
+        "options": [
+          "Marcar Done em “Resolvers” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Resolvers” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Resolvers”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Resolvers” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Resolvers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Resolvers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Guide to Resolver",
+          "url": "https://the-guild.dev/blog/better-type-safety-for-resolvers-with-graphql-codegen",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uPpsj2kCdgKsJpmTaw86u": {
+      "title": "Synchronous",
+      "kind": "subtopic",
+      "summary": "“Synchronous” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Synchronous” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Synchronous”",
+        "Nomear o risco se “Synchronous” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Synchronous” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Synchronous” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Synchronous” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Synchronous” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Synchronous” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Synchronous”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Synchronous”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Execution",
+          "url": "https://graphql.org/learn/execution/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Understanding Resolvers",
+          "url": "https://www.apollographql.com/docs/apollo-server/data/resolvers/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "tbDvQBtLRAcD-xYX9V7Va": {
+      "title": "Asynchronous",
+      "kind": "subtopic",
+      "summary": "“Asynchronous” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Asynchronous” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Asynchronous”",
+        "Nomear o risco se “Asynchronous” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Asynchronous” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Asynchronous” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Asynchronous”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Asynchronous” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Asynchronous”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Asynchronous” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Asynchronous” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Asynchronous”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Asynchronous”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Asynchronous",
+          "url": "https://graphql.org/learn/execution/#asynchronous-resolvers",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "QFUOmJlPkkjpcl1vJxg9h": {
+      "title": "Scalar Coercion",
+      "kind": "subtopic",
+      "summary": "“Scalar Coercion” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Scalar Coercion” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Scalar Coercion”",
+        "Nomear o risco se “Scalar Coercion” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Scalar Coercion” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Scalar Coercion” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Scalar Coercion”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Scalar Coercion” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Scalar Coercion” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Scalar Coercion”"
+        ],
+        "answer": 2,
+        "explain": "“Scalar Coercion” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Scalar Coercion”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Scalar Coercion”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Scalar coercion",
+          "url": "https://graphql.org/learn/execution/#scalar-coercion",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "sJ1_c3e08aehiqNMbIEEP": {
+      "title": "Lists",
+      "kind": "subtopic",
+      "summary": "“Lists” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Lists” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Lists”",
+        "Nomear o risco se “Lists” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Lists” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Lists” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Lists”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Lists” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Lists”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Lists” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Lists” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Lists”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Lists”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Lists and Non-Null",
+          "url": "https://graphql.org/learn/schema/#lists-and-non-null",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "I4wNBXV4xEZ0LWBhv5FwF": {
+      "title": "Validation",
+      "kind": "subtopic",
+      "summary": "“Validation” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Validation” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Validation”",
+        "Nomear o risco se “Validation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Validation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Validation” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Validation”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Validation” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Validation”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Validation” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Validation” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Validation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Validation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Validation in GraphQL",
+          "url": "https://graphql.org/learn/validation/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "zQHifboRreE4OgJ7GnUlp": {
+      "title": "Producing the Result",
+      "kind": "subtopic",
+      "summary": "“Producing the Result” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Producing the Result” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Producing the Result”",
+        "Nomear o risco se “Producing the Result” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Producing the Result” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Producing the Result” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Producing the Result” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Producing the Result” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Producing the Result” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Producing the Result”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Producing the Result”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with GraphQL",
+          "url": "https://graphql.org/learn/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "inhjhH-7xJyX8o4DQqErF": {
+      "title": "Serving over Internet",
+      "kind": "topic",
+      "summary": "“Serving over Internet” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Serving over Internet” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Serving over Internet”",
+        "Nomear o risco se “Serving over Internet” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Serving over Internet” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Serving over Internet” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Serving over Internet” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Serving over Internet”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Serving over Internet”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap graphql, “Serving over Internet” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Serving over Internet”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Serving over Internet”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to Serving over HTTPs",
+          "url": "https://graphql.org/learn/serving-over-http/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL over HTTP Specification",
+          "url": "https://http-spec.graphql.org/September2026/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "V3bgswBFr1xames3F8S_V": {
+      "title": "GraphQL Over HTTP Spec",
+      "kind": "subtopic",
+      "summary": "“GraphQL Over HTTP Spec” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL Over HTTP Spec” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL Over HTTP Spec”",
+        "Nomear o risco se “GraphQL Over HTTP Spec” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL Over HTTP Spec” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL Over HTTP Spec” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GraphQL Over HTTP Spec”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “GraphQL Over HTTP Spec” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “GraphQL Over HTTP Spec” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GraphQL Over HTTP Spec”"
+        ],
+        "answer": 2,
+        "explain": "“GraphQL Over HTTP Spec” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL Over HTTP Spec”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL Over HTTP Spec”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL over HTTP Specification",
+          "url": "https://http-spec.graphql.org/September2026/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Announcing the GraphQL over HTTP Spec",
+          "url": "https://graphql.org/blog/2026-11-12-announcing-the-graphql-over-http-spec/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "UYwuUVTeurwODV4_Kdt_W": {
+      "title": "Caching",
+      "kind": "subtopic",
+      "summary": "“Caching” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Caching” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Caching”",
+        "Nomear o risco se “Caching” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Caching” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Caching” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Caching” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Caching” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Caching” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Caching”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Caching”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get started with Caching",
+          "url": "https://graphql.org/learn/caching/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "v9gVexHfDkpG9z3NL5S-9": {
+      "title": "Batching",
+      "kind": "subtopic",
+      "summary": "“Batching” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Batching” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Batching”",
+        "Nomear o risco se “Batching” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Batching” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Batching” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Batching” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Batching”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Batching”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap graphql, “Batching” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Batching”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Batching”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "DataLoader",
+          "url": "https://github.com/graphql/dataloader",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "Solving the N+1 Problem",
+          "url": "https://shopify.engineering/solving-the-n-1-problem-for-graphql-through-batching",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "i-zcfN6RNXhA_sb7DcIon": {
+      "title": "Authorization",
+      "kind": "subtopic",
+      "summary": "“Authorization” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Authorization” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Authorization”",
+        "Nomear o risco se “Authorization” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Authorization” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Authorization” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Authorization” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Authorization” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Authorization” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Authorization”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Authorization”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Authorization",
+          "url": "https://graphql.org/learn/authorization/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "A-PQ3_FVuCK3Eud75hsdj": {
+      "title": "Specification",
+      "kind": "subtopic",
+      "summary": "“Specification” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Specification” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Specification”",
+        "Nomear o risco se “Specification” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Specification” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Specification” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Specification” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Specification” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Specification” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Specification”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Specification”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Specification",
+          "url": "https://spec.graphql.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL Foundation",
+          "url": "https://foundation.graphql.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2YLm_S1j_832pb1OGSNaM": {
+      "title": "Realtime",
+      "kind": "subtopic",
+      "summary": "“Realtime” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Realtime” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Realtime”",
+        "Nomear o risco se “Realtime” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Realtime” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Realtime” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Realtime”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Realtime”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Realtime” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Realtime” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Realtime” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Realtime”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Realtime”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Real Time with GraphQL",
+          "url": "https://the-guild.dev/blog/subscriptions-and-live-queries-real-time-with-graphql",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "GzwPvLybxTJM96fUhQUOi": {
+      "title": "Authorization",
+      "kind": "subtopic",
+      "summary": "“Authorization” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Authorization” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Authorization”",
+        "Nomear o risco se “Authorization” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Authorization” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Authorization” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Authorization” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Authorization” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Authorization” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Authorization”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Authorization”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Authorization",
+          "url": "https://graphql.org/learn/authorization/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "O8k-m6s9B_uXkLsXKVFnL": {
+      "title": "Specification",
+      "kind": "subtopic",
+      "summary": "“Specification” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Specification” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Specification”",
+        "Nomear o risco se “Specification” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Specification” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Specification” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Specification”?",
+        "options": [
+          "Marcar Done em “Specification” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Specification” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Specification”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Specification” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Specification”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Specification”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Specification",
+          "url": "https://spec.graphql.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL Foundation",
+          "url": "https://foundation.graphql.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "G50ZMlmP7Ru5LcFne5Rhu": {
+      "title": "Authorization",
+      "kind": "subtopic",
+      "summary": "“Authorization” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Authorization” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Authorization”",
+        "Nomear o risco se “Authorization” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Authorization” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Authorization” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Authorization”?",
+        "options": [
+          "Marcar Done em “Authorization” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Authorization” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Authorization”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Authorization” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Authorization”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Authorization”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Authorization",
+          "url": "https://graphql.org/learn/authorization/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Uf8XxJPs7RzKVhlxiQdbB": {
+      "title": "Pagination",
+      "kind": "topic",
+      "summary": "“Pagination” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Pagination” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Pagination”",
+        "Nomear o risco se “Pagination” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Pagination” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Pagination” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Pagination” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Pagination”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Pagination”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap graphql, “Pagination” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Pagination”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Pagination”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Get Started with Pagination",
+          "url": "https://graphql.org/learn/pagination/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jCzrMElTo-c9xGcpPOOPl": {
+      "title": "GraphQL.js",
+      "kind": "subtopic",
+      "summary": "“GraphQL.js” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL.js” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL.js”",
+        "Nomear o risco se “GraphQL.js” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL.js” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL.js” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GraphQL.js”?",
+        "options": [
+          "Marcar Done em “GraphQL.js” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “GraphQL.js” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GraphQL.js”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“GraphQL.js” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL.js”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL.js”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL.js Repository",
+          "url": "https://github.com/graphql/graphql-js",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL.js Documentation",
+          "url": "https://graphql.org/graphql-js/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9nVo95gRNGHGIbaJQPH1x": {
+      "title": "GraphQL Go",
+      "kind": "subtopic",
+      "summary": "“GraphQL Go” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL Go” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL Go”",
+        "Nomear o risco se “GraphQL Go” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL Go” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL Go” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GraphQL Go”?",
+        "options": [
+          "Marcar Done em “GraphQL Go” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “GraphQL Go” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GraphQL Go”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“GraphQL Go” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL Go”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL Go”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "graphql-go/graphql",
+          "url": "https://github.com/graphql-go/graphql",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "99designs/gqlgen",
+          "url": "https://github.com/99designs/gqlgen",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "7szipojhVb2VoL3VcS619": {
+      "title": "GraphQL Java",
+      "kind": "subtopic",
+      "summary": "“GraphQL Java” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL Java” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL Java”",
+        "Nomear o risco se “GraphQL Java” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL Java” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL Java” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “GraphQL Java” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “GraphQL Java” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “GraphQL Java” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL Java”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL Java”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Java Repository",
+          "url": "https://github.com/graphql-java/graphql-java",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GraphQL Java Documentation",
+          "url": "https://www.graphql-java.com/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "N-vsu-wvOikuoTbzdgX3X": {
+      "title": "graphql-http",
+      "kind": "subtopic",
+      "summary": "“graphql-http” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “graphql-http” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “graphql-http”",
+        "Nomear o risco se “graphql-http” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “graphql-http” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “graphql-http” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “graphql-http” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “graphql-http” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “graphql-http” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “graphql-http”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “graphql-http”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL over HTTP Specification",
+          "url": "https://http-spec.graphql.org/September2026/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "graphql-http Library",
+          "url": "https://github.com/graphql/graphql-http",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "Announcing the GraphQL over HTTP Spec",
+          "url": "https://graphql.org/blog/2026-11-12-announcing-the-graphql-over-http-spec/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Gotb1xtxySCVC5MrnkPSs": {
+      "title": "GraphQL Yoga",
+      "kind": "subtopic",
+      "summary": "“GraphQL Yoga” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GraphQL Yoga” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “GraphQL Yoga”",
+        "Nomear o risco se “GraphQL Yoga” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GraphQL Yoga” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GraphQL Yoga” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “GraphQL Yoga” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “GraphQL Yoga”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “GraphQL Yoga”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap graphql, “GraphQL Yoga” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GraphQL Yoga”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GraphQL Yoga”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Armor - for Yoga Server 2",
+          "url": "https://the-guild.dev/blog/improved-security-with-graphql-armor-support-for-yoga-server-2",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "o_VkyoN6DmUUkfl0u0cro": {
+      "title": "Apollo Server",
+      "kind": "subtopic",
+      "summary": "“Apollo Server” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Apollo Server” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Apollo Server”",
+        "Nomear o risco se “Apollo Server” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Apollo Server” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Apollo Server” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Apollo Server” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Apollo Server”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Apollo Server”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap graphql, “Apollo Server” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Apollo Server”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Apollo Server”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Apollo Tutorial - Introduction",
+          "url": "https://www.howtographql.com/react-apollo/0-introduction/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "iTV2H8clmRTOksul4v38p": {
+      "title": "mercurius",
+      "kind": "subtopic",
+      "summary": "“mercurius” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “mercurius” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “mercurius”",
+        "Nomear o risco se “mercurius” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “mercurius” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “mercurius” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “mercurius” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “mercurius”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “mercurius”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap graphql, “mercurius” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “mercurius”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “mercurius”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Mercurius Repository",
+          "url": "https://github.com/mercurius-js/mercurius",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "Mercurius Documentation",
+          "url": "https://mercurius.dev/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "datKo3vPDwXoyVskcrdkc": {
+      "title": "graphql-http",
+      "kind": "subtopic",
+      "summary": "“graphql-http” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “graphql-http” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “graphql-http”",
+        "Nomear o risco se “graphql-http” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “graphql-http” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “graphql-http” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “graphql-http”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “graphql-http” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “graphql-http” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “graphql-http”"
+        ],
+        "answer": 2,
+        "explain": "“graphql-http” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “graphql-http”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “graphql-http”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Overview of GraphQL HTTP",
+          "url": "https://graphql.org/graphql-js/express-graphql/#graphqlhttp",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Get Started with GraphQL HTTP",
+          "url": "https://graphql.org/learn/serving-over-http/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Ab_ngkf6bmejvcp9okuw6": {
+      "title": "Relay",
+      "kind": "subtopic",
+      "summary": "“Relay” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Relay” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Relay”",
+        "Nomear o risco se “Relay” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Relay” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Relay” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Relay” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Relay”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Relay”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap graphql, “Relay” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Relay”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Relay”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GraphQL Code Generator & Relay Compiler",
+          "url": "https://the-guild.dev/blog/graphql-codegen-relay-compiler",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "D5O7ky5eXwm_Ys1IcFNaq": {
+      "title": "Apollo Client",
+      "kind": "subtopic",
+      "summary": "“Apollo Client” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Apollo Client” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Apollo Client”",
+        "Nomear o risco se “Apollo Client” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Apollo Client” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Apollo Client” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Apollo Client” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Apollo Client” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Apollo Client” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Apollo Client”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Apollo Client”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Why Apollo Client - Frontend?",
+          "url": "https://www.howtographql.com/react-apollo/0-introduction/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "WP0Oo_YMfLBlXqDQQtKes": {
+      "title": "Urql",
+      "kind": "subtopic",
+      "summary": "“Urql” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Urql” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Urql”",
+        "Nomear o risco se “Urql” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Urql” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Urql” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Urql” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Urql”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Urql”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap graphql, “Urql” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Urql”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Urql”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "urql - Formidable Labs",
+          "url": "https://formidable.com/open-source/urql/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "r3Yf5pxzgSGAckOPr3eSt": {
+      "title": "Graphene",
+      "kind": "subtopic",
+      "summary": "“Graphene” no roadmap GraphQL. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Graphene” em uma frase no contexto de GraphQL",
+        "Dar um exemplo concreto do seu ciclo com “Graphene”",
+        "Nomear o risco se “Graphene” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Graphene” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Graphene” (roadmap graphql). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Graphene” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Graphene” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Graphene” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Graphene”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Graphene”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Graphene",
+          "url": "https://graphene-python.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Graphene",
+          "url": "https://github.com/graphql-python/graphene?tab=readme-ov-file",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/graphql",
+          "url": "https://roadmap.sh/graphql"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=0%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T03:51:08.866334+00:00"
+}

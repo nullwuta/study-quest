@@ -1,0 +1,383 @@
+{
+  "slug": "code-review",
+  "title": "Code Review Pyramid",
+  "type": "skill",
+  "order": [
+    "ANbBMKHS6CtWDDY0tpiSh",
+    "UDHO5T8xijJUCoX0CCvZD",
+    "NpsaEW0R2Q70E9sDWkb5u",
+    "PRgkDV4rFasYnHItL5ubS",
+    "-VG9gkmIG2V6r7er-sYjY"
+  ],
+  "nodes": {
+    "ANbBMKHS6CtWDDY0tpiSh": {
+      "title": "Code Styles",
+      "kind": "subtopic",
+      "summary": "Em SI, “Code Styles” não é só rótulo no mapa — ancore no conceito: Code stylometry (also known as program authorship attribution or source code authorship analysis) is the application of stylometry to computer code to… No roadmap “Code Review Pyramid”, Code Styles serve para decidir o próximo passo no ciclo conversa → proposta → build → feedback — não só decorar o rótulo.",
+      "learn": [
+        "Conectar Code Styles a termos reais (styles, code, authorship) antes da ferramenta",
+        "Dar um exemplo concreto de Code Styles no seu trabalho/ciclo",
+        "Saber o risco de ignorar Code Styles com critério de aceite"
+      ],
+      "check": "Você aplica “Code Styles” com critério claro antes de marcar pronto?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Code Styles” no roadmap code-review (âncoras: styles, code, authorship). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Code Styles”?",
+        "options": [
+          "Marcar Done em “Code Styles” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Code Styles” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Code Styles”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "Em SI, “Code Styles” não é só rótulo no mapa — ancore no conceito: Code stylometry (also known as program authorship attribution or source code authorship analysis) is the application of stylometry to computer code to… N… Termos-âncora: styles, code, authorship, stylometry."
+      },
+      "example": "Peer menciona “Code Styles”. Você explica em 1 frase com styles, dá um exemplo e o risco se pular.",
+      "jobBridge": "No seu trabalho: na próxima tarefa ligada a Code Styles, escreva contexto, objetivo, restrições e aceite — depois construa.",
+      "reads": [
+        {
+          "title": "Wikipedia — Code stylometry",
+          "url": "https://en.wikipedia.org/wiki/Code_stylometry",
+          "type": "article",
+          "source": "wikipedia",
+          "resourceType": "wikipedia"
+        },
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "source": {
+        "wikiTitle": "Code stylometry",
+        "url": "https://en.wikipedia.org/wiki/Code_stylometry",
+        "keyTerms": [
+          "styles",
+          "code",
+          "authorship",
+          "stylometry",
+          "computer",
+          "source"
+        ],
+        "ptHook": "Em SI, “Code Styles” não é só rótulo no mapa — ancore no conceito: Code stylometry (also known as program authorship attribution or source code authorship analysis) is the application of stylometry to computer code to…"
+      },
+      "videos": [
+        {
+          "videoId": "oudJP3AHGEA",
+          "title": "AI-Assisted Code Review: Semantic Intelligence vs. Static Analysis",
+          "channel": "K4 Coding Academy",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=oudJP3AHGEA",
+          "why": "bank · “Code Styles” (score 10.6)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "UDHO5T8xijJUCoX0CCvZD": {
+      "title": "Tests",
+      "kind": "subtopic",
+      "summary": "Em SI, “Tests” não é só rótulo no mapa — ancore no conceito: Test(s), testing, or TEST most often refers to: Test (assessment), an educational assessment intended to measure the respondents' knowledge or other… No roadmap “Code Review Pyramid”, Tests serve para decidir o próximo passo no ciclo conversa → proposta → build → feedback — não só decorar o rótulo.",
+      "learn": [
+        "Conectar Tests a termos reais (tests, test, assessment) antes da ferramenta",
+        "Dar um exemplo concreto de Tests no seu trabalho/ciclo",
+        "Saber o risco de ignorar Tests com critério de aceite"
+      ],
+      "check": "Você aplica “Tests” com critério claro antes de marcar pronto?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Tests” no roadmap code-review (âncoras: tests, test, assessment). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Tests” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Tests” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Em SI, “Tests” não é só rótulo no mapa — ancore no conceito: Test(s), testing, or TEST most often refers to: Test (assessment), an educational assessment intended to measure the respondents' knowledge or other… No roadma… Termos-âncora: tests, test, assessment, testing."
+      },
+      "example": "Peer menciona “Tests”. Você explica em 1 frase com tests, dá um exemplo e o risco se pular.",
+      "jobBridge": "No seu trabalho: na próxima tarefa ligada a Tests, escreva contexto, objetivo, restrições e aceite — depois construa.",
+      "reads": [
+        {
+          "title": "Wikipedia — Test",
+          "url": "https://en.wikipedia.org/wiki/Test",
+          "type": "article",
+          "source": "wikipedia",
+          "resourceType": "wikipedia"
+        },
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "source": {
+        "wikiTitle": "Test",
+        "url": "https://en.wikipedia.org/wiki/Test",
+        "keyTerms": [
+          "tests",
+          "test",
+          "assessment",
+          "testing",
+          "abilities",
+          "educational"
+        ],
+        "ptHook": "Em SI, “Tests” não é só rótulo no mapa — ancore no conceito: Test(s), testing, or TEST most often refers to: Test (assessment), an educational assessment intended to measure the respondents' knowledge or other…"
+      },
+      "videos": [
+        {
+          "videoId": "vZm0lHciFsQ",
+          "title": "Java Unit Testing with JUnit - Tutorial - How to Create And Use Unit Tests",
+          "channel": "Coding with John",
+          "duration": "~22m",
+          "url": "https://www.youtube.com/watch?v=vZm0lHciFsQ",
+          "why": "bank · “Tests” (score 11.4)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NpsaEW0R2Q70E9sDWkb5u": {
+      "title": "Documentation",
+      "kind": "topic",
+      "summary": "Em SI, “Documentation” não é só rótulo no mapa — ancore no conceito: Software documentation is written text or illustration that accompanies computer software or is embedded in the source code. No roadmap “Code Review Pyramid”, Documentation serve para decidir o próximo passo no ciclo conversa → proposta → build → feedback — não só decorar o rótulo.",
+      "learn": [
+        "Conectar Documentation a termos reais (documentation, software, how) antes da ferramenta",
+        "Dar um exemplo concreto de Documentation no seu trabalho/ciclo",
+        "Saber o risco de ignorar Documentation com critério de aceite"
+      ],
+      "check": "Você aplica “Documentation” com critério claro antes de marcar pronto?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Documentation” no roadmap code-review (âncoras: documentation, software, how). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Documentation” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Documentation” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Em SI, “Documentation” não é só rótulo no mapa — ancore no conceito: Software documentation is written text or illustration that accompanies computer software or is embedded in the source code. Termos-âncora: documentation, software, how, design."
+      },
+      "example": "Peer menciona “Documentation”. Você explica em 1 frase com documentation, dá um exemplo e o risco se pular.",
+      "jobBridge": "No seu trabalho: na próxima tarefa ligada a Documentation, escreva contexto, objetivo, restrições e aceite — depois construa.",
+      "reads": [
+        {
+          "title": "Wikipedia — Software documentation",
+          "url": "https://en.wikipedia.org/wiki/Software_documentation",
+          "type": "article",
+          "source": "wikipedia",
+          "resourceType": "wikipedia"
+        },
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "source": {
+        "wikiTitle": "Software documentation",
+        "url": "https://en.wikipedia.org/wiki/Software_documentation",
+        "keyTerms": [
+          "documentation",
+          "software",
+          "how",
+          "design",
+          "apis",
+          "architecture"
+        ],
+        "ptHook": "Em SI, “Documentation” não é só rótulo no mapa — ancore no conceito: Software documentation is written text or illustration that accompanies computer software or is embedded in the source code."
+      },
+      "videos": [
+        {
+          "videoId": "2qlcY9LkFik",
+          "title": "Software Planning and Technical Documentation",
+          "channel": "AltexSoft",
+          "duration": "~11m",
+          "url": "https://www.youtube.com/watch?v=2qlcY9LkFik",
+          "why": "bank · “Documentation” (score 9.6)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PRgkDV4rFasYnHItL5ubS": {
+      "title": "Implementation Semantics",
+      "kind": "topic",
+      "summary": "“Implementation Semantics” no roadmap Code Review Pyramid. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implementation Semantics” em uma frase no contexto de Code Review Pyramid",
+        "Dar um exemplo concreto do seu ciclo com “Implementation Semantics”",
+        "Nomear o risco se “Implementation Semantics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implementation Semantics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implementation Semantics” no roadmap code-review. Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Implementation Semantics” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Implementation Semantics” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "“Implementation Semantics” no roadmap Code Review Pyramid."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implementation Semantics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implementation Semantics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "videos": [
+        {
+          "videoId": "-66erZ9VnEk",
+          "title": "Python Tutorial - Semantics, Syntax, and Implementation",
+          "channel": "PyFi",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=-66erZ9VnEk",
+          "why": "bank · “Implementation Semantics” (score 10.0)"
+        }
+      ],
+      "reads": [
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-VG9gkmIG2V6r7er-sYjY": {
+      "title": "API Semantics",
+      "kind": "topic",
+      "summary": "Em SI, “API Semantics” não é só rótulo no mapa — ancore no conceito: Aposematism is the advertising by an animal or plant, whether terrestrial or aquatic, to potential predators that it is not worth attacking or eating. No roadmap “Code Review Pyramid”, API Semantics serve para decidir o próximo passo no ciclo conversa → proposta → build → feedback — não só decorar o rótulo.",
+      "learn": [
+        "Conectar API Semantics a termos reais (semantics, api, species) antes da ferramenta",
+        "Dar um exemplo concreto de API Semantics no seu trabalho/ciclo",
+        "Saber o risco de ignorar API Semantics com critério de aceite"
+      ],
+      "check": "Você aplica “API Semantics” com critério claro antes de marcar pronto?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “API Semantics” no roadmap code-review (âncoras: semantics, api, species). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “API Semantics”?",
+        "options": [
+          "Definir critério de pronto e aplicar “API Semantics” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “API Semantics”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “API Semantics” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "Em SI, “API Semantics” não é só rótulo no mapa — ancore no conceito: Aposematism is the advertising by an animal or plant, whether terrestrial or aquatic, to potential predators that it is not worth attacking or eating. Termos-âncora: semantics, api, species, aposematic."
+      },
+      "example": "Peer menciona “API Semantics”. Você explica em 1 frase com semantics, dá um exemplo e o risco se pular.",
+      "jobBridge": "No seu trabalho: na próxima tarefa ligada a API Semantics, escreva contexto, objetivo, restrições e aceite — depois construa.",
+      "reads": [
+        {
+          "title": "Wikipedia — Aposematism",
+          "url": "https://en.wikipedia.org/wiki/Aposematism",
+          "type": "article",
+          "source": "wikipedia",
+          "resourceType": "wikipedia"
+        },
+        {
+          "title": "roadmap.sh/code-review",
+          "url": "https://roadmap.sh/code-review"
+        }
+      ],
+      "source": {
+        "wikiTitle": "Aposematism",
+        "url": "https://en.wikipedia.org/wiki/Aposematism",
+        "keyTerms": [
+          "semantics",
+          "api",
+          "species",
+          "aposematic",
+          "aposematism",
+          "predators"
+        ],
+        "ptHook": "Em SI, “API Semantics” não é só rótulo no mapa — ancore no conceito: Aposematism is the advertising by an animal or plant, whether terrestrial or aquatic, to potential predators that it is not worth attacking or eating."
+      },
+      "videos": [
+        {
+          "videoId": "-mN3VyJuCjM",
+          "title": "What Is REST API? Examples And How To Use It: Crash Course System Design #3",
+          "channel": "ByteByteGo",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=-mN3VyJuCjM",
+          "why": "yt-dlp · “API Semantics” (score 9.8)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo).",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "siLevelCurated": true,
+  "curateVersion": 6,
+  "curatedAt": "2026-12-18T03:57:46.187409+00:00",
+  "videoCurateVersion": 3,
+  "videoQualityVersion": 3
+}

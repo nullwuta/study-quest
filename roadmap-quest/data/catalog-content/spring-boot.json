@@ -1,0 +1,3040 @@
+{
+  "slug": "spring-boot",
+  "title": "Spring Boot Developer",
+  "type": "skill",
+  "order": [
+    "jy2heDVZuM6ASCXlI1TDn",
+    "OB--nMudscm0p6RqqfA7T",
+    "C2EQ5J1aJYF9e9Rr2KysT",
+    "PlUU_vzFQ3Xx6Z5XREIYP",
+    "wV1_I_4czMIxpBionvLs4",
+    "QiNWE4sMTao3cVzjt3yPp",
+    "HdCpfGMrMaXxk5QrtYn3X",
+    "KdN62IpNgPFMndXfLaYa1",
+    "WrUCyVfFNUpHB8jyjjKna",
+    "yuXN-rD4AyyPYUYOR50L_",
+    "WGf3W6bdWL0rK0o6O28G2",
+    "KaUdyVWEiZa6lUDRBlOKt",
+    "ssdk2iAt4avhc8B5tnIzQ",
+    "c7w7Z3Coa81FKa_yAKTse",
+    "p7t3RlIIm9U08GFC6azff",
+    "1My7mbdwAbRcJoiA50pWW",
+    "JrH2hiu27PhIO1VtrArMa",
+    "88-h3d7kb-VmUBsnUUXW_",
+    "N7hd3d_XQtvOgnCqdCFt3",
+    "ONb0VnSUMY8JBeW3G2mTp",
+    "h5-HnycxfbJgwalSdXTAz",
+    "H9Z0EvKT_148vD0mR-dUf",
+    "D4ybyh0ydvl9W2_xUcvZ_",
+    "Ijmy0J3VyaeTGXtu2VkkQ",
+    "pvVLbFQoT50vz_VRK4VbJ",
+    "6u08QN-pUeFm3o0h5Scfm",
+    "fy-TphbqkLpR1zvFcr7dg",
+    "dd1A-MyzBs_kNOtVG7f1D",
+    "jU_KHoPUSU_HoIKk0ZpRF",
+    "VWNDYSw83Vzi2UPQprJ5z",
+    "f-i0NX2KOzCh3JwkaSPFo",
+    "9hG3CB8r41bUb_s8-0u73",
+    "kqpSlO--X9-xYxfq1KFVe",
+    "EKSXTMSN2xdaleJ4wOV1A",
+    "GsmBGRohWbJ6XOaALFZ8o",
+    "6sLE6gb5Y477SmO2GhQIG",
+    "S-BbOoRD7anvoJrprjoKF",
+    "35NTx2eO1j02sjy4m6DPq",
+    "Lz0GPMiYzb30iFJdv1dL6",
+    "_vS_zdJZegZS6MIKAFyg8",
+    "sgA06Tu9Y4cEHtfI8CyLL",
+    "7Qqrh_Rz_7uAD49g9sDzi",
+    "Nhx2QiSD_4pVWD17lsCbu",
+    "5d1BERqTKNJMKiBcqa8Ie",
+    "p91CaVPh5GMzFU0yEU_hl",
+    "i77NTa0hpGGBjmql9u_CT"
+  ],
+  "nodes": {
+    "jy2heDVZuM6ASCXlI1TDn": {
+      "title": "Introduction",
+      "kind": "topic",
+      "summary": "“Introduction” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Introduction” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Introduction”",
+        "Nomear o risco se “Introduction” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Introduction” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Introduction” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Introduction” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Introduction”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Introduction”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap spring-boot, “Introduction” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Introduction”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Introduction”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Boot Course",
+          "url": "https://spring.academy/courses/spring-boot",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Spring Boot",
+          "url": "https://spring.io/projects/spring-boot",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Boot - Introduction",
+          "url": "https://www.tutorialspoint.com/spring_boot/spring_boot_introduction.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Introduction to Spring Boot",
+          "url": "https://medium.com/adessoturkey/introduction-to-spring-boot-458cb814ec14",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "What-is-Spring-Boot?",
+          "url": "https://www.ibm.com/topics/java-spring-boot",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 5,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "OB--nMudscm0p6RqqfA7T": {
+      "title": "Configuration",
+      "kind": "subtopic",
+      "summary": "“Configuration” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Configuration” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Configuration”",
+        "Nomear o risco se “Configuration” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Configuration” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Configuration” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Configuration” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Configuration”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Configuration”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Configuration” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Configuration”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Configuration”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Framework Documentation",
+          "url": "https://docs.spring.io/spring/docs/current/spring-framework-reference/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "\"Spring Configuration\" tutorial",
+          "url": "https://www.baeldung.com/project-configuration-with-spring",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "\"Spring Framework\" tutorial",
+          "url": "https://www.tutorialspoint.com/spring/index.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "fLs_yULL10g",
+          "title": "Spring Configuration | Spring Tutorial For Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=fLs_yULL10g",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "C2EQ5J1aJYF9e9Rr2KysT": {
+      "title": "Dependency Injection",
+      "kind": "subtopic",
+      "summary": "“Dependency Injection” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Dependency Injection” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Dependency Injection”",
+        "Nomear o risco se “Dependency Injection” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Dependency Injection” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Dependency Injection” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Dependency Injection”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Dependency Injection”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Dependency Injection” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Dependency Injection” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Dependency Injection” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Dependency Injection”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Dependency Injection”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Dependency Injection",
+          "url": "https://www.baeldung.com/spring-dependency-injection",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Dependency Injection Using Spring Boot",
+          "url": "https://medium.com/edureka/what-is-dependency-injection-5006b53af782",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "GB8k2-Egfv0",
+          "title": "Understanding Dependency Injection",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=GB8k2-Egfv0",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PlUU_vzFQ3Xx6Z5XREIYP": {
+      "title": "Spring IOC",
+      "kind": "subtopic",
+      "summary": "“Spring IOC” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring IOC” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring IOC”",
+        "Nomear o risco se “Spring IOC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring IOC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring IOC” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Spring IOC” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Spring IOC”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Spring IOC”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap spring-boot, “Spring IOC” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring IOC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring IOC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring IoC, Spring Bean Example Tutorial",
+          "url": "https://www.digitalocean.com/community/tutorials/spring-ioc-bean-example-tutorial",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Intro to Inversion of Control with Spring",
+          "url": "https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "wV1_I_4czMIxpBionvLs4": {
+      "title": "Spring AOP",
+      "kind": "subtopic",
+      "summary": "“Spring AOP” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring AOP” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring AOP”",
+        "Nomear o risco se “Spring AOP” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring AOP” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring AOP” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Spring AOP” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Spring AOP”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Spring AOP”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap spring-boot, “Spring AOP” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring AOP”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring AOP”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring AOP Tutorial",
+          "url": "https://www.simplilearn.com/tutorials/spring-tutorial/spring-aop-aspect-oriented-programming",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "AOP with Spring Framework",
+          "url": "https://www.tutorialspoint.com/spring/aop_with_spring.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring AOP Tutorial",
+          "url": "https://howtodoinjava.com/spring-aop-tutorial/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "QiNWE4sMTao3cVzjt3yPp": {
+      "title": "Spring MVC",
+      "kind": "subtopic",
+      "summary": "“Spring MVC” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring MVC” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring MVC”",
+        "Nomear o risco se “Spring MVC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring MVC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring MVC” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Spring MVC” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Spring MVC” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Spring MVC” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring MVC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring MVC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Web MVC framework",
+          "url": "https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/mvc.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring - MVC Framework",
+          "url": "https://www.tutorialspoint.com/spring/spring_web_mvc_framework.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HdCpfGMrMaXxk5QrtYn3X": {
+      "title": "Annotations",
+      "kind": "subtopic",
+      "summary": "“Annotations” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Annotations” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Annotations”",
+        "Nomear o risco se “Annotations” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Annotations” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Annotations” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Annotations” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Annotations” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Annotations” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Annotations”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Annotations”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Annotations",
+          "url": "https://www.digitalocean.com/community/tutorials/spring-annotations",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Annotations in Spring",
+          "url": "https://www.techferry.com/articles/spring-annotations.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "KdN62IpNgPFMndXfLaYa1": {
+      "title": "Spring Bean Scope",
+      "kind": "subtopic",
+      "summary": "“Spring Bean Scope” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Bean Scope” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Bean Scope”",
+        "Nomear o risco se “Spring Bean Scope” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Bean Scope” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Bean Scope” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Spring Bean Scope”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Spring Bean Scope” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Spring Bean Scope” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Spring Bean Scope”"
+        ],
+        "answer": 2,
+        "explain": "“Spring Bean Scope” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Bean Scope”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Bean Scope”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring - Bean Scopes",
+          "url": "https://www.tutorialspoint.com/spring/spring_bean_scopes.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Quick Guide to Spring Bean Scopes",
+          "url": "https://www.baeldung.com/spring-bean-scopes",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Bean Scopes",
+          "url": "https://www.digitalocean.com/community/tutorials/spring-bean-scopes",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "WrUCyVfFNUpHB8jyjjKna": {
+      "title": "Terminology",
+      "kind": "subtopic",
+      "summary": "“Terminology” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Terminology” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Terminology”",
+        "Nomear o risco se “Terminology” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Terminology” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Terminology” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Terminology” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Terminology”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Terminology”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Terminology” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Terminology”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Terminology”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Boot",
+          "url": "https://spring.io/projects/spring-boot",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Boot - Starter Guide",
+          "url": "https://spring.io/quickstart",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "yuXN-rD4AyyPYUYOR50L_": {
+      "title": "Architecture",
+      "kind": "subtopic",
+      "summary": "“Architecture” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Architecture” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Architecture”",
+        "Nomear o risco se “Architecture” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Architecture” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Architecture” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Architecture” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Architecture”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Architecture”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Architecture” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Architecture”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Architecture”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Boot Architecture – Detailed Explanation",
+          "url": "https://www.interviewbit.com/blog/spring-boot-architecture",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "WGf3W6bdWL0rK0o6O28G2": {
+      "title": "Why use Spring?",
+      "kind": "subtopic",
+      "summary": "“Why use Spring?” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Why use Spring?” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Why use Spring?”",
+        "Nomear o risco se “Why use Spring?” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Why use Spring?” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Why use Spring?” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Why use Spring?”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Why use Spring?”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Why use Spring?” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Why use Spring?” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Why use Spring?” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Why use Spring?”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Why use Spring?”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Why Spring?",
+          "url": "https://spring.io/why-spring",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring vs Spring Boot: Know The Difference",
+          "url": "https://www.interviewbit.com/blog/spring-vs-spring-boot",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "A Comparison Between Spring and Spring Boot",
+          "url": "https://www.baeldung.com/spring-vs-spring-boot",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Advantages of Spring Boot",
+          "url": "https://www.adservio.fr/post/advantages-of-spring-boot",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "KaUdyVWEiZa6lUDRBlOKt": {
+      "title": "Spring Security",
+      "kind": "topic",
+      "summary": "“Spring Security” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Security” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Security”",
+        "Nomear o risco se “Spring Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Security” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Spring Security” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Spring Security”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Spring Security”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap spring-boot, “Spring Security” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Security",
+          "url": "https://spring.io/projects/spring-security",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Security: Authentication and Authorization In-Depth",
+          "url": "https://www.marcobehler.com/guides/spring-security",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ssdk2iAt4avhc8B5tnIzQ": {
+      "title": "Authentication",
+      "kind": "subtopic",
+      "summary": "“Authentication” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Authentication” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Authentication”",
+        "Nomear o risco se “Authentication” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Authentication” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Authentication” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Authentication”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Authentication” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Authentication”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Authentication” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Authentication” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Authentication”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Authentication”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Authentication",
+          "url": "https://docs.spring.io/spring-security/reference/features/authentication/index.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Security Authentication",
+          "url": "https://spring.io/projects/spring-security",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Security Basic Authentication",
+          "url": "https://www.baeldung.com/spring-security-basic-authentication",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "c7w7Z3Coa81FKa_yAKTse": {
+      "title": "Authorization",
+      "kind": "subtopic",
+      "summary": "“Authorization” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Authorization” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Authorization”",
+        "Nomear o risco se “Authorization” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Authorization” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Authorization” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Authorization” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Authorization” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Authorization” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Authorization”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Authorization”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Authorization",
+          "url": "https://docs.spring.io/spring-security/reference/servlet/authorization/index.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Advanced authorization in Spring",
+          "url": "https://docs.spring.io/spring-security/site/docs/5.2.11.RELEASE/reference/html/authorization.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Security: Authentication and Authorization In-Depth",
+          "url": "https://www.marcobehler.com/guides/spring-security",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "p7t3RlIIm9U08GFC6azff": {
+      "title": "OAuth2",
+      "kind": "subtopic",
+      "summary": "“OAuth2” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “OAuth2” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “OAuth2”",
+        "Nomear o risco se “OAuth2” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “OAuth2” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “OAuth2” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “OAuth2”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “OAuth2” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “OAuth2” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “OAuth2”"
+        ],
+        "answer": 2,
+        "explain": "“OAuth2” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “OAuth2”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “OAuth2”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Securing a REST API with OAuth 2.0",
+          "url": "https://spring.academy/courses/spring-academy-secure-rest-api-oauth2",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "OAuth 2 using Spring Boot",
+          "url": "https://medium.com/@bubu.tripathy/oauth-2-using-spring-boot-99c17292f228",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Boot - OAuth2 with JWT",
+          "url": "https://www.tutorialspoint.com/spring_boot/spring_boot_oauth2_with_jwt.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Security",
+          "url": "https://www.tutorialspoint.com/spring_security/spring_security_with_oauth2.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "us0VjFiHogo",
+          "title": "OAuth2 Login Made Easy in Java: A Spring Boot & Spring Security Walkthrough",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=us0VjFiHogo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "1My7mbdwAbRcJoiA50pWW": {
+      "title": "JWT Authentication",
+      "kind": "subtopic",
+      "summary": "“JWT Authentication” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “JWT Authentication” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “JWT Authentication”",
+        "Nomear o risco se “JWT Authentication” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “JWT Authentication” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “JWT Authentication” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “JWT Authentication” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “JWT Authentication”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “JWT Authentication”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “JWT Authentication” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “JWT Authentication”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “JWT Authentication”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "JWT Token Authentication in Spring",
+          "url": "https://springframework.guru/jwt-authentication-in-spring-microservices-jwt-token/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Security with JWT for REST API",
+          "url": "https://www.toptal.com/spring/spring-security-tutorial",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Security - JWT",
+          "url": "https://www.tutorialspoint.com/spring_security/spring_security_with_jwt.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "JrH2hiu27PhIO1VtrArMa": {
+      "title": "Spring Boot Starters",
+      "kind": "topic",
+      "summary": "“Spring Boot Starters” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Boot Starters” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Boot Starters”",
+        "Nomear o risco se “Spring Boot Starters” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Boot Starters” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Boot Starters” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Spring Boot Starters” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Spring Boot Starters” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Spring Boot Starters” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Boot Starters”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Boot Starters”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Intro to Spring Boot Starters",
+          "url": "https://www.baeldung.com/spring-boot-starters",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "88-h3d7kb-VmUBsnUUXW_": {
+      "title": "Autoconfiguration",
+      "kind": "topic",
+      "summary": "“Autoconfiguration” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Autoconfiguration” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Autoconfiguration”",
+        "Nomear o risco se “Autoconfiguration” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Autoconfiguration” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Autoconfiguration” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Autoconfiguration”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Autoconfiguration” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Autoconfiguration”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Autoconfiguration” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Autoconfiguration” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Autoconfiguration”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Autoconfiguration”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Auto-configuration using Spring Boot",
+          "url": "https://docs.spring.io/spring-boot/docs/2.0.x/reference/html/using-boot-auto-configuration.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "N7hd3d_XQtvOgnCqdCFt3": {
+      "title": "Actuators",
+      "kind": "topic",
+      "summary": "“Actuators” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Actuators” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Actuators”",
+        "Nomear o risco se “Actuators” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Actuators” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Actuators” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Actuators” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Actuators”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Actuators”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Actuators” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Actuators”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Actuators”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Building a RESTful Web Service with Spring Boot Actuator",
+          "url": "https://spring.io/guides/gs/actuator-service/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "What is Spring Boot Actuator",
+          "url": "https://www.baeldung.com/spring-boot-actuators",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ONb0VnSUMY8JBeW3G2mTp": {
+      "title": "Embedded Server",
+      "kind": "topic",
+      "summary": "“Embedded Server” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Embedded Server” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Embedded Server”",
+        "Nomear o risco se “Embedded Server” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Embedded Server” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Embedded Server” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Embedded Server” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Embedded Server”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Embedded Server”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Embedded Server” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Embedded Server”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Embedded Server”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Embedded Web Servers ‘How-to’ guides",
+          "url": "https://docs.spring.io/spring-boot/docs/2.1.9.RELEASE/reference/html/howto-embedded-web-servers.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Embedded Servers in Spring",
+          "url": "https://subscription.packtpub.com/book/application-development/9781789132588/3/ch03lvl1sec24/embedded-servers",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "What is an Embedded Server? (Spring Boot)",
+          "url": "https://www.springboottutorial.com/java-programmer-essentials-what-is-an-embedded-server",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "h5-HnycxfbJgwalSdXTAz": {
+      "title": "Hibernate",
+      "kind": "topic",
+      "summary": "“Hibernate” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Hibernate” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Hibernate”",
+        "Nomear o risco se “Hibernate” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Hibernate” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Hibernate” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Hibernate” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Hibernate”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Hibernate”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap spring-boot, “Hibernate” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Hibernate”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Hibernate”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Difference Between Spring vs Hibernate",
+          "url": "https://www.educba.com/spring-vs-hibernate/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Hibernate Integration Example",
+          "url": "https://www.digitalocean.com/community/tutorials/spring-hibernate-integration-example-tutorial",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "H9Z0EvKT_148vD0mR-dUf": {
+      "title": "Transactions",
+      "kind": "subtopic",
+      "summary": "“Transactions” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Transactions” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Transactions”",
+        "Nomear o risco se “Transactions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Transactions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Transactions” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Transactions” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Transactions”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Transactions”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Transactions” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Transactions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Transactions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Hibernate Transactions",
+          "url": "https://docs.hibernate.org/orm/current/userguide/html_single/#transactions",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Hibernate Transaction Management",
+          "url": "https://www.javaguides.net/2018/12/hibernate-transaction-management-tutorial.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "D4ybyh0ydvl9W2_xUcvZ_": {
+      "title": "Relationships",
+      "kind": "subtopic",
+      "summary": "“Relationships” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Relationships” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Relationships”",
+        "Nomear o risco se “Relationships” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Relationships” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Relationships” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Relationships” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Relationships”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Relationships”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap spring-boot, “Relationships” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Relationships”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Relationships”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Hibernate Relationships In Depth",
+          "url": "https://www.java4s.com/hibernate/hibernate-relationships-in-depth/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Guide to JPA with Hibernate - Relationship Mapping",
+          "url": "https://stackabuse.com/a-guide-to-jpa-with-hibernate-relationship-mapping/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Hibernate Mapping",
+          "url": "https://dzone.com/articles/hibernate-mapping",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Ijmy0J3VyaeTGXtu2VkkQ": {
+      "title": "Entity Lifecycle",
+      "kind": "subtopic",
+      "summary": "“Entity Lifecycle” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Entity Lifecycle” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Entity Lifecycle”",
+        "Nomear o risco se “Entity Lifecycle” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Entity Lifecycle” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Entity Lifecycle” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Entity Lifecycle” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Entity Lifecycle” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Entity Lifecycle” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Entity Lifecycle”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Entity Lifecycle”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Hibernate Entity Lifecycle & and its state",
+          "url": "https://www.baeldung.com/hibernate-entity-lifecycle",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "pvVLbFQoT50vz_VRK4VbJ": {
+      "title": "Spring Data",
+      "kind": "topic",
+      "summary": "“Spring Data” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Data” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Data”",
+        "Nomear o risco se “Spring Data” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Data” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Data” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Spring Data” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Spring Data” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Spring Data” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Data”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Data”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Data",
+          "url": "https://spring.io/projects/spring-data",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Data – One API To Rule Them All?",
+          "url": "https://www.infoq.com/articles/spring-data-intro/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "What is JPA, Spring Data and Spring Data JPA",
+          "url": "https://www.amitph.com/jpa-and-spring-data-jpa/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6u08QN-pUeFm3o0h5Scfm": {
+      "title": "Spring Data JPA",
+      "kind": "subtopic",
+      "summary": "“Spring Data JPA” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Data JPA” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Data JPA”",
+        "Nomear o risco se “Spring Data JPA” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Data JPA” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Data JPA” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Spring Data JPA”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Spring Data JPA” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Spring Data JPA”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Spring Data JPA” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Spring Data JPA” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Data JPA”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Data JPA”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Data JPA",
+          "url": "https://spring.io/projects/spring-data-jpa",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Introduction to Spring Data JPA",
+          "url": "https://www.baeldung.com/the-persistence-layer-with-spring-data-jpa",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "fy-TphbqkLpR1zvFcr7dg": {
+      "title": "Spring Data MongoDB",
+      "kind": "subtopic",
+      "summary": "“Spring Data MongoDB” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Data MongoDB” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Data MongoDB”",
+        "Nomear o risco se “Spring Data MongoDB” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Data MongoDB” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Data MongoDB” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Spring Data MongoDB”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Spring Data MongoDB” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Spring Data MongoDB” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Spring Data MongoDB”"
+        ],
+        "answer": 2,
+        "explain": "“Spring Data MongoDB” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Data MongoDB”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Data MongoDB”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated MongoDB Roadmap",
+          "url": "https://roadmap.sh/mongodb",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Spring Data MongoDB",
+          "url": "https://spring.io/projects/spring-data-mongodb",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Boot Integration with MongoDB Tutorial",
+          "url": "https://www.mongodb.com/compatibility/spring-boot",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Introduction to Spring Data MongoDB",
+          "url": "https://www.baeldung.com/spring-data-mongodb-tutorial",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "dd1A-MyzBs_kNOtVG7f1D": {
+      "title": "Spring Data JDBC",
+      "kind": "subtopic",
+      "summary": "“Spring Data JDBC” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Data JDBC” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Data JDBC”",
+        "Nomear o risco se “Spring Data JDBC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Data JDBC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Data JDBC” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Spring Data JDBC” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Spring Data JDBC”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Spring Data JDBC”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Spring Data JDBC” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Data JDBC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Data JDBC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Data JDBC",
+          "url": "https://spring.io/projects/spring-data-jdbc",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Data JDBC - Reference Documentation",
+          "url": "https://docs.spring.io/spring-data/jdbc/docs/current/reference/html/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Introduction to Spring Data JDBC",
+          "url": "https://www.baeldung.com/spring-data-jdbc-intro",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jU_KHoPUSU_HoIKk0ZpRF": {
+      "title": "Microservices",
+      "kind": "topic",
+      "summary": "“Microservices” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Microservices” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Microservices”",
+        "Nomear o risco se “Microservices” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Microservices” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Microservices” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Microservices”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Microservices” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Microservices”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Microservices” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Microservices” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Microservices”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Microservices”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Microservices with Spring",
+          "url": "https://spring.io/microservices",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Microservices with Spring Boot",
+          "url": "https://medium.com/omarelgabrys-blog/microservices-with-spring-boot-intro-to-microservices-part-1-c0d24cd422c3",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "VWNDYSw83Vzi2UPQprJ5z": {
+      "title": "Spring Cloud",
+      "kind": "subtopic",
+      "summary": "“Spring Cloud” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Cloud” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Cloud”",
+        "Nomear o risco se “Spring Cloud” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Cloud” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Cloud” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Spring Cloud” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Spring Cloud” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Spring Cloud” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Cloud”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Cloud”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Cloud",
+          "url": "https://spring.io/projects/spring-cloud",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Cloud – Bootstrapping",
+          "url": "https://www.baeldung.com/spring-cloud-bootstrapping",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "f-i0NX2KOzCh3JwkaSPFo": {
+      "title": "Spring Cloud Gateway",
+      "kind": "subtopic",
+      "summary": "“Spring Cloud Gateway” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Cloud Gateway” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Cloud Gateway”",
+        "Nomear o risco se “Spring Cloud Gateway” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Cloud Gateway” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Cloud Gateway” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Spring Cloud Gateway”?",
+        "options": [
+          "Marcar Done em “Spring Cloud Gateway” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Spring Cloud Gateway” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Spring Cloud Gateway”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Spring Cloud Gateway” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Cloud Gateway”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Cloud Gateway”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Cloud Gateway",
+          "url": "https://spring.io/projects/spring-cloud-gateway",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "What is Spring Cloud Gateway?",
+          "url": "https://tanzu.vmware.com/developer/guides/scg-what-is/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Exploring the New Spring Cloud Gateway",
+          "url": "https://www.baeldung.com/spring-cloud-gateway",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9hG3CB8r41bUb_s8-0u73": {
+      "title": "Cloud Config",
+      "kind": "subtopic",
+      "summary": "“Cloud Config” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Cloud Config” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Cloud Config”",
+        "Nomear o risco se “Cloud Config” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Cloud Config” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Cloud Config” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Cloud Config” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Cloud Config”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Cloud Config”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “Cloud Config” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Cloud Config”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Cloud Config”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Cloud Config",
+          "url": "https://spring.io/projects/spring-cloud-config",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Quick Intro to Spring Cloud Configuration",
+          "url": "https://www.baeldung.com/spring-cloud-configuration",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Boot - Cloud Configuration Server",
+          "url": "https://www.tutorialspoint.com/spring_boot/spring_boot_cloud_configuration_server.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kqpSlO--X9-xYxfq1KFVe": {
+      "title": "Spring Cloud Circuit Breaker",
+      "kind": "subtopic",
+      "summary": "“Spring Cloud Circuit Breaker” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Cloud Circuit Breaker” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Cloud Circuit Breaker”",
+        "Nomear o risco se “Spring Cloud Circuit Breaker” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Cloud Circuit Breaker” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Cloud Circuit Breaker” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Spring Cloud Circuit Breaker” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Spring Cloud Circuit Breaker” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Spring Cloud Circuit Breaker” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Cloud Circuit Breaker”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Cloud Circuit Breaker”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Cloud Circuit Breaker",
+          "url": "https://spring.io/projects/spring-cloud-circuitbreaker",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Quick Guide to Spring Cloud Circuit Breaker",
+          "url": "https://www.baeldung.com/spring-cloud-circuit-breaker",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Cloud - Circuit Breaker using Hystrix",
+          "url": "https://www.tutorialspoint.com/spring_cloud/spring_cloud_circuit_breaker_using_hystrix.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "EKSXTMSN2xdaleJ4wOV1A": {
+      "title": "Spring Cloud Open Feign",
+      "kind": "subtopic",
+      "summary": "“Spring Cloud Open Feign” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring Cloud Open Feign” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring Cloud Open Feign”",
+        "Nomear o risco se “Spring Cloud Open Feign” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring Cloud Open Feign” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring Cloud Open Feign” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Spring Cloud Open Feign”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Spring Cloud Open Feign”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Spring Cloud Open Feign” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Spring Cloud Open Feign” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Spring Cloud Open Feign” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring Cloud Open Feign”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring Cloud Open Feign”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Cloud OpenFeign",
+          "url": "https://spring.io/projects/spring-cloud-openfeign",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Introduction to Spring Cloud OpenFeign",
+          "url": "https://www.baeldung.com/spring-cloud-openfeign",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Simple Implementation of Spring Cloud OpenFeign",
+          "url": "https://medium.com/javarevisited/simple-implementation-of-spring-cloud-openfeign-7f022630d01d",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "GsmBGRohWbJ6XOaALFZ8o": {
+      "title": "Micrometer",
+      "kind": "subtopic",
+      "summary": "“Micrometer” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Micrometer” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Micrometer”",
+        "Nomear o risco se “Micrometer” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Micrometer” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Micrometer” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Micrometer” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Micrometer” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Micrometer” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Micrometer”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Micrometer”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6sLE6gb5Y477SmO2GhQIG": {
+      "title": "Eureka",
+      "kind": "subtopic",
+      "summary": "“Eureka” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Eureka” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Eureka”",
+        "Nomear o risco se “Eureka” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Eureka” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Eureka” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Eureka” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Eureka” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Eureka” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Eureka”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Eureka”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to Spring Cloud Netflix – Eureka",
+          "url": "https://www.baeldung.com/spring-cloud-netflix-eureka",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Boot - Eureka Server",
+          "url": "https://www.tutorialspoint.com/spring_boot/spring_boot_eureka_server.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "1uNo1NrqsX4",
+          "title": "Introducing Spring Cloud EUREKA",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=1uNo1NrqsX4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "S-BbOoRD7anvoJrprjoKF": {
+      "title": "Spring MVC",
+      "kind": "topic",
+      "summary": "“Spring MVC” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Spring MVC” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Spring MVC”",
+        "Nomear o risco se “Spring MVC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Spring MVC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Spring MVC” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Spring MVC”?",
+        "options": [
+          "Marcar Done em “Spring MVC” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Spring MVC” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Spring MVC”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Spring MVC” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Spring MVC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Spring MVC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring - MVC Framework",
+          "url": "https://www.tutorialspoint.com/spring/spring_web_mvc_framework.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring MVC Tutorial – Everything You Need To Know",
+          "url": "https://www.edureka.co/blog/spring-mvc-tutorial/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "35NTx2eO1j02sjy4m6DPq": {
+      "title": "Servlet",
+      "kind": "subtopic",
+      "summary": "“Servlet” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Servlet” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Servlet”",
+        "Nomear o risco se “Servlet” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Servlet” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Servlet” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Servlet” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Servlet” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Servlet” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Servlet”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Servlet”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "The DispatcherServlet",
+          "url": "https://docs.spring.io/spring-framework/reference/web/webmvc/mvc-servlet.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "DispatcherServlet and web.xml in Spring Boot",
+          "url": "https://www.baeldung.com/spring-boot-dispatcherservlet-web-xml",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Lz0GPMiYzb30iFJdv1dL6": {
+      "title": "JSP Files",
+      "kind": "subtopic",
+      "summary": "“JSP Files” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “JSP Files” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “JSP Files”",
+        "Nomear o risco se “JSP Files” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “JSP Files” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “JSP Files” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “JSP Files” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “JSP Files”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “JSP Files”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap spring-boot, “JSP Files” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “JSP Files”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “JSP Files”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring MVC: from JSP and Tiles to Thymeleaf",
+          "url": "https://spring.io/blog/2012/10/30/spring-mvc-from-jsp-and-tiles-to-thymeleaf/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Boot With JavaServer Pages (JSP)",
+          "url": "https://www.baeldung.com/spring-boot-jsp",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "_vS_zdJZegZS6MIKAFyg8": {
+      "title": "Architecture",
+      "kind": "subtopic",
+      "summary": "“Architecture” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Architecture” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Architecture”",
+        "Nomear o risco se “Architecture” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Architecture” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Architecture” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Architecture”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Architecture” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Architecture”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Architecture” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Architecture” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Architecture”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Architecture”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Overview of Spring MVC Architecture",
+          "url": "https://terasolunaorg.github.io/guideline/1.0.1.RELEASE/en/Overview/SpringMVCOverview.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "sgA06Tu9Y4cEHtfI8CyLL": {
+      "title": "Components",
+      "kind": "subtopic",
+      "summary": "“Components” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Components” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Components”",
+        "Nomear o risco se “Components” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Components” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Components” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Components” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Components” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Components” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Components”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Components”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Web MVC Framework",
+          "url": "https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/mvc.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "7Qqrh_Rz_7uAD49g9sDzi": {
+      "title": "Testing",
+      "kind": "topic",
+      "summary": "“Testing” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Testing” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Testing”",
+        "Nomear o risco se “Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Testing” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Testing”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Testing”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Testing” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Testing” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Testing” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Complete Guide To Spring Testing",
+          "url": "https://www.lambdatest.com/blog/spring-testing/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Nhx2QiSD_4pVWD17lsCbu": {
+      "title": "JPA Test",
+      "kind": "subtopic",
+      "summary": "“JPA Test” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “JPA Test” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “JPA Test”",
+        "Nomear o risco se “JPA Test” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “JPA Test” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “JPA Test” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “JPA Test” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “JPA Test” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “JPA Test” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “JPA Test”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “JPA Test”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Testing JPA Queries with Spring Boot and @DataJpaTest",
+          "url": "https://reflectoring.io/spring-boot-data-jpa-test/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "@DataJpaTest example for Spring Data Repository Unit Test",
+          "url": "https://www.bezkoder.com/spring-boot-unit-test-jpa-repo-datajpatest/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Testing in Spring Boot",
+          "url": "https://www.baeldung.com/spring-boot-testing",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5d1BERqTKNJMKiBcqa8Ie": {
+      "title": "Mock MVC",
+      "kind": "subtopic",
+      "summary": "“Mock MVC” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Mock MVC” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “Mock MVC”",
+        "Nomear o risco se “Mock MVC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Mock MVC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Mock MVC” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Mock MVC” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Mock MVC” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Mock MVC” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Mock MVC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Mock MVC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring MockMVC tutorial",
+          "url": "https://zetcode.com/spring/mockmvc/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Spring Boot MockMVC Example",
+          "url": "https://howtodoinjava.com/spring-boot2/testing/spring-boot-mockmvc-example/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Integration Testing in Spring",
+          "url": "https://baeldung.com/integration-testing-in-spring",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "p91CaVPh5GMzFU0yEU_hl": {
+      "title": "@SpringBootTest Annotation",
+      "kind": "subtopic",
+      "summary": "“@SpringBootTest Annotation” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “@SpringBootTest Annotation” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “@SpringBootTest Annotation”",
+        "Nomear o risco se “@SpringBootTest Annotation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “@SpringBootTest Annotation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “@SpringBootTest Annotation” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “@SpringBootTest Annotation” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “@SpringBootTest Annotation”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “@SpringBootTest Annotation”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap spring-boot, “@SpringBootTest Annotation” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “@SpringBootTest Annotation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “@SpringBootTest Annotation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Annotation Interface SpringBootTest",
+          "url": "https://docs.spring.io/spring-boot/docs/current/api/org/springframework/boot/test/context/SpringBootTest.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Testing with Spring Boot and @SpringBootTest",
+          "url": "https://reflectoring.io/spring-boot-test/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Testing in Spring Boot",
+          "url": "https://www.baeldung.com/spring-boot-testing",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "i77NTa0hpGGBjmql9u_CT": {
+      "title": "@MockBean Annotation",
+      "kind": "subtopic",
+      "summary": "“@MockBean Annotation” no roadmap Spring Boot Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “@MockBean Annotation” em uma frase no contexto de Spring Boot Developer",
+        "Dar um exemplo concreto do seu ciclo com “@MockBean Annotation”",
+        "Nomear o risco se “@MockBean Annotation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “@MockBean Annotation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “@MockBean Annotation” (roadmap spring-boot). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “@MockBean Annotation” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “@MockBean Annotation”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “@MockBean Annotation”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap spring-boot, “@MockBean Annotation” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “@MockBean Annotation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “@MockBean Annotation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Spring Boot 3.4 @MockBean API",
+          "url": "https://docs.spring.io/spring-boot/3.4/api/java/org/springframework/boot/test/mock/mockito/MockBean.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Boot 4.0 Migration Guide",
+          "url": "https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-4.0-Migration-Guide",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Spring Framework @MockitoBean Documentation",
+          "url": "https://docs.spring.io/spring-framework/reference/testing/annotations/integration-spring/annotation-mockitobean.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/spring-boot",
+          "url": "https://roadmap.sh/spring-boot"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=9%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T03:13:58.155148+00:00"
+}

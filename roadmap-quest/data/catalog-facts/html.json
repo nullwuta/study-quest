@@ -1,0 +1,1256 @@
+{
+  "version": 1,
+  "slug": "html",
+  "source": "wikipedia-en",
+  "curateVersion": 6,
+  "byId": {
+    "4gst44L8-ps9YFMHzucfN": {
+      "ok": false,
+      "title": "What are markup languages?"
+    },
+    "Xy15NSxlS0QXYNzEvgocK": {
+      "ok": true,
+      "title": "Frontend Development",
+      "wikiTitle": "Front-end web development",
+      "url": "https://en.wikipedia.org/wiki/Front-end_web_development",
+      "extract": "Front-end web development is the development of the graphical user interface of a website through the use of HTML, CSS, and JavaScript so users can view and interact with that website.",
+      "keyTerms": [
+        "frontend",
+        "css",
+        "development",
+        "front-end",
+        "html",
+        "javascript",
+        "website",
+        "graphical"
+      ],
+      "ptHook": "Em SI, “Frontend Development” não é só rótulo no mapa — ancore no conceito: Front-end web development is the development of the graphical user interface of a website through the use of HTML, CSS, and JavaScript so users can view and…"
+    },
+    "JkLec2vSBMFAUc1Dzra-L": {
+      "ok": true,
+      "title": "Introduction",
+      "wikiTitle": "Introduction",
+      "url": "https://en.wikipedia.org/wiki/Introduction",
+      "extract": "An introduction is an act of presenting, framing, or making a person, idea, object, or other subject known to an audience, usually done intentionally and typically for the purpose of establishing familiarity and shaping the audience's initial perception or understanding of who or what is being introduced. The audience may range from a single individual to a large population, and the introduction may concern something entirely new or something already known in other contexts. The introduction itself can range from a few words spoken on behalf of the person or thing being introduced, to a book-length examination or semester-length academic course designed to familiarize the audience with a complex topic. Through the circumstances, manner, and content of an introduction, the person or organization making it may seek to influence the first impressions of those receiving it. Introductions occur in various contexts, including the initial presentation of people to others, the communication of new ideas, and the unveiling of products or designs. In forms of communication such as text writing and music, an introduction may also be an opening portion of a larger work that prepares the reader",
+      "keyTerms": [
+        "introduction",
+        "audience",
+        "person",
+        "communication",
+        "contexts",
+        "initial",
+        "introduced",
+        "introductions"
+      ],
+      "ptHook": "Em SI, “Introduction” não é só rótulo no mapa — ancore no conceito: An introduction is an act of presenting, framing, or making a person, idea, object, or other subject known to an audience, usually done intentionally and…"
+    },
+    "nXRjahYSDqfEqY26yfLEt": {
+      "ok": true,
+      "title": "What is HTTP?",
+      "wikiTitle": "David Garibaldi (musician)",
+      "url": "https://en.wikipedia.org/wiki/David_Garibaldi_(musician)",
+      "extract": "John David Garibaldi (born November 4, 1946) is an American drummer best known for his work with the Oakland-based band Tower of Power. His playing style is considered a staple of funk music. Garibaldi’s drummer credits also include Natalie Cole, Jermaine Jackson, Boz Scaggs, Deniece Williams and Yellowjackets. Rolling Stone magazine ranked Garibaldi #46 on its list “100 Greatest Drummers of All Time”.",
+      "keyTerms": [
+        "http",
+        "what",
+        "garibaldi",
+        "his",
+        "all",
+        "american",
+        "boz",
+        "cole"
+      ],
+      "ptHook": "Em SI, “What is HTTP?” não é só rótulo no mapa — ancore no conceito: John David Garibaldi (born November 4, 1946) is an American drummer best known for his work with the Oakland-based band Tower of Power."
+    },
+    "0Q41Bm_TZqsC7X-MH8uFe": {
+      "ok": true,
+      "title": "DNS",
+      "wikiTitle": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "extract": "The Domain Name System (DNS) is a hierarchical and distributed name service that provides a naming system for computers, services, and other resources on the Internet or other Internet Protocol (IP) networks. It associates various information with domain names (identification strings) assigned to each of the associated entities. Most prominently, it translates readily memorized domain names to the numerical IP addresses needed for locating and identifying computer services and devices with the underlying network protocols. The Domain Name System has been an essential component of the functionality of the Internet since 1985.\nThe Domain Name System delegates the responsibility of assigning domain names and mapping those names to Internet resources by designating authoritative name servers for each domain. Network administrators may delegate authority over subdomains of their allocated name space to other name servers. This mechanism provides distributed and fault-tolerant service and was designed to avoid a single large central database. In addition, the DNS specifies the technical functionality of the database service that is at its core. It defines the DNS protocol, a detailed spe",
+      "keyTerms": [
+        "dns",
+        "domain",
+        "name",
+        "internet",
+        "names",
+        "network",
+        "protocol",
+        "service"
+      ],
+      "ptHook": "Em SI, “DNS” não é só rótulo no mapa — ancore no conceito: The Domain Name System (DNS) is a hierarchical and distributed name service that provides a naming system for computers, services, and other resources on…"
+    },
+    "oRjacb1OqAlsP-YB16Nuy": {
+      "ok": true,
+      "title": "Domain names",
+      "wikiTitle": "Domain name",
+      "url": "https://en.wikipedia.org/wiki/Domain_name",
+      "extract": "In the Internet, a domain name is a string that identifies a realm of administrative autonomy, authority, or control. Domain names are often used to identify services provided through the Internet, such as websites, email services, and more. Domain names are used in various networking contexts and for application-specific naming and addressing purposes. In general, a domain name identifies a network domain or an Internet Protocol (IP) resource, such as a personal computer used to access the Internet, or a server computer.\nDomain names are formed by the rules and procedures of the Domain Name System (DNS). Any name registered in the DNS is a domain name. Domain names are organized in subordinate levels (subdomains) of the DNS root domain, which is nameless. The first-level set of domain names are the top-level domains (TLDs), including the generic top-level domains (gTLDs), such as the prominent domains com, info, net, edu, and org, and the country code top-level domains (ccTLDs). Below these top-level domains in the DNS hierarchy are the second-level and third-level domain names that are typically open for reservation by end-users who wish to connect local area networks to the Inte",
+      "keyTerms": [
+        "domain",
+        "dns",
+        "internet",
+        "name",
+        "names",
+        "domains",
+        "top-level",
+        "below"
+      ],
+      "ptHook": "Em SI, “Domain names” não é só rótulo no mapa — ancore no conceito: In the Internet, a domain name is a string that identifies a realm of administrative autonomy, authority, or control."
+    },
+    "4gvPprSH7hRS4gtXNMcCF": {
+      "ok": false,
+      "title": "Browsers"
+    },
+    "t9KmPbRh6pkfouPi1mBqJ": {
+      "ok": false,
+      "title": "Hosting"
+    },
+    "6vGbvRsmQgOpRh8JJ3RF_": {
+      "ok": true,
+      "title": "What is SEO?",
+      "wikiTitle": "What's So Amazing About Grace?",
+      "url": "https://en.wikipedia.org/wiki/What%27s_So_Amazing_About_Grace%3F",
+      "extract": "What's So Amazing About Grace? is a 1997 book by Philip Yancey, an American journalist and editor-at-large for Christianity Today. The book examines grace in Christianity, contending that people crave grace and that it is central to the gospel, but that many local churches ignore grace and instead seek to exterminate immorality. What's So Amazing About Grace? includes Bible stories, anecdotes from Yancey's life, accounts of historical events and other stories. These include a modern retelling of the Parable of the Prodigal Son, an account of Yancey's friendship with Mel White who came out as gay, a comparison of the teachings of early Christians Pelagius and Augustine of Hippo, and a summary of Karen Blixen's short story \"Babette's Feast\".\nYancey was inspired to write What's So Amazing About Grace? after President Bill Clinton asked him, \"Why do Christians hate so much?\" Although Yancey initially intended to call the book What's So Amazing About Grace: and Why Don't Christians Show More of It?, Zondervan, its publisher, objected to this title despite the author's contention that he wrote the book to communicate the belief that grace is one of the best quality Christians, like himse",
+      "keyTerms": [
+        "seo",
+        "grace",
+        "yancey",
+        "amazing",
+        "christians",
+        "what",
+        "book",
+        "christianity"
+      ],
+      "ptHook": "Em SI, “What is SEO?” não é só rótulo no mapa — ancore no conceito: What's So Amazing About Grace?"
+    },
+    "0CHn_ubTBRWgrYGy0moZh": {
+      "ok": false,
+      "title": "How the web works"
+    },
+    "nOIijMH-3TvcO1KL6qzwf": {
+      "ok": false,
+      "title": "Tags and Attributes"
+    },
+    "-ME4w8Bm5krSH14Yno4E5": {
+      "ok": true,
+      "title": "HTML Comments",
+      "wikiTitle": "HTML",
+      "url": "https://en.wikipedia.org/wiki/HTML",
+      "extract": "Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.\nWeb browsers receive HTML documents from a web server or from local storage and render the documents into multimedia web pages. HTML describes the structure of a web page semantically and originally included cues for its appearance.\nHTML elements are the building blocks of HTML pages. With HTML constructs, images and other objects such as interactive forms may be embedded into the rendered page. HTML provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes, and other items. HTML elements are delineated by tags, written using angle brackets. Tags such as <img> and <input> directly introduce content into the page. Other tags such as <p> and its corresponding closing tag </p> surround and provide information about document text and may include sub-element tags. Browsers do not display the HTML tags, but use them to",
+      "keyTerms": [
+        "comments",
+        "html",
+        "web",
+        "tags",
+        "documents",
+        "browsers",
+        "content",
+        "language"
+      ],
+      "ptHook": "Em SI, “HTML Comments” não é só rótulo no mapa — ancore no conceito: Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser."
+    },
+    "qXcn_AGcGWjT8GgjaW5WN": {
+      "ok": true,
+      "title": "Case Insensitivity",
+      "wikiTitle": "Case sensitivity",
+      "url": "https://en.wikipedia.org/wiki/Case_sensitivity",
+      "extract": "In computers, case sensitivity defines whether uppercase and lowercase letters are treated as distinct (case-sensitive) or equivalent (case-insensitive). For instance, when users interested in learning about dogs search an e-book, \"dog\" and \"Dog\" are of the same significance to them. Thus, they request a case-insensitive search. But when they search an online encyclopedia for information about the United Nations, for example, or something with no ambiguity regarding capitalization and ambiguity between two or more terms cut down by capitalization, they may prefer a case-sensitive search.",
+      "keyTerms": [
+        "insensitivity",
+        "case",
+        "search",
+        "dog",
+        "ambiguity",
+        "but",
+        "capitalization",
+        "case-insensitive"
+      ],
+      "ptHook": "Em SI, “Case Insensitivity” não é só rótulo no mapa — ancore no conceito: In computers, case sensitivity defines whether uppercase and lowercase letters are treated as distinct (case-sensitive) or equivalent (case-insensitive)."
+    },
+    "IUsaaRxiuOn3y9uYbpsJ0": {
+      "ok": true,
+      "title": "Whitespaces",
+      "wikiTitle": "Whitespace character",
+      "url": "https://en.wikipedia.org/wiki/Whitespace_character",
+      "extract": "A whitespace character is a character data element that represents white space when text is\nrendered for display by a computer.\nFor example, a space character (U+0020   SPACE, ASCII 32) represents blank space such as a word divider in a Western script.\nA printable character results in output when rendered,\nbut a whitespace character does not.\nInstead, whitespace characters define the layout of text to a limited degree, interrupting the normal sequence of rendering characters next to each other.\nThe output of subsequent characters is typically shifted to the right (or to the left for right-to-left script) or to the start of the next line.\nThe effect of multiple sequential whitespace characters is cumulative such that the next printable character is rendered at a location based on the accumulated effect of preceding whitespace characters.\nThe origin of the term whitespace is rooted in the common practice of rendering text on white paper. Normally, a whitespace character is not rendered as white. It affects rendering, but it is not itself rendered.",
+      "keyTerms": [
+        "whitespaces",
+        "character",
+        "whitespace",
+        "characters",
+        "rendered",
+        "space",
+        "next",
+        "not"
+      ],
+      "ptHook": "Em SI, “Whitespaces” não é só rótulo no mapa — ancore no conceito: A whitespace character is a character data element that represents white space when text is rendered for display by a computer."
+    },
+    "VscH3rVqpX29vaKmdCMop": {
+      "ok": true,
+      "title": "!DOCTYPE",
+      "wikiTitle": "Document type declaration",
+      "url": "https://en.wikipedia.org/wiki/Document_type_declaration",
+      "extract": "A document type declaration, or DOCTYPE, is an instruction that associates a particular XML or SGML document (for example, a web page) with a document type definition (DTD) (for example, the formal definition of a particular version of HTML 2.0 - 4.0). In the serialized form of the document, it manifests as a short string of markup that conforms to a particular syntax.\nThe HTML layout engines in modern web browsers perform DOCTYPE \"sniffing\" or \"switching\", wherein the DOCTYPE in a document served as text/html determines a layout mode, such as \"quirks mode\" or \"standards mode\". The text/html serialization of HTML5, which is not SGML-based, uses the DOCTYPE only for mode selection.  Since web browsers are implemented with special-purpose HTML parsers, rather than general-purpose DTD-based parsers, they do not use DTDs and never access them even if a URL is provided.  The DOCTYPE is retained in HTML5 as a \"mostly useless, but required\" header only to trigger \"standards mode\" in common browsers.",
+      "keyTerms": [
+        "doctype",
+        "html",
+        "document",
+        "mode",
+        "html5",
+        "browsers",
+        "particular",
+        "web"
+      ],
+      "ptHook": "Em SI, “!DOCTYPE” não é só rótulo no mapa — ancore no conceito: A document type declaration, or DOCTYPE, is an instruction that associates a particular XML or SGML document (for example, a web page) with a document type…"
+    },
+    "93tSk4RwWfkfOyaA7I9Gn": {
+      "ok": true,
+      "title": "body",
+      "wikiTitle": "Body Talk (Robyn album)",
+      "url": "https://en.wikipedia.org/wiki/Body_Talk_(Robyn_album)",
+      "extract": "Body Talk is the seventh studio album (fifth internationally released) by Swedish singer Robyn, released on 22 November 2010 by Konichiwa Records. Robyn first announced in early 2010 that she would release three mini-albums throughout the course of 2010. However, it was later announced that a full-length album would be released instead of a third mini-album. The first two mini-albums of what was dubbed the Body Talk series, Body Talk Pt. 1 and Body Talk Pt. 2, were released in June and September 2010. \nWhile being a separate studio album in its own right, the full-length release also serves as a compilation album, containing the \"best songs\" from the first two entries in the Body Talk series in addition to five new songs. In certain territories, the new songs were also available separately as an extended play released the same day, titled Body Talk Pt. 3. The four songs and two acoustic versions from the project that were excluded from the original track listing were later included on the German iTunes and 2019 Record Store Day vinyl versions of the album.\nIn October 2019, the album was placed at number eight on Pitchfork's list of \"The 200 Best Albums of the 2010s\". In 2020, the a",
+      "keyTerms": [
+        "body",
+        "talk",
+        "album",
+        "released",
+        "robyn",
+        "songs",
+        "best",
+        "day"
+      ],
+      "ptHook": "Em SI, “body” não é só rótulo no mapa — ancore no conceito: Body Talk is the seventh studio album (fifth internationally released) by Swedish singer Robyn, released on 22 November 2010 by Konichiwa Records."
+    },
+    "fP2cPskF9KzppZUhfyB8U": {
+      "ok": true,
+      "title": "html",
+      "wikiTitle": "HTML",
+      "url": "https://en.wikipedia.org/wiki/HTML",
+      "extract": "Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser. It defines the content and structure of web content. It is often assisted by technologies such as Cascading Style Sheets (CSS) and scripting languages such as JavaScript.\nWeb browsers receive HTML documents from a web server or from local storage and render the documents into multimedia web pages. HTML describes the structure of a web page semantically and originally included cues for its appearance.\nHTML elements are the building blocks of HTML pages. With HTML constructs, images and other objects such as interactive forms may be embedded into the rendered page. HTML provides a means to create structured documents by denoting structural semantics for text such as headings, paragraphs, lists, links, quotes, and other items. HTML elements are delineated by tags, written using angle brackets. Tags such as <img> and <input> directly introduce content into the page. Other tags such as <p> and its corresponding closing tag </p> surround and provide information about document text and may include sub-element tags. Browsers do not display the HTML tags, but use them to",
+      "keyTerms": [
+        "html",
+        "web",
+        "tags",
+        "documents",
+        "browsers",
+        "content",
+        "language",
+        "markup"
+      ],
+      "ptHook": "Em SI, “html” não é só rótulo no mapa — ancore no conceito: Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser."
+    },
+    "ceAHMWQeaqURKWy628QBH": {
+      "ok": true,
+      "title": "meta",
+      "wikiTitle": "Meta",
+      "url": "https://en.wikipedia.org/wiki/Meta",
+      "extract": "Meta most commonly refers to:\n\nMeta (prefix), a common affix and word in English (lit. 'beyond' in Greek)\nMeta Platforms, an American multinational technology conglomerate (formerly Facebook, Inc.)\nMeta or META may also refer to:",
+      "keyTerms": [
+        "meta",
+        "american",
+        "english",
+        "facebook",
+        "greek",
+        "inc",
+        "platforms",
+        "affix"
+      ],
+      "ptHook": "Em SI, “meta” não é só rótulo no mapa — ancore no conceito: Meta most commonly refers to: Meta (prefix), a common affix and word in English (lit."
+    },
+    "Ufgy4-kC2drCov4MqEhjy": {
+      "ok": true,
+      "title": "head",
+      "wikiTitle": "Head",
+      "url": "https://en.wikipedia.org/wiki/Head",
+      "extract": "A head is the part of an organism which usually includes the ears, brain, forehead, cheeks, chin, eyes, nose, and mouth, each of which aids in various sensory functions such as sight, hearing, smell, and taste. Some very simple animals may not have a head, but many bilaterally symmetric forms do, regardless of size.\nHeads develop in animals by an evolutionary trend known as cephalization. In bilaterally symmetrical animals, nervous tissue concentrates at the anterior region, forming structures responsible for information processing. Through biological evolution, sense organs and feeding structures also concentrate into the anterior region; these collectively form the head.",
+      "keyTerms": [
+        "head",
+        "animals",
+        "anterior",
+        "bilaterally",
+        "heads",
+        "region",
+        "structures",
+        "aids"
+      ],
+      "ptHook": "Em SI, “head” não é só rótulo no mapa — ancore no conceito: A head is the part of an organism which usually includes the ears, brain, forehead, cheeks, chin, eyes, nose, and mouth, each of which aids in various…"
+    },
+    "MjGfRzhVZRxu545TbJ1AJ": {
+      "ok": false,
+      "title": "Basic Tags"
+    },
+    "AmIRWclu6IYViWHXnGA8U": {
+      "ok": true,
+      "title": "h1 to h6",
+      "wikiTitle": "H to He, Who Am the Only One",
+      "url": "https://en.wikipedia.org/wiki/H_to_He,_Who_Am_the_Only_One",
+      "extract": "H to He, Who Am the Only One is the third album by the British progressive rock band Van der Graaf Generator. It was released in December 1970 on Charisma Records.\nThe band recorded the album in several stages throughout mid-1970 in Trident Studios with producer John Anthony. The songs' lyrics refer to a killer shark in \"Killer\", isolation and loneliness in \"House With No Door\", lost love in \"Lost\" and science fiction material in \"Pioneers Over c\". Bassist Nic Potter left the group in August partway through recording, with organist Hugh Banton covering on bass guitar in the studio and playing bass pedals in concert. King Crimson's Robert Fripp made a guest appearance on guitar, and the cover was the first of several by the band to feature the artwork of Paul Whitehead.\nThe album did not chart in the UK, and contemporary reviews were mixed, but it has since been regarded as a good example of progressive rock albums by critics. \"Killer\" has been singled out for praise as a fan favourite.",
+      "keyTerms": [
+        "killer",
+        "album",
+        "band",
+        "lost",
+        "anthony",
+        "august",
+        "banton",
+        "bass"
+      ],
+      "ptHook": "Em SI, “h1 to h6” não é só rótulo no mapa — ancore no conceito: H to He, Who Am the Only One is the third album by the British progressive rock band Van der Graaf Generator."
+    },
+    "efddQv5AZqvGmIyuYuCr7": {
+      "ok": false,
+      "title": "b / strong"
+    },
+    "SS7JmTrySRmRlzInvRJxw": {
+      "ok": true,
+      "title": "title",
+      "wikiTitle": "Title",
+      "url": "https://en.wikipedia.org/wiki/Title",
+      "extract": "A title is one or more words used before or after a person's name, in certain contexts. It may signify their generation, official position, military rank, professional or academic qualification, or nobility. In some languages, titles may be inserted between the first and last name (for example, Graf in German or clerical titles such as Cardinal in Catholic usage – Richard Cardinal Cushing). Some titles are hereditary.",
+      "keyTerms": [
+        "title",
+        "cardinal",
+        "titles",
+        "catholic",
+        "cushing",
+        "german",
+        "graf",
+        "name"
+      ],
+      "ptHook": "Em SI, “title” não é só rótulo no mapa — ancore no conceito: A title is one or more words used before or after a person's name, in certain contexts."
+    },
+    "9EGwQalXfVGpVcMpTeD4V": {
+      "ok": true,
+      "title": "i / em",
+      "wikiTitle": "IEM Cologne Major 2026",
+      "url": "https://en.wikipedia.org/wiki/IEM_Cologne_Major_2026",
+      "extract": "The Intel Extreme Masters Cologne Major 2026, simply known as IEM Cologne Major 2026, was the fifth Counter-Strike 2 Major Championship and twenty-fourth Counter-Strike Major overall. It was held in Cologne, Germany from June 2 to June 21, 2026, with the playoffs held at the Lanxess Arena, while each Stage 3 match was held in front of live audiences at the Palladium. The Major involved 32 teams, with each team directly invited to the event. It featured a prize pool of US$1,250,000.\nTeam Falcons were crowned Major champions after a 3–0 victory over FURIA Esports, claiming their first title. Falcons player Ilya \"m0NESY\" Osipov was awarded his first Major MVP.",
+      "keyTerms": [
+        "major",
+        "cologne",
+        "counter-strike",
+        "falcons",
+        "june",
+        "held",
+        "team",
+        "arena"
+      ],
+      "ptHook": "Em SI, “i / em” não é só rótulo no mapa — ancore no conceito: The Intel Extreme Masters Cologne Major 2026, simply known as IEM Cologne Major 2026, was the fifth Counter-Strike 2 Major Championship and twenty-fourth…"
+    },
+    "czmIvZYONFDxB2UNpT8U1": {
+      "ok": true,
+      "title": "p",
+      "wikiTitle": "P",
+      "url": "https://en.wikipedia.org/wiki/P",
+      "extract": "P (minuscule: p) is the sixteenth letter of the Latin alphabet, used in the modern English alphabet, the alphabets of other western European languages and others worldwide. Its name in English is pee (pronounced  ), plural pees.",
+      "keyTerms": [
+        "english",
+        "alphabet",
+        "european",
+        "its",
+        "latin",
+        "alphabets",
+        "languages",
+        "letter"
+      ],
+      "ptHook": "Em SI, “p” não é só rótulo no mapa — ancore no conceito: P (minuscule: p) is the sixteenth letter of the Latin alphabet, used in the modern English alphabet, the alphabets of other western European languages and…"
+    },
+    "9S2IUUWVv_Q7ZfD7VqfhH": {
+      "ok": true,
+      "title": "mark",
+      "wikiTitle": "HTML element",
+      "url": "https://en.wikipedia.org/wiki/HTML_element",
+      "extract": "An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include document, document fragment, interface, and attribute nodes). The first used version of HTML was written by Tim Berners-Lee in 1993 and there have since been many versions of HTML. The current de facto standard is governed by the industry group WHATWG and is known as the HTML Living Standard.\nAn HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add semantics and formatting to parts of a document (e.g., make text bold, organize it into paragraphs, lists, and tables, or embed hyperlinks and images). Each element can have HTML attributes specified. Elements can also have content, including other elements and text.",
+      "keyTerms": [
+        "mark",
+        "html",
+        "document",
+        "elements",
+        "nodes",
+        "standard",
+        "text",
+        "berners-lee"
+      ],
+      "ptHook": "Em SI, “mark” não é só rótulo no mapa — ancore no conceito: An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include…"
+    },
+    "Bdu0_AcAADs7YiCaHte1g": {
+      "ok": true,
+      "title": "hr",
+      "wikiTitle": "H. R. Haldeman",
+      "url": "https://en.wikipedia.org/wiki/H._R._Haldeman",
+      "extract": "Harry Robbins \"Bob\" Haldeman (October 27, 1926 – November 12, 1993) was an American political aide and businessman, best known for his service as White House Chief of Staff to President Richard Nixon and his consequent involvement in the Watergate scandal.\nBorn in California, Haldeman served in the Navy Reserves in World War II and attended UCLA. In 1949, he joined the J. Walter Thompson advertising agency, where he worked for 20 years as a prominent advertising executive in both Los Angeles and New York City. He made a name for himself early in Los Angeles social circles from his work as chairman of the UCLA Alumni Association and a member of the University of California Board of Regents.\nA long family association with the Republican Party and his own interest drew Haldeman to politics. In the 1950s, he became acquainted with Nixon, for whom he developed both an intense respect and steadfast loyalty. He began as an advance man on President Dwight D. Eisenhower's reelection campaign in 1956, again worked as an advance man on Nixon's 1960 presidential campaign, and managed Nixon's 1962 run for governor of California. When Nixon was elected President in 1968, he selected Haldeman as ",
+      "keyTerms": [
+        "nixon",
+        "haldeman",
+        "california",
+        "president",
+        "angeles",
+        "his",
+        "los",
+        "ucla"
+      ],
+      "ptHook": "Em SI, “hr” não é só rótulo no mapa — ancore no conceito: Harry Robbins \"Bob\" Haldeman (October 27, 1926 – November 12, 1993) was an American political aide and businessman, best known for his service as White…"
+    },
+    "JU8Ff3DSCn_db0K7-P-Op": {
+      "ok": true,
+      "title": "sub",
+      "wikiTitle": "Substellar object",
+      "url": "https://en.wikipedia.org/wiki/Substellar_object",
+      "extract": "A substellar object, sometimes called a substar, is an astronomical object, the mass of which is smaller than the smallest mass at which hydrogen fusion can be sustained (approximately 0.08 solar masses). This definition includes brown dwarfs, sub-brown dwarfs, and former stars similar to EF Eridani B, and can also include objects of planetary mass, regardless of their formation mechanism and whether or not they are associated with a primary star.",
+      "keyTerms": [
+        "sub",
+        "mass",
+        "dwarfs",
+        "eridani",
+        "object",
+        "approximately",
+        "associated",
+        "astronomical"
+      ],
+      "ptHook": "Em SI, “sub” não é só rótulo no mapa — ancore no conceito: A substellar object, sometimes called a substar, is an astronomical object, the mass of which is smaller than the smallest mass at which hydrogen fusion can…"
+    },
+    "cBKw3jiAvdXVwUryV1aJl": {
+      "ok": true,
+      "title": "br",
+      "wikiTitle": "Brihtmær",
+      "url": "https://en.wikipedia.org/wiki/Brihtm%C3%A6r",
+      "extract": "Brihtmær (died 1039) was a medieval Bishop of Lichfield.\nBrihtmær was consecrated sometime before about 1026 and died in 1039. He was appointed by Cnut the Great, king of England, and nothing is known of why he was chosen or of his background.",
+      "keyTerms": [
+        "brihtm",
+        "bishop",
+        "cnut",
+        "died",
+        "england",
+        "great",
+        "lichfield",
+        "appointed"
+      ],
+      "ptHook": "Em SI, “br” não é só rótulo no mapa — ancore no conceito: Brihtmær (died 1039) was a medieval Bishop of Lichfield."
+    },
+    "o1rSXBsjhD-sN0FdOK_dm": {
+      "ok": true,
+      "title": "sup",
+      "wikiTitle": "Télécom Paris",
+      "url": "https://en.wikipedia.org/wiki/T%C3%A9l%C3%A9com_Paris",
+      "extract": "Télécom Paris is an engineering grande école located in Palaiseau, France. It is a member of the Polytechnic Institute of Paris and the Institut Mines-Télécom. In 2021, it was the sixth highest ranked French university in THE World University Rankings, and the 7th best small university worldwide.\nIn the QS Ranking, Télécom Paris is the 64th best university worldwide in engineering. \nIn 1991, Télécom Paris and the EPFL established a school named EURECOM located in Sophia-Antipolis. Students can be admitted either in Palaiseau or in Sophia-Antipolis.",
+      "keyTerms": [
+        "sup",
+        "paris",
+        "university",
+        "com",
+        "palaiseau",
+        "sophia-antipolis",
+        "best",
+        "engineering"
+      ],
+      "ptHook": "Em SI, “sup” não é só rótulo no mapa — ancore no conceito: Télécom Paris is an engineering grande école located in Palaiseau, France."
+    },
+    "-2BvwJsqa5K8Tb8oSDUC8": {
+      "ok": true,
+      "title": "pre",
+      "wikiTitle": "Martín Prechtel",
+      "url": "https://en.wikipedia.org/wiki/Mart%C3%ADn_Prechtel",
+      "extract": "Martín Prechtel is an American author and educator. \nFrom New Mexico, he traveled to Guatemala in 1970. There he moved into a Tz'utujil community near Lake Atitlán. He learned their Mayan language and studied with a shaman.\nHe settled into village life, married a Tz'utujil woman and had a family with her. During the extended Guatemalan civil war, Prechtel and his family fled to the United States for safety. The couple separated, and their two sons joined their father in the United States.\nHe began teaching, based on his understanding of Maya spirituality and contributed to workshops sponsored by poet Robert Bly, a leader in  the Men's Movement. Prechtel has published several nonfiction books drawing from his time in Santiago Atitlán, Guatemala; the first was published in 1998, and the most recent in 2015. Prechtel moved back to New Mexico near Ojo Caliente, where he operates a school. He also lectures and gives workshops on spirituality.",
+      "keyTerms": [
+        "pre",
+        "prechtel",
+        "atitl",
+        "guatemala",
+        "mexico",
+        "new",
+        "states",
+        "united"
+      ],
+      "ptHook": "Em SI, “pre” não é só rótulo no mapa — ancore no conceito: Martín Prechtel is an American author and educator."
+    },
+    "wmAps9IeAvOxcqBqgUAXN": {
+      "ok": true,
+      "title": "Links",
+      "wikiTitle": "Links Hotel, West Runton",
+      "url": "https://en.wikipedia.org/wiki/Links_Hotel,_West_Runton",
+      "extract": "The Links Hotel is a 3-star hotel built in the Victorian era, located in the English seaside village of West Runton in the county of Norfolk, United Kingdom.",
+      "keyTerms": [
+        "links",
+        "hotel",
+        "english",
+        "kingdom",
+        "norfolk",
+        "runton",
+        "united",
+        "victorian"
+      ],
+      "ptHook": "Em SI, “Links” não é só rótulo no mapa — ancore no conceito: The Links Hotel is a 3-star hotel built in the Victorian era, located in the English seaside village of West Runton in the county of Norfolk, United Kingdom."
+    },
+    "ksKI4TDz4_9IcmNORczWo": {
+      "ok": false,
+      "title": "Textual Tags"
+    },
+    "ihP3FIRMr8iQTdOja_CxV": {
+      "ok": true,
+      "title": "div",
+      "wikiTitle": "Deterministic finite automaton",
+      "url": "https://en.wikipedia.org/wiki/Deterministic_finite_automaton",
+      "extract": "In the theory of computation, a branch of theoretical computer science, a deterministic finite automaton (DFA) is a finite-state machine that accepts or rejects a given string of symbols, by running through a state sequence uniquely determined by the string. Deterministic refers to the uniqueness of the computation run. It is also known as a deterministic finite acceptor (DFA), deterministic finite-state machine (DFSM), or deterministic finite-state automaton (DFSA). In search of the simplest models to capture finite-state machines, Warren McCulloch and Walter Pitts were among the first researchers to introduce a concept similar to finite automata in 1943.\nThe figure illustrates a deterministic finite automaton using a state diagram. In this example automaton, there are three states: S0, S1, and S2 (denoted graphically by circles). The automaton takes a finite sequence of 0s and 1s as input. For each state, there is a transition arrow leading out to a next state for both 0 and 1. Upon reading a symbol, a DFA jumps deterministically from one state to another by following the transition arrow. For example, if the automaton is currently in state S0 and the current input symbol is 1, t",
+      "keyTerms": [
+        "div",
+        "deterministic",
+        "automaton",
+        "dfa",
+        "state",
+        "finite",
+        "finite-state",
+        "arrow"
+      ],
+      "ptHook": "Em SI, “div” não é só rótulo no mapa — ancore no conceito: In the theory of computation, a branch of theoretical computer science, a deterministic finite automaton (DFA) is a finite-state machine that accepts or…"
+    },
+    "f7-umBvAzDZxHtHgJMCj6": {
+      "ok": false,
+      "title": "span"
+    },
+    "Wu3oW_gnjKTYV8QJHdNxi": {
+      "ok": false,
+      "title": "Grouping text"
+    },
+    "PikSDs0EZ93RauZc_GDEw": {
+      "ok": true,
+      "title": "id",
+      "wikiTitle": "ID",
+      "url": "https://en.wikipedia.org/wiki/ID",
+      "extract": "ID most often refers to:\n\nIdentity document, a document used to verify a person's identity\nIdentifier, a symbol which uniquely identifies an object or record\nID or its variants may also refer to:",
+      "keyTerms": [
+        "identity",
+        "document",
+        "identifier",
+        "identifies",
+        "its",
+        "object",
+        "person",
+        "record"
+      ],
+      "ptHook": "Em SI, “id” não é só rótulo no mapa — ancore no conceito: ID most often refers to: Identity document, a document used to verify a person's identity Identifier, a symbol which uniquely identifies an object or record…"
+    },
+    "GpaI2IDHDOZjyT3AZMbYD": {
+      "ok": true,
+      "title": "style",
+      "wikiTitle": "StyleHaul",
+      "url": "https://en.wikipedia.org/wiki/StyleHaul",
+      "extract": "StyleHaul, Inc. was an American advertising company. It gained recognition as an early pioneer of branded content and native advertising on digital platforms. The company was founded in 2011 by Stephanie Horbaczewski and operated as a portfolio company of RTL Group, which paid $127 million USD to acquire a controlling stake in the company in 2014.\nStyleHaul was known for its influencer and paid media campaigns for beauty brands and retailers such as Sephora, Maybelline, and Walgreens, as well as for its talent network, which included creators like Zoella, Ashley Tisdale, Chloe Lukasiak and Joey Graceffa.\nIn 2018, founder and CEO Stephanie Horbaczewski left the company in order to launch an artificial intelligence startup, Vody, alongside former StyleHaul Chief Technology Officer Jeremy Houghton. \nIn 2019, StyleHaul shuttered operations, which coincided with the arrest and guilty plea of Dennis Blieden, 29, a former StyleHaul executive and professional poker player who embezzled $22 million from the company to pay his poker debts, personal debts and bad investments in cryptocurrencies. Stylehaul's remaining talent moved to RTL's Divimove, a merger of their European MCNs.",
+      "keyTerms": [
+        "style",
+        "stylehaul",
+        "company",
+        "horbaczewski",
+        "rtl",
+        "stephanie",
+        "advertising",
+        "american"
+      ],
+      "ptHook": "Em SI, “style” não é só rótulo no mapa — ancore no conceito: StyleHaul, Inc."
+    },
+    "R0mDuO5V5NJI8Yupc_i8i": {
+      "ok": true,
+      "title": "class",
+      "wikiTitle": "Class",
+      "url": "https://en.wikipedia.org/wiki/Class",
+      "extract": "A class is generally a group or category defined by some classification.\nClass, Classes, or The Class may refer to:\n\nClass (taxonomy), a taxonomic rank\nClass (knowledge representation), a collection of individuals or objects\nClass (philosophy), an analytical concept used differently from such group phenomena as \"types\" or \"kinds\"\nClass (set theory), a collection of sets that can be unambiguously defined by a property that all its members share\nDrug class, various pharmacological, chemical, and legal classifications of biologically active compounds\nHazard class, a dangerous goods classification\nSocial class, the hierarchical arrangement of individuals in society, usually defined by wealth and occupation",
+      "keyTerms": [
+        "class",
+        "defined",
+        "classes",
+        "classification",
+        "collection",
+        "drug",
+        "group",
+        "hazard"
+      ],
+      "ptHook": "Em SI, “class” não é só rótulo no mapa — ancore no conceito: A class is generally a group or category defined by some classification."
+    },
+    "7iDMmYQ-2Q6hrrFnUgRuP": {
+      "ok": true,
+      "title": "Data Attributes",
+      "wikiTitle": "Data publishing",
+      "url": "https://en.wikipedia.org/wiki/Data_publishing",
+      "extract": "Data publishing (also data publication) is the act of releasing research data in published form for use by others. It is a practice consisting in preparing certain data or data set(s) for public use thus to make them available to everyone to use as they wish. \nThis practice is an integral part of the open science movement. \nThere is a large and multidisciplinary consensus on the benefits resulting from this practice.\nThe main goal is to elevate data to be first class research outputs. There are a number of initiatives underway as well as points of consensus and issues still in contention.\nThere are several distinct ways to make research data available, including: \n\npublishing data as supplemental material associated with a research article, typically with the data files hosted by the publisher of the article\nhosting data on a publicly available website, with files available for download\nhosting data in a repository that has been developed to support data publication, e.g. figshare, Dryad, Dataverse, Zenodo. A large number of general and specialty (such as by research topic) data repositories exist. For example, the UK Data Service enables users to deposit data collections and re-sh",
+      "keyTerms": [
+        "attributes",
+        "there",
+        "research",
+        "available",
+        "practice",
+        "article",
+        "consensus",
+        "dataverse"
+      ],
+      "ptHook": "Em SI, “Data Attributes” não é só rótulo no mapa — ancore no conceito: Data publishing (also data publication) is the act of releasing research data in published form for use by others."
+    },
+    "xgw2ux-2Poml1fjWxjFsu": {
+      "ok": false,
+      "title": "Standard attributes"
+    },
+    "ePOzN3Sh5tCYlAbsweWU0": {
+      "ok": true,
+      "title": "Ordered lists",
+      "wikiTitle": "Ordered list",
+      "url": "https://en.wikipedia.org/wiki/Ordered_list",
+      "extract": "The term ordered list can refer to:\n\nan ordered list (HTML)\na mathematical sequence\na mathematical tuple",
+      "keyTerms": [
+        "lists",
+        "html",
+        "list",
+        "mathematical",
+        "ordered",
+        "refer",
+        "sequence",
+        "term"
+      ],
+      "ptHook": "Em SI, “Ordered lists” não é só rótulo no mapa — ancore no conceito: The term ordered list can refer to: an ordered list (HTML) a mathematical sequence a mathematical tuple"
+    },
+    "pEcxDj3dSgAwxydwKWU7d": {
+      "ok": true,
+      "title": "Definition lists",
+      "wikiTitle": "HTML element",
+      "url": "https://en.wikipedia.org/wiki/HTML_element",
+      "extract": "An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include document, document fragment, interface, and attribute nodes). The first used version of HTML was written by Tim Berners-Lee in 1993 and there have since been many versions of HTML. The current de facto standard is governed by the industry group WHATWG and is known as the HTML Living Standard.\nAn HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add semantics and formatting to parts of a document (e.g., make text bold, organize it into paragraphs, lists, and tables, or embed hyperlinks and images). Each element can have HTML attributes specified. Elements can also have content, including other elements and text.",
+      "keyTerms": [
+        "lists",
+        "definition",
+        "html",
+        "document",
+        "elements",
+        "nodes",
+        "standard",
+        "text"
+      ],
+      "ptHook": "Em SI, “Definition lists” não é só rótulo no mapa — ancore no conceito: An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include…"
+    },
+    "LKn40uz56vYrPnLG3I-CY": {
+      "ok": true,
+      "title": "Unordered lists",
+      "wikiTitle": "HTML element",
+      "url": "https://en.wikipedia.org/wiki/HTML_element",
+      "extract": "An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include document, document fragment, interface, and attribute nodes). The first used version of HTML was written by Tim Berners-Lee in 1993 and there have since been many versions of HTML. The current de facto standard is governed by the industry group WHATWG and is known as the HTML Living Standard.\nAn HTML document is composed of a tree of simple HTML nodes, such as text nodes, and HTML elements, which add semantics and formatting to parts of a document (e.g., make text bold, organize it into paragraphs, lists, and tables, or embed hyperlinks and images). Each element can have HTML attributes specified. Elements can also have content, including other elements and text.",
+      "keyTerms": [
+        "lists",
+        "unordered",
+        "html",
+        "document",
+        "elements",
+        "nodes",
+        "standard",
+        "text"
+      ],
+      "ptHook": "Em SI, “Unordered lists” não é só rótulo no mapa — ancore no conceito: An HTML element is a type of HTML (HyperText Markup Language) document component, one of several types of HTML nodes (some common node types include…"
+    },
+    "wDBnbKni0SamOqNhnp87B": {
+      "ok": false,
+      "title": "Nested lists"
+    },
+    "B-Bv4aY_tGgWakyT8TgEe": {
+      "ok": true,
+      "title": "blockquote",
+      "wikiTitle": "Block quotation",
+      "url": "https://en.wikipedia.org/wiki/Block_quotation",
+      "extract": "A block quotation (also known as a long quotation or extract) is a quotation in a written document that is set off from the main text as a paragraph, or block of text, and typically distinguished visually using indentation and a different typeface or smaller size font. This is in contrast to setting it off with quotation marks in a run-in quote. Block quotations are used for long quotations. The Chicago Manual of Style recommends using a block quotation when extracted text is 100 words or more, or approximately six to eight lines in a typical manuscript.",
+      "keyTerms": [
+        "blockquote",
+        "block",
+        "quotation",
+        "text",
+        "chicago",
+        "long",
+        "manual",
+        "off"
+      ],
+      "ptHook": "Em SI, “blockquote” não é só rótulo no mapa — ancore no conceito: A block quotation (also known as a long quotation or extract) is a quotation in a written document that is set off from the main text as a paragraph, or…"
+    },
+    "PE_WoH4nbGAJSJT14Qli0": {
+      "ok": true,
+      "title": "cite",
+      "wikiTitle": "Citation",
+      "url": "https://en.wikipedia.org/wiki/Citation",
+      "extract": "A citation is an in-text indicator of a source related to the preceding text. More precisely, a citation is an abbreviated alphanumeric expression embedded in the body of an intellectual work that denotes a reference, an entry in the reference list, a bibliographic section of the work, for the purpose of acknowledging the relevance of the works of others to the topic of discussion at the spot where the citation appears. Each reference in the reference list contains the author and publication details.\nCitations have several important purposes. While their uses for upholding intellectual honesty and bolstering claims are typically foregrounded in teaching materials and style guides (e.g.,), correct attribution of insights to previous sources is just one of these purposes. Linguistic analysis of citation practices has indicated that they also serve critical roles in orchestrating the state of knowledge on a particular topic, identifying gaps in the existing knowledge that should be filled or describing areas where inquiries should be continued or replicated. Citation has also been identified as a critical means by which researchers establish stance: aligning themselves with or against",
+      "keyTerms": [
+        "cite",
+        "citation",
+        "reference",
+        "citations",
+        "critical",
+        "has",
+        "intellectual",
+        "knowledge"
+      ],
+      "ptHook": "Em SI, “cite” não é só rótulo no mapa — ancore no conceito: A citation is an in-text indicator of a source related to the preceding text."
+    },
+    "Xprekf2SY1fevcR2P5gRw": {
+      "ok": true,
+      "title": "q",
+      "wikiTitle": "Q",
+      "url": "https://en.wikipedia.org/wiki/Q",
+      "extract": "Q (minuscule: q) is the seventeenth letter of the Latin alphabet, used in the modern English alphabet, the alphabets of other western European languages and others worldwide. Its name in English is pronounced  , most commonly spelled cue, but also kew, kue, and que.",
+      "keyTerms": [
+        "english",
+        "alphabet",
+        "european",
+        "its",
+        "latin",
+        "alphabets",
+        "but",
+        "commonly"
+      ],
+      "ptHook": "Em SI, “q” não é só rótulo no mapa — ancore no conceito: Q (minuscule: q) is the seventeenth letter of the Latin alphabet, used in the modern English alphabet, the alphabets of other western European languages and…"
+    },
+    "jfC0Og9340AK7b3Fhp4WI": {
+      "ok": true,
+      "title": "dfn",
+      "wikiTitle": "Lena Dunham",
+      "url": "https://en.wikipedia.org/wiki/Lena_Dunham",
+      "extract": "Lena Dunham (; born May 13, 1986) is an American writer, director, actress, and producer. She is the creator, writer, and star of the HBO television series Girls (2012–2017), for which she received several Emmy Award nominations and two Golden Globe Awards. Dunham also directed several episodes of Girls and became the first woman to win the Directors Guild of America Award for Outstanding Directing – Comedy Series. She started her career writing, directing, and starring in her semi-autobiographical independent film Tiny Furniture (2010), for which she won an Independent Spirit Award for Best First Screenplay. She has since written and directed the 2022 films Sharp Stick and Catherine Called Birdy. In 2025, she created the Netflix series Too Much starring Megan Stalter.\nIn 2013, Dunham was included in the annual Time 100 list of the most influential people in the world. In 2014, Dunham released her first book, Not That Kind of Girl: A Young Woman Tells You What She's \"Learned\". In 2015, along with Girls showrunner Jenni Konner, Dunham created the publication Lenny Letter, a feminist online newsletter. The publication ran for three years before its discontinuation in late 2018. Her s",
+      "keyTerms": [
+        "dfn",
+        "she",
+        "dunham",
+        "award",
+        "girls",
+        "her",
+        "first",
+        "series"
+      ],
+      "ptHook": "Em SI, “dfn” não é só rótulo no mapa — ancore no conceito: Lena Dunham (; born May 13, 1986) is an American writer, director, actress, and producer."
+    },
+    "aeovzlUV4oWwZCMcAoRVC": {
+      "ok": true,
+      "title": "abbr",
+      "wikiTitle": "Abbreviation",
+      "url": "https://en.wikipedia.org/wiki/Abbreviation",
+      "extract": "An abbreviation (from Latin  brevis 'short') is a shortened form of a word or phrase, by any method including shortening, contraction, initialism (which includes acronym), or crasis. An abbreviation may be a shortened form of a word, usually ended with a trailing full stop (period). For example, the term etc. is the usual abbreviation for the Latin phrase et cetera.",
+      "keyTerms": [
+        "abbr",
+        "latin",
+        "abbreviation",
+        "form",
+        "phrase",
+        "shortened",
+        "word",
+        "acronym"
+      ],
+      "ptHook": "Em SI, “abbr” não é só rótulo no mapa — ancore no conceito: An abbreviation (from Latin brevis 'short') is a shortened form of a word or phrase, by any method including shortening, contraction, initialism (which…"
+    },
+    "PGKWhfXEd3Iv0AIhL7y4_": {
+      "ok": true,
+      "title": "address",
+      "wikiTitle": "Address",
+      "url": "https://en.wikipedia.org/wiki/Address",
+      "extract": "An address is a collection of information, presented in a mostly fixed format, used to give the location of a building, apartment, or other structure or a plot of land, generally using political boundaries and street names as references, along with other identifiers such as house or apartment numbers and organization name. Some addresses also contain special codes, such as a postal code, to make identification easier and aid in the routing of mail.\nAddresses provide a means of physically locating a building.  They are used in identifying buildings as the end points of a postal system and as parameters in statistics collection, especially in census-taking and the insurance industry. Address formats are different in different places, and unlike latitude and longitude coordinates, there is no simple mapping from an address to a location.",
+      "keyTerms": [
+        "address",
+        "addresses",
+        "apartment",
+        "building",
+        "collection",
+        "different",
+        "location",
+        "postal"
+      ],
+      "ptHook": "Em SI, “address” não é só rótulo no mapa — ancore no conceito: An address is a collection of information, presented in a mostly fixed format, used to give the location of a building, apartment, or other structure or a…"
+    },
+    "v3Uf4LTfCbyasNJ-2Vfj9": {
+      "ok": true,
+      "title": "del",
+      "wikiTitle": "Del",
+      "url": "https://en.wikipedia.org/wiki/Del",
+      "extract": "Del, or nabla, is an operator used in mathematics (particularly in vector calculus) as a vector differential operator, usually represented by ∇ (the nabla symbol). When applied to a function defined on a one-dimensional domain, it denotes the standard derivative of the function as defined in calculus. When applied to a field (a function defined on a multi-dimensional domain), it may denote any one of three operations depending on the way it is applied: the gradient or (locally) steepest slope of a scalar field (or sometimes of a vector field, as in the Navier–Stokes equations); the divergence of a vector field; or the curl (rotation) of a vector field.\nDel is a very convenient mathematical notation for those three operations (gradient, divergence, and curl) that makes many equations easier to write and remember. The del symbol (or nabla) can be formally defined as a vector operator whose components are the corresponding partial derivative operators. As a vector operator, it can act on scalar and vector fields in three different ways, giving rise to three different differential operations: first, it can act on scalar fields by a formal scalar multiplication—to give a vector field ca",
+      "keyTerms": [
+        "del",
+        "vector",
+        "field",
+        "defined",
+        "operator",
+        "scalar",
+        "three",
+        "applied"
+      ],
+      "ptHook": "Em SI, “del” não é só rótulo no mapa — ancore no conceito: Del, or nabla, is an operator used in mathematics (particularly in vector calculus) as a vector differential operator, usually represented by ∇ (the nabla…"
+    },
+    "Hx8mfbfkvRrBqLypE_NL3": {
+      "ok": true,
+      "title": "s",
+      "wikiTitle": "S",
+      "url": "https://en.wikipedia.org/wiki/S",
+      "extract": "S (minuscule: s) is the nineteenth letter of the Latin alphabet, used in the English alphabet, the alphabets of other western European languages and other Latin alphabets worldwide. Its name in English is ess (pronounced  ), plural esses.",
+      "keyTerms": [
+        "english",
+        "latin",
+        "alphabet",
+        "alphabets",
+        "european",
+        "its",
+        "ess",
+        "esses"
+      ],
+      "ptHook": "Em SI, “s” não é só rótulo no mapa — ancore no conceito: S (minuscule: s) is the nineteenth letter of the Latin alphabet, used in the English alphabet, the alphabets of other western European languages and other…"
+    },
+    "G_hZBbIGOLn1-sh1jROL3": {
+      "ok": true,
+      "title": "ins",
+      "wikiTitle": "INS Himgiri (2020)",
+      "url": "https://en.wikipedia.org/wiki/INS_Himgiri_(2020)",
+      "extract": "INS Himgiri is the second ship of the Nilgiri-class stealth guided-missile frigates operated by the Indian Navy. She was built by Garden Reach Shipbuilders and Engineers and entered service on 26 August 2025 along with her sister ship, INS Udaygiri.\nShe is the second vessel to be so named following one of the former vessel belonging to Nilgiri-class frigate which served the Navy between 1974 and 2005.",
+      "keyTerms": [
+        "ins",
+        "navy",
+        "nilgiri-class",
+        "she",
+        "august",
+        "engineers",
+        "garden",
+        "himgiri"
+      ],
+      "ptHook": "Em SI, “ins” não é só rótulo no mapa — ancore no conceito: INS Himgiri is the second ship of the Nilgiri-class stealth guided-missile frigates operated by the Indian Navy."
+    },
+    "0AF0Xs2nWVZav9t5Eh9NX": {
+      "ok": false,
+      "title": "header"
+    },
+    "99wo0cNHe0sU63_aDBrxY": {
+      "ok": true,
+      "title": "article",
+      "wikiTitle": "Article",
+      "url": "https://en.wikipedia.org/wiki/Article",
+      "extract": "Article often refers to:\n\nArticle (grammar), a grammatical element used to indicate definiteness or indefiniteness\nArticle (publishing), a piece of nonfictional prose that is an independent part of a publication\nArticle(s) may also refer to:",
+      "keyTerms": [
+        "article",
+        "definiteness",
+        "element",
+        "grammar",
+        "grammatical",
+        "indefiniteness",
+        "independent",
+        "indicate"
+      ],
+      "ptHook": "Em SI, “article” não é só rótulo no mapa — ancore no conceito: Article often refers to: Article (grammar), a grammatical element used to indicate definiteness or indefiniteness Article (publishing), a piece of…"
+    },
+    "4uKQubirOgXz9ZvfR9cWa": {
+      "ok": true,
+      "title": "nav",
+      "wikiTitle": "Naphthalene",
+      "url": "https://en.wikipedia.org/wiki/Naphthalene",
+      "extract": "Naphthalene is an organic compound with the chemical formula C10H8. It is a white crystalline solid with a characteristic odor that is detectable at concentrations as low as 0.08 ppm. As an aromatic hydrocarbon, naphthalene's structure consists of a fused pair of benzene rings, making it a simple and rather symmetrical polycyclic aromatic hydrocarbon (PAH). It is the main ingredient of traditional mothballs.",
+      "keyTerms": [
+        "nav",
+        "naphthalene",
+        "aromatic",
+        "c10h8",
+        "hydrocarbon",
+        "pah",
+        "benzene",
+        "characteristic"
+      ],
+      "ptHook": "Em SI, “nav” não é só rótulo no mapa — ancore no conceito: Naphthalene is an organic compound with the chemical formula C10H8."
+    },
+    "VahoGEC6I3jX1916MsmUY": {
+      "ok": true,
+      "title": "aside",
+      "wikiTitle": "Aside",
+      "url": "https://en.wikipedia.org/wiki/Aside",
+      "extract": "An aside is a dramatic device in which a character speaks to the audience. By convention, the audience is to realize that the character's speech is unheard by the other characters on stage. It may be addressed to the audience expressly (in character or out) or represent an unspoken thought. An aside is usually a brief comment rather than a speech, such as a monologue or soliloquy. \nThe aside was used by Ian Richardson's character Francis Urquhart in the 1990 BBC mini-series House of Cards, as well as by Kevin Spacey's character Frank Underwood in the 2013 Netflix original series of the same name. It can be used to explain the often complex politics on the show, describe what the character's plans/emotions are or simply for humorous effect.\nIt was also used by Michaela Coel's character Tracey in the Channel 4 comedy series Chewing Gum; and by the titular character in Fleabag, written and played by Phoebe Waller-Bridge.",
+      "keyTerms": [
+        "aside",
+        "character",
+        "audience",
+        "bbc",
+        "cards",
+        "channel",
+        "chewing",
+        "coel"
+      ],
+      "ptHook": "Em SI, “aside” não é só rótulo no mapa — ancore no conceito: An aside is a dramatic device in which a character speaks to the audience."
+    },
+    "InNY2DPYlnZaeBG9X_sMI": {
+      "ok": true,
+      "title": "main",
+      "wikiTitle": "Main Atal Hoon",
+      "url": "https://en.wikipedia.org/wiki/Main_Atal_Hoon",
+      "extract": "Main Atal Hoon is a 2024 Indian Hindi-language biographical political drama film directed by Ravi Jadhav and produced by Vinod Bhanushali, Sandeep Singh and Kamlesh Bhanushali under the banner Bhanushali Studios Limited and Legend Studios. It stars Pankaj Tripathi in the lead role. The film follows the life of Atal Bihari Vajpayee, who served as the Prime Minister of India from 1998 to 2004, highlighting Vajpayee's role in leading India during the Kargil War with Pakistan and Pokhran nuclear tests.\nThe film was theatrically released in India on 19 January 2024 and was a box-office bomb.",
+      "keyTerms": [
+        "main",
+        "bhanushali",
+        "india",
+        "atal",
+        "studios",
+        "vajpayee",
+        "film",
+        "bihari"
+      ],
+      "ptHook": "Em SI, “main” não é só rótulo no mapa — ancore no conceito: Main Atal Hoon is a 2024 Indian Hindi-language biographical political drama film directed by Ravi Jadhav and produced by Vinod Bhanushali, Sandeep Singh and…"
+    },
+    "rjE1yjFZ6KBWXgXDRIZc1": {
+      "ok": true,
+      "title": "footer",
+      "wikiTitle": "Filter (software)",
+      "url": "https://en.wikipedia.org/wiki/Filter_(software)",
+      "extract": "A filter is a computer program or subroutine to process a stream, producing another stream. While a single filter can be used individually, they are frequently strung together to form a pipeline.\nSome operating systems such as Unix are rich with filter programs. Windows 7 and later are also rich with filters, as they include Windows PowerShell. In comparison, however, few filters are built into cmd.exe (the original command-line interface of Windows), most of which have significant enhancements relative to the similar filter commands that were available in MS-DOS. OS X includes filters from its underlying Unix base but also has Automator, which allows filters (known as \"Actions\") to be strung together to form a pipeline.",
+      "keyTerms": [
+        "footer",
+        "windows",
+        "filter",
+        "filters",
+        "unix",
+        "actions",
+        "automator",
+        "form"
+      ],
+      "ptHook": "Em SI, “footer” não é só rótulo no mapa — ancore no conceito: A filter is a computer program or subroutine to process a stream, producing another stream."
+    },
+    "1WvHjkclwT-LUGdeuygzV": {
+      "ok": true,
+      "title": "section",
+      "wikiTitle": "Section (category theory)",
+      "url": "https://en.wikipedia.org/wiki/Section_(category_theory)",
+      "extract": "In category theory, a branch of mathematics, a section is a right inverse of some morphism. Dually, a retraction is a left inverse of some morphism.\nIn other words, if f:X→Y and g:Y→X are morphisms whose composition f∘g:Y→Y is the identity morphism on Y, then g is a section of f, and f is a retraction of g.\nEvery section is a monomorphism (every morphism with a left inverse is left-cancellative), and every retraction is an epimorphism (every morphism with a right inverse is right-cancellative).\nIf there exists a section from Y to X, then we say that Y is a retract of X.\nIn algebra, sections are also called split monomorphisms and retractions are also called split epimorphisms. In an abelian category, if f:X→Y is a split epimorphism with split monomorphism g:Y→X, then X is isomorphic to the direct sum of Y and the kernel of f. The synonym coretraction for section is sometimes seen in the literature, although rarely in recent work.",
+      "keyTerms": [
+        "section",
+        "every",
+        "morphism",
+        "inverse",
+        "split",
+        "retraction",
+        "category",
+        "dually"
+      ],
+      "ptHook": "Em SI, “section” não é só rótulo no mapa — ancore no conceito: In category theory, a branch of mathematics, a section is a right inverse of some morphism."
+    },
+    "ievbuvgPKo261hM-9F117": {
+      "ok": false,
+      "title": "Inline CSS"
+    },
+    "PhC4amuHcgxujOJisNsIr": {
+      "ok": true,
+      "title": "External CSS",
+      "wikiTitle": "External cardinal",
+      "url": "https://en.wikipedia.org/wiki/External_cardinal",
+      "extract": "In the category of the members of the College of Cardinals in the central Middle Ages (11th to 13th century), an external cardinal (as opposed to a \"curial cardinal\") was a cardinal of the Holy Roman Church who was not a member of the Roman Curia, being either the bishop of a non-suburbicarian diocese or the abbot of an abbey not in Rome. In the wider sense, it may also concern cardinals who were appointed to the external episcopal sees and resigned their memberships in the College of Cardinals with this appointment. The term can be used also of cardinals who were generally curial cardinals, but for some time exercised the posts of administrators or prelates of the external churches.\nToday, the great majority of the cardinals are archbishops of the main metropolitan dioceses of the world and reside in their countries. Apart from the exclusive right of the election of the new pope, their dignity is purely honorific. However, originally the College of Cardinals was simply a college of the clergy of the City of Rome, constituted of the bishops of the seven dioceses (called suburbicarian sees) bordering the diocese of Rome (cardinal-bishops), priests of the parochial churches of Rome (",
+      "keyTerms": [
+        "css",
+        "cardinals",
+        "rome",
+        "college",
+        "roman",
+        "cardinal",
+        "external",
+        "who"
+      ],
+      "ptHook": "Em SI, “External CSS” não é só rótulo no mapa — ancore no conceito: In the category of the members of the College of Cardinals in the central Middle Ages (11th to 13th century), an external cardinal (as opposed to a \"curial…"
+    },
+    "1uhThwxjHgXPu_i1__1eE": {
+      "ok": false,
+      "title": "Internal CSS"
+    },
+    "YHoag7UR40OeIVUjfhQg_": {
+      "ok": true,
+      "title": "Accessibility",
+      "wikiTitle": "Web accessibility",
+      "url": "https://en.wikipedia.org/wiki/Web_accessibility",
+      "extract": "Web accessibility, or eAccessibility, is the inclusive practice of ensuring there are no barriers that prevent interaction with, or access to, websites on the World Wide Web by people with disabilities, including both physical and mental disabilities. Through the curb cut effect, it also benefits people with situational disabilities and those with socio-economic restrictions on bandwidth and speed. When sites are correctly designed, developed and edited, more users have equal access to information and functionality.\nFor example, when a site is coded with semantically meaningful HTML, with textual equivalents provided for images and with links named meaningfully, this helps blind users using text-to-speech software or text-to-Braille hardware. When text and images are large or enlargeable, it is easier for users with poor sight to read and understand the content. When links are underlined (or otherwise differentiated) as well as colored, this ensures that color blind users will be able to notice them. When clickable links and areas are large, this helps users who cannot control a mouse with precision. When pages are not coded in a way that hinders navigation by means of the keyboard",
+      "keyTerms": [
+        "accessibility",
+        "users",
+        "web",
+        "disabilities",
+        "links",
+        "access",
+        "blind",
+        "coded"
+      ],
+      "ptHook": "Em SI, “Accessibility” não é só rótulo no mapa — ancore no conceito: Web accessibility, or eAccessibility, is the inclusive practice of ensuring there are no barriers that prevent interaction with, or access to, websites on…"
+    },
+    "yEl77JIN5-ixN5Ay247qp": {
+      "ok": true,
+      "title": "Basics of SEO",
+      "wikiTitle": "Basics of Sikhi",
+      "url": "https://en.wikipedia.org/wiki/Basics_of_Sikhi",
+      "extract": "Basics of Sikhi (BoS) is a Sikh educational initiative and charity founded in the United Kingdom by Jagraj Singh in 2012. It aims to promote understanding of Sikh teachings and philosophy through engaging resources and community outreach. As of 2021, the organization's YouTube channel had produced 2,500 videos and had over 170,000 subscribers, with content being produced in up to eighteen different languages.\nBased in the United Kingdom, it focuses on providing clear, accessible information about Sikhism's core beliefs, practices and values. Basics of Sikhi have been accredited as being influential in the revival of young Sikhs across the globe in returning to their faith.\nBoS has online resources about the Sikh religion in English, Punjabi, Spanish, Chinese, Russian, Hindi and French.",
+      "keyTerms": [
+        "seo",
+        "sikh",
+        "basics",
+        "bos",
+        "kingdom",
+        "sikhi",
+        "united",
+        "based"
+      ],
+      "ptHook": "Em SI, “Basics of SEO” não é só rótulo no mapa — ancore no conceito: Basics of Sikhi (BoS) is a Sikh educational initiative and charity founded in the United Kingdom by Jagraj Singh in 2012."
+    },
+    "b83npHc-R9M03hEGzA9Ha": {
+      "ok": true,
+      "title": "HTML",
+      "wikiTitle": "Microsoft Compiled HTML Help",
+      "url": "https://en.wikipedia.org/wiki/Microsoft_Compiled_HTML_Help",
+      "extract": "Microsoft Compiled HTML Help (CHM) is a Microsoft proprietary online help format, consisting of a collection of HTML pages, an index and other navigation tools. The files are compressed and deployed in a binary format with the extension .CHM. The format was intended to succeed Microsoft WinHelp.\nAlthough the format was designed by Microsoft, it has been successfully reverse-engineered and is now supported by many document viewers.",
+      "keyTerms": [
+        "html",
+        "microsoft",
+        "chm",
+        "format",
+        "help",
+        "although",
+        "compiled",
+        "winhelp"
+      ],
+      "ptHook": "Em SI, “HTML” não é só rótulo no mapa — ancore no conceito: Microsoft Compiled HTML Help (CHM) is a Microsoft proprietary online help format, consisting of a collection of HTML pages, an index and other navigation tools."
+    },
+    "fX71CXA26cUxY5WX_zABi": {
+      "ok": true,
+      "title": "CSS",
+      "wikiTitle": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS",
+      "extract": "Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document written in a markup language, such as HTML or XML (including XML dialects such as SVG, MathML, or XHTML). CSS is a cornerstone technology of the World Wide Web, alongside HTML and JavaScript.\nCSS is designed to enable the separation of content and presentation, including layout, colors, and fonts. This separation can improve content accessibility, since the content can be written without concern for its presentation; provide more flexibility and control in the specification of presentation characteristics; enable multiple web pages to share formatting by specifying the relevant CSS in a separate .css file, which reduces complexity and repetition in the structural content; and enable the .css file to be cached to improve the page load speed between the pages that share the file and its formatting.\nSeparation of formatting and content also makes it feasible to present the same markup page in different styles for different rendering methods, such as on-screen, in print, by voice (via speech-based browser or screen reader), and on Braille-based tactile devices. CSS also",
+      "keyTerms": [
+        "css",
+        "content",
+        "html",
+        "presentation",
+        "separation",
+        "xml",
+        "enable",
+        "file"
+      ],
+      "ptHook": "Em SI, “CSS” não é só rótulo no mapa — ancore no conceito: Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document written in a markup language, such as…"
+    },
+    "F-9uI39S9oYVGA8hi7aZI": {
+      "ok": true,
+      "title": "JavaScript",
+      "wikiTitle": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript",
+      "extract": "JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS. Created by Brendan Eich in 1995, it is maintained by Ecma International's TC39 technical committee, with related Web APIs maintained by W3C and WHATWG. In 2025, JavaScript was the most widely used programming language on GitHub.\nWeb browsers have a dedicated JavaScript engine that executes the client code. These engines are also utilized in some servers and a variety of apps. The most popular runtime system for non-browser usage is Node.js.\nJavaScript is a high-level, often just-in-time–compiled language that conforms to the ECMAScript standard. It has dynamic typing, prototype-based object-orientation, and first-class functions. It is multi-paradigm, supporting event-driven, functional, and imperative programming styles. It has application programming interfaces (APIs) for working with text, dates, regular expressions, standard data structures, and the Document Object Model (DOM).\nThe ECMAScript standard does not include any input/output (I/O), such as networking, storage, or graphics facilities. In practice, the web browser or other runtime system provides JavaScript APIs for I/O.\nAl",
+      "keyTerms": [
+        "javascript",
+        "web",
+        "apis",
+        "ecmascript",
+        "programming",
+        "language",
+        "standard",
+        "brendan"
+      ],
+      "ptHook": "Em SI, “JavaScript” não é só rótulo no mapa — ancore no conceito: JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS."
+    },
+    "Ego3XwBDgqlXOj6jSNvpy": {
+      "ok": true,
+      "title": "HTML Entities",
+      "wikiTitle": "Character encodings in HTML",
+      "url": "https://en.wikipedia.org/wiki/Character_encodings_in_HTML",
+      "extract": "While Hypertext Markup Language (HTML) has been in use since 1991, HTML 4.0 from December 1997 was the first standardized version where international characters were given reasonably complete treatment. When an HTML document includes special characters outside the range of seven-bit ASCII, two goals are worth considering: the information's integrity, and universal browser display.\nIn version 5.3 of the now retired W3C specification, and the current Living Standard published by WHATWG, the only valid encoding is UTF-8.",
+      "keyTerms": [
+        "entities",
+        "html",
+        "ascii",
+        "characters",
+        "december",
+        "hypertext",
+        "language",
+        "living"
+      ],
+      "ptHook": "Em SI, “HTML Entities” não é só rótulo no mapa — ancore no conceito: While Hypertext Markup Language (HTML) has been in use since 1991, HTML 4.0 from December 1997 was the first standardized version where international…"
+    },
+    "94HB2gvHgcEIeFQTlbVDu": {
+      "ok": true,
+      "title": "Images",
+      "wikiTitle": "Image",
+      "url": "https://en.wikipedia.org/wiki/Image",
+      "extract": "An image or picture is a visual representation. An image can be two-dimensional, such as a drawing, painting, or photograph, or three-dimensional, such as a carving or sculpture. Images may be displayed through other media, including a projection on a surface, activation of electronic signals, or digital displays; they can also be reproduced through mechanical means, such as photography, printmaking, or photocopying. Images can also be animated through digital or physical processes.\nIn the context of signal processing, an image is a distributed amplitude of color(s). In optics, the term image (or optical image) refers specifically to the reproduction of an object formed by light waves coming from the object.\nA volatile image exists or is perceived only for a short period. This may be a reflection of an object by a mirror, a projection of a camera obscura, or a scene displayed on a cathode-ray tube. A fixed image, also called a hard copy, is one that has been recorded on a material object, such as paper or textile.\nA mental image exists in an individual's mind as something one remembers or imagines. The subject of an image does not need to be real; it may be an abstract concept such",
+      "keyTerms": [
+        "images",
+        "image",
+        "object",
+        "digital",
+        "displayed",
+        "exists",
+        "projection",
+        "abstract"
+      ],
+      "ptHook": "Em SI, “Images” não é só rótulo no mapa — ancore no conceito: An image or picture is a visual representation."
+    },
+    "mWc4HuNQACXGpJjEPa79j": {
+      "ok": true,
+      "title": "Video",
+      "wikiTitle": "Video",
+      "url": "https://en.wikipedia.org/wiki/Video",
+      "extract": "Video is an electronic medium used for the recording, copying, playback, transmitting, and display of moving visual images and pictures, with or without accompanying audio. Video technology was initially developed for live transmission and later expanded to include recording and storage through analog formats such as magnetic tape. Since the late 20th century, digital video has become the dominant form, enabling efficient compression, storage, editing, and distribution across broadcast television, physical media, and internet-based platforms. Advances in digital imaging, compression standards, and network infrastructure have significantly influenced media production, communication, entertainment, education, and information dissemination worldwide.\nVideo systems vary in display resolution, aspect ratio, refresh rate, color reproduction, and other qualities. Both analog and digital video can be carried on a variety of media, including radio, magnetic tape, optical discs, computer files, and network streaming.",
+      "keyTerms": [
+        "video",
+        "digital",
+        "media",
+        "advances",
+        "analog",
+        "compression",
+        "display",
+        "magnetic"
+      ],
+      "ptHook": "Em SI, “Video” não é só rótulo no mapa — ancore no conceito: Video is an electronic medium used for the recording, copying, playback, transmitting, and display of moving visual images and pictures, with or without…"
+    },
+    "k8FZPxFcDPVnXBONWUhME": {
+      "ok": true,
+      "title": "Audio",
+      "wikiTitle": "Audio",
+      "url": "https://en.wikipedia.org/wiki/Audio",
+      "extract": "Audio most commonly refers to sound, as it is transmitted in signal form. It may also refer to:",
+      "keyTerms": [
+        "audio",
+        "commonly",
+        "form",
+        "refer",
+        "refers",
+        "signal",
+        "sound",
+        "transmitted"
+      ],
+      "ptHook": "Em SI, “Audio” não é só rótulo no mapa — ancore no conceito: Audio most commonly refers to sound, as it is transmitted in signal form."
+    },
+    "W0pWVr4cdxSan9Ceu5t7i": {
+      "ok": false,
+      "title": "iframe"
+    },
+    "oHbzYpFInyr5aKCe-NWkC": {
+      "ok": false,
+      "title": "Lists and Types"
+    },
+    "3P9p18a9EjbjjMtzpoVRN": {
+      "ok": true,
+      "title": "Table Tag",
+      "wikiTitle": "Table tennis",
+      "url": "https://en.wikipedia.org/wiki/Table_tennis",
+      "extract": "Table tennis (also known as ping-pong) is a racket sport derived from tennis but distinguished by its playing surface being atop a stationary table, rather than the court on which players stand. Either individually or in teams of two, players take alternating turns returning a light, hollow ball over the table's net onto the opposing half of the court using small rackets until they fail to do so, which then results in a point for the opponent. Play is fast, requiring quick-fired reactions and constant attention, and is characterized by an emphasis on spin, which can affect the ball's trajectory more than in other ball sports.\nOwed to its small minimum playing area, its ability to be played indoors in all climates, and relative accessibility of equipment, table tennis is enjoyed worldwide not just as a competitive sport, but as a common recreational pastime among players of all levels and ages.\nTable tennis has been an Olympic sport since 1988, with event categories in both men's and women's singles, and men's and women's teams since replacing doubles in 2008.\nTable tennis is governed by the International Table Tennis Federation (ITTF), founded in 1926, and specifies the official ru",
+      "keyTerms": [
+        "tag",
+        "table",
+        "tennis",
+        "ball",
+        "its",
+        "players",
+        "sport",
+        "all"
+      ],
+      "ptHook": "Em SI, “Table Tag” não é só rótulo no mapa — ancore no conceito: Table tennis (also known as ping-pong) is a racket sport derived from tennis but distinguished by its playing surface being atop a stationary table, rather…"
+    },
+    "UevJNi2HHNzpCAx7Icd0k": {
+      "ok": false,
+      "title": "Embedding Media"
+    },
+    "f5O_U9dt0b73ZhLrWWz2L": {
+      "ok": false,
+      "title": "img vs figure"
+    },
+    "znqYy9Tgfpe-qakjRr7KU": {
+      "ok": true,
+      "title": "Priority Hints",
+      "wikiTitle": "Intelligence requirement",
+      "url": "https://en.wikipedia.org/wiki/Intelligence_requirement",
+      "extract": "Intelligence requirements (IR) are a ranking of topics or issues by priority which are used to inform the allocation of resources for intelligence collection. They define the intended end product, prescribe required resources, and identify gaps in capabilities for collection management. Once an intelligence requirement is identified, it is the responsibility of the decision maker's intelligence staff or if requested, supporting intelligence organization(s), to collect and disseminate the required information. The identification of intelligence requirements and the collection and dissemination of the required information are parts of the intelligence cycle. In the United States Intelligence Community (IC), requirements must comply with the National Intelligence Priorities Framework (NIPF).",
+      "keyTerms": [
+        "hints",
+        "priority",
+        "intelligence",
+        "collection",
+        "required",
+        "requirements",
+        "community",
+        "framework"
+      ],
+      "ptHook": "Em SI, “Priority Hints” não é só rótulo no mapa — ancore no conceito: Intelligence requirements (IR) are a ranking of topics or issues by priority which are used to inform the allocation of resources for intelligence collection."
+    },
+    "P_wR4dwto2NKrvTRbdBIX": {
+      "ok": true,
+      "title": "Using Forms",
+      "wikiTitle": "The Force",
+      "url": "https://en.wikipedia.org/wiki/The_Force",
+      "extract": "The Force is a metaphysical, mysterious, and ubiquitous power in the Star Wars fiction franchise. Within the galaxy in which the franchise is set, characters refer to the Force as an energy that interconnects all things, maintaining cosmic balance. Particularly \"Force-sensitive\" characters, usually through rigorous self-discipline, training, and mindfulness, are able to connect to the Force and thus access and wield certain supernatural abilities such as limited degrees of superhuman strength, telekinesis, and clairvoyance. \nHeroes like the Jedi, a peacekeeping group of warrior-monks, largely seek to \"become one with the Force\", matching their personal wills with \"the will of the Force\". This is evidenced by their ability to channel its powers, which they do towards selfless and beneficial goals. Meanwhile, the Sith and other villains try to bend the additional abilities gained through the Force toward their own selfish and destructive desires. Throughout the franchise, this distinction is referred as the light side versus the dark side of the Force. In the conflict between the light and dark sides, characters' actions are often described as either helping to bring balance to the F",
+      "keyTerms": [
+        "forms",
+        "force",
+        "characters",
+        "franchise",
+        "abilities",
+        "balance",
+        "dark",
+        "force-sensitive"
+      ],
+      "ptHook": "Em SI, “Using Forms” não é só rótulo no mapa — ancore no conceito: The Force is a metaphysical, mysterious, and ubiquitous power in the Star Wars fiction franchise."
+    },
+    "9R5WYPxlChmz6bevJUwsT": {
+      "ok": false,
+      "title": "Labels and Inputs"
+    },
+    "6NvYDlYYLZzf4IHXu0dWs": {
+      "ok": true,
+      "title": "Form Validation",
+      "wikiTitle": "Algorithm",
+      "url": "https://en.wikipedia.org/wiki/Algorithm",
+      "extract": "In mathematics and computer science, an algorithm ( ) is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation. Algorithms are used as specifications for performing calculations and data processing. More advanced algorithms can use conditionals to divert the code execution through various routes (referred to as automated decision-making) and deduce valid inferences (referred to as automated reasoning), achieving automation eventually. Using human characteristics as descriptors of machines in metaphorical ways was already practiced by Alan Turing with terms such as \"memory\", \"search\" and \"stimulus\".\nIn contrast, heuristics are applied to problems without well-defined correct or optimal results.  For example, although social media recommender systems are commonly called \"algorithms\", they actually rely on heuristics since there is no truly \"correct\" recommendation.\nAs an effective method, an algorithm can be expressed within a finite amount of space and time and in a well-defined formal language for calculating a function. Starting from an initial state and initial input (perhaps empty), the instruc",
+      "keyTerms": [
+        "validation",
+        "form",
+        "algorithms",
+        "alan",
+        "algorithm",
+        "automated",
+        "correct",
+        "finite"
+      ],
+      "ptHook": "Em SI, “Form Validation” não é só rótulo no mapa — ancore no conceito: In mathematics and computer science, an algorithm ( ) is a finite sequence of mathematically rigorous instructions, typically used to solve a class of…"
+    },
+    "HxgDw9gh1vHiMIMyZW8H2": {
+      "ok": false,
+      "title": "Limitations"
+    },
+    "-UlDLjC8VsrKB9yexMtlr": {
+      "ok": true,
+      "title": "File Uploads",
+      "wikiTitle": "File sharing",
+      "url": "https://en.wikipedia.org/wiki/File_sharing",
+      "extract": "File sharing is the practice of distributing or providing access to digital media, such as computer programs, multimedia (audio, images and video), documents or electronic books. Common methods of storage, transmission and dispersion include removable media, centralized servers on computer networks, Internet-based hyperlinked documents, and the use of distributed peer-to-peer networking.\nFile sharing technologies, such as BitTorrent, are integral to modern media piracy, as well as the sharing of scientific data and other free content.",
+      "keyTerms": [
+        "uploads",
+        "file",
+        "media",
+        "sharing",
+        "bittorrent",
+        "common",
+        "computer",
+        "documents"
+      ],
+      "ptHook": "Em SI, “File Uploads” não é só rótulo no mapa — ancore no conceito: File sharing is the practice of distributing or providing access to digital media, such as computer programs, multimedia (audio, images and video),…"
+    },
+    "aJTXstcrsINdov7yrH8cE": {
+      "ok": false,
+      "title": "Semantic Markup"
+    },
+    "9FAlTHlRj_DVjbpuiGRzD": {
+      "ok": true,
+      "title": "CSP",
+      "wikiTitle": "CSS HTML Validator",
+      "url": "https://en.wikipedia.org/wiki/CSS_HTML_Validator",
+      "extract": "CSS HTML Validator (previously named CSE HTML Validator) is an HTML editor and CSS editor for Microsoft Windows (and macOS, Linux and other Unix-like operating systems when used with Wine or the command-line tool) that helps web developers create syntactically correct and accessible HTML/HTML5, XHTML, and CSS documents by locating errors, potential problems like browser compatibility issues, and common mistakes. It is also able to check links, check spelling, suggest improvements, alert developers to deprecated, obsolete, or proprietary tags, attributes, and CSS properties, and find issues that can affect search engine optimization.\nCSS HTML Validator is developed, marketed, and sold by AI Internet Solutions LLC located in the United States. The first version of CSS HTML Validator was released in 1997 for Windows 95. The current non-BETA version is 2026/v26.02 (as of August 6, 2026) and is for Windows 10 and above, including Windows 11. The current BETA version is 2027 (as of August 6, 2026). A native macOS and Linux command-line console tool (called htmlval) became available with version 23. There are currently three main editions of CSS HTML Validator — Pro/Professional, Home/Sta",
+      "keyTerms": [
+        "csp",
+        "css",
+        "html",
+        "validator",
+        "windows",
+        "august",
+        "linux",
+        "version"
+      ],
+      "ptHook": "Em SI, “CSP” não é só rótulo no mapa — ancore no conceito: CSS HTML Validator (previously named CSE HTML Validator) is an HTML editor and CSS editor for Microsoft Windows (and macOS, Linux and other Unix-like…"
+    },
+    "51NlCt5pvWNfa70WaE2M4": {
+      "ok": false,
+      "title": "Styling Basics"
+    },
+    "5Ze6iqSnZLpQWnhUSGQOE": {
+      "ok": false,
+      "title": "Including JavaScript"
+    }
+  }
+}

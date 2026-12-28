@@ -1,0 +1,92 @@
+{
+  "version": 2,
+  "slug": "grok-build",
+  "title": "Grok Build — ponte Ciclo 0",
+  "description": "Mini-trilha para usar Grok Build no seu ciclo ponta a ponta (entender → propor → construir → testar).",
+  "steps": [
+    {
+      "id": "grok-bridge/introduction",
+      "title": "Introduction",
+      "description": "Um coding agent como o Grok Build acelera a exploração: lê arquivos, resume um fluxo e rascunha um patch. O diagnóstico de Sistemas de Informação continua com você: entender o problema, o impacto no trabalho e a restrição do negócio. O ciclo começa com o problema numa frase, escrita depois de olhar o sintoma; só então o agent entra para mapear o terreno. Pedir código no primeiro segundo mistura sintoma, palpite e solução no mesmo pedido e esconde o que ainda falta descobrir.",
+      "jobBridge": "No próximo chamado, converse com o peer, feche o problema numa frase e use o agent para mapear arquivos e o fluxo; a decisão sobre o negócio fica com você.",
+      "resources": [
+        {
+          "title": "learn.grok.com — What is Grok Build",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/what-is-grok-build"
+        },
+        {
+          "title": "roadmap.sh — Grok Build",
+          "url": "https://roadmap.sh/grok-build"
+        }
+      ]
+    },
+    {
+      "id": "grok-bridge/setting-up",
+      "title": "Setting Up",
+      "description": "Configurar o Grok Build é abrir o Desktop, entrar no Agents Window e carregar só o repositório do pedido atual com um agent local. O agent lê o código dessa pasta; chat, abas e arquivos de outro ticket misturam o contexto. Conta e ambiente conferidos evitam que ele leia segredo ou código de outro cliente. Misturar tickets no mesmo chat faz o agent responder com evidência do problema errado.",
+      "jobBridge": "No seu trabalho, um workspace limpo por problema: feche o contexto do ticket anterior antes de abrir o agent no chamado seguinte.",
+      "resources": [
+        {
+          "title": "learn.grok.com — Open a codebase you know in Grok Build",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/open-a-codebase-you-know-in-grok-build"
+        },
+        {
+          "title": "Grok Build docs — Quickstart",
+          "url": "https://docs.grok.com/build/agents-window/get-started/quickstart"
+        },
+        {
+          "title": "Grok Build — Setting Up (roadmap)",
+          "url": "https://roadmap.sh/grok-build"
+        }
+      ]
+    },
+    {
+      "id": "grok-bridge/first-task",
+      "title": "First task",
+      "description": "A primeira tarefa com o agent precisa ser pequena e verificável: ler um arquivo, explicar um fluxo ou propor um patch mínimo. Tarefa pequena tem critério de pronto: você consegue olhar o resultado e dizer se fechou. Pedido genérico do tipo faça tudo gera entrega grande, difícil de testar e fácil de aceitar no escuro. O ciclo pede o menor incremento que ainda ensina o sistema e cabe num teste.",
+      "jobBridge": "No próximo pedido ao agent, comece pelo menor incremento que dá para testar no mesmo dia, com o critério de pronto escrito no prompt.",
+      "resources": [
+        {
+          "title": "learn.grok.com — Find the work an agent can do for you",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/find-the-work-an-agent-can-do-for-you"
+        },
+        {
+          "title": "Your First Task (roadmap Grok Build)",
+          "url": "https://roadmap.sh/grok-build"
+        }
+      ]
+    },
+    {
+      "id": "grok-bridge/requirements-prompt",
+      "title": "Requirements prompt",
+      "description": "O prompt de requisitos transforma a conversa com peer ou gerente num brief que o agent consegue seguir. O brief traz contexto, objetivo, restrições, critérios de aceite e o que fica fora de escopo. Você monta esse texto depois da conversa, com o combinado já fechado, e só então cola no agent. Gerar código sem critério de aceite deixa o agent inventar o pronto e você sem como recusar a entrega.",
+      "jobBridge": "Depois de falar com o gerente, escreva o brief completo e cole no agent antes de pedir qualquer geração de código.",
+      "resources": [
+        {
+          "title": "learn.grok.com — Give the agent what it needs to do good work",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/give-the-agent-what-it-needs-to-do-good-work"
+        },
+        {
+          "title": "roadmap.sh Grok Build",
+          "url": "https://roadmap.sh/grok-build"
+        }
+      ]
+    },
+    {
+      "id": "grok-bridge/feedback-loop",
+      "title": "Test → feedback → iterate",
+      "description": "O ciclo fecha quando você testa, observa a falha e devolve evidência ao agent: mensagem de erro, passo que quebrou, print ou log. Feedback útil aponta o sintoma e o critério que ainda falhou, para a próxima iteração ser um ajuste focado. Pedido vago do tipo arruma aí faz o agent chutar outra solução sem saber o que o teste mostrou. O mesmo Feedback de Foundations vale aqui: a saída do teste volta como entrada da correção.",
+      "jobBridge": "Depois do teste ou do uso em produção, registre a evidência da falha e use esse texto como input da próxima iteração no agent.",
+      "resources": [
+        {
+          "title": "learn.grok.com — Review, steer, and rewind the agent's changes",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/review-steer-and-rewind-the-agents-changes"
+        },
+        {
+          "title": "roadmap.sh Grok Build",
+          "url": "https://roadmap.sh/grok-build"
+        }
+      ]
+    }
+  ]
+}

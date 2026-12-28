@@ -1,0 +1,25 @@
+# Segredos e configuração local
+roadmap-quest/config.js
+.env
+.env.*
+*.local
+roadmap-quest/data/.roadmap-token
+
+# Cache e arquivos gerados
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+roadmap-quest/data/*.log
+roadmap-quest/data/video-search-cache.json
+roadmap-quest/data/free-facts-cache.json
+roadmap-quest/data/video-desc-hydrate-cache.json
+roadmap-quest/data/catalog-official-topics/
+roadmap-quest/data/catalog-curate-status/
+
+# Referências visuais locais, fora do app
+roadmap-quest/ref/
+
+# Sistema
+Thumbs.db
+desktop.ini

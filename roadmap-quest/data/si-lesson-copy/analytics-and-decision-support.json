@@ -1,0 +1,446 @@
+{
+  "sectionId": "analytics-and-decision-support",
+  "nodes": {
+    "analytics-and-decision-support-business-intelligence-reporting": {
+      "summary": "Reporting, em Business Intelligence, é o relatório de gestão: um recorte periódico dos números do negócio, com período, granularidade e dono, para orientar uma decisão operacional ou tática. O leitor compara meta, realizado e desvio e sabe o que fazer em seguida. Declaração fiscal, jornalismo e ata de reunião ficam fora deste recorte de BI.",
+      "learn": [
+        "Montar um relatório gerencial com período, recorte (loja, produto ou processo) e o desvio em relação à meta.",
+        "Separar relatório de gestão de declaração fiscal e de dump de tabela sem interpretação.",
+        "Indicar, no relatório, a decisão que o número deve destravar na próxima reunião."
+      ],
+      "example": "Toda segunda, a rede Farma Norte envia ao diretor de operações uma planilha com ruptura de estoque por loja e por princípio ativo, comparada à semana anterior. A loja 14 zerou insulina e omeprazol; o diretor autoriza transferência da loja 9 no mesmo dia.",
+      "jobBridge": "Na próxima demanda de número, entregue um relatório de uma página com período, recorte, meta, realizado e a ação pedida ao gestor.",
+      "check": "Qual decisão o relatório semanal de ruptura da Farma Norte precisa destravar?",
+      "quiz": {
+        "prompt": "A Farma Norte precisa que o diretor reponha estoque na segunda de manhã. Qual entrega de reporting de BI atende esse pedido?",
+        "correct": "Relatório semanal de ruptura por loja e item, com desvio em relação à meta e sugestão de transferência.",
+        "wrong": [
+          "Arquivo da declaração de impostos do mês, porque reporting é sempre obrigação fiscal.",
+          "Lista bruta de todas as notas fiscais emitidas, sem recorte de ruptura.",
+          "Slide com a marca da rede e a frase “estoque é prioridade”, sem números."
+        ],
+        "explain": "Reporting de BI organiza o número do negócio para uma decisão de gestão. Imposto, dump de notas e slogan não mostram a ruptura nem a ação de reposição."
+      }
+    },
+    "analytics-and-decision-support-business-intelligence-dashboards": {
+      "summary": "Um dashboard de BI reúne poucos indicadores e tendências numa tela que o gestor lê de relance, sem abrir dezenas de tabelas. Ele serve para acompanhar o desempenho agora e perceber desvio cedo. A tela útil mostra o que está fora da faixa e o recorte necessário para agir.",
+      "learn": [
+        "Escolher até cinco indicadores que o gestor realmente olha no início do turno.",
+        "Mostrar o valor atual, a meta e a tendência, com destaque visual quando o indicador sai da faixa.",
+        "Deixar um caminho de drill do indicador agregado até o recorte que permite agir."
+      ],
+      "example": "Às 8h a supervisora da central da operadora VozClara abre uma tela com fila de espera, tempo médio de atendimento, abandono e chamadas por ilha. A ilha B passou de 4 para 11 minutos de espera; ela remaneja dois atendentes antes do pico das 9h.",
+      "jobBridge": "Quando pedirem “um painel”, liste os indicadores da decisão daquele turno e recuse gráfico que não muda nenhuma ação.",
+      "check": "O que a supervisora da VozClara consegue decidir só de olhar o dashboard às 8h?",
+      "quiz": {
+        "prompt": "A supervisora da VozClara precisa agir no pico da manhã. O que caracteriza um dashboard de BI útil neste caso?",
+        "correct": "Tela com fila, tempo de atendimento, abandono e tendência da ilha, destacando o desvio da meta.",
+        "wrong": [
+          "Pasta com 40 planilhas de chamadas do mês para ela filtrar na hora.",
+          "Relatório anual de sustentabilidade da operadora, publicado uma vez por ano.",
+          "Gráfico 3D de logotipo da empresa, sem indicador nem meta."
+        ],
+        "explain": "Dashboard de BI concentra indicadores e tendências para monitoramento rápido. Planilha bruta, relatório anual e arte sem número não permitem o remanejamento do turno."
+      }
+    },
+    "analytics-and-decision-support-business-intelligence-key-performance-indicators": {
+      "summary": "KPI é um indicador-chave ligado a um objetivo: mede se a organização, o processo ou o projeto está no caminho combinado. Poucos KPIs bem definidos valem mais do que dezenas de números soltos. Cada KPI precisa de fórmula, fonte, meta, periodicidade e dono.",
+      "learn": [
+        "Escrever a fórmula do KPI, a fonte do dado, a meta e quem responde pelo resultado.",
+        "Ligar o KPI a um objetivo explícito, como prazo de atendimento ou ruptura de estoque.",
+        "Descartar métrica de vaidade que sobe sem melhorar o resultado do objetivo."
+      ],
+      "example": "O Hospital Santa Lúcia definiu como KPI da emergência o tempo até a primeira triagem, meta de 10 minutos, fonte no sistema de acolhimento, dona a coordenação de enfermagem. Número de planilhas enviadas à diretoria ficou de fora, porque não mede o cuidado na porta.",
+      "jobBridge": "Antes de incluir um número no painel, escreva objetivo, fórmula, meta, fonte e dono; se faltar um desses, o número ainda não é KPI.",
+      "check": "Por que o tempo até a primeira triagem é KPI da emergência e o número de planilhas enviadas não é?",
+      "quiz": {
+        "prompt": "A diretoria do Santa Lúcia quer acompanhar se a emergência está cumprindo o objetivo de acolher rápido. Qual proposta é um KPI?",
+        "correct": "Tempo até a primeira triagem, com fórmula, fonte no acolhimento, meta de 10 minutos e dona na enfermagem.",
+        "wrong": [
+          "Quantidade de e-mails enviados pela TI no mês, sem ligação com o acolhimento.",
+          "Lista de todos os pacientes atendidos, sem meta nem fórmula.",
+          "Nota de satisfação genérica da marca do hospital, sem recorte da emergência."
+        ],
+        "explain": "KPI avalia o sucesso em relação a um objetivo definido. Métrica sem meta, fonte ou ligação com o acolhimento não orienta a emergência."
+      }
+    },
+    "analytics-and-decision-support-business-intelligence-data-visualization": {
+      "summary": "Visualização de dados codifica números em marcas visuais — barras, linhas, mapas, posição, cor — para o padrão e o outlier aparecerem mais rápido do que numa tabela. A escolha do gráfico segue a pergunta: comparação, evolução, composição ou localização. Escala distorcida e excesso de cor escondem o fato.",
+      "learn": [
+        "Escolher o gráfico pela pergunta: barra para comparar, linha para série, mapa para local.",
+        "Destacar o outlier com posição ou cor, mantendo eixo e unidade legíveis.",
+        "Conferir se a tabela e o gráfico contam a mesma história, sem eixo cortado que exagera o desvio."
+      ],
+      "example": "A LogiSul tinha uma tabela de 1.200 linhas de atraso de entrega. O analista plotou um mapa de calor por bairro: o atraso se concentra no entorno do porto, não espalhado pela cidade. A operação passou a priorizar essa malha no turno da tarde.",
+      "jobBridge": "Quando alguém mandar só a tabela, desenhe o gráfico que responde à pergunta da reunião e anote o padrão que a tabela escondia.",
+      "check": "Que padrão o mapa de calor da LogiSul mostrou e a tabela de 1.200 linhas não deixava óbvio?",
+      "quiz": {
+        "prompt": "A LogiSul precisa ver onde o atraso de entrega se concentra. Qual uso de visualização responde a essa pergunta?",
+        "correct": "Mapa de calor dos atrasos por bairro, com escala legível, revelando o cluster no entorno do porto.",
+        "wrong": [
+          "Tabela com as 1.200 linhas ordenadas por número do pedido, sem recorte geográfico.",
+          "Pizza com 40 fatias de bairros, ilegível, só para colorir o slide.",
+          "Gráfico de linha do faturamento anual da transportadora, que não fala de atraso nem de local."
+        ],
+        "explain": "Visualização serve para tornar padrão e outlier visíveis. Tabela bruta, pizza ilegível e gráfico de outro tema não mostram onde o atraso se concentra."
+      }
+    },
+    "analytics-and-decision-support-business-intelligence-olap": {
+      "summary": "OLAP (processamento analítico online) responde consultas multidimensionais com rapidez: o analista fatia o cubo por tempo, região, produto e canal, sobe no roll-up e desce no drill-down. O dado costuma vir de um armazém modelado para análise, separado do sistema transacional do dia a dia. A pergunta típica cruza várias dimensões ao mesmo tempo.",
+      "learn": [
+        "Nomear as dimensões da consulta (tempo, loja, categoria, canal) e a medida (venda, margem, quantidade).",
+        "Fazer drill-down do agregado até o SKU e roll-up de volta à região.",
+        "Explicar por que a consulta analítica roda no cubo ou no armazém, e não no ERP transacional no horário de pico."
+      ],
+      "example": "Na Rede Mercado Vivo, a analista parte das vendas do trimestre, filtra a região Sul, desce para a loja 22, depois para a categoria laticínios e por fim para o iogurte 170 g. Em cada corte ela vê quantidade e margem; o caixa da loja segue registrando vendas no sistema operacional.",
+      "jobBridge": "Quando pedirem “quero ver por região, depois por loja, depois por item”, descreva dimensões, medida e os passos de drill-down antes de montar a consulta.",
+      "check": "Quais dimensões a analista da Mercado Vivo percorreu no drill-down até o iogurte 170 g?",
+      "quiz": {
+        "prompt": "A analista da Mercado Vivo quer partir do trimestre, recortar a região Sul, a loja 22 e o SKU, vendo quantidade e margem. Qual capacidade de OLAP ela está usando?",
+        "correct": "Consulta multidimensional com drill-down nas dimensões região, loja, categoria e produto, medindo venda e margem.",
+        "wrong": [
+          "Cadastro de um novo cliente no PDV da loja 22, que é transação operacional.",
+          "Backup diário do banco do caixa, sem análise por dimensão.",
+          "Envio de e-mail marketing para todos os clientes, sem cubo nem recorte."
+        ],
+        "explain": "OLAP existe para fatiar e cruzar dimensões com rapidez. Cadastro, backup e disparo de campanha não respondem consulta analítica multidimensional."
+      }
+    },
+    "analytics-and-decision-support-business-intelligence-self-service-analytics": {
+      "summary": "Self-service analytics deixa a pessoa de negócio explorar um conjunto de dados já governado, com ferramenta e permissão, sem esperar um relatório novo da TI. O ganho é velocidade de pergunta e resposta. Continua existindo regra de acesso, definição de métrica e qualidade do dado; exploração livre em planilha paralela não é self-service governado.",
+      "learn": [
+        "Apontar o conjunto governado, as métricas certificadas e o limite de acesso da área.",
+        "Montar um recorte simples na ferramenta de self-service e conferir o total com a métrica oficial.",
+        "Registrar quando a pergunta exige modelo novo e precisa voltar para a TI de dados."
+      ],
+      "example": "A coordenadora de marketing da loja NuvemFit quer saber, ainda hoje, quantos clientes da campanha de verão voltaram a comprar em 30 dias. Ela abre o conjunto certificado de pedidos, filtra a campanha e o período, e leva o número à reunião. TI só entra se a métrica de recompra ainda não existir no catálogo.",
+      "jobBridge": "Na próxima pergunta pontual da área, verifique se o dado já está no conjunto governado e oriente a exploração; peça modelo novo só se a métrica não existir.",
+      "check": "O que a coordenadora da NuvemFit conseguiu responder sozinha, e em que situação ela ainda precisaria da TI?",
+      "quiz": {
+        "prompt": "A marketing da NuvemFit precisa, no mesmo dia, da taxa de recompra da campanha de verão. O conjunto certificado de pedidos já existe. Qual caminho é self-service analytics?",
+        "correct": "A coordenadora filtra o conjunto governado na ferramenta, confere a métrica certificada e leva o recorte à reunião.",
+        "wrong": [
+          "Ela copia a base inteira para uma planilha pessoal sem controle de acesso.",
+          "Ela espera três semanas o relatório novo da TI, embora a métrica já esteja no catálogo.",
+          "Ela pede ao estagiário para estimar a recompra de memória, sem dado."
+        ],
+        "explain": "Self-service é explorar dado governado com autonomia. Planilha paralela, espera desnecessária e chute não entregam o recorte confiável no prazo."
+      }
+    },
+    "analytics-and-decision-support-business-intelligence-performance-monitoring": {
+      "summary": "Performance monitoring, em BI, é acompanhar de forma contínua os indicadores do negócio ou do processo contra meta e faixa de alerta. O objetivo é perceber desvio cedo e agir no processo comercial, operacional ou de atendimento. Monitorar CPU, latência de API e disponibilidade de aplicação é APM, disciplina de TI; ela pode alimentar o BI, mas não substitui o acompanhamento do resultado do negócio.",
+      "learn": [
+        "Definir o indicador do processo, a meta, a faixa de alerta e a cadência de revisão.",
+        "Registrar o desvio da semana e a ação tomada no processo de negócio.",
+        "Separar alerta de APM (aplicação lenta) de alerta de BI (conversão ou ciclo abaixo da meta)."
+      ],
+      "example": "O time comercial da SeguroLar acompanha toda sexta a taxa de conversão de cotação em apólice e o ciclo médio de venda, meta 18% e 12 dias. Na semana 3 a conversão caiu para 11% no canal digital; o gestor revisou o roteiro do chatbot no mesmo dia. A latência do site ficou com o time de APM, em outro quadro.",
+      "jobBridge": "Monte um quadro semanal com indicador de negócio, meta, realizado e ação; deixe métrica de infraestrutura no quadro de TI.",
+      "check": "Qual desvio o quadro da SeguroLar mostrou, e por que a latência do site ficou em outro acompanhamento?",
+      "quiz": {
+        "prompt": "A SeguroLar quer saber se o processo comercial está na meta. Qual prática é performance monitoring de BI?",
+        "correct": "Acompanhar toda sexta conversão e ciclo de venda contra a meta e agir quando o canal digital cai.",
+        "wrong": [
+          "Monitorar só CPU e memória dos servidores, sem olhar conversão nem ciclo.",
+          "Publicar um relatório fiscal trimestral para a Receita.",
+          "Trocar o CRM sem definir indicador, meta nem cadência de revisão."
+        ],
+        "explain": "Em BI, performance monitoring acompanha indicadores do negócio ou do processo. APM cuida da aplicação; imposto e troca de sistema não medem o resultado comercial."
+      }
+    },
+    "analytics-and-decision-support-decision-support-decision-models": {
+      "summary": "Um modelo de decisão organiza alternativas, critérios, restrições e a regra de escolha, para a decisão deixar de ser só intuição. Pode ser uma regra SE-ENTÃO, uma tabela de pontuação ou um modelo com pesos. O valor está em tornar explícito o que entra, o que é vetado e como se chega à ação.",
+      "learn": [
+        "Listar alternativas, critérios, restrições e a regra que transforma dados em ação.",
+        "Escrever pelo menos uma regra SE-ENTÃO usada na decisão real.",
+        "Testar o modelo com um caso limite e ver se a ação recomendada faz sentido."
+      ],
+      "example": "No Banco Horizonte, o modelo de limite de cartão diz: se renda comprovada e atraso menor que 30 dias, calcular limite pela tabela; se atraso acima de 90 dias, recusar; se cliente novo sem histórico, pedir garantia. A analista aplica a regra no pedido 8841 e registra o critério usado.",
+      "jobBridge": "Pegue uma decisão repetida da sua área e escreva alternativas, critérios e a regra SE-ENTÃO antes de automatizar qualquer coisa.",
+      "check": "Qual regra do Banco Horizonte se aplica a um pedido com atraso acima de 90 dias?",
+      "quiz": {
+        "prompt": "O Banco Horizonte recebe o pedido 8841 com atraso de 120 dias. O que o modelo de decisão deve produzir?",
+        "correct": "A ação prevista na regra: recusar o limite, com o critério de atraso registrado.",
+        "wrong": [
+          "Um gráfico de pizza das vendas do banco, sem regra de crédito.",
+          "A aprovação automática, porque todo pedido com renda comprovada passa.",
+          "Uma lista de senhas dos analistas, que não faz parte do modelo de decisão."
+        ],
+        "explain": "O modelo liga condições observadas a uma ação. Atraso acima de 90 dias aciona a recusa; gráfico, aprovação genérica e dado de acesso não são o modelo."
+      }
+    },
+    "analytics-and-decision-support-decision-support-scenario-analysis": {
+      "summary": "Análise de cenários tensiona uma decisão em futuros plausíveis — base, otimista e adverso — antes de comprometer recurso. Cada cenário muda premissas como demanda, custo ou inadimplência e mostra o resultado da mesma escolha. Serve para ver até onde a decisão aguenta, não para prever um único número.",
+      "learn": [
+        "Montar pelo menos três cenários com premissas explícitas e o resultado da mesma decisão em cada um.",
+        "Identificar a premissa que mais muda o resultado.",
+        "Registrar o gatilho que faria a organização mudar de plano se o cenário adverso aparecer."
+      ],
+      "example": "A cooperativa Crédito Campo quer abrir uma linha de custeio agrícola. No cenário base a inadimplência fica em 3%; no otimista, 2%; na seca, 9% e a linha consome a reserva. O conselho aprova a linha com teto menor e um gatilho: se a chuva falhar em outubro, suspende novas liberações.",
+      "jobBridge": "Antes de pedir verba para uma iniciativa, escreva cenário base, otimista e adverso com a premissa que mais pesa e o gatilho de revisão.",
+      "check": "Que gatilho o conselho da Crédito Campo combinou para o cenário de seca?",
+      "quiz": {
+        "prompt": "A Crédito Campo ainda não liberou a linha de custeio e quer testar a decisão sob incerteza. Qual uso é análise de cenários?",
+        "correct": "Comparar inadimplência e reserva nos cenários base, otimista e de seca, e definir gatilho de suspensão.",
+        "wrong": [
+          "Publicar um único número de lucro do ano passado, sem futuro alternativo.",
+          "Sortear a aprovação da linha numa reunião sem premissas.",
+          "Trocar o logotipo da cooperativa para transmitir solidez."
+        ],
+        "explain": "Cenários exploram futuros plausíveis e o efeito na decisão. Histórico isolado, sorteio e marketing não testam a linha de crédito."
+      }
+    },
+    "analytics-and-decision-support-decision-support-forecasting": {
+      "summary": "Forecasting estima um valor futuro a partir de dados passados e presentes, e depois confronta a previsão com o realizado. Método, horizonte e erro precisam ficar explícitos. A previsão apoia compra, escala e caixa; ela não substitui o acompanhamento do desvio.",
+      "learn": [
+        "Escolher horizonte e método compatíveis com o histórico e a sazonalidade.",
+        "Registrar a previsão, a premissa e o erro aceitável.",
+        "Comparar previsto e realizado depois do período e ajustar o método se o erro estourar."
+      ],
+      "example": "A rede SuperBom prevê a demanda de ovos nas três semanas antes da Páscoa usando as últimas quatro Páscoas, o calendário e a promoção já anunciada. A compra ao fornecedor segue essa previsão; na semana seguinte o analista mede o erro por loja e corrige o estoque das lojas que subestimaram.",
+      "jobBridge": "Na próxima previsão, anote método, horizonte, premissa e a data em que você vai comparar com o realizado.",
+      "check": "Como a SuperBom usa o histórico de Páscoa e o que ela faz depois de medir o erro por loja?",
+      "quiz": {
+        "prompt": "A SuperBom precisa comprar ovos antes da Páscoa. Qual prática é forecasting?",
+        "correct": "Estimar a demanda das próximas semanas com histórico sazonal e promoção, e depois comparar com o realizado.",
+        "wrong": [
+          "Contar só o estoque de hoje e ignorar o pico sazonal.",
+          "Definir a compra pelo gosto pessoal do comprador, sem série histórica.",
+          "Desenhar o organograma da rede, que não estima demanda futura."
+        ],
+        "explain": "Forecasting prevê com base em passado e presente e confronta com o real. Estoque atual, palpite e organograma não produzem essa previsão."
+      }
+    },
+    "analytics-and-decision-support-decision-support-optimization": {
+      "summary": "Otimização escolhe a melhor alternativa segundo um critério, dentro de um conjunto de restrições. Em SI, isso aparece como rota, escala, mix de produção ou alocação de capacidade. Sem objetivo claro e restrições reais, o “ótimo” da planilha não cabe na operação.",
+      "learn": [
+        "Declarar a função objetivo (minimizar custo, maximizar margem, reduzir atraso).",
+        "Listar as restrições reais: capacidade, janela de horário, jornada, estoque.",
+        "Comparar a solução otimizada com a prática atual e medir o ganho no critério escolhido."
+      ],
+      "example": "A transportadora RotaFirme precisa entregar 46 pedidos no dia com 8 veículos. O modelo minimiza quilômetros, respeitando capacidade de cada baú, janela de 8h às 18h e pausa do motorista. A escala gerada corta 11% da rodagem em relação à rota montada na véspera no quadro branco.",
+      "jobBridge": "Diante de um pedido de “otimizar”, escreva objetivo, restrições e a métrica que vai provar o ganho contra o jeito atual.",
+      "check": "Qual objetivo e quais restrições o modelo da RotaFirme usou para montar a escala do dia?",
+      "quiz": {
+        "prompt": "A RotaFirme tem 46 pedidos, 8 veículos, janela de horário e pausa obrigatória. Qual formulação é otimização?",
+        "correct": "Minimizar quilômetros respeitando capacidade, janela de entrega e pausa, e comparar com a rota atual.",
+        "wrong": [
+          "Mandar cada motorista escolher o pedido que preferir, sem critério.",
+          "Aumentar a frota sem medir custo nem restrição de horário.",
+          "Publicar a foto dos caminhões no mural, sem escala do dia."
+        ],
+        "explain": "Otimização busca a melhor alternativa segundo um critério e restrições. Preferência solta, frota sem conta e foto não resolvem a alocação."
+      }
+    },
+    "analytics-and-decision-support-decision-support-decision-trees": {
+      "summary": "Árvore de decisão, no apoio à decisão, desenha escolhas, eventos de chance, custos e consequências em ramos, para comparar estratégias. Cada nó de decisão é uma ação; cada nó de chance é um desfecho incerto com probabilidade; as folhas mostram o resultado. Árvore de machine learning é parente técnico, mas esta aula trata da árvore usada para escolher entre alternativas de negócio.",
+      "learn": [
+        "Desenhar nós de decisão, nós de chance, probabilidades, custos e o valor de cada folha.",
+        "Calcular o valor esperado de cada ramo e apontar a estratégia preferida.",
+        "Distinguir essa árvore de apoio à decisão de um classificador de machine learning, citando o parentesco sem misturar o uso."
+      ],
+      "example": "A seguradora PortoClaro recebe um sinistro de R$ 18 mil. O analista desenha: perícia agora, custo R$ 1.200, ou liquidar direto. No ramo da perícia, chance de fraude 0,15 evita o pagamento; no ramo direto, paga-se o valor cheio. O valor esperado da perícia sai menor; a árvore recomenda periciar.",
+      "jobBridge": "Numa escolha com incerteza e custo, desenhe a árvore com ramos, probabilidades e folhas antes de defender a alternativa na reunião.",
+      "check": "Por que a árvore da PortoClaro recomenda periciar o sinistro de R$ 18 mil?",
+      "quiz": {
+        "prompt": "A PortoClaro precisa escolher entre periciar ou liquidar um sinistro, sabendo o custo da perícia e a chance de fraude. Qual ferramenta desta aula se aplica?",
+        "correct": "Árvore de decisão de apoio, com nós de escolha, chance de fraude, custos e valor esperado nas folhas.",
+        "wrong": [
+          "Treinar um classificador de machine learning só para prever a cor do carro, sem custos da perícia.",
+          "Publicar o organograma da seguradora, sem ramos de decisão.",
+          "Sortear perícia ou pagamento numa moeda, ignorando probabilidade e custo."
+        ],
+        "explain": "A árvore de apoio à decisão compara estratégias com chance, custo e utilidade. Classificador de outro alvo, organograma e sorteio não estruturam essa escolha."
+      }
+    },
+    "analytics-and-decision-support-decision-support-expert-systems": {
+      "summary": "Sistema especialista imita o raciocínio de um especialista humano: base de conhecimento com fatos e regras, motor de inferência e interface para explicar a conclusão. Serve a domínios estreitos, como triagem, diagnóstico de falha ou enquadramento. A qualidade depende de capturar bem as regras e de manter a base atualizada.",
+      "learn": [
+        "Separar fatos do caso, regras do especialista e a conclusão inferida.",
+        "Pedir a explicação da cadeia de regras que levou à recomendação.",
+        "Apontar o limite do domínio: o sistema cobre aquele recorte e encaminha o resto a um humano."
+      ],
+      "example": "A financeira CasaFácil usa um sistema especialista na pré-análise de crédito imobiliário. Fatos: renda, comprometimento, tipo de imóvel. Regras do analista sênior: se comprometimento acima de 30%, encaminhar; se imóvel rural sem matrícula, recusar. O motor mostra a regra disparada; o caso fora da base vai para a mesa humana.",
+      "jobBridge": "Se a área repetir sempre o mesmo raciocínio, capture fatos, regras e a explicação esperada; deixe claro o que o sistema não cobre.",
+      "check": "Qual regra o sistema da CasaFácil dispara quando o comprometimento de renda passa de 30%, e o que acontece com caso fora da base?",
+      "quiz": {
+        "prompt": "A CasaFácil quer repetir o raciocínio do analista sênior na pré-análise, com explicação da regra. O que caracteriza o sistema especialista?",
+        "correct": "Base de fatos e regras, motor de inferência e explicação da regra que levou à triagem, com encaminhamento do que está fora do domínio.",
+        "wrong": [
+          "Planilha solta sem regra explícita, preenchida de memória a cada pedido.",
+          "Chat genérico que inventa critério de crédito sem base de conhecimento.",
+          "Backup do banco de clientes, sem inferência nem recomendação."
+        ],
+        "explain": "Sistema especialista raciocina sobre conhecimento capturado e explica a conclusão. Planilha, texto inventado e backup não emulam o especialista."
+      }
+    },
+    "analytics-and-decision-support-decision-support-decision-governance": {
+      "summary": "Governança de decisão define quem decide, com qual dado, segundo qual critério e em que alçada. Ela deixa rastro: pedido, evidência, regra aplicada e responsável. Teoria abstrata da escolha racional não substitui esse desenho organizacional.",
+      "learn": [
+        "Nomear o dono da decisão, a alçada e o critério escrito.",
+        "Listar os dados obrigatórios para decidir e a fonte de cada um.",
+        "Registrar a decisão, o critério usado e o caminho de recurso ou revisão."
+      ],
+      "example": "No Banco Horizonte, limite acima de R$ 500 mil só o comitê de crédito aprova. O dossiê exige score, renda comprovada e histórico de 24 meses; o critério é inadimplência esperada abaixo de 4%. A analista de agência pode até R$ 80 mil; acima disso ela monta o dossiê e não decide sozinha.",
+      "jobBridge": "Numa decisão que hoje “sobe informalmente”, escreva alçada, dados obrigatórios, critério e onde a decisão fica registrada.",
+      "check": "Quem aprova limite acima de R$ 500 mil no Banco Horizonte, e com quais dados e critério?",
+      "quiz": {
+        "prompt": "Um pedido de limite de R$ 700 mil chegou à agência do Banco Horizonte. O que a governança de decisão exige?",
+        "correct": "Encaminhar ao comitê, com score, renda e histórico, aplicando o critério de inadimplência esperada abaixo de 4%.",
+        "wrong": [
+          "Deixar a analista da agência aprovar sozinha, porque ela conhece o cliente.",
+          "Decidir pela teoria da utilidade esperada em aula, sem alçada nem dado do banco.",
+          "Aprovar se o cliente for conhecido da diretoria, sem dossiê."
+        ],
+        "explain": "Governança de decisão fixa quem decide, com qual dado e critério. Alçada da agência, teoria abstrata e favorecimento pessoal furam esse desenho."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-machine-learning": {
+      "summary": "Machine learning faz o sistema aprender padrões a partir de dados e generalizar para casos novos, em vez de só executar regra escrita à mão. O ciclo inclui dados de treino, algoritmo, validação e monitoramento em produção. O modelo erra quando o dado muda ou quando o padrão aprendido não representa o processo real.",
+      "learn": [
+        "Descrever o alvo a prever, as variáveis de entrada e a origem do histórico de treino.",
+        "Separar treino e teste e medir se o modelo generaliza para casos novos.",
+        "Apontar um risco de dado enviesado ou desatualizado que quebraria o padrão aprendido."
+      ],
+      "example": "A operadora FaleMais treina um modelo de churn com 18 meses de cancelamentos, uso de dados, atraso de fatura e chamados. O modelo marca clientes com alta chance de sair nos próximos 30 dias; a retenção liga só para essa lista. Quando a operadora lançou um plano novo, o padrão antigo piorou e o time retreinou.",
+      "jobBridge": "Antes de pedir “um modelo”, escreva o alvo, o histórico disponível, como vai testar em dado novo e quem age sobre a previsão.",
+      "check": "O que o modelo da FaleMais aprendeu a prever, e por que o lançamento do plano novo exigiu retreino?",
+      "quiz": {
+        "prompt": "A FaleMais quer antecipar cancelamentos usando histórico de uso e fatura. Qual descrição é machine learning neste caso?",
+        "correct": "Treinar um modelo nos cancelamentos passados para estimar churn em clientes novos e retreinar quando o padrão muda.",
+        "wrong": [
+          "Escrever uma regra fixa “se atraso então cancelar contrato”, sem aprender com o histórico.",
+          "Gerar um texto de propaganda com IA, sem prever quem vai sair.",
+          "Somar o total de clientes ativos no mês, sem modelo nem generalização."
+        ],
+        "explain": "Machine learning extrai padrão do histórico e generaliza. Regra fixa, geração de texto e soma descritiva não são esse aprendizado."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-natural-language-processing": {
+      "summary": "Processamento de linguagem natural (NLP) faz o computador tratar texto ou fala humana: classificar, extrair, buscar, resumir ou encaminhar. Em SI, o ganho aparece em ouvidoria, chamados, contratos e pesquisa. O texto livre vira dado estruturado o bastante para um processo decidir o próximo passo.",
+      "learn": [
+        "Definir a tarefa de NLP: classificar, extrair entidade, buscar ou resumir.",
+        "Mostrar a entrada em linguagem natural e a saída estruturada usada pelo processo.",
+        "Medir erro de classificação num lote real e ajustar rótulos ou regra de encaminhamento."
+      ],
+      "example": "A ouvidoria da energia LuzCampo recebe 900 mensagens por semana em texto livre. O classificador de NLP separa cobrança indevida, falta de energia e pedido de religação, e abre o chamado na fila certa. Mensagens ambíguas vão para revisão humana; o tempo de triagem caiu de dois dias para o mesmo turno.",
+      "jobBridge": "Pegue um fluxo que hoje lê texto na mão, defina as classes de saída e teste o NLP num lote real antes de automatizar o encaminhamento.",
+      "check": "Quais classes o NLP da LuzCampo atribui às mensagens, e o que acontece com texto ambíguo?",
+      "quiz": {
+        "prompt": "A LuzCampo precisa encaminhar mensagens livres da ouvidoria para a fila certa. Qual uso é NLP?",
+        "correct": "Classificar o texto em cobrança, falta de energia ou religação e abrir o chamado na fila correspondente.",
+        "wrong": [
+          "Somar o valor das faturas do mês, sem ler o texto da ouvidoria.",
+          "Trocar o servidor de e-mail, sem tratar o conteúdo das mensagens.",
+          "Imprimir todas as mensagens e arquivar, sem classificação."
+        ],
+        "explain": "NLP processa linguagem humana para gerar uma saída útil ao processo. Soma, troca de servidor e arquivo físico não tratam o texto."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-generative-ai": {
+      "summary": "IA generativa produz conteúdo novo — texto, imagem, código, áudio — a partir de um pedido e de um modelo treinado em grandes volumes de dados. Em SI, ela acelera rascunho, variação e prototipagem, e exige revisão humana, regra de uso e cuidado com dado sensível. O tema desta aula é a geração de conteúdo, em qualquer setor, não um sistema clínico específico.",
+      "learn": [
+        "Identificar o tipo de conteúdo gerado (texto, imagem ou código) e o uso previsto.",
+        "Colocar revisão humana antes de publicar ou gravar o conteúdo gerado.",
+        "Definir o que não pode entrar no prompt: dado pessoal, segredo comercial, credencial."
+      ],
+      "example": "O e-commerce CasaPronta pede a um modelo generativo três rascunhos de descrição para um sofá novo e um esboço de imagem de ambientação. A redatora escolhe um texto, corrige medidas e material, e só então publica. Preço, estoque e dado de cliente ficam fora do prompt.",
+      "jobBridge": "Se a área quiser IA generativa, delimite o conteúdo a gerar, a revisão humana e a lista do que não pode ir no pedido ao modelo.",
+      "check": "O que o modelo gerou na CasaPronta, e o que a redatora fez antes de publicar?",
+      "quiz": {
+        "prompt": "A CasaPronta quer acelerar descrições e imagens de produto. Qual uso é IA generativa?",
+        "correct": "Gerar rascunhos de texto e imagem do sofá, com revisão humana e sem dado de cliente no prompt.",
+        "wrong": [
+          "Somar o estoque do sofá no ERP, sem gerar conteúdo novo.",
+          "Classificar chamados antigos em filas, sem produzir texto ou imagem.",
+          "Fazer backup do catálogo, operação que copia dado e não gera peça nova."
+        ],
+        "explain": "IA generativa cria texto, imagem ou código. Consulta de estoque, classificação de chamado e backup não produzem conteúdo novo."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-predictive-analytics": {
+      "summary": "Análise preditiva usa histórico e fatos atuais para estimar um evento futuro ou desconhecido: atraso, demanda, falha, fraude. O resultado costuma ser uma probabilidade ou um score, ligado a uma ação. Descrição do passado e geração de texto são outras tarefas; aqui o foco é antecipar o que ainda não ocorreu.",
+      "learn": [
+        "Definir o evento a prever, o horizonte e a ação disparada pelo score.",
+        "Listar as variáveis históricas usadas e o cuidado com vazamento de dado futuro.",
+        "Acompanhar se a previsão se confirma e se a ação tomada muda o resultado."
+      ],
+      "example": "A financeira CrediPonto calcula, no dia 5, a probabilidade de cada fatura atrasar nos 30 dias seguintes. Clientes acima de 0,7 recebem lembrete e oferta de parcelamento antes do vencimento. No mês seguinte o time mede quantos scores altos realmente atrasaram e ajusta o corte.",
+      "jobBridge": "Escreva o evento, o horizonte, o score e a ação; sem ação ligada à previsão, o modelo fica só como número.",
+      "check": "Qual evento a CrediPonto prevê no dia 5, e que ação dispara quando o score passa de 0,7?",
+      "quiz": {
+        "prompt": "A CrediPonto quer agir antes do vencimento contra atraso de fatura. Qual entrega é análise preditiva?",
+        "correct": "Score de probabilidade de atraso nos próximos 30 dias, com lembrete para quem passa do corte.",
+        "wrong": [
+          "Relatório só com o total de atrasos do mês passado, sem estimar o próximo.",
+          "Texto gerado de cobrança, sem probabilidade de atraso.",
+          "Cadastro do cliente no sistema, sem modelo preditivo."
+        ],
+        "explain": "Análise preditiva estima evento futuro a partir de histórico. Relatório retrospectivo, texto gerado e cadastro não antecipam o atraso."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-model-evaluation": {
+      "summary": "Avaliar um modelo é medir se ele generaliza para dados que não usou no treino e se o erro é aceitável para a decisão. Acurácia no próprio treino engana. Validação cruzada, conjunto de teste, matriz de confusão e métrica alinhada ao custo do erro fazem parte dessa avaliação.",
+      "learn": [
+        "Separar dado de treino e dado de teste, ou aplicar validação cruzada.",
+        "Escolher a métrica pelo custo do erro: falso positivo e falso negativo não pesam igual.",
+        "Recusar modelo que acerta no treino e falha em casos novos ou em outro período."
+      ],
+      "example": "O modelo de churn da FaleMais marcou 99% de acerto nos dados de treino. No mês seguinte, em clientes que o modelo nunca viu, o acerto caiu para 71% e a retenção ligou para a lista errada. O time passou a avaliar em conjunto de teste e em janela temporal nova antes de liberar a lista.",
+      "jobBridge": "Antes de usar um modelo na operação, peça a métrica em dado fora do treino e o custo de cada tipo de erro.",
+      "check": "Por que os 99% no treino da FaleMais não bastaram para liberar a lista de retenção?",
+      "quiz": {
+        "prompt": "O modelo da FaleMais acerta quase tudo no treino e erra em clientes novos. O que a avaliação de modelo exige?",
+        "correct": "Medir desempenho em dado separado do treino, com métrica alinhada ao custo do erro, antes de usar a lista.",
+        "wrong": [
+          "Aceitar o 99% do treino como prova de que o modelo está pronto.",
+          "Julgar o modelo pela beleza do gráfico de apresentação.",
+          "Aumentar o tamanho do slide sem conjunto de teste nem validação cruzada."
+        ],
+        "explain": "Avaliação verifica generalização fora da amostra. Acerto só no treino, estética e slide não medem o erro em casos novos."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-responsible-ai": {
+      "summary": "IA responsável busca sistemas justos, explicáveis, seguros e com responsável claro ao longo do ciclo do modelo. Isso inclui olhar viés nos dados e nos resultados, permitir contestação e limitar dano. Performance sozinha não autoriza uso em decisão que afeta pessoa.",
+      "learn": [
+        "Medir se o modelo trata grupos de forma desigual no resultado da decisão.",
+        "Exigir explicação compreensível e canal para a pessoa contestar a decisão.",
+        "Definir o responsável humano e o limite de uso quando o risco for alto."
+      ],
+      "example": "O modelo de triagem de currículos da fábrica Metalvia rejeitava com mais frequência candidatas de um bairro, mesmo com experiência equivalente. O time pausou o uso automático, mediu o viés, passou a exigir revisão humana nas rejeições e publicou o critério de contestação no edital.",
+      "jobBridge": "Antes de colocar um modelo em decisão sobre pessoa, peça taxa de erro por grupo, explicação e caminho de contestação.",
+      "check": "O que a Metalvia fez depois de ver rejeição desigual no modelo de currículos?",
+      "quiz": {
+        "prompt": "O modelo da Metalvia rejeita mais candidatas de um bairro com experiência equivalente. Qual resposta é IA responsável?",
+        "correct": "Pausar o uso automático, medir o viés, exigir revisão humana e abrir contestação.",
+        "wrong": [
+          "Manter o modelo porque a acurácia média está alta.",
+          "Esconder o critério para evitar reclamação.",
+          "Aumentar o volume de currículos processados sem olhar o resultado por grupo."
+        ],
+        "explain": "IA responsável olha justiça, explicação, segurança e responsabilidade. Acurácia média, sigilo do critério e volume sem auditoria não protegem quem é afetado."
+      }
+    },
+    "analytics-and-decision-support-artificial-intelligence-ai-governance": {
+      "summary": "Governança de IA define políticas, papéis e controles para aprovar, monitorar e aposentar modelos na organização. Cobre inventário, risco, dono, dado permitido, revisão periódica e critério de desligar. Sem isso, modelo entra em produção sem dono e permanece depois de degradar.",
+      "learn": [
+        "Manter inventário de modelos em uso, com dono, finalidade e dado de entrada.",
+        "Definir quem aprova a ida a produção e com quais evidências de avaliação e risco.",
+        "Estabelecer monitoramento, gatilho de pausa e critério de aposentadoria do modelo."
+      ],
+      "example": "A varejista BomPreço só coloca modelo em produção com parecer do dono de dados, métrica em teste e análise de risco. O modelo de recomendação tem dono nomeado, revisão trimestral e regra: se a taxa de clique cair 20% por dois meses, pausa e reavalia. Modelo aposentado sai do catálogo e do disparo automático.",
+      "jobBridge": "Para qualquer modelo novo, registre dono, finalidade, aprovação, métrica de monitoramento e condição de desligar.",
+      "check": "Quais controles a BomPreço exige para aprovar, monitorar e aposentar um modelo?",
+      "quiz": {
+        "prompt": "A BomPreço quer impedir modelo sem dono em produção. Qual prática é governança de IA?",
+        "correct": "Inventário com dono, aprovação com evidência, monitoramento e critério para pausar ou aposentar o modelo.",
+        "wrong": [
+          "Deixar cada analista publicar o próprio modelo sem registro.",
+          "Avaliar o modelo uma vez no treino e nunca mais olhar o desempenho.",
+          "Tratar governança de IA como sinônimo de comprar a licença da ferramenta."
+        ],
+        "explain": "Governança de IA cobre aprovação, monitoramento e aposentadoria com papéis claros. Publicação informal, abandono após o treino e compra de licença não fecham esse ciclo."
+      }
+    }
+  }
+}

@@ -1,0 +1,1484 @@
+{
+  "version": 1,
+  "slug": "javascript",
+  "source": "wikipedia-en",
+  "curateVersion": 6,
+  "byId": {
+    "6khAD6mzZ9S96JJuC5_j6": {
+      "ok": false,
+      "title": "Introduction to JavaScript"
+    },
+    "UBB-8hUcwo4Mfd0cmEcdA": {
+      "ok": false,
+      "title": "What is JavaScript"
+    },
+    "l-GKzcsBNA0r6Jax8hwnP": {
+      "ok": true,
+      "title": "History of JavaScript",
+      "wikiTitle": "JavaScript",
+      "url": "https://en.wikipedia.org/wiki/JavaScript",
+      "extract": "JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS. Created by Brendan Eich in 1995, it is maintained by Ecma International's TC39 technical committee, with related Web APIs maintained by W3C and WHATWG. In 2025, JavaScript was the most widely used programming language on GitHub.\nWeb browsers have a dedicated JavaScript engine that executes the client code. These engines are also utilized in some servers and a variety of apps. The most popular runtime system for non-browser usage is Node.js.\nJavaScript is a high-level, often just-in-time–compiled language that conforms to the ECMAScript standard. It has dynamic typing, prototype-based object-orientation, and first-class functions. It is multi-paradigm, supporting event-driven, functional, and imperative programming styles. It has application programming interfaces (APIs) for working with text, dates, regular expressions, standard data structures, and the Document Object Model (DOM).\nThe ECMAScript standard does not include any input/output (I/O), such as networking, storage, or graphics facilities. In practice, the web browser or other runtime system provides JavaScript APIs for I/O.\nAl",
+      "keyTerms": [
+        "history",
+        "javascript",
+        "web",
+        "apis",
+        "ecmascript",
+        "programming",
+        "language",
+        "standard"
+      ],
+      "ptHook": "Em SI, “History of JavaScript” não é só rótulo no mapa — ancore no conceito: JavaScript (JS) is a programming language and core technology of the Web, alongside HTML and CSS."
+    },
+    "SFPsWnVpZBAw3_re7op4h": {
+      "ok": false,
+      "title": "JavaScript Versions"
+    },
+    "uXsWIUUxtc4H_iRx3uZv0": {
+      "ok": false,
+      "title": "How to run JavaScript"
+    },
+    "BqbAWt--Guqex-rrb4ZUv": {
+      "ok": true,
+      "title": "Variable Declarations",
+      "wikiTitle": "Declaration (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Declaration_(computer_programming)",
+      "extract": "In computer programming, a declaration in a syntactic language construct is the process of specifying identifier properties for its initialization: it declares a word's (identifier's) meaning. Declarations are most commonly used for functions, variables, constants, and classes, but can also be used for other entities such as enumerations and type definitions. Beyond the name (the identifier itself) and the kind of entity (function, variable, etc.), declarations typically specify the data type (for variables and constants), or the type signature (for functions); types may also include dimensions, such as for arrays. A declaration is used to announce the existence of the entity to the compiler; this is important in those strongly typed languages that require functions, variables, and constants, and their types to be specified with a declaration before use, and is used in forward declaration. The term \"declaration\" is frequently contrasted with the term \"definition\", but meaning and usage varies significantly between languages; see below.\nDeclarations are particularly prominent in languages in the ALGOL tradition, including the BCPL family, most prominently C and C++, and also Pascal.",
+      "keyTerms": [
+        "variable",
+        "declaration",
+        "declarations",
+        "constants",
+        "functions",
+        "identifier",
+        "languages",
+        "type"
+      ],
+      "ptHook": "Em SI, “Variable Declarations” não é só rótulo no mapa — ancore no conceito: In computer programming, a declaration in a syntactic language construct is the process of specifying identifier properties for its initialization: it…"
+    },
+    "Lb5jLF91WO5V5CWpifciW": {
+      "ok": false,
+      "title": "Hoisting"
+    },
+    "HfieG3v3wnmpZDfNwEJvZ": {
+      "ok": false,
+      "title": "Variable Naming Rules"
+    },
+    "7iMJuaB7yKlSIbT4dBe5L": {
+      "ok": true,
+      "title": "Variable Scopes",
+      "wikiTitle": "Scope (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Scope_(computer_programming)",
+      "extract": "In computer programming, the scope of a name binding (an association of a name to an entity, such as a variable) is the part of a program in which the name binding is valid. In other words, a scope is where a name can be used to refer to an entity. In other parts of the program, the name may refer to a different entity (it may have a different binding), or to nothing at all (it may be unbound). Scope helps prevent name collisions by allowing the same name to refer to different objects – as long as the names have separate scopes. The scope of a name binding is also known as the visibility of an entity, particularly in older or more technical literature—this is in relation to the referenced entity, not the referencing name.\nThe term \"scope\" is also used to refer to the set of all name bindings that are valid within a part of a program or at a given point in a program, which is more correctly referred to as context or environment.\nStrictly speaking and in practice for most programming languages, \"part of a program\" refers to a portion of source code (area of text), and is known as lexical scope. In some languages, however, \"part of a program\" refers to a portion of run time (period du",
+      "keyTerms": [
+        "scopes",
+        "variable",
+        "name",
+        "scope",
+        "program",
+        "entity",
+        "binding",
+        "part"
+      ],
+      "ptHook": "Em SI, “Variable Scopes” não é só rótulo no mapa — ancore no conceito: In computer programming, the scope of a name binding (an association of a name to an entity, such as a variable) is the part of a program in which the name…"
+    },
+    "JSjeM8qnBg4onXq9mn5gB": {
+      "ok": false,
+      "title": "var"
+    },
+    "kDRa9G3pMp0Cb0mqYUawM": {
+      "ok": true,
+      "title": "let",
+      "wikiTitle": "List of information systems journals",
+      "url": "https://en.wikipedia.org/wiki/List_of_information_systems_journals",
+      "extract": "The following is a list of information systems journals, containing academic journals that cover information systems. The list given here contains the most influential, currently publishing journals in the field.\nTo understand which are the best journals for a particular Information Systems (IS) field of study, one needs to understand that IS is a multidisciplinary research area and that the \"IS discipline draws on the social science as well as the engineering research traditions. The social science tradition is represented by the economics-based and behavioral research, whereas the engineering tradition is epitomized by the design science approach in IS research.\"",
+      "keyTerms": [
+        "let",
+        "journals",
+        "research",
+        "science",
+        "engineering",
+        "field",
+        "list",
+        "social"
+      ],
+      "ptHook": "Em SI, “let” não é só rótulo no mapa — ancore no conceito: The following is a list of information systems journals, containing academic journals that cover information systems."
+    },
+    "q85z6x1Lc-yLWepwtIT2_": {
+      "ok": true,
+      "title": "const",
+      "wikiTitle": "Const",
+      "url": "https://en.wikipedia.org/wiki/Const",
+      "extract": "In some programming languages, const is a type qualifier (a keyword applied to a data type) that indicates that the data is read-only. While this can be used to declare constants, const in the C family of languages differs from similar constructs in other languages in that it is part of the type, and thus has complicated behavior when combined with pointers, references, composite data types, and type-checking. In other languages, the data is not in a single memory location, but copied at compile time for each use. Languages which use it include C, C++, D, JavaScript, Julia, and Rust.",
+      "keyTerms": [
+        "const",
+        "languages",
+        "type",
+        "javascript",
+        "julia",
+        "rust",
+        "applied",
+        "behavior"
+      ],
+      "ptHook": "Em SI, “const” não é só rótulo no mapa — ancore no conceito: In some programming languages, const is a type qualifier (a keyword applied to a data type) that indicates that the data is read-only."
+    },
+    "uqEzHYx13Y2EpvTTRzykn": {
+      "ok": false,
+      "title": "Block"
+    },
+    "YMT7O6lrMSMtNo0EnmsnQ": {
+      "ok": true,
+      "title": "Function",
+      "wikiTitle": "Function (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Function_(computer_programming)",
+      "extract": "In computer programming, a function (also procedure, method, subroutine, routine, or subprogram) is a callable unit of software logic that has a well-formed interface and behavior and can be invoked multiple times.\nCallable units provide a powerful programming tool. The primary purpose is to enable the decomposition of a large or complicated problem into chunks that have relatively low cognitive load. These smaller, less complicated chunks (callable units) can become conceptually independent of the larger problem, taking on meaningful names of their own and potentially becoming useful to other unrelated problems through reusability. Judicious application can reduce the cost of developing and maintaining software through modularity and reusability, while increasing quality and reliability.\nCallable units are present at multiple levels of abstraction in the programming environment. For example, a programmer may write a function in source code that is compiled to machine code that implements similar semantics. There is a callable unit in the source code and an associated one in the machine code, but they are different kinds of callable units—with different implications and features.",
+      "keyTerms": [
+        "function",
+        "callable",
+        "code",
+        "units",
+        "programming",
+        "chunks",
+        "complicated",
+        "different"
+      ],
+      "ptHook": "Em SI, “Function” não é só rótulo no mapa — ancore no conceito: In computer programming, a function (also procedure, method, subroutine, routine, or subprogram) is a callable unit of software logic that has a well-formed…"
+    },
+    "oC4o6GLEES_nUgCJu9Q6I": {
+      "ok": true,
+      "title": "Global",
+      "wikiTitle": "Global information system",
+      "url": "https://en.wikipedia.org/wiki/Global_information_system",
+      "extract": "Global information system is an information system which is developed and / or used in a global context. Some examples of GIS are SAP,  The Global Learning Objects Brokered Exchange and other systems.",
+      "keyTerms": [
+        "global",
+        "brokered",
+        "exchange",
+        "gis",
+        "learning",
+        "objects",
+        "sap",
+        "context"
+      ],
+      "ptHook": "Em SI, “Global” não é só rótulo no mapa — ancore no conceito: Global information system is an information system which is developed and / or used in a global context."
+    },
+    "kvActjpU4FUJdrmuFoFEe": {
+      "ok": false,
+      "title": "All about Variables"
+    },
+    "-jbPPuEXacBR0d0CWPHgd": {
+      "ok": true,
+      "title": "Data Types",
+      "wikiTitle": "Data type",
+      "url": "https://en.wikipedia.org/wiki/Data_type",
+      "extract": "In computer science and computer programming, a data type (or simply type) is a collection or grouping of data values, usually specified by a set of possible values, a set of allowed operations on these values, and/or a representation of these values as machine types. A data type specification in a program constrains the possible values that an expression, such as a variable or a function call, might take. On literal data, it tells the compiler or interpreter how the programmer intends to use the data. Most programming languages support basic data types of integer numbers (of varying sizes), floating-point numbers (which approximate real numbers), characters and Booleans.",
+      "keyTerms": [
+        "types",
+        "values",
+        "numbers",
+        "type",
+        "booleans",
+        "computer",
+        "possible",
+        "programming"
+      ],
+      "ptHook": "Em SI, “Data Types” não é só rótulo no mapa — ancore no conceito: In computer science and computer programming, a data type (or simply type) is a collection or grouping of data values, usually specified by a set of…"
+    },
+    "1RcwBHU3jzx0YxxUGZic4": {
+      "ok": true,
+      "title": "string",
+      "wikiTitle": "String",
+      "url": "https://en.wikipedia.org/wiki/String",
+      "extract": "String is a long flexible tool made from fibers twisted together into a single strand, or from multiple such strands which are in turn twisted together. String is used to tie, bind, or hang other objects. It is also used as a material to make things, such as textiles, and in arts and crafts. String is a simple tool, and its use by humans is known to have been developed tens of thousands of years ago. String may also be a component in other tools, and in devices as diverse as weapons, musical instruments, and toys. The ubiquity of string as a tool has led to conceptual and scientific uses of the term, including strings in computer science, cosmic strings, and string theory.",
+      "keyTerms": [
+        "string",
+        "tool",
+        "strings",
+        "together",
+        "twisted",
+        "ago",
+        "arts",
+        "bind"
+      ],
+      "ptHook": "Em SI, “string” não é só rótulo no mapa — ancore no conceito: String is a long flexible tool made from fibers twisted together into a single strand, or from multiple such strands which are in turn twisted together."
+    },
+    "ZLs0NKM0lrnOy5ATDhlk0": {
+      "ok": false,
+      "title": "undefined"
+    },
+    "GZ_SXsWmP7AsXRTc4WUMw": {
+      "ok": true,
+      "title": "number",
+      "wikiTitle": "Number",
+      "url": "https://en.wikipedia.org/wiki/Number",
+      "extract": "A number is a mathematical object used to count, measure, order and label. The most basic examples are the natural numbers: 1, 2, 3, 4, 5, and so forth. Individual numbers can be represented in spoken or written language with number words, or with dedicated symbols called numerals; for example, \"eleven\" is a number word and \"11\" is the corresponding numeral. As only a limited list of symbols can be memorized, a numeral system is used to represent any number in an organized way. The most common representation is the Hindu–Arabic numeral system, a decimal system which can display any non-negative integer using a combination of ten Arabic numeral symbols called digits. Numerals can be used for counting (as with cardinal number of a collection or set), for labelling (as with telephone numbers), for ordering (as with serial numbers), and for codes (as with ISBNs). In common usage, however, a numeral is not clearly distinguished from the number that it represents.\nIn mathematics, the notion of a number has been extended over the centuries to include zero (0), negative numbers such as negative one (−1), rational numbers such as one half (12), real numbers such as the square root of 2 (2),",
+      "keyTerms": [
+        "number",
+        "numbers",
+        "numeral",
+        "arabic",
+        "numerals",
+        "symbols",
+        "common",
+        "hindu"
+      ],
+      "ptHook": "Em SI, “number” não é só rótulo no mapa — ancore no conceito: A number is a mathematical object used to count, measure, order and label."
+    },
+    "6lUF0neW1piiP1RsaVxEX": {
+      "ok": true,
+      "title": "bigint",
+      "wikiTitle": "Arbitrary-precision arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic",
+      "extract": "In computer science, arbitrary-precision arithmetic, also called bignum arithmetic, multiple-precision arithmetic, or sometimes infinite-precision arithmetic, indicates that calculations are performed on numbers whose digits of precision are potentially limited only by the available memory of the host system. This contrasts with the faster fixed-precision arithmetic found in most arithmetic logic unit (ALU) hardware, which typically offers between 8 and 64 bits of precision.\nSeveral modern programming languages have built-in support for bignums, and others have libraries available for arbitrary-precision integer and floating-point math. Rather than storing values as a fixed number of bits related to the size of the processor register, these implementations typically use variable-length arrays of digits.\nArbitrary precision is used in applications where the speed of arithmetic is not a limiting factor, or where precise results with very large numbers are required. It should not be confused with the symbolic computation provided by many computer algebra systems, which represent numbers by expressions such as π·sin(2), and can thus represent any computable number with infinite precisi",
+      "keyTerms": [
+        "bigint",
+        "arithmetic",
+        "numbers",
+        "precision",
+        "alu",
+        "arbitrary",
+        "arbitrary-precision",
+        "available"
+      ],
+      "ptHook": "Em SI, “bigint” não é só rótulo no mapa — ancore no conceito: In computer science, arbitrary-precision arithmetic, also called bignum arithmetic, multiple-precision arithmetic, or sometimes infinite-precision…"
+    },
+    "b1HvkoWA2t4kt8mS6FySm": {
+      "ok": true,
+      "title": "boolean",
+      "wikiTitle": "Boolean",
+      "url": "https://en.wikipedia.org/wiki/Boolean",
+      "extract": "Any kind of logic, function, expression, or theory based on the work of George Boole is considered Boolean.  \nRelated to this, \"Boolean\" may refer to:\n\nBoolean data type, a form of data with only two possible values (usually \"true\" and \"false\")\nBoolean algebra, a logical calculus of truth values or set membership\nBoolean algebra (structure), a set with operations resembling logical ones\nBoolean domain, a set consisting of exactly two elements whose interpretations include false and true\nBoolean circuit, a mathematical model for digital logical circuits.\nBoolean expression, an expression in a programming language that produces a Boolean value when evaluated\nBoolean function, a function that determines Boolean values or operators\nBoolean model (probability theory), a model in stochastic geometry\nBoolean network, a certain network consisting of a set of Boolean variables whose state is determined by other variables in the network\nBoolean processor, a 1-bit variable computing unit\nBoolean ring, a mathematical ring for which x2 = x for every element x\nBoolean satisfiability problem,  the problem of determining if there exists an interpretation that satisfies a given Boolean formula\nBool",
+      "keyTerms": [
+        "boolean",
+        "set",
+        "expression",
+        "function",
+        "logical",
+        "model",
+        "network",
+        "values"
+      ],
+      "ptHook": "Em SI, “boolean” não é só rótulo no mapa — ancore no conceito: Any kind of logic, function, expression, or theory based on the work of George Boole is considered Boolean."
+    },
+    "CxyNyFMuTLS3owtRMgClD": {
+      "ok": true,
+      "title": "null",
+      "wikiTitle": "Natural language processing",
+      "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+      "extract": "Natural language processing (NLP) is the processing of natural language information by a computer. NLP is an intersectional subfield of computational linguistics and computer science, and is closely associated with artificial intelligence. NLP is also related to information retrieval, knowledge representation, and linguistics more broadly.\nMajor processing tasks in an NLP system include: speech recognition, text classification, natural language understanding, and natural language generation.",
+      "keyTerms": [
+        "null",
+        "nlp",
+        "natural",
+        "language",
+        "processing",
+        "computer",
+        "linguistics",
+        "major"
+      ],
+      "ptHook": "Em SI, “null” não é só rótulo no mapa — ancore no conceito: Natural language processing (NLP) is the processing of natural language information by a computer."
+    },
+    "R6ICrk6vjoBxx5nRGo4Jg": {
+      "ok": true,
+      "title": "Symbol",
+      "wikiTitle": "Symbol",
+      "url": "https://en.wikipedia.org/wiki/Symbol",
+      "extract": "A symbol is a mark, sign, or word that indicates, signifies, or is understood as representing an idea, object, relationship, or mathematical formula. Symbols allow people to go beyond what is known or seen by creating linkages between otherwise different concepts and experiences. All communication is achieved through the use of symbols: for example, a red octagon is a common symbol for \"STOP\"; on maps, blue lines often represent rivers; and a red rose often symbolizes love and compassion. Numerals are symbols for numbers; letters of an alphabet may be symbols for certain phonemes; and personal names are symbols representing individuals. The academic study of symbols is called semiotics.\nIn the arts, symbolism is the use of a concrete element to represent a more abstract idea. In cartography, an organized collection of symbols forms a legend for a map.",
+      "keyTerms": [
+        "symbol",
+        "symbols",
+        "all",
+        "idea",
+        "numerals",
+        "red",
+        "represent",
+        "representing"
+      ],
+      "ptHook": "Em SI, “Symbol” não é só rótulo no mapa — ancore no conceito: A symbol is a mark, sign, or word that indicates, signifies, or is understood as representing an idea, object, relationship, or mathematical formula."
+    },
+    "xe8HZ8Mt1fK8yJMcDPYHJ": {
+      "ok": true,
+      "title": "Object",
+      "wikiTitle": "Object (computer science)",
+      "url": "https://en.wikipedia.org/wiki/Object_(computer_science)",
+      "extract": "In software development, an object is a  semantic entity that has state, behavior, and identity.\nAn object can model some part of reality or can be an invention of the design process whose collaborations with other such objects serve as the mechanisms that provide some higher-level behavior. Put another way, an object represents an individual, identifiable item, unit, or entity, either real or abstract, with a well-defined role in the problem domain.\nA programming language can be classified based on its support for objects. A language that provides an encapsulation construct for state, behavior, and identity is classified as object-based. If the language also provides polymorphism and inheritance it is classified as object-oriented. A language that supports creating an object from a class is classified as class-based. A language that supports object creation via a template object is classified as prototype-based.\nThe concept of object is used in many different software contexts, including:\n\nPossibly the most common use is in-memory objects in a computer program written in an object-based language.\nInformation systems can be modeled with objects representing their components and int",
+      "keyTerms": [
+        "object",
+        "language",
+        "classified",
+        "objects",
+        "behavior",
+        "entity",
+        "identity",
+        "object-based"
+      ],
+      "ptHook": "Em SI, “Object” não é só rótulo no mapa — ancore no conceito: In software development, an object is a semantic entity that has state, behavior, and identity."
+    },
+    "0I6dJE0ygXPGjeRAe8AtT": {
+      "ok": false,
+      "title": "Object Prototype"
+    },
+    "Xge6eru1hRGobnOEHLZqv": {
+      "ok": true,
+      "title": "Prototypal Inheritance",
+      "wikiTitle": "Prototype-based programming",
+      "url": "https://en.wikipedia.org/wiki/Prototype-based_programming",
+      "extract": "Prototype-based programming is a style of object-oriented programming in which behavior reuse (known as inheritance) is performed via a process of reusing existing objects that serve as prototypes. This model can also be known as prototypal, prototype-oriented, classless, or instance-based programming.\nPrototype-based programming uses the process generalized objects, which can then be cloned and extended. Using fruit as an example, a \"fruit\" object would represent the properties and functionality of fruit in general. A \"banana\" object would be cloned from the \"fruit\" object and general properties specific to bananas would be appended. Each individual \"banana\" object would be cloned from the generic \"banana\" object. Compare to the class-based paradigm, where a \"fruit\" class would be extended by a \"banana\" class.",
+      "keyTerms": [
+        "inheritance",
+        "prototypal",
+        "fruit",
+        "object",
+        "would",
+        "banana",
+        "programming",
+        "prototype-based"
+      ],
+      "ptHook": "Em SI, “Prototypal Inheritance” não é só rótulo no mapa — ancore no conceito: Prototype-based programming is a style of object-oriented programming in which behavior reuse (known as inheritance) is performed via a process of reusing…"
+    },
+    "RRACLQ6-aopkxImIp3Toc": {
+      "ok": true,
+      "title": "typeof operator",
+      "wikiTitle": "Type constructor",
+      "url": "https://en.wikipedia.org/wiki/Type_constructor",
+      "extract": "In the area of mathematical logic and computer science known as type theory, a type constructor is a feature of a typed formal language that builds new types from old ones. Basic types are considered to be built using nullary type constructors. Some type constructors take another type as an argument, e.g., the constructors for product types, function types, power types and list types. New types can be defined by recursively composing type constructors.\nFor example, simply typed lambda calculus can be seen as a language with a single non-basic type constructor—the function type constructor. Product types can generally be considered \"built-in\" in typed lambda calculi via currying.\nAbstractly, a type constructor is an n-ary type operator taking as argument zero or more types, and returning another type. Making use of currying, n-ary type operators can be (re)written as a sequence of applications of unary type operators. Therefore, we can view the type operators as a simply typed lambda calculus, which has only one basic type, usually denoted ∗, and pronounced \"type\", which is the type of all types in the underlying language, which are now called proper types in order to distinguish th",
+      "keyTerms": [
+        "operator",
+        "typeof",
+        "type",
+        "types",
+        "constructor",
+        "constructors",
+        "typed",
+        "basic"
+      ],
+      "ptHook": "Em SI, “typeof operator” não é só rótulo no mapa — ancore no conceito: In the area of mathematical logic and computer science known as type theory, a type constructor is a feature of a typed formal language that builds new…"
+    },
+    "D95ndkkwmT5X_HqboEn6E": {
+      "ok": false,
+      "title": "Built-in Objects"
+    },
+    "XPmBieVCXvL3WbWkYRoKr": {
+      "ok": true,
+      "title": "Type Casting",
+      "wikiTitle": "Type casting (typography)",
+      "url": "https://en.wikipedia.org/wiki/Type_casting_(typography)",
+      "extract": "Type casting is a technique for casting the individual letters known as sorts used in hot metal typesetting by pouring molten metal into brass moulds called matrices.",
+      "keyTerms": [
+        "casting",
+        "metal",
+        "type",
+        "brass",
+        "hot",
+        "individual",
+        "letters",
+        "matrices"
+      ],
+      "ptHook": "Em SI, “Type Casting” não é só rótulo no mapa — ancore no conceito: Type casting is a technique for casting the individual letters known as sorts used in hot metal typesetting by pouring molten metal into brass moulds called…"
+    },
+    "_Bo2YZqZ_gY35SLPML4T6": {
+      "ok": false,
+      "title": "Type Conversion vs Coercion"
+    },
+    "1xhjrRN-Rfekei2JwwU7Y": {
+      "ok": true,
+      "title": "Explicit Type Casting",
+      "wikiTitle": "Type conversion",
+      "url": "https://en.wikipedia.org/wiki/Type_conversion",
+      "extract": "In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another. An example would be the conversion of an integer value into a floating point value or its textual representation as a string, and vice versa. Type conversions can take advantage of certain features of type hierarchies or data representations. Two important aspects of a type conversion are whether it happens implicitly (automatically) or explicitly, and whether the underlying data representation is converted from one representation into another, or a given representation is merely reinterpreted as the representation of another data type. In general, both primitive and compound data types can be converted.\nEach programming language has its own rules on how types can be converted. Languages with strong typing typically do little implicit conversion and discourage the reinterpretation of representations, while languages with weak typing perform many implicit conversions between data types.  Weakly-typed languages often allow forcing the language's compiler or interpreter to arbitrarily interpret a data item into different repre",
+      "keyTerms": [
+        "casting",
+        "explicit",
+        "type",
+        "representation",
+        "conversion",
+        "languages",
+        "another",
+        "converted"
+      ],
+      "ptHook": "Em SI, “Explicit Type Casting” não é só rótulo no mapa — ancore no conceito: In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another."
+    },
+    "pP42K_eH4RCdUdUS8BJlP": {
+      "ok": true,
+      "title": "Implicit Type Casting",
+      "wikiTitle": "Type conversion",
+      "url": "https://en.wikipedia.org/wiki/Type_conversion",
+      "extract": "In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another. An example would be the conversion of an integer value into a floating point value or its textual representation as a string, and vice versa. Type conversions can take advantage of certain features of type hierarchies or data representations. Two important aspects of a type conversion are whether it happens implicitly (automatically) or explicitly, and whether the underlying data representation is converted from one representation into another, or a given representation is merely reinterpreted as the representation of another data type. In general, both primitive and compound data types can be converted.\nEach programming language has its own rules on how types can be converted. Languages with strong typing typically do little implicit conversion and discourage the reinterpretation of representations, while languages with weak typing perform many implicit conversions between data types.  Weakly-typed languages often allow forcing the language's compiler or interpreter to arbitrarily interpret a data item into different repre",
+      "keyTerms": [
+        "casting",
+        "implicit",
+        "type",
+        "representation",
+        "conversion",
+        "languages",
+        "another",
+        "converted"
+      ],
+      "ptHook": "Em SI, “Implicit Type Casting” não é só rótulo no mapa — ancore no conceito: In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another."
+    },
+    "ADarwihuI2nBq1C3U7-Zr": {
+      "ok": true,
+      "title": "Data Structures",
+      "wikiTitle": "Data structure",
+      "url": "https://en.wikipedia.org/wiki/Data_structure",
+      "extract": "In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data. More precisely, a data structure is the physical implementation of a data type, including specifications of the data organization and storage format, as well as functions or operations for working with this data. Data structures are closely related to abstract data types (ADTs). The data structure describes the representation of data in memory and how operations are carried out, while the ADT describes the logical form or algebraic structure of the data type—what operations are allowed and what results they produce—without describing how those operations are implemented. Some authors do not use the term \"abstract data type\" and simply refer to the logical and physical forms of the data structure.",
+      "keyTerms": [
+        "structures",
+        "structure",
+        "operations",
+        "type",
+        "abstract",
+        "adt",
+        "adts",
+        "describes"
+      ],
+      "ptHook": "Em SI, “Data Structures” não é só rótulo no mapa — ancore no conceito: In computer science, a data structure is a way to organize and store data that is usually chosen for efficient access to data."
+    },
+    "rhJrrqkRqy2Qw_he4SPGz": {
+      "ok": false,
+      "title": "Keyed Collections"
+    },
+    "Xc0jL4rafpI-ixIaAxo9O": {
+      "ok": true,
+      "title": "Map",
+      "wikiTitle": "Map",
+      "url": "https://en.wikipedia.org/wiki/Map",
+      "extract": "A map is a representation or abstraction of geographic reality. Maps are used for a wide range of purposes, including navigation, scientific research, governance, and warfare. A common use is route planning, which enables users to find their way to their destination. Specialized maps called charts are used for nautical navigation (nautical charts) and aviation (aeronautical charts). Scientists use maps to organize spatial data in fields such as geology, meteorology, seismology and demographics. Governments use maps for administrative functions such as census, electoral districts, property taxation, dispatching police, and coordinating disaster relief. Military and security organizations use maps for mission planning, surveillance, border management, logistics, and intelligence analysis. \nOne of the earliest preserved maps is from the Akkadian Empire (in modern Iraq) inscribed on a clay tablet and dated to 2300 BCE. By the 5th century BCE, Greeks were drawing maps of their known world, encompassing the Mediterranean Sea and most of Europe, North Africa, and the Middle East. Maps were important tools in the Age of Discovery, when mariners used them to explore new lands. Applications ",
+      "keyTerms": [
+        "map",
+        "maps",
+        "bce",
+        "charts",
+        "africa",
+        "age",
+        "akkadian",
+        "applications"
+      ],
+      "ptHook": "Em SI, “Map” não é só rótulo no mapa — ancore no conceito: A map is a representation or abstraction of geographic reality."
+    },
+    "6icsjC4aisDgPWasVuCOt": {
+      "ok": true,
+      "title": "Weak Map",
+      "wikiTitle": "Weak reference",
+      "url": "https://en.wikipedia.org/wiki/Weak_reference",
+      "extract": "In computer programming, a weak reference is a reference that does not protect the referenced object from collection by a garbage collector, unlike a strong reference. An object referenced only by weak references – meaning \"every chain of references that reaches the object includes at least one weak reference as a link\" – is considered weakly reachable, and can be treated as unreachable and so may be collected at any time. Some garbage-collected languages feature or support various levels of weak references, such as C#, Lua, Java, Lisp, OCaml, MATLAB, Perl, Python, Racket, and PHP since the version 7.4.",
+      "keyTerms": [
+        "map",
+        "reference",
+        "weak",
+        "object",
+        "references",
+        "java",
+        "lisp",
+        "lua"
+      ],
+      "ptHook": "Em SI, “Weak Map” não é só rótulo no mapa — ancore no conceito: In computer programming, a weak reference is a reference that does not protect the referenced object from collection by a garbage collector, unlike a strong…"
+    },
+    "sciU68E13mcfL577y6Vim": {
+      "ok": true,
+      "title": "Set",
+      "wikiTitle": "Set (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Set_(abstract_data_type)",
+      "extract": "In computer science, a set is an abstract data type that can store distinct values, without any particular order. It is a computer implementation of the mathematical concept of a finite set. Unlike most other collection types, rather than retrieving a specific element from a set, one typically tests a value for membership in a set.\nSome set data structures are designed for static or frozen sets that do not change after they are constructed. Static sets allow only query operations on their elements — such as checking whether a given value is in the set, or enumerating the values in some arbitrary order.  Other variants, called dynamic or mutable sets, allow also the insertion and deletion of elements from the set.\nA multiset is a special kind of set in which an element can appear multiple times in the set.",
+      "keyTerms": [
+        "set",
+        "sets",
+        "static",
+        "allow",
+        "computer",
+        "element",
+        "elements",
+        "order"
+      ],
+      "ptHook": "Em SI, “Set” não é só rótulo no mapa — ancore no conceito: In computer science, a set is an abstract data type that can store distinct values, without any particular order."
+    },
+    "DSFzj61N9ojz29mjExhVa": {
+      "ok": false,
+      "title": "Weak Set"
+    },
+    "lBOGoHZrmnIRatvryDwTm": {
+      "ok": false,
+      "title": "Indexed Collections"
+    },
+    "8X1mdQ3NDBVOZZWBbAFRE": {
+      "ok": true,
+      "title": "Typed Arrays",
+      "wikiTitle": "Towed array sonar",
+      "url": "https://en.wikipedia.org/wiki/Towed_array_sonar",
+      "extract": "A towed array sonar is a system of hydrophones towed behind a submarine or a surface ship on a cable. Trailing the hydrophones behind the vessel, on a cable that can be kilometers long, keeps the array's sensors away from the ship's own noise sources, greatly improving its signal-to-noise ratio, and hence the effectiveness of detecting and tracking faint contacts, such as quiet, low noise-emitting submarine threats, or seismic signals.\nA towed array offers superior resolution and range compared with hull-mounted sonar. It also covers the baffles, the blind spot of hull-mounted sonar. However, effective use of the system limits a vessel's speed and care must be taken to protect the cable from damage.",
+      "keyTerms": [
+        "arrays",
+        "typed",
+        "array",
+        "cable",
+        "sonar",
+        "towed",
+        "behind",
+        "hull-mounted"
+      ],
+      "ptHook": "Em SI, “Typed Arrays” não é só rótulo no mapa — ancore no conceito: A towed array sonar is a system of hydrophones towed behind a submarine or a surface ship on a cable."
+    },
+    "NZedBxG9B9TRVOf2QE2yL": {
+      "ok": false,
+      "title": "Arrays"
+    },
+    "JwLGAuSOTyZ5BHSqeBDU6": {
+      "ok": true,
+      "title": "Structured Data",
+      "wikiTitle": "Structured data analysis (statistics)",
+      "url": "https://en.wikipedia.org/wiki/Structured_data_analysis_(statistics)",
+      "extract": "Structured data analysis is the statistical data analysis of structured data. This can arise either in the form of an a priori structure such as multiple-choice questionnaires or in situations with the need to search for structure that fits the given data, either exactly or approximately. This structure can then be used for making comparisons, predictions, manipulations etc.",
+      "keyTerms": [
+        "structure",
+        "structured",
+        "analysis",
+        "approximately",
+        "arise",
+        "comparisons",
+        "etc",
+        "exactly"
+      ],
+      "ptHook": "Em SI, “Structured Data” não é só rótulo no mapa — ancore no conceito: Structured data analysis is the statistical data analysis of structured data."
+    },
+    "bFNvtHp97OzKnPJgr7WaH": {
+      "ok": true,
+      "title": "JSON",
+      "wikiTitle": "JSON",
+      "url": "https://en.wikipedia.org/wiki/JSON",
+      "extract": "JSON (JavaScript Object Notation, pronounced  or ) is an open standard file format and data interchange format that uses human-readable text to store and transmit data objects consisting of name–value pairs and arrays (or other serializable values). It is a commonly used data format with diverse uses in electronic data interchange, including that of web applications with servers.\nJSON is a programming language-independent data format. It was derived from JavaScript, but many modern programming languages include code to generate and parse JSON-format data. JSON filenames use the extension .json.\nDouglas Crockford originally specified the JSON format in the early 2000s, and sent the first JSON message in April 2001 with Chip Morningstar.",
+      "keyTerms": [
+        "json",
+        "format",
+        "javascript",
+        "april",
+        "chip",
+        "crockford",
+        "douglas",
+        "interchange"
+      ],
+      "ptHook": "Em SI, “JSON” não é só rótulo no mapa — ancore no conceito: JSON (JavaScript Object Notation, pronounced or ) is an open standard file format and data interchange format that uses human-readable text to store and…"
+    },
+    "23Xa6q5VvRVlzc6Dx8vST": {
+      "ok": false,
+      "title": "Equality Comparisons"
+    },
+    "RonBj1htt6jnBt3W7zoTA": {
+      "ok": true,
+      "title": "==",
+      "wikiTitle": "Relational operator",
+      "url": "https://en.wikipedia.org/wiki/Relational_operator",
+      "extract": "In computer science, a relational operator is a  programming language construct or operator that defines syntactically a relationship between two entities. These include numerical equality (e.g., 5 = 5) and inequalities (e.g., 4 ≥ 3).\nIn programming languages that include a distinct boolean data type in their type system, like Pascal, Ada, Python or Java, these operators usually evaluate to true or false, depending on if the conditional relationship between the two operands holds or not.\nIn languages such as C, relational operators return the integers 0 or 1, where 0 stands for false and any non-zero value stands for true.\nAn expression created using a relational operator forms what is termed a relational expression or a condition. Relational operators can be seen as special cases of logical predicates.",
+      "keyTerms": [
+        "relational",
+        "operator",
+        "operators",
+        "these",
+        "ada",
+        "expression",
+        "false",
+        "java"
+      ],
+      "ptHook": "Em SI, “==” não é só rótulo no mapa — ancore no conceito: In computer science, a relational operator is a programming language construct or operator that defines syntactically a relationship between two entities."
+    },
+    "lJwcc6JoUIQoiQ6FkV2KW": {
+      "ok": true,
+      "title": "===",
+      "wikiTitle": "Relational operator",
+      "url": "https://en.wikipedia.org/wiki/Relational_operator",
+      "extract": "In computer science, a relational operator is a  programming language construct or operator that defines syntactically a relationship between two entities. These include numerical equality (e.g., 5 = 5) and inequalities (e.g., 4 ≥ 3).\nIn programming languages that include a distinct boolean data type in their type system, like Pascal, Ada, Python or Java, these operators usually evaluate to true or false, depending on if the conditional relationship between the two operands holds or not.\nIn languages such as C, relational operators return the integers 0 or 1, where 0 stands for false and any non-zero value stands for true.\nAn expression created using a relational operator forms what is termed a relational expression or a condition. Relational operators can be seen as special cases of logical predicates.",
+      "keyTerms": [
+        "relational",
+        "operator",
+        "operators",
+        "these",
+        "ada",
+        "expression",
+        "false",
+        "java"
+      ],
+      "ptHook": "Em SI, “===” não é só rótulo no mapa — ancore no conceito: In computer science, a relational operator is a programming language construct or operator that defines syntactically a relationship between two entities."
+    },
+    "ATma3bLKdmWY_WTsPIKxh": {
+      "ok": false,
+      "title": "Object.is"
+    },
+    "PLallt_T33W6bUEn0Hc3W": {
+      "ok": false,
+      "title": "isLooselyEqual"
+    },
+    "pcILon_Jjm2_XS10iUJ0E": {
+      "ok": false,
+      "title": "isStrictlyEqual"
+    },
+    "fL3B2hkTgMb0oEwMiWJtK": {
+      "ok": false,
+      "title": "SameValueZero"
+    },
+    "YD-2l_amfqqqCdtc_Zdzo": {
+      "ok": false,
+      "title": "Loops and Iterations"
+    },
+    "2M211rcaPSWbZ-sPoSEVR": {
+      "ok": true,
+      "title": "for",
+      "wikiTitle": "Fold (higher-order function)",
+      "url": "https://en.wikipedia.org/wiki/Fold_(higher-order_function)",
+      "extract": "In functional programming, a fold is a higher-order function that analyzes a recursive data structure and, through use of a given combining operation, recombines the results of recursively processing its constituent parts, building up a return value. Fold is also termed as reduce, accumulate, aggregate, compress, or inject. Typically, a fold is presented with a combining function, a top node of a data structure, and possibly some default values to be used under certain conditions. The fold then proceeds to combine elements of the data structure's hierarchy, using the function in a systematic way.\nFolds are in a sense dual to unfolds, which take a seed value and apply a function corecursively to decide how to progressively construct a corecursive data structure, whereas a fold recursively breaks that structure down, replacing it with the results of applying a combining function at each node on its terminal values and the recursive results (catamorphism, versus anamorphism of unfolds).",
+      "keyTerms": [
+        "fold",
+        "function",
+        "structure",
+        "combining",
+        "results",
+        "folds",
+        "its",
+        "node"
+      ],
+      "ptHook": "Em SI, “for” não é só rótulo no mapa — ancore no conceito: In functional programming, a fold is a higher-order function that analyzes a recursive data structure and, through use of a given combining operation,…"
+    },
+    "57lO_3uxJaWsFXS-0J1AK": {
+      "ok": true,
+      "title": "do...while",
+      "wikiTitle": "Loop (statement)",
+      "url": "https://en.wikipedia.org/wiki/Loop_(statement)",
+      "extract": "In computer programming, a loop is a control flow construct that allows code to be executed repeatedly, usually with minor alterations between repetitions. Loops can be used to perform a repeated action on all items in a collection, or to implement a long lived program.",
+      "keyTerms": [
+        "loops",
+        "action",
+        "all",
+        "allows",
+        "alterations",
+        "code",
+        "collection",
+        "computer"
+      ],
+      "ptHook": "Em SI, “do...while” não é só rótulo no mapa — ancore no conceito: In computer programming, a loop is a control flow construct that allows code to be executed repeatedly, usually with minor alterations between repetitions."
+    },
+    "9-MpHmzK_IiCi6IcvAlGM": {
+      "ok": true,
+      "title": "while",
+      "wikiTitle": "While",
+      "url": "https://en.wikipedia.org/wiki/While",
+      "extract": "While is a word in the English language that functions both as a noun and as a subordinating conjunction. Its meaning varies largely based on its intended function, position in the phrase and even the writer or speaker's regional dialect. As a conjunction, it is synonymous with the word whilst, a form often considered archaic in American English, as well as in some style guides on both sides of the Atlantic.",
+      "keyTerms": [
+        "english",
+        "its",
+        "american",
+        "atlantic",
+        "conjunction",
+        "word",
+        "archaic",
+        "based"
+      ],
+      "ptHook": "Em SI, “while” não é só rótulo no mapa — ancore no conceito: While is a word in the English language that functions both as a noun and as a subordinating conjunction."
+    },
+    "cq3vvFZoNnAAZJ6oEBUwb": {
+      "ok": false,
+      "title": "for...in loop"
+    },
+    "FBz6h_AmTJBXoBN-a38a5": {
+      "ok": true,
+      "title": "for...of loop",
+      "wikiTitle": "Froot Loops",
+      "url": "https://en.wikipedia.org/wiki/Froot_Loops",
+      "extract": "Froot Loops is a sweetened, fruit-flavored breakfast cereal made by WK Kellogg Co for the United States, Canadian, and Caribbean markets and Kellanova for the rest of the world. The brand was solely owned by the original Kellogg Company before it spun off its North American cereal division as WK Kellogg Co in late 2023. The fruit-flavored cereal pieces are ring-shaped, with a variety of bright colors. Although appearing in different colors, every color has the same flavor.",
+      "keyTerms": [
+        "loop",
+        "kellogg",
+        "cereal",
+        "although",
+        "american",
+        "canadian",
+        "caribbean",
+        "colors"
+      ],
+      "ptHook": "Em SI, “for...of loop” não é só rótulo no mapa — ancore no conceito: Froot Loops is a sweetened, fruit-flavored breakfast cereal made by WK Kellogg Co for the United States, Canadian, and Caribbean markets and Kellanova for…"
+    },
+    "4oHFzn7R7xLxfuLpsJjr-": {
+      "ok": false,
+      "title": "break / continue"
+    },
+    "3tckJ2Sci7z-sNx9jx9eF": {
+      "ok": true,
+      "title": "Control Flow",
+      "wikiTitle": "Control flow",
+      "url": "https://en.wikipedia.org/wiki/Control_flow",
+      "extract": "In software, control flow (or flow of control) describes how execution progresses from one command to the next. In many contexts, such as machine code and an imperative programming language, control progresses sequentially (to the command located immediately after the currently executing command) except when a command transfers control to another point – in which case the command is classified as a control flow command. Depending on context, other terms are used instead of command. For example, in machine code, the typical term is instruction and in an imperative language, the typical term is statement.\nAlthough an imperative language encodes control flow explicitly, languages of other programming paradigms are less focused on control flow. A declarative language specifies desired results without prescribing an order of operations. A functional language uses both language constructs and functions to control flow even though they are usually not called control flow statements.\nFor a central processing unit instruction set, a control flow instruction often alters the program counter and is either an unconditional branch (a.k.a. jump) or a conditional branch. An alternative approach i",
+      "keyTerms": [
+        "control",
+        "flow",
+        "command",
+        "language",
+        "imperative",
+        "instruction",
+        "although",
+        "branch"
+      ],
+      "ptHook": "Em SI, “Control Flow” não é só rótulo no mapa — ancore no conceito: In software, control flow (or flow of control) describes how execution progresses from one command to the next."
+    },
+    "34TKGxV9YziOWMh9rT_KE": {
+      "ok": false,
+      "title": "Exceptional Handling"
+    },
+    "ttCsd2_H2SuRivCjGv1OX": {
+      "ok": false,
+      "title": "Conditional Statements"
+    },
+    "ndbDXAx6bL4lZmpXv16Y_": {
+      "ok": true,
+      "title": "if...else",
+      "wikiTitle": "I Feel Love",
+      "url": "https://en.wikipedia.org/wiki/I_Feel_Love",
+      "extract": "\"I Feel Love\" is a song by the American singer-songwriter Donna Summer. Produced and co-written by Giorgio Moroder and Pete Bellotte, it was recorded for Summer's fifth studio album, I Remember Yesterday (1977). The album concept was to have each track evoke a different musical decade; for \"I Feel Love\", the team aimed to create a futuristic mood, employing a Moog synthesizer.\n\"I Feel Love\" was released as the B-side to the single \"Can't We Just Sit Down (And Talk It Over)\", which reached number 20 on the US Billboard R&B chart. Two months later, the single was reissued with the sides reversed. \"I Feel Love\" reached number one in countries including Australia, Austria, Belgium, the Netherlands and on the UK Singles Chart. It reached number three in West Germany and number six on the US Billboard Hot 100.\n\"I Feel Love\" became popular during the disco era, influencing acts such as David Bowie, Brian Eno, Kylie Minogue, the Human League and Blondie. The Financial Times named it one of the most influential records, laying the foundations for electronic dance music. In 2011, the Library of Congress added it to the National Recording Registry as \"culturally, historically, or aestheticall",
+      "keyTerms": [
+        "else",
+        "feel",
+        "love",
+        "billboard",
+        "number",
+        "summer",
+        "chart",
+        "reached"
+      ],
+      "ptHook": "Em SI, “if...else” não é só rótulo no mapa — ancore no conceito: \"I Feel Love\" is a song by the American singer-songwriter Donna Summer."
+    },
+    "H_QlcUlavKKfcNK8CYAvb": {
+      "ok": true,
+      "title": "Switch",
+      "wikiTitle": "Switch",
+      "url": "https://en.wikipedia.org/wiki/Switch",
+      "extract": "In electrical engineering, a switch is an electrical component that can disconnect or connect the conducting path in an electrical circuit, interrupting the electric current or diverting it from one conductor to another. The most common type of switch is an electromechanical device consisting of one or more sets of movable electrical contacts connected to external circuits. When a pair of contacts is touching, current can pass between them, while the contacts are separated no current can flow.\nSwitches are made in many different configurations; they may have multiple sets of contacts controlled by the same knob or actuator, and the contacts may operate simultaneously, sequentially, or alternately. A switch may be operated manually, for example, a light switch or a keyboard button, or may function as a sensing element to sense the position of a machine part, liquid level, pressure, or temperature, such as a thermostat. Many specialized forms exist, such as the toggle switch, rotary switch, mercury switch, push-button switch, reversing switch, relay, and circuit breaker. A common use is control of lighting, where multiple switches may be wired into one circuit to allow convenient con",
+      "keyTerms": [
+        "switch",
+        "contacts",
+        "electrical",
+        "circuit",
+        "current",
+        "many",
+        "switches",
+        "common"
+      ],
+      "ptHook": "Em SI, “Switch” não é só rótulo no mapa — ancore no conceito: In electrical engineering, a switch is an electrical component that can disconnect or connect the conducting path in an electrical circuit, interrupting the…"
+    },
+    "ReGIniyLYl5hGExchrJd2": {
+      "ok": false,
+      "title": "throw statement"
+    },
+    "rbjEZe5vxCJ8reI1oZ-jf": {
+      "ok": false,
+      "title": "try/catch/finally"
+    },
+    "-z-4VTaC3tOThqChgyoMs": {
+      "ok": false,
+      "title": "Error Objects"
+    },
+    "_6vZa43gWjxO2OcD1iCCQ": {
+      "ok": false,
+      "title": "Expressions & Operators"
+    },
+    "IvBtUzIGnkgGXrJjqmjf4": {
+      "ok": false,
+      "title": "Assignment Operators"
+    },
+    "-v4_V4UuoZSgUk2sqOCim": {
+      "ok": true,
+      "title": "Comparison Operators",
+      "wikiTitle": "Relational operator",
+      "url": "https://en.wikipedia.org/wiki/Relational_operator",
+      "extract": "In computer science, a relational operator is a  programming language construct or operator that defines syntactically a relationship between two entities. These include numerical equality (e.g., 5 = 5) and inequalities (e.g., 4 ≥ 3).\nIn programming languages that include a distinct boolean data type in their type system, like Pascal, Ada, Python or Java, these operators usually evaluate to true or false, depending on if the conditional relationship between the two operands holds or not.\nIn languages such as C, relational operators return the integers 0 or 1, where 0 stands for false and any non-zero value stands for true.\nAn expression created using a relational operator forms what is termed a relational expression or a condition. Relational operators can be seen as special cases of logical predicates.",
+      "keyTerms": [
+        "comparison",
+        "relational",
+        "operator",
+        "operators",
+        "these",
+        "ada",
+        "expression",
+        "false"
+      ],
+      "ptHook": "Em SI, “Comparison Operators” não é só rótulo no mapa — ancore no conceito: In computer science, a relational operator is a programming language construct or operator that defines syntactically a relationship between two entities."
+    },
+    "0PK1NwlgkNe2Vf-We4uLH": {
+      "ok": false,
+      "title": "Arithmetic Operators"
+    },
+    "ghjNJW67Wj5L5QK46xwL-": {
+      "ok": true,
+      "title": "Bitwise Operators",
+      "wikiTitle": "Bitwise operation",
+      "url": "https://en.wikipedia.org/wiki/Bitwise_operation",
+      "extract": "In computer programming, a bitwise operation operates on a bit string, a bit array or a binary numeral (considered as a bit string) at the level of its individual bits. It is a fast and simple action, basic to the higher-level arithmetic operations and directly supported by the processor. Most architectures provide only a few high value bitwise operations, presented as two-operand instructions where the result replaces one of the input operands. \nOn simple low-cost processors, typically, bitwise operations are substantially faster than division, several times faster than multiplication, and sometimes significantly faster than addition. While modern processors usually perform addition and multiplication just as fast as bitwise operations due to their longer instruction pipelines and other architectural design choices, bitwise operations do commonly use less power because of the reduced use of resources.",
+      "keyTerms": [
+        "operators",
+        "bitwise",
+        "operations",
+        "bit",
+        "faster",
+        "addition",
+        "fast",
+        "multiplication"
+      ],
+      "ptHook": "Em SI, “Bitwise Operators” não é só rótulo no mapa — ancore no conceito: In computer programming, a bitwise operation operates on a bit string, a bit array or a binary numeral (considered as a bit string) at the level of its…"
+    },
+    "bo4SvzU4BrPl3c99zW7Y5": {
+      "ok": false,
+      "title": "Logical Operators"
+    },
+    "udoz0DZi7f-vm30dSnYKu": {
+      "ok": false,
+      "title": "BigInt Operators"
+    },
+    "c38b6t5f17Zg2O2yg3eFP": {
+      "ok": true,
+      "title": "String Operators",
+      "wikiTitle": "String operations",
+      "url": "https://en.wikipedia.org/wiki/String_operations",
+      "extract": "In computer science, in the area of formal language theory, frequent use is made of a variety of string functions; however, the notation used is different from that used for computer programming, and some commonly used functions in the theoretical realm are rarely used when programming. This article defines some of these basic terms.",
+      "keyTerms": [
+        "operators",
+        "string",
+        "computer",
+        "functions",
+        "programming",
+        "area",
+        "article",
+        "basic"
+      ],
+      "ptHook": "Em SI, “String Operators” não é só rótulo no mapa — ancore no conceito: In computer science, in the area of formal language theory, frequent use is made of a variety of string functions; however, the notation used is different…"
+    },
+    "640mk-m5mB90Mme-7jcXV": {
+      "ok": true,
+      "title": "Conditional Operators",
+      "wikiTitle": "Ternary conditional operator",
+      "url": "https://en.wikipedia.org/wiki/Ternary_conditional_operator",
+      "extract": "In computer programming, the ternary conditional operator is a conditional expression with three parts: the Boolean condition, the then-expression, and the else-expression. If the condition is true, the then-expression is evaluated; otherwise, the else-expression is evaluated; and the value is returned. Thus it is a non-strict operator, like other conditional expressions. It is also called a conditional operator, ternary if, immediate if, or inline if (iif).\nAlthough a ternary operator in general is any operator with three arguments, the three-argument conditional operator is the only common one in programming, so it is loosely called the ternary operator.\nC introduced the syntax  a ? b : c, read as \"if a then b otherwise c\", which is widely used by other languages with C-like syntax. Some languages use functional syntax: in Visual Basic, it is written If(a, b, c). \nMany languages support conditional expressions with two, three, or more clauses. Languages following ALGOL-like syntax often support them with the same syntax as conditional statements, if a then b else c. \nThe construct first appeared in CPL in 1963, as a → b, c.",
+      "keyTerms": [
+        "operators",
+        "conditional",
+        "operator",
+        "languages",
+        "syntax",
+        "ternary",
+        "three",
+        "algol-like"
+      ],
+      "ptHook": "Em SI, “Conditional Operators” não é só rótulo no mapa — ancore no conceito: In computer programming, the ternary conditional operator is a conditional expression with three parts: the Boolean condition, the then-expression, and the…"
+    },
+    "6_8EwyZY2jBkZr7xnfRY3": {
+      "ok": true,
+      "title": "Comma Operators",
+      "wikiTitle": "Comma operator",
+      "url": "https://en.wikipedia.org/wiki/Comma_operator",
+      "extract": "In the C and C++ programming languages, the comma operator (represented by the token ,) is a binary operator that evaluates its first operand and discards the result, and then evaluates the second operand and returns this value (and type). There is a sequence point between these evaluations.\nThe use of the comma token as an operator is distinct from its use in function calls and definitions, variable declarations, enum declarations, and similar constructs, where it acts as a separator.",
+      "keyTerms": [
+        "operators",
+        "operator",
+        "comma",
+        "declarations",
+        "evaluates",
+        "its",
+        "operand",
+        "there"
+      ],
+      "ptHook": "Em SI, “Comma Operators” não é só rótulo no mapa — ancore no conceito: In the C and C++ programming languages, the comma operator (represented by the token ,) is a binary operator that evaluates its first operand and discards…"
+    },
+    "k9rSR-YQ8B_iRcXNm2btP": {
+      "ok": true,
+      "title": "Unary Operators",
+      "wikiTitle": "Unary operation",
+      "url": "https://en.wikipedia.org/wiki/Unary_operation",
+      "extract": "In mathematics, a unary operation is an operation with only one operand, i.e. a single input. This is in contrast to binary operations, which use two operands. An example is any function ⁠f:A→A⁠, where A is a set; the function ⁠f⁠ is a unary operation on A.\nCommon notations are prefix notation (e.g. negation ¬, additive inverse −), postfix notation (e.g. factorial n!), functional notation (e.g. sin x or sin(x)), and superscripts (e.g. transpose AT). Other notations exist as well, for example, in the case of the square root, a horizontal bar extending the square root sign over the argument can indicate the extent of the argument.",
+      "keyTerms": [
+        "operators",
+        "unary",
+        "notation",
+        "operation",
+        "argument",
+        "common",
+        "example",
+        "function"
+      ],
+      "ptHook": "Em SI, “Unary Operators” não é só rótulo no mapa — ancore no conceito: In mathematics, a unary operation is an operation with only one operand, i.e."
+    },
+    "k8bJH9qydZm8I9rhH7rXw": {
+      "ok": true,
+      "title": "Functions",
+      "wikiTitle": "Function (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Function_(computer_programming)",
+      "extract": "In computer programming, a function (also procedure, method, subroutine, routine, or subprogram) is a callable unit of software logic that has a well-formed interface and behavior and can be invoked multiple times.\nCallable units provide a powerful programming tool. The primary purpose is to enable the decomposition of a large or complicated problem into chunks that have relatively low cognitive load. These smaller, less complicated chunks (callable units) can become conceptually independent of the larger problem, taking on meaningful names of their own and potentially becoming useful to other unrelated problems through reusability. Judicious application can reduce the cost of developing and maintaining software through modularity and reusability, while increasing quality and reliability.\nCallable units are present at multiple levels of abstraction in the programming environment. For example, a programmer may write a function in source code that is compiled to machine code that implements similar semantics. There is a callable unit in the source code and an associated one in the machine code, but they are different kinds of callable units—with different implications and features.",
+      "keyTerms": [
+        "functions",
+        "callable",
+        "code",
+        "units",
+        "programming",
+        "chunks",
+        "complicated",
+        "different"
+      ],
+      "ptHook": "Em SI, “Functions” não é só rótulo no mapa — ancore no conceito: In computer programming, a function (also procedure, method, subroutine, routine, or subprogram) is a callable unit of software logic that has a well-formed…"
+    },
+    "R1D4fsZliHv7wIo8Tj-kp": {
+      "ok": true,
+      "title": "Function Parameters",
+      "wikiTitle": "Parameter (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Parameter_(computer_programming)",
+      "extract": "In computer programming, a parameter, or  formal argument, is a variable that represents an argument to a function call. A function's signature defines its parameters. A call invocation involves evaluating each argument expression of a call and associating the result with the corresponding parameter.\nFor example, consider the Python function:\n\nVariables x and y are parameters, each of type int. For call add(2, 3), the expressions 2 and 3 are arguments. For call add(a + 1, b + 2), the arguments are a + 1 and b + 2.\nParameter passing is defined by a programming language. Evaluation strategy defines the semantics for how parameters can be declared and how arguments are passed to a function. Generally, with call by value, a parameter acts like a new, local variable initialized to the value of the argument. If the argument is a variable, the function cannot modify the argument state because the parameter is a copy. With call by reference, which requires the argument to be a variable, the parameter is an alias of the argument.",
+      "keyTerms": [
+        "argument",
+        "call",
+        "parameter",
+        "function",
+        "variable",
+        "arguments",
+        "parameters",
+        "add"
+      ],
+      "ptHook": "Em SI, “Function Parameters” não é só rótulo no mapa — ancore no conceito: In computer programming, a parameter, or formal argument, is a variable that represents an argument to a function call."
+    },
+    "fr0NChxMXLpJizyMhXcXS": {
+      "ok": true,
+      "title": "Arrow Functions",
+      "wikiTitle": "Anonymous function",
+      "url": "https://en.wikipedia.org/wiki/Anonymous_function",
+      "extract": "In computer programming, an anonymous function (function literal, lambda function, or block) is a function definition that is not bound to an identifier. Anonymous functions are often arguments being passed to higher-order functions or used for constructing the result of a higher-order function that needs to return a function.\nIf the function is only used once, or a limited number of times, an anonymous function may be syntactically lighter than using a named function. Anonymous functions are ubiquitous in functional programming languages and other languages with first-class functions, where they fulfil the same role for the function type as literals do for other data types.\nAnonymous functions originate in the work of Alonzo Church in his invention of the lambda calculus, in which all functions are anonymous, in 1936, before electronic computers. In several programming languages, anonymous functions are introduced using the keyword lambda, and anonymous functions are often referred to as lambdas or lambda abstractions. Anonymous functions have been a feature of programming languages since Lisp in 1958, and a growing number of modern programming languages support anonymous function",
+      "keyTerms": [
+        "arrow",
+        "anonymous",
+        "function",
+        "functions",
+        "languages",
+        "programming",
+        "lambda",
+        "alonzo"
+      ],
+      "ptHook": "Em SI, “Arrow Functions” não é só rótulo no mapa — ancore no conceito: In computer programming, an anonymous function (function literal, lambda function, or block) is a function definition that is not bound to an identifier."
+    },
+    "YZlCoPvZuX5MmpLOTj5d4": {
+      "ok": true,
+      "title": "IIFEs",
+      "wikiTitle": "IIEST, Shibpur",
+      "url": "https://en.wikipedia.org/wiki/IIEST,_Shibpur",
+      "extract": "Indian Institute of Engineering Science and Technology, Shibpur (abbr. IIEST Shibpur or IIESTS) is a premier public technological research university located at Shibpur, Howrah, West Bengal, India. Founded in 1856, it is one of the Institutes of National Importance funded by the Ministry of Education of the Government of India. It is regulated by the Council of NITSER. It is the fourth oldest engineering institute in India. In October 2010, the Union Cabinet approved the proposal for the conversion of the Bengal Engineering and Science University (BESU) at Shibpur to India's first Indian Institute of Engineering Science and Technology (IIEST). IIEST is a member of the Association of Indian Universities. IIEST Shibpur was later included in the NIT Council.",
+      "keyTerms": [
+        "iifes",
+        "shibpur",
+        "iiest",
+        "india",
+        "engineering",
+        "indian",
+        "science",
+        "institute"
+      ],
+      "ptHook": "Em SI, “IIFEs” não é só rótulo no mapa — ancore no conceito: Indian Institute of Engineering Science and Technology, Shibpur (abbr."
+    },
+    "QLC7bW-qHskLH2HOA-Sko": {
+      "ok": false,
+      "title": "arguments object"
+    },
+    "ISNzEYtrWe2v0R7Xfl5k-": {
+      "ok": false,
+      "title": "Scope & Function Stack"
+    },
+    "s8wUJivWmetysJ8bt9FBC": {
+      "ok": true,
+      "title": "Built-in Functions",
+      "wikiTitle": "Function (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Function_(computer_programming)",
+      "extract": "In computer programming, a function (also procedure, method, subroutine, routine, or subprogram) is a callable unit of software logic that has a well-formed interface and behavior and can be invoked multiple times.\nCallable units provide a powerful programming tool. The primary purpose is to enable the decomposition of a large or complicated problem into chunks that have relatively low cognitive load. These smaller, less complicated chunks (callable units) can become conceptually independent of the larger problem, taking on meaningful names of their own and potentially becoming useful to other unrelated problems through reusability. Judicious application can reduce the cost of developing and maintaining software through modularity and reusability, while increasing quality and reliability.\nCallable units are present at multiple levels of abstraction in the programming environment. For example, a programmer may write a function in source code that is compiled to machine code that implements similar semantics. There is a callable unit in the source code and an associated one in the machine code, but they are different kinds of callable units—with different implications and features.",
+      "keyTerms": [
+        "functions",
+        "built",
+        "callable",
+        "code",
+        "units",
+        "programming",
+        "chunks",
+        "complicated"
+      ],
+      "ptHook": "Em SI, “Built-in Functions” não é só rótulo no mapa — ancore no conceito: In computer programming, a function (also procedure, method, subroutine, routine, or subprogram) is a callable unit of software logic that has a well-formed…"
+    },
+    "8X8mRl-puL0Lp43dO5mha": {
+      "ok": true,
+      "title": "Default Params",
+      "wikiTitle": "Default argument",
+      "url": "https://en.wikipedia.org/wiki/Default_argument",
+      "extract": "In computer programming, a default argument is an argument to a function that a programmer is not required to specify.\nIn most programming languages, functions may take one or more arguments. Usually, each argument must be specified in full (this is the case in the C programming language). Later languages (for example, in C++) allow the programmer to specify default arguments that always have a value, even if one is not specified when calling the function.",
+      "keyTerms": [
+        "params",
+        "argument",
+        "programming",
+        "arguments",
+        "default",
+        "function",
+        "languages",
+        "later"
+      ],
+      "ptHook": "Em SI, “Default Params” não é só rótulo no mapa — ancore no conceito: In computer programming, a default argument is an argument to a function that a programmer is not required to specify."
+    },
+    "-_6q0bIjQrvAaCWrVkASO": {
+      "ok": false,
+      "title": "Rest"
+    },
+    "YJGhhFuWmFvhRKOg6nwON": {
+      "ok": true,
+      "title": "Recursion",
+      "wikiTitle": "Recursion",
+      "url": "https://en.wikipedia.org/wiki/Recursion",
+      "extract": "Recursion occurs when the definition of a concept or process depends on a simpler or previous version of itself. Recursion is used in a variety of disciplines ranging from linguistics to logic. The most common application of recursion is in mathematics and computer science, where a function being defined is applied within its own definition. While this apparently defines an infinite number of instances (function values), it is often done in such a way that no infinite loop or infinite chain of references can occur.\nA process that exhibits recursion is recursive. Video feedback displays recursive images, as does an infinity mirror.",
+      "keyTerms": [
+        "recursion",
+        "infinite",
+        "definition",
+        "function",
+        "recursive",
+        "video",
+        "apparently",
+        "application"
+      ],
+      "ptHook": "Em SI, “Recursion” não é só rótulo no mapa — ancore no conceito: Recursion occurs when the definition of a concept or process depends on a simpler or previous version of itself."
+    },
+    "q7b5iMJ1Lfka5A-K-YcaN": {
+      "ok": true,
+      "title": "Lexical Scoping",
+      "wikiTitle": "Scope (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Scope_(computer_programming)",
+      "extract": "In computer programming, the scope of a name binding (an association of a name to an entity, such as a variable) is the part of a program in which the name binding is valid. In other words, a scope is where a name can be used to refer to an entity. In other parts of the program, the name may refer to a different entity (it may have a different binding), or to nothing at all (it may be unbound). Scope helps prevent name collisions by allowing the same name to refer to different objects – as long as the names have separate scopes. The scope of a name binding is also known as the visibility of an entity, particularly in older or more technical literature—this is in relation to the referenced entity, not the referencing name.\nThe term \"scope\" is also used to refer to the set of all name bindings that are valid within a part of a program or at a given point in a program, which is more correctly referred to as context or environment.\nStrictly speaking and in practice for most programming languages, \"part of a program\" refers to a portion of source code (area of text), and is known as lexical scope. In some languages, however, \"part of a program\" refers to a portion of run time (period du",
+      "keyTerms": [
+        "scoping",
+        "lexical",
+        "name",
+        "scope",
+        "program",
+        "entity",
+        "binding",
+        "part"
+      ],
+      "ptHook": "Em SI, “Lexical Scoping” não é só rótulo no mapa — ancore no conceito: In computer programming, the scope of a name binding (an association of a name to an entity, such as a variable) is the part of a program in which the name…"
+    },
+    "itS6B12I8I1KNCPvc0KCQ": {
+      "ok": true,
+      "title": "Closures",
+      "wikiTitle": "Closure (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Closure_(computer_programming)",
+      "extract": "In programming languages, a closure, also lexical closure or function closure, is a technique for implementing lexically scoped name binding in a language with first-class functions. Operationally, a closure is a record storing a function together with an environment. The environment is a mapping associating each free variable of the function (variables that are used locally, but defined in an enclosing scope) with the value or reference to which the name was bound when the closure was created. Unlike a plain function, a closure allows the function to access those captured variables through the closure's copies of their values or references, even when the function is invoked outside their scope.",
+      "keyTerms": [
+        "closures",
+        "closure",
+        "function",
+        "environment",
+        "name",
+        "operationally",
+        "scope",
+        "unlike"
+      ],
+      "ptHook": "Em SI, “Closures” não é só rótulo no mapa — ancore no conceito: In programming languages, a closure, also lexical closure or function closure, is a technique for implementing lexically scoped name binding in a language…"
+    },
+    "Xw8lb0xCWKmNs4KZfhBUy": {
+      "ok": true,
+      "title": "Strict Mode",
+      "wikiTitle": "Quirks mode",
+      "url": "https://en.wikipedia.org/wiki/Quirks_mode",
+      "extract": "In computing, quirks mode is an approach used by web browsers to maintain backward compatibility with web pages designed for old web browsers, instead of strictly complying with web standards in standards mode. This behavior has since been codified, so what was previously standards mode is now referred to as simply no quirks mode.",
+      "keyTerms": [
+        "strict",
+        "mode",
+        "web",
+        "standards",
+        "browsers",
+        "quirks",
+        "approach",
+        "backward"
+      ],
+      "ptHook": "Em SI, “Strict Mode” não é só rótulo no mapa — ancore no conceito: In computing, quirks mode is an approach used by web browsers to maintain backward compatibility with web pages designed for old web browsers, instead of…"
+    },
+    "fm2CuL1IZp3hnrLrPUX7U": {
+      "ok": false,
+      "title": "Using (this) keyword"
+    },
+    "3E5MuxPvEJU-dwgTrbQAR": {
+      "ok": true,
+      "title": "in a method",
+      "wikiTitle": "ITP method",
+      "url": "https://en.wikipedia.org/wiki/ITP_method",
+      "extract": "In numerical analysis, the ITP method (Interpolate Truncate and Project method) is the first root-finding algorithm that achieves the superlinear convergence of the secant method while retaining the optimal worst-case performance of the bisection method. It is also the first method with guaranteed average performance strictly better than the bisection method under any continuous distribution. In practice it performs better than traditional interpolation and hybrid based strategies (Brent's Method, Ridders, Illinois), since it not only converges super-linearly over well behaved functions but also guarantees fast performance under ill-behaved functions where interpolations fail.\nThe ITP method follows the same structure of standard bracketing strategies that keeps track of upper and lower bounds for the location of the root; but it also keeps track of the region where worst-case performance is kept upper-bounded.  As a bracketing strategy, in each iteration the ITP queries the value of the function on one point and discards the part of the interval between two points where the function value shares the same sign. The queried point is calculated with three steps: it interpolates findi",
+      "keyTerms": [
+        "method",
+        "itp",
+        "performance",
+        "better",
+        "bisection",
+        "bracketing",
+        "brent",
+        "but"
+      ],
+      "ptHook": "Em SI, “in a method” não é só rótulo no mapa — ancore no conceito: In numerical analysis, the ITP method (Interpolate Truncate and Project method) is the first root-finding algorithm that achieves the superlinear…"
+    },
+    "azsXq6Y5iCvQDgTWZpWQ3": {
+      "ok": true,
+      "title": "in a function",
+      "wikiTitle": "Injunction",
+      "url": "https://en.wikipedia.org/wiki/Injunction",
+      "extract": "An injunction is an equitable remedy in the form of a special court order compelling a party to do or refrain from doing certain acts. It was developed by the English courts of equity but its origins go back to Roman law and the equitable remedy of the \"interdict\".\n\"When a court employs the extraordinary remedy of injunction, it directs the conduct of a party, and does so with the backing of its full coercive powers.\" A party that fails to comply with an injunction faces criminal or civil penalties, including possible monetary sanctions and even imprisonment. They can also be charged with contempt of court.",
+      "keyTerms": [
+        "function",
+        "court",
+        "injunction",
+        "party",
+        "remedy",
+        "english",
+        "equitable",
+        "its"
+      ],
+      "ptHook": "Em SI, “in a function” não é só rótulo no mapa — ancore no conceito: An injunction is an equitable remedy in the form of a special court order compelling a party to do or refrain from doing certain acts."
+    },
+    "qps2Mdm-lwa4Wr0IxKm0C": {
+      "ok": false,
+      "title": "using it alone"
+    },
+    "JVbEBtVrTTFnTF3_yUIAC": {
+      "ok": false,
+      "title": "in event handlers"
+    },
+    "P0190rTm2wLQmCzWOKour": {
+      "ok": false,
+      "title": "in arrow functions"
+    },
+    "EAN6DCiCfSq04R4vKgZ0q": {
+      "ok": false,
+      "title": "Function Borrowing"
+    },
+    "p2NhSwPYMtRiPRHjPaqmX": {
+      "ok": false,
+      "title": "Explicit Binding"
+    },
+    "gsyY3Oa3Jf0W5K_lyqBYO": {
+      "ok": true,
+      "title": "call",
+      "wikiTitle": "Type conversion",
+      "url": "https://en.wikipedia.org/wiki/Type_conversion",
+      "extract": "In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another. An example would be the conversion of an integer value into a floating point value or its textual representation as a string, and vice versa. Type conversions can take advantage of certain features of type hierarchies or data representations. Two important aspects of a type conversion are whether it happens implicitly (automatically) or explicitly, and whether the underlying data representation is converted from one representation into another, or a given representation is merely reinterpreted as the representation of another data type. In general, both primitive and compound data types can be converted.\nEach programming language has its own rules on how types can be converted. Languages with strong typing typically do little implicit conversion and discourage the reinterpretation of representations, while languages with weak typing perform many implicit conversions between data types.  Weakly-typed languages often allow forcing the language's compiler or interpreter to arbitrarily interpret a data item into different repre",
+      "keyTerms": [
+        "call",
+        "type",
+        "representation",
+        "conversion",
+        "languages",
+        "another",
+        "converted",
+        "types"
+      ],
+      "ptHook": "Em SI, “call” não é só rótulo no mapa — ancore no conceito: In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another."
+    },
+    "-BtF34cEzI6J8sZCDRlRE": {
+      "ok": true,
+      "title": "apply",
+      "wikiTitle": "Function application",
+      "url": "https://en.wikipedia.org/wiki/Function_application",
+      "extract": "In mathematics, function application (or evaluation) is the act of taking a function and an input from its domain to obtain the corresponding value from its range. In this sense, function application can be thought of as the opposite of function abstraction. \nIt is central to programming languages derived from lambda calculus, such as LISP and Scheme, and also in functional languages. It has a role in the study of the denotational semantics of computer programs, because it is a continuous function on complete partial orders. Function application is also a continuous function in homotopy theory, and, indeed underpins the entire theory: it allows a homotopy deformation to be viewed as a continuous path in the space of functions.  Likewise, valid mutations (refactorings) of computer programs can be seen as those that are \"continuous\" in the Scott topology.",
+      "keyTerms": [
+        "apply",
+        "function",
+        "continuous",
+        "application",
+        "computer",
+        "homotopy",
+        "its",
+        "languages"
+      ],
+      "ptHook": "Em SI, “apply” não é só rótulo no mapa — ancore no conceito: In mathematics, function application (or evaluation) is the act of taking a function and an input from its domain to obtain the corresponding value from its…"
+    },
+    "dbercnxXVTJXMpYSDNGb2": {
+      "ok": false,
+      "title": "bind"
+    },
+    "sFOqx6_7poVIVuXhJVY0E": {
+      "ok": true,
+      "title": "Asynchronous JavaScript",
+      "wikiTitle": "Ajax (programming)",
+      "url": "https://en.wikipedia.org/wiki/Ajax_(programming)",
+      "extract": "Asynchronous JavaScript and XML, usually referred to as Ajax (sometimes capitalized AJAX, ) is a set of web development techniques that uses various asynchronous web technologies on the client-side to create web applications. \nAjax can send and retrieve data from a server to web applications asynchronously (in the background) without interfering with the display and behavior of the existing page. By decoupling the data interchange layer from the presentation layer, Ajax allows web pages and, by extension, web applications, to change content dynamically without the need to reload the entire page. In practice, modern implementations commonly return JSON instead of XML; and can return anything, e.g. HTML when used with htmx.\nAjax is not a technology, but rather a programming pattern. The webpage can be modified by JavaScript to dynamically display (and allow the user to interact with) retrieved information without refreshing the page. The built-in XMLHttpRequest object can be used to execute Ajax requests on webpages, and the built-in fetch() function is a newer alternative to XMLHttpRequest that can also be used to perform Ajax.",
+      "keyTerms": [
+        "ajax",
+        "web",
+        "javascript",
+        "xml",
+        "xmlhttprequest",
+        "applications",
+        "asynchronous",
+        "page"
+      ],
+      "ptHook": "Em SI, “Asynchronous JavaScript” não é só rótulo no mapa — ancore no conceito: Asynchronous JavaScript and XML, usually referred to as Ajax (sometimes capitalized AJAX, ) is a set of web development techniques that uses various…"
+    },
+    "_bs5NNHVdHLWGBmpYwHMi": {
+      "ok": true,
+      "title": "Event Loop",
+      "wikiTitle": "Event loop",
+      "url": "https://en.wikipedia.org/wiki/Event_loop",
+      "extract": "In software, an event loop is an algorithm that continually dispatches control flow for events. The loop requests the next event from an event provider (which generally blocks the loop until an event occurs), and when an event is received, invokes its associated event handler. When the event loop is the central event dispatcher of a program, as it often is, it is called the main loop or main event loop.\nIn modern environments such as web browsers and server runtimes, the event loop is a fundamental mechanism that enables asynchronous execution by continuously monitoring and dispatching events or messages from a queue when the main program thread is idle. In JavaScript, the event loop allows non-blocking handling of tasks such as user interactions, timers, and I/O operations despite the language being single-threaded.\nThe same algorithm can be used to process inbound messages, a superset of events. In this context, the algorithm is called a message loop, message dispatcher, or message pump. A common use for a message loop is message passing inter-process communication where the message queue is maintained outside of the program (such as by the operating system).\nTypically, a program",
+      "keyTerms": [
+        "event",
+        "loop",
+        "message",
+        "program",
+        "algorithm",
+        "events",
+        "main",
+        "dispatcher"
+      ],
+      "ptHook": "Em SI, “Event Loop” não é só rótulo no mapa — ancore no conceito: In software, an event loop is an algorithm that continually dispatches control flow for events."
+    },
+    "wXypuqEmFLIubx-QQvDIr": {
+      "ok": false,
+      "title": "setTimeout"
+    },
+    "jaC3XXudd7OBKwwCpoPFf": {
+      "ok": true,
+      "title": "setInterval",
+      "wikiTitle": "Interval (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Interval_(mathematics)",
+      "extract": "In mathematics, an  interval is the set of all real numbers lying between two fixed lower or upper bounds (\"endpoints\") with no \"gaps\". For example, the set of real numbers consisting of 0, 1, and all numbers in between is an interval, denoted [0, 1] and called the unit interval.  An interval may contain neither endpoint (called an open interval), both endpoints (called a closed interval), or either endpoint (called a semi-open or semi-closed interval).\nThe intervals just described are the bounded intervals. Often intervals are also allowed to extend without bound in one or both directions, with the unbounded side being denoted by a positive or negative infinity symbol. The set of all positive real numbers is an interval in this sense, denoted (0, ∞); the set of all real numbers is an interval that is unbounded on both ends, denoted (−∞, ∞).\nIntervals are ubiquitous in mathematical analysis. For example, they occur implicitly in the epsilon-delta definition of continuity; the intermediate value theorem asserts that the image of an interval by a continuous function is an interval; integrals of real functions are defined over an interval; etc. For example, interval arithmetic consist",
+      "keyTerms": [
+        "setinterval",
+        "interval",
+        "intervals",
+        "numbers",
+        "real",
+        "all",
+        "denoted",
+        "set"
+      ],
+      "ptHook": "Em SI, “setInterval” não é só rótulo no mapa — ancore no conceito: In mathematics, an interval is the set of all real numbers lying between two fixed lower or upper bounds (\"endpoints\") with no \"gaps\"."
+    },
+    "D8oGY7pdviRByaz6c9sU6": {
+      "ok": true,
+      "title": "Callbacks",
+      "wikiTitle": "Callback (computer programming)",
+      "url": "https://en.wikipedia.org/wiki/Callback_(computer_programming)",
+      "extract": "In computer programming, a callback is a programming pattern in which a function reference is passed from one context (consumer) to another (provider) such that the provider can call the function. If the function accesses state or functionality of the consumer, then the call is back to the consumer – backwards compared to the normal flow of control in which a consumer calls a provider.\nA function that accepts a callback parameter may be designed to call back before returning to its caller. But, more typically, a callback reference is stored by the provider so that it can call the function later (as deferred). If the provider invokes the callback on the same thread as the consumer, then the call is blocking, a.k.a. synchronous. If instead, the provider invokes the callback on a different thread, then the call is non-blocking, a.k.a. asynchronous.\nA callback can be likened to leaving instructions with a tailor for what to do when a suit is ready, such as calling a specific phone number or delivering it to a given address. These instructions represent a callback: a function provided in advance to be executed later, often by a different part of the system and not necessarily by the one",
+      "keyTerms": [
+        "callbacks",
+        "callback",
+        "call",
+        "function",
+        "provider",
+        "consumer",
+        "back",
+        "but"
+      ],
+      "ptHook": "Em SI, “Callbacks” não é só rótulo no mapa — ancore no conceito: In computer programming, a callback is a programming pattern in which a function reference is passed from one context (consumer) to another (provider) such…"
+    },
+    "yXSF5gGST7l2X-4z1g0d_": {
+      "ok": false,
+      "title": "Promises"
+    },
+    "PJSdqvh5OBwPCNpn3q_S5": {
+      "ok": true,
+      "title": "Callback Hell",
+      "wikiTitle": "Callback (telecommunications)",
+      "url": "https://en.wikipedia.org/wiki/Callback_(telecommunications)",
+      "extract": "In telecommunications, a callback or call-back occurs when the originator of a phone call is called by the original receiver in a subsequent call.",
+      "keyTerms": [
+        "hell",
+        "call",
+        "call-back",
+        "callback",
+        "occurs",
+        "original",
+        "originator",
+        "phone"
+      ],
+      "ptHook": "Em SI, “Callback Hell” não é só rótulo no mapa — ancore no conceito: In telecommunications, a callback or call-back occurs when the originator of a phone call is called by the original receiver in a subsequent call."
+    },
+    "Dn872mgexmxoLtbkIgIgz": {
+      "ok": true,
+      "title": "async/await",
+      "wikiTitle": "Async/await",
+      "url": "https://en.wikipedia.org/wiki/Async/await",
+      "extract": "In computer programming, the async/await pattern is a syntactic feature of many programming languages that allows an asynchronous, non-blocking function to be structured in a way similar to an ordinary synchronous function. \nIt is semantically related to the concept of a coroutine and is often implemented using similar techniques, and is primarily intended to provide opportunities for the program to execute other code while waiting for a long-running, asynchronous task to complete, usually represented by promises or similar data structures. The feature is found in C#, C++, Python, F#, Hack, Julia, Dart, Kotlin, Rust, Nim, JavaScript, and Swift.",
+      "keyTerms": [
+        "await",
+        "async",
+        "similar",
+        "asynchronous",
+        "dart",
+        "feature",
+        "function",
+        "hack"
+      ],
+      "ptHook": "Em SI, “async/await” não é só rótulo no mapa — ancore no conceito: In computer programming, the async/await pattern is a syntactic feature of many programming languages that allows an asynchronous, non-blocking function to…"
+    },
+    "q6vciQb_Jk-Up16Pk5NeE": {
+      "ok": false,
+      "title": "Working with APIs"
+    },
+    "kL5rfWxXe4J44ENru1uJS": {
+      "ok": false,
+      "title": "Fetch"
+    },
+    "LiuhBE7dIlkoWkthSoCsa": {
+      "ok": true,
+      "title": "XMLHTTPRequest",
+      "wikiTitle": "XMLHttpRequest",
+      "url": "https://en.wikipedia.org/wiki/XMLHttpRequest",
+      "extract": "XMLHttpRequest (XHR) is an API in the form of a JavaScript object whose methods transmit HTTP requests from a web browser to a web server. The methods allow a browser-based application to send requests to the server after page loading is complete, and receive information back. XMLHttpRequest is a component of Ajax programming. Prior to Ajax, hyperlinks and form submissions were the primary mechanisms for interacting with the server, often replacing the current page with another one.",
+      "keyTerms": [
+        "xmlhttprequest",
+        "ajax",
+        "server",
+        "api",
+        "form",
+        "http",
+        "javascript",
+        "methods"
+      ],
+      "ptHook": "Em SI, “XMLHTTPRequest” não é só rótulo no mapa — ancore no conceito: XMLHttpRequest (XHR) is an API in the form of a JavaScript object whose methods transmit HTTP requests from a web browser to a web server."
+    },
+    "F_Lrj0F7UXriqJ0mhwxCy": {
+      "ok": true,
+      "title": "Classes",
+      "wikiTitle": "Class",
+      "url": "https://en.wikipedia.org/wiki/Class",
+      "extract": "A class is generally a group or category defined by some classification.\nClass, Classes, or The Class may refer to:\n\nClass (taxonomy), a taxonomic rank\nClass (knowledge representation), a collection of individuals or objects\nClass (philosophy), an analytical concept used differently from such group phenomena as \"types\" or \"kinds\"\nClass (set theory), a collection of sets that can be unambiguously defined by a property that all its members share\nDrug class, various pharmacological, chemical, and legal classifications of biologically active compounds\nHazard class, a dangerous goods classification\nSocial class, the hierarchical arrangement of individuals in society, usually defined by wealth and occupation",
+      "keyTerms": [
+        "classes",
+        "class",
+        "defined",
+        "classification",
+        "collection",
+        "drug",
+        "group",
+        "hazard"
+      ],
+      "ptHook": "Em SI, “Classes” não é só rótulo no mapa — ancore no conceito: A class is generally a group or category defined by some classification."
+    },
+    "TZ8XGdykSJjKBjX6Nivwo": {
+      "ok": false,
+      "title": "Iterators and Generators"
+    },
+    "hLnJlwnECFbVMeFpH0M5Q": {
+      "ok": false,
+      "title": "Modules in JavaScript"
+    },
+    "4EXeGkOpfAViB9Uo4zL6O": {
+      "ok": true,
+      "title": "CommonJS",
+      "wikiTitle": "CommonJS",
+      "url": "https://en.wikipedia.org/wiki/CommonJS",
+      "extract": "CommonJS is a project to standardize the module ecosystem for JavaScript outside of web browsers (e.g. on web servers or native desktop applications).\nCommonJS's specification of how modules should work is widely used today for server-side JavaScript with Node.js. It is also used for browser-side JavaScript, but that code must be packaged with a transpiler since browsers don't support CommonJS. The other major module specification in use is the ECMAScript (ES) modules specification (ES6 modules aka ES2015 modules). CommonJS can be recognized by the use of the require() function and module.exports, while ES modules use  import and export statements for similar (though not identical) functionality.",
+      "keyTerms": [
+        "commonjs",
+        "javascript",
+        "modules",
+        "module",
+        "specification",
+        "browsers",
+        "ecmascript",
+        "es2015"
+      ],
+      "ptHook": "Em SI, “CommonJS” não é só rótulo no mapa — ancore no conceito: CommonJS is a project to standardize the module ecosystem for JavaScript outside of web browsers (e.g."
+    },
+    "jLNmYeo20Mbu4WRvVgvwU": {
+      "ok": true,
+      "title": "ESM",
+      "wikiTitle": "Enumerated type",
+      "url": "https://en.wikipedia.org/wiki/Enumerated_type",
+      "extract": "In computer programming, an enumerated type is a data type consisting of a set of named values called elements, members, enumeral, or enumerators of the type. The enumerator names are usually identifiers that behave as constants in the language. An enumerated type can be seen as a degenerate tagged union of unit type. A variable that has been declared as having an enumerated type can be assigned any of the enumerators as a value. In other words, an enumerated type defines a set of discrete, mutually exclusive constants that are not generally written to a concrete representation in the computer's memory; compilers and interpreters can represent them arbitrarily without specification from the programmer.",
+      "keyTerms": [
+        "esm",
+        "type",
+        "enumerated",
+        "computer",
+        "constants",
+        "enumerators",
+        "set",
+        "arbitrarily"
+      ],
+      "ptHook": "Em SI, “ESM” não é só rótulo no mapa — ancore no conceito: In computer programming, an enumerated type is a data type consisting of a set of named values called elements, members, enumeral, or enumerators of the type."
+    },
+    "MatU4SthAAhByJ40XdZQn": {
+      "ok": true,
+      "title": "Memory Management",
+      "wikiTitle": "Memory management",
+      "url": "https://en.wikipedia.org/wiki/Memory_management",
+      "extract": "Memory management (also dynamic memory management, dynamic storage allocation, or dynamic memory allocation) is a form of resource management applied to computer memory. The essential requirement of memory management is to provide ways to dynamically allocate portions of memory to programs at their request, and free it for reuse when no longer needed. This is critical to any advanced computer system where more than a single process might be underway (multitasking) at any time. \nSeveral methods have been devised that increase the effectiveness of memory management. Virtual memory systems separate the memory addresses used by a process from actual physical addresses, allowing separation of processes and increasing the size of the virtual address space beyond the available amount of RAM using paging or swapping to secondary storage. The quality of the virtual memory manager can have an extensive effect on overall system performance. The system allows a computer to appear as if it may have more memory available than physically present, thereby allowing multiple processes to share it. \nIn some operating systems, e.g. Burroughs/Unisys MCP, and OS/360 and successors, memory is managed by ",
+      "keyTerms": [
+        "memory",
+        "management",
+        "virtual",
+        "computer",
+        "dynamic",
+        "addresses",
+        "allocation",
+        "allowing"
+      ],
+      "ptHook": "Em SI, “Memory Management” não é só rótulo no mapa — ancore no conceito: Memory management (also dynamic memory management, dynamic storage allocation, or dynamic memory allocation) is a form of resource management applied to…"
+    },
+    "ZR2WfH1cerA-V_kaPwRvm": {
+      "ok": false,
+      "title": "Memory Lifecycle"
+    },
+    "bhuGtcyqPFKu-900aESYz": {
+      "ok": true,
+      "title": "DOM APIs",
+      "wikiTitle": "Dom Eliseu",
+      "url": "https://en.wikipedia.org/wiki/Dom_Eliseu",
+      "extract": "Dom Eliseu is a municipality in the state of Pará in the Northern region of Brazil. At an altitude of 180 meters, its estimated population in 2021 is around 61,206. Because of its status as a trading post and sales from wood, seeds, straw, guava and other factors, Dom Eliseu has a dynamic commercial and service sector. It is one of the busiest municipalities in the southeast region of Pará. It is the second populous municipality in the Microregion of Paragominas, behind only Paragominas (municipality). Its HDI is around 0.615, which is medium.",
+      "keyTerms": [
+        "apis",
+        "dom",
+        "eliseu",
+        "its",
+        "par",
+        "paragominas",
+        "municipality",
+        "around"
+      ],
+      "ptHook": "Em SI, “DOM APIs” não é só rótulo no mapa — ancore no conceito: Dom Eliseu is a municipality in the state of Pará in the Northern region of Brazil."
+    },
+    "KKyX8N4lTgN0w-Khm6Ztq": {
+      "ok": true,
+      "title": "Garbage Collection",
+      "wikiTitle": "Waste collection",
+      "url": "https://en.wikipedia.org/wiki/Waste_collection",
+      "extract": "Waste collection is a part of the process of waste management. It is the transfer of solid waste from the point of use and disposal to the point of treatment or landfill. Waste collection also includes the curbside collection of recyclable materials that technically are not waste, as part of a municipal landfill diversion program.",
+      "keyTerms": [
+        "garbage",
+        "waste",
+        "collection",
+        "landfill",
+        "part",
+        "point",
+        "curbside",
+        "disposal"
+      ],
+      "ptHook": "Em SI, “Garbage Collection” não é só rótulo no mapa — ancore no conceito: Waste collection is a part of the process of waste management."
+    },
+    "rc5WzBBOm2cus-rQl8EOE": {
+      "ok": false,
+      "title": "Using Browser DevTools"
+    },
+    "dhEtcgv7G9fNV-AUNJdWk": {
+      "ok": false,
+      "title": "Debugging Issues"
+    },
+    "BA_ArmZMnVMaL_zl3W3Pt": {
+      "ok": false,
+      "title": "Debugging Memory Leaks"
+    },
+    "ECxISKUAU7js_JsfSHzud": {
+      "ok": false,
+      "title": "Debugging Performance"
+    },
+    "nfMrC0eoXZl72H4o3VFEP": {
+      "wikiTitle": "Object.is",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is",
+      "keyTerms": [
+        "samevalue",
+        "object.is",
+        "nan"
+      ],
+      "extract": "Object.is() determines whether two values are the same value."
+    }
+  }
+}

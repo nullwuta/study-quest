@@ -1,0 +1,677 @@
+{
+  "version": 2,
+  "ciclo": 0,
+  "sectionId": "foundations",
+  "schema": [
+    "summary",
+    "learn",
+    "example",
+    "jobBridge",
+    "check",
+    "videos",
+    "reads"
+  ],
+  "nodes": {
+    "foundations-core-concepts-data": {
+      "title": "Data",
+      "summary": "Dados são fatos brutos registrados — números, textos, cliques, logs — ainda sem contexto de negócio. Em Sistemas de Informação, tudo começa pelo que você captura e armazena.",
+      "learn": [
+        "Distinguir dado bruto de interpretação",
+        "Reconhecer dados quantitativos vs qualitativos",
+        "Saber por que dado sem contexto não decide nada"
+      ],
+      "example": "Planilha com '42, 38, 51' é dado. Só vira útil quando você sabe que são tickets abertos por dia na semana.",
+      "jobBridge": "No seu trabalho: ao receber print/planilha do colega, separe o que é fato (dado) do que é opinião antes de propor solução ao gerente.",
+      "check": "Dado um número sozinho sem unidade nem origem — isso é dado, informação ou conhecimento?",
+      "videos": [
+        {
+          "videoId": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=FBeJNCETs3w",
+          "why": "Sobe a pirâmide DIKW com exemplos."
+        },
+        {
+          "videoId": "9i3_soqoC00",
+          "title": "Data, Information, Knowledge, Wisdom",
+          "channel": "Teaching / DIKW",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=9i3_soqoC00",
+          "why": "Exemplo guiado do micro-ondas: dado → conhecimento."
+        }
+      ],
+      "reads": [
+        {
+          "title": "DIKW pyramid",
+          "url": "https://en.wikipedia.org/wiki/DIKW_pyramid"
+        }
+      ]
+    },
+    "foundations-core-concepts-information": {
+      "title": "Information",
+      "summary": "Informação é dado processado com contexto, relevância e propósito — responde quem, o quê, quando, onde. É o que permite decisão.",
+      "learn": [
+        "Como contexto transforma dado em informação",
+        "Qualidade: precisão, tempestividade, relevância",
+        "Informação serve a uma pergunta de negócio"
+      ],
+      "example": "'51 tickets na sexta, +34% vs média' é informação: tem comparação e impacto.",
+      "jobBridge": "No seu trabalho: o resumo que você manda ao gerente (problema, impacto, o que já tentou) é informação — não o dump bruto do chat.",
+      "check": "Cite uma característica que a informação precisa ter para valer numa decisão.",
+      "videos": [
+        {
+          "videoId": "9i3_soqoC00",
+          "title": "Data, Information, Knowledge, Wisdom",
+          "channel": "Teaching / DIKW",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=9i3_soqoC00",
+          "why": "Exemplo guiado do micro-ondas: dado → conhecimento."
+        },
+        {
+          "videoId": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=FBeJNCETs3w",
+          "why": "Sobe a pirâmide DIKW com exemplos."
+        }
+      ],
+      "reads": [
+        {
+          "title": "Role of information systems (open textbook)",
+          "url": "https://ecampusontario.pressbooks.pub/informationsystemscdn/chapter/1-4-the-role-of-information-systems/"
+        }
+      ]
+    },
+    "foundations-core-concepts-knowledge": {
+      "title": "Knowledge",
+      "summary": "Conhecimento é informação aplicada com experiência — relações e padrões que guiam ação (explícito em playbooks ou tácito na cabeça de quem resolve).",
+      "learn": [
+        "Conhecimento explícito vs tácito",
+        "Como informação vira regra de ação",
+        "Por que documentar padrões evita reinventar"
+      ],
+      "example": "'Quando o volume de tickets sobe >30% na sexta, priorizar fila X' é conhecimento operacional.",
+      "jobBridge": "No seu trabalho: depois de vários tickets iguais, virar checklist ou prompt reutilizável no Grok Build é transformar informação em conhecimento.",
+      "check": "Qual a diferença prática entre ter um relatório (informação) e saber o que fazer com ele (conhecimento)?",
+      "videos": [
+        {
+          "videoId": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=FBeJNCETs3w",
+          "why": "Sobe a pirâmide DIKW com exemplos."
+        },
+        {
+          "videoId": "9i3_soqoC00",
+          "title": "Data, Information, Knowledge, Wisdom",
+          "channel": "Teaching / DIKW",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=9i3_soqoC00",
+          "why": "Exemplo guiado do micro-ondas: dado → conhecimento."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-core-concepts-systems": {
+      "title": "Systems",
+      "summary": "Sistema é um conjunto de partes interligadas com um objetivo. SI estuda sistemas que processam informação para apoiar a organização.",
+      "learn": [
+        "Entradas, processamento, saídas e feedback",
+        "Partes isoladas vs comportamento do todo",
+        "SI não é só o software"
+      ],
+      "example": "O sistema de pedidos inclui app, estoque, gente do caixa e regras de cancelamento — não só a tela.",
+      "jobBridge": "No seu trabalho: um bug pequeno que quebra três fluxos pede mapa de entradas/processos/saídas antes de patch.",
+      "check": "Por que olhar só o código às vezes falha ao consertar o sistema?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-core-concepts-processes": {
+      "title": "Processes",
+      "summary": "Processos são sequências de atividades que transformam entradas em saídas. Automatizar sem mapear o processo só acelera o caos.",
+      "learn": [
+        "As-is vs to-be",
+        "Atividades, responsáveis, exceções",
+        "Processo estável antes de ferramenta"
+      ],
+      "example": "Pedido → aprovação → estoque → entrega. Se a aprovação é informal no WhatsApp, o sistema precisa refletir isso ou mudar a regra.",
+      "jobBridge": "No seu trabalho: descreva o fluxo atual e o desejado antes de construir — conversa → proposta → teste → produção.",
+      "check": "O que você perde se pular o as-is e já pedir tela pronta?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "zucSaFSXmss",
+          "title": "Transaction Processing System in MIS with Example",
+          "channel": "MIS Lecture",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=zucSaFSXmss",
+          "why": "TPS com exemplos de negócio."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-core-concepts-feedback": {
+      "title": "Feedback",
+      "summary": "Feedback é informação que volta ao sistema e ajusta o comportamento. Sem feedback, o sistema não corrige nem aprende.",
+      "learn": [
+        "Loop: ação → resultado → ajuste",
+        "Métricas e reclamações como sensores",
+        "Iteração pós-produção"
+      ],
+      "example": "Taxa de erro pós-deploy e tickets de suporte alimentam a próxima iteração do fluxo.",
+      "jobBridge": "No seu trabalho: depois do deploy, usuário reclama → você mede → ajusta → documenta.",
+      "check": "Dê um exemplo de feedback no ciclo que você vive no emprego.",
+      "videos": [
+        {
+          "videoId": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=FBeJNCETs3w",
+          "why": "Sobe a pirâmide DIKW com exemplos."
+        },
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-core-concepts-boundaries": {
+      "title": "Boundaries",
+      "summary": "Fronteiras definem o que está dentro/fora do sistema: escopo, integrações e responsabilidades. Sem fronteira clara, o projeto não termina.",
+      "learn": [
+        "Escopo in/out",
+        "Interfaces com outros sistemas",
+        "Quem decide mudanças na fronteira"
+      ],
+      "example": "O app não calcula folha; só exporta horas para o RH — fronteira explícita.",
+      "jobBridge": "No seu trabalho: ao pegar requisito com o gerente, escreva o que NÃO entra nesta entrega.",
+      "check": "Por que faz tudo costuma ser cheiro de fronteira mal definida?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-open-systems": {
+      "title": "Open Systems",
+      "summary": "Sistemas abertos trocam informação com o ambiente. Quase todo SI real é aberto: usuários, APIs, mercado e regulação entram na conta.",
+      "learn": [
+        "Troca com o ambiente",
+        "Por que SI raramente é isolado",
+        "Mudanças externas afetam o sistema"
+      ],
+      "example": "Um e-commerce reage a estoque de fornecedor, taxa de cartão e comportamento do cliente.",
+      "jobBridge": "No seu trabalho: liste entradas externas (planilha do time X, API Y) ao desenhar a solução.",
+      "check": "Cite uma entrada externa no sistema que você mais mexe hoje.",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-closed-systems": {
+      "title": "Closed Systems",
+      "summary": "Sistemas fechados têm pouca troca com o ambiente — útil como modelo ou sandbox; raro em SI de produção.",
+      "learn": [
+        "Idealização vs realidade",
+        "Quando usar modelo fechado (lab)",
+        "Risco de assumir isolamento em produção"
+      ],
+      "example": "Exercício local sem rede é quase fechado; o ERP da empresa não é.",
+      "jobBridge": "No seu trabalho: se só testa na sua máquina, lembre que produção é aberta — faltam dados e gente reais.",
+      "check": "Por que tratar produção como fechado gera surpresa no go-live?",
+      "videos": [
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        },
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-sociotechnical-systems": {
+      "title": "Sociotechnical Systems",
+      "summary": "Tecnologia e pessoas/organização mudam juntas. Ignorar o lado social derruba SI tecnicamente corretos.",
+      "learn": [
+        "Pessoas + processos + tech",
+        "Resistência e adoção",
+        "Design que considera o trabalho real"
+      ],
+      "example": "CRM perfeito que ninguém usa porque a comissão ainda premia planilha antiga.",
+      "jobBridge": "No seu trabalho: descubra o que colegas ganham ou perdem com a mudança — isso é metade da entrega.",
+      "check": "Dê um exemplo em que o problema não era o bug, e sim o jeito de trabalhar.",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-transaction-processing-systems": {
+      "title": "Transaction Processing Systems",
+      "summary": "TPS registra transações do dia a dia (pedido, pagamento, ponto) com foco em volume, integridade e velocidade operacional.",
+      "learn": [
+        "O que é uma transação",
+        "Integridade operacional",
+        "TPS alimenta MIS/DSS"
+      ],
+      "example": "Cada venda no PDV é uma transação; o relatório mensal já é outra camada.",
+      "jobBridge": "No seu trabalho: se o pedido some, você está no domínio TPS — rastrear registro, status e quem alterou.",
+      "check": "TPS é mais sobre registrar o agora ou analisar o trimestre?",
+      "videos": [
+        {
+          "videoId": "zucSaFSXmss",
+          "title": "Transaction Processing System in MIS with Example",
+          "channel": "MIS Lecture",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=zucSaFSXmss",
+          "why": "TPS com exemplos de negócio."
+        },
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-management-information-systems": {
+      "title": "Management Information Systems",
+      "summary": "MIS consolida dados operacionais em relatórios e indicadores periódicos para gestores acompanharem desempenho.",
+      "learn": [
+        "Relatórios padrão e KPIs",
+        "TPS captura vs MIS visão gerencial",
+        "MIS descreve; não substitui decisão complexa"
+      ],
+      "example": "Dashboard semanal de tickets por fila e SLA é típico de MIS.",
+      "jobBridge": "No seu trabalho: quando o gerente pede visão do mês, você monta informação gerencial a partir do operacional.",
+      "check": "Por que um bom TPS não elimina a necessidade de MIS?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-decision-support-systems": {
+      "title": "Decision Support Systems",
+      "summary": "DSS apoia decisões semi-estruturadas: cenários, what-if, modelos — não só relatório fixo.",
+      "learn": [
+        "Decisão estruturada vs semi-estruturada",
+        "Cenários e simulação",
+        "DSS apoia; humano decide"
+      ],
+      "example": "Simular e se dobrarmos a equipe na fila X com impacto em SLA.",
+      "jobBridge": "No seu trabalho: propor opção A/B ao gerente com prós, contras e risco é espírito DSS.",
+      "check": "Qual decisão sua exigiria cenário, não só um relatório estático?",
+      "videos": [
+        {
+          "videoId": "mHWudCh2YSs",
+          "title": "Decision Support System (DSS) Explained",
+          "channel": "DSS lecture",
+          "duration": "~10m",
+          "url": "https://www.youtube.com/watch?v=mHWudCh2YSs",
+          "why": "DSS como co-piloto de decisão."
+        },
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-system-types-enterprise-systems": {
+      "title": "Enterprise Systems",
+      "summary": "Sistemas empresariais (ERP, CRM) integram processos de vários departamentos numa base compartilhada.",
+      "learn": [
+        "Integração cross-departamento",
+        "Padronização vs flexibilidade local",
+        "Custo de customização excessiva"
+      ],
+      "example": "ERP único para compras, estoque e financeiro; CRM para ciclo comercial.",
+      "jobBridge": "No seu trabalho: integrar um sisteminha ao ERP exige respeitar dados mestres e processos oficiais.",
+      "check": "Qual risco de cada time ter sua própria planilha oficial?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Reforço rápido TPS/MIS/DSS."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-hardware": {
+      "title": "Hardware",
+      "summary": "Hardware é a camada física: servidores, PCs, celulares, sensores. Limita performance, custo e onde o sistema roda.",
+      "learn": [
+        "Papel do hardware no SI",
+        "On-prem vs nuvem",
+        "Hardware sem processo/gente não resolve sozinho"
+      ],
+      "example": "App lento pode ser consulta ruim — ou máquina insuficiente. Meça antes de culpar.",
+      "jobBridge": "No seu trabalho: ao ir pra produção, confirme onde roda e restrições reais.",
+      "check": "Cite um limite de hardware que já afetou uma entrega sua.",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Papéis dos sistemas na organização (contexto dos componentes)."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-software": {
+      "title": "Software",
+      "summary": "Software são programas e regras executáveis. É onde muita solução aparece — mas depende de dados e pessoas.",
+      "learn": [
+        "Software de sistema vs aplicativo",
+        "Regras de negócio no código",
+        "Software é um componente, não o SI inteiro"
+      ],
+      "example": "Automação no Grok Build gera software; ainda precisa dados certos e procedimento de uso.",
+      "jobBridge": "No seu trabalho: você cria e testa software, mas a entrega só fecha com procedimento e aceite.",
+      "check": "Por que o sistema não é só o repositório Git?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Papéis dos sistemas na organização (contexto dos componentes)."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-data": {
+      "title": "Data (componente)",
+      "summary": "Como componente do SI, dados são o recurso armazenado e compartilhado — qualidade e propriedade importam tanto quanto o código.",
+      "learn": [
+        "Dado como ativo do sistema",
+        "Qualidade e dono do dado",
+        "Lixo entra, lixo sai"
+      ],
+      "example": "Cadastro duplicado de cliente quebra relatório mesmo com app certo.",
+      "jobBridge": "No seu trabalho: antes de feature nova, pergunte de onde vem o dado e quem garante atualização.",
+      "check": "O que acontece se o software estiver certo e o cadastro estiver sujo?",
+      "videos": [
+        {
+          "videoId": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=FBeJNCETs3w",
+          "why": "Sobe a pirâmide DIKW com exemplos."
+        },
+        {
+          "videoId": "sIjSY05JE9Q",
+          "title": "Data-Information-Knowledge in 3 minutes or less",
+          "channel": "Short DIKW",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=sIjSY05JE9Q",
+          "why": "Reforço rápido dado → conhecimento."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-networks": {
+      "title": "Networks",
+      "summary": "Redes conectam componentes e pessoas. Sem conectividade confiável, o SI some na prática.",
+      "learn": [
+        "Papel da rede no SI",
+        "Integração via rede/API",
+        "Falha de rede = falha de processo"
+      ],
+      "example": "App interno que só funciona no Wi-Fi do escritório define quem pode trabalhar de casa.",
+      "jobBridge": "No seu trabalho: ao publicar, valide acesso (VPN, permissão, URL).",
+      "check": "Qual integração sua depende de rede e quebra o fluxo se cair?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Papéis dos sistemas na organização (contexto dos componentes)."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-people": {
+      "title": "People",
+      "summary": "Pessoas usam, operam, decidem e resistem. Usuários, analistas, gestores e suporte fazem o SI viver.",
+      "learn": [
+        "Papéis: usuário, sponsor, TI",
+        "Adoção e treinamento",
+        "Erro humano vs desenho ruim"
+      ],
+      "example": "Feature escondida que ninguém acha = falha de pessoas/UX, não só falta de clique.",
+      "jobBridge": "No seu trabalho: conversar com colegas e gerente é parte do sistema — requisitos e feedback.",
+      "check": "Quem são as 3 pessoas críticas no fluxo que você mais atende?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Papéis dos sistemas na organização (contexto dos componentes)."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-procedures": {
+      "title": "Procedures",
+      "summary": "Procedimentos são regras e roteiros de uso: como operar, escalar, aprovar, fazer backup.",
+      "learn": [
+        "Procedimento operacional vs exceção",
+        "Documentar o como usamos",
+        "Procedimento alinha gente e software"
+      ],
+      "example": "Só deploy após aceite do gerente no ticket é procedimento.",
+      "jobBridge": "No seu trabalho: do requisito à produção, o roteiro (teste, aprovação, rollback) deve estar escrito.",
+      "check": "Qual passo do seu ciclo ainda existe só na cabeça?",
+      "videos": [
+        {
+          "videoId": "zucSaFSXmss",
+          "title": "Transaction Processing System in MIS with Example",
+          "channel": "MIS Lecture",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=zucSaFSXmss",
+          "why": "TPS com exemplos de negócio."
+        },
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        }
+      ],
+      "reads": []
+    },
+    "foundations-information-system-components-governance": {
+      "title": "Governance",
+      "summary": "Governança define quem decide, políticas, risco e conformidade sobre dados, acessos e mudanças.",
+      "learn": [
+        "Quem autoriza mudança",
+        "Políticas de acesso e dado",
+        "Governança evita shadow IT destrutiva"
+      ],
+      "example": "Só perfil X altera preço; auditoria registra quem mudou.",
+      "jobBridge": "No seu trabalho: antes de soltar em produção, confirme permissão e dono.",
+      "check": "Quem pode dizer não a um deploy no seu contexto?",
+      "videos": [
+        {
+          "videoId": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio",
+          "duration": "5:58",
+          "url": "https://www.youtube.com/watch?v=oJBHpd7N_Og",
+          "why": "Tipos de SI em uma aula curta e clara."
+        },
+        {
+          "videoId": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=Z6q5EOJE1QE",
+          "why": "Papéis dos sistemas na organização (contexto dos componentes)."
+        }
+      ],
+      "reads": []
+    }
+  }
+}

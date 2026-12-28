@@ -1,0 +1,16 @@
+data/.roadmap-token
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.local
+config.js
+data/catalog-official-topics/
+data/catalog-curate-status/
+data/video-search-cache.json
+data/free-facts-cache.json
+data/video-desc-hydrate-cache.json
+data/*.log
+*.log
+ref/

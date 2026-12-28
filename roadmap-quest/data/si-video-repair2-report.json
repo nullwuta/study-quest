@@ -1,0 +1,302 @@
+{
+  "humFixed": [
+    {
+      "id": "cidadania-conceito",
+      "old": "O que é cidadania?",
+      "new": "Educação e Cidadania (6º ANO) - O que é Cidadania? O que é ser um Cidadão?"
+    },
+    {
+      "id": "democracia",
+      "old": "The Democratization of Enterprise Information Explained in Under 3 Minutes",
+      "new": "O que é DEMOCRACIA? (fácil de entender)"
+    },
+    {
+      "id": "participacao",
+      "old": "O que é participação social?",
+      "new": "O que é participação social e os tipos de participação"
+    },
+    {
+      "id": "dignidade",
+      "old": "Princípio da Dignidade da Pessoa Humana e Remédios Constitucionais 01",
+      "new": "Dignidade da Pessoa Humana. Direito Constitucional - Prof. Felippe Mendonça."
+    },
+    {
+      "id": "inclusao",
+      "old": "Conscientização IGA29 - Inclusão",
+      "new": "O que é Inclusão Social? 🤔 Qual diferença entre Inclusão e Diversidade? ✅ SAIBA AGORA"
+    },
+    {
+      "id": "etica",
+      "old": "What Is OLAP? | Online Analytical Processing | OLAP Operations in Data Warehouse  | Simplilearn",
+      "new": "O que é ética? - Clóvis de Barros"
+    },
+    {
+      "id": "privacidade",
+      "old": "GDPR Lawful Processing & Consent Explained 🔥 | 6 Legal Bases | Data Privacy for Beginners",
+      "new": "Lei Geral de Proteção de Dados Pessoais para Concursos - Lei 13.709/18 - Prof. Herbert Almeida"
+    },
+    {
+      "id": "acessibilidade",
+      "old": "Digital Transformation and Strategy | From A Business Professor",
+      "new": "Aula 12 — Acessibilidade Digital, Design Inclusivo e WCAG 2.2 | IHC e ENADE 2026"
+    },
+    {
+      "id": "sustentabilidade",
+      "old": "Tutorial   Pacote de Ferramentas de Sustentabilidade",
+      "new": "SUSTENTABILIDADE - GEOBRASIL {PROF  RODRIGO RODRIGUES}"
+    },
+    {
+      "id": "sociologia",
+      "old": "Professor of Sociology: Geographical Information Systems",
+      "new": "Sociologia Do Zero"
+    },
+    {
+      "id": "antropologia",
+      "old": "O que é ANTROPOLOGIA? O que estuda? (Resumo)",
+      "new": "O que é ANTROPOLOGIA? O que estuda? (Resumo)"
+    },
+    {
+      "id": "socializacao",
+      "old": "Development of Decision Support System of Personal Socialization",
+      "new": "Sociologia - Processos de Socialização | Sala do Saber"
+    },
+    {
+      "id": "cultura-conceito",
+      "old": "A Conceptual Information Security Culture Framework for Higher Learning Institutions",
+      "new": "ENEM 2022 | O que é cultura? | Sociologia | Gabriel Costa"
+    },
+    {
+      "id": "etnocentrismo",
+      "old": "Identidade, etnocentrismo e estranhamento",
+      "new": "AULA DE ANTROPOLOGIA: O que é Etnocentrismo?"
+    },
+    {
+      "id": "relativismo",
+      "old": "How Are Business Processes And Information Systems Related",
+      "new": "(Antropologia) Aula 3 - Boas: Relativismo cultural"
+    },
+    {
+      "id": "identidade",
+      "old": "What is IAM (Identity and Access Management)? IAM in the Enterprise",
+      "new": "Identidade, etnocentrismo e estranhamento"
+    },
+    {
+      "id": "consumo",
+      "old": "Consumer vs Business Laptop",
+      "new": "Sociedade de Consumo | Sociologia"
+    },
+    {
+      "id": "alteridade",
+      "old": "Sociologia Aula 32 - Identidade, alteridade, diversidade",
+      "new": "O que é Alteridade? | Laura Widal"
+    }
+  ],
+  "humFailed": [],
+  "siFixed": 8,
+  "siFailed": [
+    {
+      "id": "foundations-information-system-components-software",
+      "title": "Software",
+      "old": "What is Software? Understanding the Software Components of a Computer System"
+    },
+    {
+      "id": "foundations-information-system-components-data",
+      "title": "Data",
+      "old": "Developing Understanding using the DIKW Pyramid"
+    },
+    {
+      "id": "organizational-context-business-fundamentals-stakeholders",
+      "title": "Stakeholders",
+      "old": "Get Project Stakeholders on Your Side - Project Management Training"
+    },
+    {
+      "id": "organizational-context-requirements-discovery-workshops",
+      "title": "Workshops",
+      "old": "All about Car Workshops in GTA San Andreas Multiplayer | SAMP WTLS"
+    },
+    {
+      "id": "organizational-context-requirements-discovery-observation",
+      "title": "Observation",
+      "old": "Observational Studies"
+    },
+    {
+      "id": "data-management-data-fundamentals-metadata",
+      "title": "Metadata",
+      "old": "Metadata Management Explained: The Key to Understanding Your Data"
+    },
+    {
+      "id": "data-management-database-concepts-normalization",
+      "title": "Normalization",
+      "old": "Learn Database Normalization Fast | 1NF, 2NF, 3NF Explained Simply (2025)"
+    },
+    {
+      "id": "data-management-database-concepts-transactions",
+      "title": "Transactions",
+      "old": "Database Transactions (ACID)"
+    },
+    {
+      "id": "data-management-database-concepts-indexes",
+      "title": "Indexes",
+      "old": "Vector Databases simply explained! (Embeddings & Indexes)"
+    },
+    {
+      "id": "data-management-data-architecture-operational-databases",
+      "title": "Operational Databases",
+      "old": "#2. Differences b/w Operational Database & Data warehouse ( OLTP vs OLAP ) |DWDM|"
+    },
+    {
+      "id": "systems-analysis-analysis-techniques-scope-definition",
+      "title": "Scope Definition",
+      "old": "How to scope AI workshops: the 7-line deliverable that prevents delays"
+    },
+    {
+      "id": "systems-analysis-requirements-engineering-nonfunctional-requirements",
+      "title": "Nonfunctional Requirements",
+      "old": "Functional and Nonfunctional Requirements - Georgia Tech - Software Development Process"
+    },
+    {
+      "id": "systems-analysis-requirements-engineering-prioritization",
+      "title": "Prioritization",
+      "old": "How to Prioritize Your Tasks with the Prioritization Matrix"
+    },
+    {
+      "id": "systems-analysis-systems-modeling-interface-models",
+      "title": "Interface Models",
+      "old": "Brain-Computer Interface: No Open Brain Surgery Required 🧠"
+    },
+    {
+      "id": "system-design-design-principles-abstraction",
+      "title": "Abstraction",
+      "old": "💡 Data Abstraction in OOP Explained Simply! | Abstract Classes & Interfaces | Real-World Examples 🔥"
+    },
+    {
+      "id": "system-design-design-principles-reliability",
+      "title": "Reliability",
+      "old": "Reliability | System design"
+    },
+    {
+      "id": "system-design-design-principles-maintainability",
+      "title": "Maintainability",
+      "old": "The 4 Pillars Every System Design Depends On | Scalability Reliability Availability Maintainability"
+    },
+    {
+      "id": "system-design-architecture-patterns-hybrid-architecture",
+      "title": "Hybrid Architecture",
+      "old": "Local AI + Cloud AI Is INSANE - Hybrid Computer FULL Tutorial"
+    },
+    {
+      "id": "system-design-user-experience-personas",
+      "title": "Personas",
+      "old": "How to Create A User Persona in 2026 [FULL GUIDE]"
+    },
+    {
+      "id": "system-design-user-experience-accessibility",
+      "title": "Accessibility",
+      "old": "WCAG (Web Content Accessibility Guidelines) explained in 3 mins"
+    },
+    {
+      "id": "system-design-user-experience-usability-testing",
+      "title": "Usability Testing",
+      "old": "Usability Testing 101"
+    },
+    {
+      "id": "software-development-development-lifecycle-planning",
+      "title": "Planning",
+      "old": "Project Planning for Beginners - Project Management Training"
+    },
+    {
+      "id": "software-development-development-lifecycle-analysis",
+      "title": "Analysis",
+      "old": "Linking Gemini Skills - Financial Analysis to Board Report in Seconds"
+    },
+    {
+      "id": "software-development-development-lifecycle-testing",
+      "title": "Testing",
+      "old": "Software Testing Process Guide: What is User Acceptance Testing - UAT?"
+    },
+    {
+      "id": "software-development-development-lifecycle-deployment",
+      "title": "Deployment",
+      "old": "Top 5 Most-Used Deployment Strategies"
+    },
+    {
+      "id": "software-development-development-lifecycle-maintenance",
+      "title": "Maintenance",
+      "old": "SXLive10: Predictive Customer Support Technologies & Maintenance: Data Analytics & Machine Learning"
+    },
+    {
+      "id": "infrastructure-computing-platforms-cloud-platforms",
+      "title": "Cloud Platforms",
+      "old": "AZ-900 Episode 5 | IaaS vs PaaS vs SaaS cloud service models | Microsoft Azure Fundamentals Course"
+    },
+    {
+      "id": "infrastructure-networks-routing",
+      "title": "Routing",
+      "old": "BGP vs OSPF vs EIGRP vs RIP: Routing Explained"
+    },
+    {
+      "id": "infrastructure-networks-connectivity-planning",
+      "title": "Connectivity Planning",
+      "old": "Network Capacity Planning: Forecasting & Optimizing Network Growth for Beginners"
+    },
+    {
+      "id": "infrastructure-cloud-services-infrastructure-services",
+      "title": "Infrastructure Services",
+      "old": "Cloud Computing Service Model - IaaS PaaS SaaS Explained | Types of Cloud Services | Simplilearn"
+    },
+    {
+      "id": "security-and-privacy-security-fundamentals-confidentiality",
+      "title": "Confidentiality",
+      "old": "Confidentiality Explained in Plain English | Cybersecurity for Beginners"
+    },
+    {
+      "id": "security-and-privacy-security-fundamentals-integrity",
+      "title": "Integrity",
+      "old": "File Integrity Monitoring (FIM) explained: Detecting unauthorized changes"
+    },
+    {
+      "id": "security-and-privacy-security-fundamentals-availability",
+      "title": "Availability",
+      "old": "Why High Availability? Single Points of Failure, RTO & RPO | PostgreSQL 17 (Class 103)"
+    },
+    {
+      "id": "security-and-privacy-security-fundamentals-encryption",
+      "title": "Encryption",
+      "old": "Encryption and public keys | Internet 101 | Computer Science | Khan Academy"
+    },
+    {
+      "id": "security-and-privacy-privacy-and-compliance-records-retention",
+      "title": "Records Retention",
+      "old": "Records Management  An Introduction to Filing Rules and Indexing"
+    },
+    {
+      "id": "enterprise-systems-enterprise-applications-collaboration-platforms",
+      "title": "Collaboration Platforms",
+      "old": "Exploring Online Collaborative Platforms"
+    },
+    {
+      "id": "enterprise-systems-enterprise-integration-identity-federation",
+      "title": "Identity Federation",
+      "old": "Identity & Access Management (IAM)"
+    },
+    {
+      "id": "analytics-and-decision-support-business-intelligence-reporting",
+      "title": "Reporting",
+      "old": "How to Read a Company’s Earnings Report   Beginner’s Guide"
+    },
+    {
+      "id": "analytics-and-decision-support-business-intelligence-olap",
+      "title": "OLAP",
+      "old": "OLAP Explained: Online Analytical Processing for Beginners"
+    },
+    {
+      "id": "analytics-and-decision-support-decision-support-forecasting",
+      "title": "Forecasting",
+      "old": "Time Series Forecasting with XGBoost - Use python and machine learning to predict energy consumption"
+    }
+  ],
+  "siFailedCount": 57,
+  "weakNonHumAfter": 64,
+  "badHumAfter": 0,
+  "videoQualityVersion": 4
+}

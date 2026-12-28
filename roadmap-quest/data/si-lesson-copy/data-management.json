@@ -1,0 +1,446 @@
+{
+  "sectionId": "data-management",
+  "nodes": {
+    "data-management-data-fundamentals-data-types": {
+      "summary": "Tipo de dado define o conjunto de valores possíveis, as operações permitidas e, muitas vezes, como o valor é representado. Inteiro, decimal, texto, data, booleano e enumeração não são intercambiáveis: somar exige número; comparar prazo exige data. Tipo errado gera cálculo absurdo, filtro que não encontra o registro e validação que aceita lixo. Em SI, escolher o tipo é decisão de negócio e de sistema, não só detalhe de programação.",
+      "learn": [
+        "Classificar os campos de um formulário real em texto, número, data, booleano ou lista fechada",
+        "Mostrar uma operação que falha quando o campo está no tipo errado (soma, ordenação ou comparação de data)",
+        "Corrigir o tipo de um campo e definir a restrição de valor que ele passa a aceitar"
+      ],
+      "example": "Na clínica Aurora, o valor da consulta foi gravado como texto 'R$ 80,00'. No fechamento do mês, o relatório concatenou cifras em vez de somar, e as datas '12/03/26' misturaram dia e mês na ordenação da agenda. Quando valor virou decimal e data virou tipo data, a soma e a ordem da agenda passaram a bater com o caixa.",
+      "jobBridge": "Abra o cadastro que você mais usa e marque três campos cujo tipo atual impede soma, ordenação ou validação; proponha o tipo correto de cada um.",
+      "check": "Que operação este campo precisa permitir, e qual tipo torna essa operação segura?",
+      "quiz": {
+        "prompt": "O valor da consulta está gravado como 'R$ 80,00' em texto. Por que isso é problema de tipo?",
+        "correct": "O tipo texto não permite soma numérica confiável; o campo precisa ser decimal para o fechamento.",
+        "wrong": [
+          "Todo campo de sistema deve ser texto, porque texto aceita qualquer conteúdo.",
+          "O tipo só importa na tela; no armazenamento qualquer formato se comporta igual.",
+          "Basta um índice no campo texto para a soma do mês ficar correta."
+        ],
+        "explain": "Tipo restringe valores e operações. Texto com símbolo de moeda não é número. Índice acelera busca; não transforma texto em valor somável."
+      }
+    },
+    "data-management-data-fundamentals-data-models": {
+      "summary": "Modelo de dados é a representação abstrata das entidades do domínio, dos atributos de cada uma e dos relacionamentos entre elas. O modelo conceitual fala a língua do negócio; o lógico organiza tabelas ou documentos; o físico detalha armazenamento. Sem modelo, o sistema mistura fatos diferentes no mesmo registro e perde regra de cardinalidade. Em SI, modelar é decidir o que existe no negócio antes de escolher tela ou banco.",
+      "learn": [
+        "Identificar entidades, atributos essenciais e relacionamentos de um recorte do negócio",
+        "Desenhar o modelo conceitual com cardinalidade (um-para-muitos, muitos-para-muitos)",
+        "Apontar um problema atual causado por ausência de modelo (dado repetido, entidade misturada)"
+      ],
+      "example": "No consultório odontológico Sorriso Norte, Paciente realiza várias Consultas; cada Consulta é feita por um Dentista; cada Dentista atende numa Especialidade. O prontuário antigo era uma linha única com dentista_1, dentista_2 e dentista_3. Quando a paciente voltou pela quarta vez, não havia coluna. Entidades separadas passaram a registrar quantas consultas fossem necessárias sem redesenhar a ficha.",
+      "jobBridge": "Desenhe o modelo conceitual do próximo cadastro com entidades, atributos-chave e cardinalidade, e valide com quem conhece o negócio antes de criar tabela.",
+      "check": "Quais entidades este domínio tem, e como elas se relacionam (um para muitos ou muitos para muitos)?",
+      "quiz": {
+        "prompt": "Um paciente tem várias consultas, e cada consulta tem um médico. O que essa frase descreve?",
+        "correct": "Um modelo de dados: entidades do domínio e o relacionamento entre elas.",
+        "wrong": [
+          "Um tipo de dado, porque consulta e médico são só formatos de campo.",
+          "Um índice, porque o relacionamento serve apenas para acelerar a busca.",
+          "Um catálogo de dados, porque nomear entidades já inventaria os datasets da empresa."
+        ],
+        "explain": "Modelo organiza entidades, atributos e relações. Tipo restringe valores de um campo. Índice acelera acesso. Catálogo inventaria conjuntos de dados já existentes."
+      }
+    },
+    "data-management-data-fundamentals-metadata": {
+      "summary": "Metadado é dado sobre o dado: nome, tipo, unidade, origem, dono, data de atualização, sensibilidade e significado. Sem metadado, o número existe mas ninguém sabe o que ele mede nem se ainda vale. Metadado técnico descreve formato e sistema; metadado de negócio descreve definição e uso. Em SI, metadado permite achar, interpretar e confiar no dado sem abrir o arquivo às cegas.",
+      "learn": [
+        "Para um conjunto de dados, registrar definição, unidade, origem, dono e data da última atualização",
+        "Distinguir o valor de negócio (o estoque em si) do metadado que o descreve",
+        "Encontrar um relatório cuja conclusão muda quando a unidade ou a data de extração ficam explícitas"
+      ],
+      "example": "O arquivo estoque_final.xlsx circula entre compras e financeiro da metalúrgica. Ninguém sabe se a coluna Qtd está em caixa ou em unidade, nem se a extração foi de ontem ou do mês passado. Compras fala em ruptura; financeiro fala em excesso. Quando a planilha ganhou unidade, data de extração e responsável do almoxarifado, a discussão passou a ser sobre o estoque, não sobre o significado do arquivo.",
+      "jobBridge": "Pegue um relatório usado em reunião e acrescente um cabeçalho de metadado: o que mede, unidade, origem, data e dono.",
+      "check": "Sem olhar o número, quais metadados você precisa para interpretar este dado com segurança?",
+      "quiz": {
+        "prompt": "Saber que a coluna é quantidade em caixas, extraída ontem pelo almoxarifado, é o quê?",
+        "correct": "Metadado: informação que descreve significado, unidade, origem e atualidade do dado.",
+        "wrong": [
+          "O próprio estoque físico da prateleira, porque unidade e quantidade são a mesma coisa.",
+          "Um índice de banco, porque descrever a coluna já acelera a consulta.",
+          "Uma transação de venda, porque todo número de planilha nasce de um pedido."
+        ],
+        "explain": "Metadado descreve o dado. O estoque é o fato de negócio. Índice e transação são outros conceitos: um acelera acesso, o outro registra um evento."
+      }
+    },
+    "data-management-data-fundamentals-data-quality": {
+      "summary": "Qualidade de dados é o grau em que o dado está adequado ao uso pretendido. Dimensões comuns incluem acurácia, completude, consistência, atualidade, unicidade e validade. Dado pode estar 'preenchido' e ainda assim ser inútil se estiver errado, duplicado ou velho. Em SI, qualidade se mede contra o uso: o cadastro que serve para emitir nota pode falhar para campanha de vacina se o telefone estiver incompleto.",
+      "learn": [
+        "Escolher um conjunto de dados e medir pelo menos duas dimensões (completude e consistência, por exemplo)",
+        "Ligar o defeito de qualidade a uma falha concreta de operação ou decisão",
+        "Definir a regra mínima de qualidade exigida pelo uso (o que precisa estar certo para o processo andar)"
+      ],
+      "example": "No cadastro da UBS Jardim, 12% dos pacientes estão sem CPF, a cidade aparece como 'São Paulo' e 'SP' no mesmo campo, e vários telefones têm oito dígitos. A campanha de vacina discou números mortos e deixou gente de fora. O dado 'existia' no sistema; não estava apto para convocar a população.",
+      "jobBridge": "Rode uma checagem simples no cadastro crítico: percentual de campos obrigatórios vazios, duplicatas e valores fora do domínio, e leve o número à reunião.",
+      "check": "Este dado está apto ao uso pretendido, e qual dimensão de qualidade falha primeiro?",
+      "quiz": {
+        "prompt": "O cadastro tem 12% sem CPF e a cidade gravada de dois jeitos. Qual diagnóstico está correto?",
+        "correct": "Há problema de qualidade: incompletude e inconsistência impedem o uso na campanha.",
+        "wrong": [
+          "Falta um data lake; qualidade se resolve mudando o repositório.",
+          "Falta índice no nome; busca lenta é o mesmo que dado incompleto.",
+          "O modelo está normalizado demais; qualidade piora quando se separam tabelas."
+        ],
+        "explain": "Qualidade olha se o dado serve ao uso. CPF vazio e cidade inconsistente são defeitos de conteúdo. Lake, índice e normalização tratam outras questões."
+      }
+    },
+    "data-management-data-fundamentals-data-lifecycle": {
+      "summary": "O ciclo de vida do dado cobre criar, armazenar, usar, compartilhar, arquivar e descartar, com regra de dono e retenção em cada estágio. Dado nasce num evento, circula em processos, pode ser copiado para outros sistemas e um dia precisa sair de circulação. Guardar tudo para sempre gera custo, risco de privacidade e uso de informação vencida. Em SI, o ciclo impede que o dado operacional, o histórico e o descarte sejam tratados como a mesma coisa.",
+      "learn": [
+        "Desenhar as etapas do ciclo de um dado concreto, do nascimento ao descarte",
+        "Anotar retenção, local de armazenamento e quem autoriza compartilhamento em cada etapa",
+        "Apontar uma falha atual: dado usado depois do prazo, cópia sem controle ou descarte sem registro"
+      ],
+      "example": "A imagem de raio-X nasce no equipamento, entra no laudo, é compartilhada com o convênio, deve ficar arquivada por 20 anos por norma e só então pode ser descartada com registro. No hospital, cópias ficavam no HD do radiologista depois que ele saía de férias. O ciclo não estava definido: a criação era controlada, o arquivamento e o descarte, não.",
+      "jobBridge": "Escolha um dado pessoal ou regulado e escreva o ciclo completo, inclusive prazo de retenção e como o descarte será comprovado.",
+      "check": "Em que etapa do ciclo este dado está agora, e o que deve acontecer com ele quando o prazo de retenção acabar?",
+      "quiz": {
+        "prompt": "A norma manda guardar a imagem por 20 anos, mas alguém apaga o arquivo no dia do laudo. O que falhou?",
+        "correct": "O ciclo de vida: retenção e descarte no momento certo, com regra explícita.",
+        "wrong": [
+          "O tipo de dado da imagem, porque arquivo grande sempre deve ser apagado cedo.",
+          "O índice da tabela de pacientes, porque índice substitui política de retenção.",
+          "A linguagem SQL, porque consulta mal escrita apaga histórico sozinha."
+        ],
+        "explain": "Ciclo de vida define quanto tempo o dado permanece e quando sai. Tipo, índice e SQL não decidem retenção legal nem descarte controlado."
+      }
+    },
+    "data-management-data-fundamentals-data-ownership": {
+      "summary": "Propriedade de dados define quem responde pelo significado, pela qualidade, pelo acesso e pelo uso adequado de um conjunto de dados. O dono de negócio decide a regra; o custodiante técnico mantém o sistema no ar; o consumidor usa o dado. Sem dono, todo mundo altera o cadastro e ninguém corrige a duplicata. Em SI, ownership evita que a TI seja cobrada por decisão que só a área de negócio pode tomar.",
+      "learn": [
+        "Nomear dono de negócio, custodiante técnico e consumidores de um conjunto de dados",
+        "Separar uma decisão de significado (o que é fornecedor ativo) de uma tarefa de infraestrutura",
+        "Registrar quem autoriza acesso e quem corrige qualidade quando o dado falha"
+      ],
+      "example": "No cadastro de fornecedores da metalúrgica, Compras define o que é 'fornecedor ativo', a TI hospeda o ERP e o Financeiro consome o CNPJ para pagar. Quando dois cadastros do mesmo CNPJ aparecem, o DBA não deve escolher o registro ouro: quem conhece a relação comercial é Compras. A TI garante backup e permissão; a decisão de significado fica com o dono.",
+      "jobBridge": "Para o cadastro mais usado pela sua área, escreva dono, custodiante e consumidores, e leve essa tabela à próxima discussão de acesso ou qualidade.",
+      "check": "Quem decide o significado e a correção deste dado, e quem apenas mantém o sistema funcionando?",
+      "quiz": {
+        "prompt": "Dois CNPJs duplicados aparecem no cadastro de fornecedor. Quem deve decidir qual registro permanece?",
+        "correct": "O dono de negócio em Compras, porque responde pelo significado e pela qualidade do cadastro.",
+        "wrong": [
+          "O DBA, porque administra o servidor e por isso é dono de todo dado.",
+          "Qualquer analista que abrir a tabela primeiro, porque acesso equivale a propriedade.",
+          "O próprio fornecedor, porque o CNPJ pertence a ele e a empresa não decide o cadastro interno."
+        ],
+        "explain": "Dono de negócio decide significado e qualidade. Custodiante técnico opera o sistema. Ter acesso ou administrar infraestrutura não transfere a propriedade do dado."
+      }
+    },
+    "data-management-data-fundamentals-master-data": {
+      "summary": "Dado mestre descreve as entidades estáveis que dão contexto às transações: clientes, produtos, fornecedores, colaboradores, locais, centros de custo. O cupom da venda muda a cada minuto; o produto mestre permanece e deve ser o mesmo em todas as lojas. Dado mestre se distingue de dado transacional e de dado de referência (listas e códigos padronizados, como UF). Em SI, mestre inconsistente faz cada sistema contar um cliente ou um SKU diferente.",
+      "learn": [
+        "Separar, num processo, o que é entidade mestre e o que é evento transacional",
+        "Verificar se o mesmo cliente ou produto tem identificador único nos sistemas que o usam",
+        "Apontar o impacto de um mestre duplicado ou divergente num relatório consolidado"
+      ],
+      "example": "Na rede de mercados, o SKU 'café 500g' precisa do mesmo código no PDV, no estoque e no e-commerce. Cada loja inventou um código local; o consolidado de giro passou a tratar o mesmo café como três produtos. O cupom das 18h é transação e muda o tempo todo. O café 500g é mestre: se o código diverge, qualquer soma por produto mente.",
+      "jobBridge": "Liste as entidades mestres do processo (cliente, produto, fornecedor) e confira se o identificador é o mesmo nos dois sistemas que mais as usam.",
+      "check": "Este registro é entidade mestre estável ou evento transacional, e o identificador é único entre os sistemas?",
+      "quiz": {
+        "prompt": "O código único do SKU 'café 500g', usado em todas as lojas, é que tipo de dado?",
+        "correct": "Dado mestre: entidade estável que contextualiza as vendas em todos os sistemas.",
+        "wrong": [
+          "Dado transacional, porque o café só existe no momento em que o cupom é emitido.",
+          "Metadado, porque o código do SKU é só a descrição da coluna no catálogo.",
+          "Dado de referência, porque SKU e lista de UFs do IBGE são a mesma categoria."
+        ],
+        "explain": "Mestre é a entidade de negócio relativamente estável. Transação é o evento. Referência é lista padronizada. Metadado descreve o dado, não é o produto em si."
+      }
+    },
+    "data-management-database-concepts-relational-databases": {
+      "summary": "Banco de dados relacional organiza informação segundo o modelo relacional de Codd: fatos em relações, consultados de forma declarativa, em geral com SQL. Um SGBD relacional guarda dados em estrutura controlada, com integridade, concorrência e recuperação, em vez de arquivos soltos. Vários usuários leem e gravam ao mesmo tempo sem cada um manter sua planilha. Em SI, o relacional é a base típica dos sistemas operacionais que precisam de consistência no dia a dia.",
+      "learn": [
+        "Explicar por que um cadastro compartilhado pede SGBD relacional em vez de planilha isolada",
+        "Identificar no sistema atual quais dados estão em banco relacional e quais ainda vivem em arquivo",
+        "Mostrar uma regra de integridade que o banco consegue impor e a planilha não garante"
+      ],
+      "example": "A biblioteca municipal controlava livro, exemplar, leitor, empréstimo e multa na mesma planilha compartilhada. Duas atendentes gravavam ao mesmo tempo e uma linha sumia. No SGBD relacional, empréstimo passou a existir só se leitor e exemplar existirem, e a multa só nasce de empréstimo atrasado. A consulta por atraso deixou de depender de filtro manual na planilha da manhã.",
+      "jobBridge": "Liste um conjunto de dados ainda mantido em planilha compartilhada e descreva quais regras de integridade um banco relacional passaria a impor.",
+      "check": "Que regra de consistência este dado precisa, e por que o arquivo solto não a garante?",
+      "quiz": {
+        "prompt": "O que um SGBD relacional oferece que a planilha compartilhada da biblioteca não garante?",
+        "correct": "Estrutura em relações, consulta em SQL e regras de integridade com vários usuários ao mesmo tempo.",
+        "wrong": [
+          "Armazenar só PDFs, sem linha nem coluna.",
+          "Servir apenas para análise histórica, nunca para empréstimo do dia a dia.",
+          "Dispensar chaves e relacionamentos, porque a planilha já mistura tudo numa aba."
+        ],
+        "explain": "Relacional organiza dados estruturados, permite SQL e impõe integridade sob concorrência. Não é repositório de arquivo solto nem ferramenta só de histórico."
+      }
+    },
+    "data-management-database-concepts-tables-and-relationships": {
+      "summary": "No modelo relacional, a tabela representa uma entidade ou um relacionamento; a linha é uma ocorrência; a coluna é um atributo. Relacionamentos podem ser um-para-um, um-para-muitos ou muitos-para-muitos. Muitos-para-muitos exige tabela associativa com as duas chaves. Em SI, desenhar tabelas e relacionamentos impede lista de valores numa célula e perda de histórico.",
+      "learn": [
+        "Mapear entidades para tabelas, atributos para colunas e ocorrências para linhas",
+        "Classificar cada relacionamento como 1:1, 1:N ou N:N",
+        "Criar ou propor a tabela associativa quando o relacionamento for muitos-para-muitos"
+      ],
+      "example": "Na escola técnica, um aluno cursa várias disciplinas e uma disciplina tem vários alunos. Guardar 'Matemática, Português, Redes' numa célula do aluno impede nota por disciplina e semestre. A tabela Matrícula liga aluno_id e disciplina_id, com nota e período. A pergunta 'quem reprovou em Redes' passa a ser um relacionamento, não um texto livre.",
+      "jobBridge": "Pegue duas entidades do seu domínio e declare a cardinalidade; se for muitos-para-muitos, nomeie a tabela que registra o vínculo.",
+      "check": "Qual é a cardinalidade entre estas duas entidades, e onde o vínculo fica registrado?",
+      "quiz": {
+        "prompt": "Aluno e disciplina se relacionam de muitos para muitos. Como isso deve ser representado?",
+        "correct": "Com tabela associativa de matrícula, ligando a chave do aluno à chave da disciplina.",
+        "wrong": [
+          "Com uma coluna disciplinas no aluno, com nomes separados por vírgula.",
+          "Com relacionamento 1:1 obrigatório, porque cada aluno só pode ter uma disciplina.",
+          "Apagando a tabela de alunos e deixando só a lista de disciplinas."
+        ],
+        "explain": "N:N pede tabela própria para o vínculo, com atributos da relação (nota, semestre). Texto com vírgulas não permite integridade nem consulta confiável."
+      }
+    },
+    "data-management-database-concepts-keys-and-constraints": {
+      "summary": "Chave primária identifica de forma única cada linha; chave estrangeira aponta para a chave de outra tabela e sustenta o relacionamento. Restrições como NOT NULL, UNIQUE, FOREIGN KEY e CHECK impedem que dado inválido entre no banco. Integridade no SGBD vale mesmo quando a tela falha ou alguém importa um arquivo. Em SI, chave e restrição são a última linha de defesa da qualidade operacional.",
+      "learn": [
+        "Definir a chave primária de cada tabela e o que ela identifica no negócio",
+        "Ligar chaves estrangeiras aos relacionamentos e marcar o que acontece se o pai não existir",
+        "Propor restrições NOT NULL, UNIQUE ou CHECK para um defeito real de cadastro"
+      ],
+      "example": "No sistema de pedidos da oficina, um pedido sem cliente_id entrava quando a tela travava. Dois cadastros com o mesmo CPF geravam cobrança duplicada. Com PRIMARY KEY no pedido, FOREIGN KEY para cliente, UNIQUE no CPF e CHECK de valor maior que zero, o banco passou a recusar o fantasma na origem. O relatório de inadimplência parou de misturar pedido sem dono.",
+      "jobBridge": "Revise uma tabela crítica e liste chave primária, chaves estrangeiras e pelo menos duas restrições que ainda faltam para impedir dado inválido.",
+      "check": "O que identifica unicamente este registro, e qual restrição impede o dado inválido que hoje ainda entra?",
+      "quiz": {
+        "prompt": "O banco recusa pedido sem cliente e CPF repetido. Que mecanismo fez isso?",
+        "correct": "Chaves e restrições: integridade imposta pelo próprio banco, não só pela tela.",
+        "wrong": [
+          "Índice, porque acelerar a busca já impede gravar CPF duplicado.",
+          "Data lake, porque guardar o pedido em arquivo bruto valida o cliente.",
+          "História de usuário, porque o texto do backlog substitui FOREIGN KEY."
+        ],
+        "explain": "PK, FK, UNIQUE, NOT NULL e CHECK barram dado inválido. Índice melhora leitura. Lake e história não impõem integridade referencial."
+      }
+    },
+    "data-management-database-concepts-normalization": {
+      "summary": "Normalização organiza tabelas e colunas segundo formas normais para reduzir redundância e anomalias de inserção, atualização e exclusão. A ideia é que cada fato fique num só lugar e que dependências sejam respeitadas. Sem normalizar, o mesmo endereço se repete em várias linhas e uma mudança deixa versões contraditórias. Em SI, normalizar o operacional protege a integridade; relatórios analíticos podem depois desnormalizar de propósito.",
+      "learn": [
+        "Encontrar um fato repetido em várias linhas e mostrar a anomalia de atualização resultante",
+        "Separar entidades misturadas em tabelas próprias, com chave adequada",
+        "Explicar o ganho de integridade e o custo de mais junções na consulta"
+      ],
+      "example": "A nota fiscal da oficina repetia nome e endereço do cliente em cada item. O cliente mudou de rua; três itens da mesma nota ficaram com endereço velho e um item novo já saiu com o endereço atual. Separar Cliente e Item da NF eliminou a repetição: o endereço passou a ser atualizado num único registro.",
+      "jobBridge": "Ache uma tabela ou planilha com dado repetido de cliente ou produto e proponha a decomposição que elimina a anomalia de atualização.",
+      "check": "Qual fato está repetido em várias linhas, e o que acontece quando esse fato muda num lugar e não nos outros?",
+      "quiz": {
+        "prompt": "O endereço do cliente se repete em cada item da nota e fica desatualizado após a mudança. O que isso indica?",
+        "correct": "Redundância e anomalia de atualização: o modelo precisa ser normalizado.",
+        "wrong": [
+          "Falta de índice no endereço, porque índice corrige valor repetido.",
+          "Necessidade de data lake, porque redundância se resolve guardando o arquivo bruto.",
+          "Transação sem COMMIT, porque endereço velho é falha de concorrência."
+        ],
+        "explain": "Normalização ataca redundância e anomalia. Índice não atualiza endereço. Lake e transação tratam armazenamento bruto e atomicidade, não repetição de fato."
+      }
+    },
+    "data-management-database-concepts-transactions": {
+      "summary": "Transação é uma unidade de trabalho tratada pelo SGBD de forma coerente: ou todas as alterações valem, ou nenhuma vale. As propriedades ACID — atomicidade, consistência, isolamento e durabilidade — protegem o banco em falha e em acesso concorrente. Transferência, reserva e baixa de estoque com pagamento são transações clássicas. Em SI, operação de negócio que mexe em mais de um registro precisa de fronteira transacional clara.",
+      "learn": [
+        "Delimitar início e fim de uma transação de negócio que altera mais de um registro",
+        "Descrever o que deve ser desfeito se um passo intermediário falhar",
+        "Explicar o risco de gravar os passos soltos, sem atomicidade"
+      ],
+      "example": "Na cooperativa, transferir 200 reais debita a conta de origem e credita a de destino. Se o crédito falhar depois do débito e não houver transação, o dinheiro some no meio do caminho. Com BEGIN, as duas atualizações e o COMMIT, a falha dispara ROLLBACK e as duas contas voltam ao estado anterior. O associado vê a transferência completa ou vê que ela não ocorreu.",
+      "jobBridge": "Identifique uma operação do sistema que atualiza dois ou mais registros e confirme se ela roda como transação única, com rollback em caso de falha.",
+      "check": "Se o segundo passo desta operação falhar, o primeiro precisa ser desfeito? Como a transação garante isso?",
+      "quiz": {
+        "prompt": "O débito de 200 ocorreu e o crédito na outra conta falhou. O que a transação deve fazer?",
+        "correct": "Desfazer a unidade inteira, para as duas contas permanecerem consistentes.",
+        "wrong": [
+          "Manter o débito gravado e seguir, porque metade da operação já foi um sucesso.",
+          "Criar um índice na conta, porque índice substitui rollback.",
+          "Normalizar a tabela de clientes, porque falha de crédito é problema de redundância."
+        ],
+        "explain": "Atomicidade exige tudo ou nada. Índice e normalização não desfazem débito órfão. Deixar metade gravada quebra a consistência do saldo."
+      }
+    },
+    "data-management-database-concepts-indexes": {
+      "summary": "Índice é estrutura que acelera a busca de linhas sem varrer a tabela inteira. Ele ajuda filtros, junções e ordenações nas colunas indexadas, ao custo de espaço extra e de escrita mais lenta, porque cada INSERT ou UPDATE precisa manter o índice. Índice demais atrasa a operação; índice de menos faz a consulta crítica varrer milhões de linhas. Em SI, indexar é decisão de desempenho guiada pelo padrão real de consulta.",
+      "learn": [
+        "Identificar as consultas mais frequentes e as colunas usadas em filtro ou junção",
+        "Propor um índice alinhado a essa consulta e dizer o custo nas gravações",
+        "Questionar um índice em coluna raramente filtrada"
+      ],
+      "example": "No prontuário com 2 milhões de atendimentos, a busca por CPF levava 8 segundos no balcão. Um índice em CPF derrubou o tempo para milissegundos. Alguém sugeriu indexar também o campo livre de observação, quase nunca usado em filtro; isso só atrasaria a inclusão de laudos. O índice certo segue a pergunta do balcão, não cada coluna da tabela.",
+      "jobBridge": "Meça ou estime o tempo da consulta mais usada no atendimento e verifique se as colunas do filtro têm índice; descarte índice em coluna que ninguém filtra.",
+      "check": "Qual consulta este índice acelera, e que custo ele impõe nas gravações?",
+      "quiz": {
+        "prompt": "Por que indexar CPF da busca do balcão, e não o texto livre de observação?",
+        "correct": "Índice acelera a busca frequente, mas cada índice extra encarece escrita e espaço.",
+        "wrong": [
+          "Índice substitui a chave primária e por isso toda coluna precisa de um.",
+          "Índice normaliza a tabela e elimina redundância de endereço.",
+          "Toda coluna deve ter índice, sem olhar a consulta nem o volume de gravação."
+        ],
+        "explain": "Índice é troca: leitura mais rápida contra escrita e armazenamento. Ele não substitui chave nem normaliza. Indexar coluna sem filtro só cobra o custo."
+      }
+    },
+    "data-management-database-concepts-query-languages": {
+      "summary": "Linguagem de consulta permite pedir dados a um banco ou sistema de informação de forma declarativa: diz-se o que se quer, não o caminho físico de leitura. Em bancos relacionais, SQL é o padrão para filtrar, juntar, agrupar e ordenar. A consulta bem feita parte da pergunta de negócio e das tabelas do modelo. Em SI, saber consultar reduz dependência de extração manual e de planilha paralela.",
+      "learn": [
+        "Traduzir uma pergunta de negócio em consulta com filtro, junção ou agregação",
+        "Identificar tabelas e colunas necessárias antes de escrever a consulta",
+        "Conferir o resultado contra um caso conhecido, para não confiar em consulta que 'rodou'"
+      ],
+      "example": "A coordenação da escola técnica pergunta: quais alunos tiveram mais de três faltas em Cálculo neste semestre? Em SQL, junta-se matrícula, disciplina e frequência, filtra-se a disciplina e o período, e agrupa-se por aluno. Sem linguagem de consulta, a secretaria exportava três planilhas e cruzava nome a nome até o fim da tarde.",
+      "jobBridge": "Escreva a pergunta de negócio da próxima reunião e a consulta SQL (ou equivalente) que a responde, com as tabelas envolvidas.",
+      "check": "Qual pergunta de negócio esta consulta responde, e quais tabelas ela precisa juntar?",
+      "quiz": {
+        "prompt": "A coordenação pede alunos com mais de três faltas em Cálculo. O que significa usar SQL nisso?",
+        "correct": "Usar linguagem de consulta para declarar o que recuperar, com filtro, junção e agregação.",
+        "wrong": [
+          "Modelar o processo de chamada em BPMN, porque consulta e fluxograma são a mesma coisa.",
+          "Observar a aula no local, porque ver a frequência substitui perguntar ao banco.",
+          "Criar um data lake de PDFs das listas de presença, sem consultar tabela alguma."
+        ],
+        "explain": "Linguagem de consulta recupera dados segundo um pedido declarativo. BPMN, observação e lake respondem outras necessidades; não substituem a pergunta ao banco estruturado."
+      }
+    },
+    "data-management-data-architecture-operational-databases": {
+      "summary": "Banco operacional sustenta o trabalho do dia a dia: pedidos, pagamentos, estoque, matrículas, prontuários em uso. O padrão típico é OLTP — processamento de transações online — com muitas operações curtas, concorrentes e resposta rápida. O dado operacional reflete o estado atual e exige integridade. Em SI, esse banco não é o lugar ideal para varrer anos de histórico em relatório pesado, porque a consulta analítica compete com o caixa.",
+      "learn": [
+        "Classificar um sistema como operacional quando ele registra transações do dia a dia",
+        "Listar requisitos desse banco: tempo de resposta, concorrência e integridade",
+        "Separar uma pergunta operacional ('este pedido foi pago?') de uma pergunta analítica de longo prazo"
+      ],
+      "example": "No supermercado, cada caixa registra item, baixa estoque e fecha o cupom em menos de um segundo, com dezenas de PDVs ao mesmo tempo. O gerente que dispara no mesmo banco um cruzamento de margem dos últimos 24 meses faz a fila crescer. O banco do PDV existe para a transação atual; o histórico consolidado pede outro desenho.",
+      "jobBridge": "No sistema que a operação usa agora, confirme se relatórios pesados estão rodando no mesmo banco do atendimento e qual o efeito na fila ou no caixa.",
+      "check": "Este banco precisa responder transações curtas agora, ou precisa varrer histórico para análise?",
+      "quiz": {
+        "prompt": "O banco do PDV baixa estoque em tempo real com dezenas de caixas juntos. Como classificá-lo?",
+        "correct": "Banco operacional OLTP: transações curtas e concorrentes do dia a dia.",
+        "wrong": [
+          "Data warehouse, porque todo banco de supermercado já é repositório histórico.",
+          "Data lake, porque o cupom deve ser guardado só como arquivo bruto.",
+          "Catálogo de dados, porque o PDV apenas inventaria datasets para analistas."
+        ],
+        "explain": "OLTP atende a operação atual com rapidez e integridade. Warehouse analisa histórico. Lake guarda bruto. Catálogo descreve conjuntos de dados."
+      }
+    },
+    "data-management-data-architecture-data-warehouses": {
+      "summary": "Data warehouse é repositório central de dados integrados, atuais e históricos, organizado para relatório e análise. Em geral reúne fontes operacionais distintas, limpa e conforma o dado, e favorece consultas analíticas (OLAP) sem pesar no sistema do dia a dia. O warehouse é orientado a assunto — vendas, estoque, cliente — e não ao ritmo do caixa. Em SI, ele responde perguntas de gestão que o banco operacional não deve carregar.",
+      "learn": [
+        "Formular uma pergunta gerencial que exige histórico integrado de mais de uma fonte",
+        "Separar o que permanece no banco operacional e o que deve ir ao warehouse",
+        "Descrever a necessidade de carga periódica e de dado conformado entre fontes"
+      ],
+      "example": "A diretoria da rede de mercados quer margem por categoria nos últimos 24 meses, cruzando PDV, compras e devoluções. Consultar isso no banco do caixa trava a fila e ainda assim não junta a devolução do e-commerce. O warehouse recebe a carga noturna, guarda o histórico e deixa a diretoria fatiar margem sem disputar o PDV.",
+      "jobBridge": "Escreva uma pergunta de gestão que precise de histórico e de mais de uma fonte, e justifique por que ela não deve rodar no banco operacional.",
+      "check": "Esta pergunta pede histórico integrado para análise, e quais fontes o warehouse precisa reunir?",
+      "quiz": {
+        "prompt": "A diretoria quer margem por categoria em 24 meses, sem consultar o PDV ao vivo. Qual repositório atende?",
+        "correct": "Data warehouse: histórico integrado e organizado para relatório e análise.",
+        "wrong": [
+          "O banco operacional do caixa, porque análise pesada deve competir com a fila.",
+          "Um data lake só com logs brutos, sem modelo nem integração das fontes.",
+          "A planilha da loja da esquina, porque uma unidade já representa a rede."
+        ],
+        "explain": "Warehouse existe para análise histórica integrada. OLTP protege a operação. Lake bruto e planilha local não entregam o dado conformado da rede."
+      }
+    },
+    "data-management-data-architecture-data-lakes": {
+      "summary": "Data lake guarda dados no formato nativo, em geral arquivos ou objetos: estruturados, semiestruturados e não estruturados, com esquema aplicado na leitura. Cabe cópia bruta de sistemas, log, sensor, JSON, imagem e texto. Sem governança, o lake vira pântano: muito dado, pouca confiança e ninguém sabe o que pode usar. Em SI, lake serve exploração e ciência de dados; não substitui o banco operacional nem o warehouse modelado.",
+      "learn": [
+        "Classificar exemplos de dado bruto que cabem num lake e não cabem bem numa tabela operacional",
+        "Explicar esquema na leitura e o risco de lago sem catálogo nem dono",
+        "Dizer quando o lake é adequado e quando a pergunta pede warehouse ou OLTP"
+      ],
+      "example": "A câmara fria da distribuidora gera JSON de temperatura a cada minuto; o app do motorista gera log; o laudo sanitário chega em PDF. Esses arquivos caem no repositório de objetos no formato original, para análise posterior de ruptura da cadeia de frio. Sem dono e sem inventário, o mesmo bucket acumulou exportações sem data e ninguém soube qual JSON ainda correspondia ao sensor calibrado.",
+      "jobBridge": "Liste fontes brutas (log, sensor, PDF, JSON) que hoje se perdem em pastas e defina o que entraria no lake, com dono e regra mínima de nomeação.",
+      "check": "Este dado precisa ser guardado no formato original para uso futuro, e quem impede o lake de virar depósito sem dono?",
+      "quiz": {
+        "prompt": "JSON de sensor e PDF de laudo são guardados no formato original para uso futuro. O que isso descreve?",
+        "correct": "Data lake: repositório de dados brutos em formato nativo, com esquema na leitura.",
+        "wrong": [
+          "Data warehouse com esquema estrela já modelado para o relatório da diretoria.",
+          "Banco OLTP do pedido, porque sensor e PDF são transações de caixa.",
+          "Tabela normalizada em terceira forma normal, obrigatória para qualquer arquivo."
+        ],
+        "explain": "Lake aceita bruto e variado. Warehouse exige dado integrado e modelado. OLTP e 3FN servem operação estruturada, não o PDF e o JSON originais."
+      }
+    },
+    "data-management-data-architecture-data-integration": {
+      "summary": "Integração de dados combina, sincroniza ou reconcilia dados de várias fontes para oferecer uma visão coerente. Envolve mapear esquemas, casar identidade, tratar conflito e definir o sistema de origem de cada atributo. Sem integração, o mesmo cliente aparece com nomes e saldos diferentes em cada canal. Em SI, integração é o trabalho de fazer fontes distintas falarem do mesmo fato, não só copiar arquivo de um lado para o outro.",
+      "learn": [
+        "Identificar duas fontes que descrevem a mesma entidade com chaves ou formatos diferentes",
+        "Definir a regra de identidade e o sistema de origem de cada atributo em conflito",
+        "Mostrar a visão unificada que o usuário de negócio passa a enxergar depois da reconciliação"
+      ],
+      "example": "No SAC da loja, 'Maria Souza' do e-commerce e 'M. Souza' do ERP são a mesma pessoa, com o mesmo CPF, mas históricos separados. A atendente não via a troca feita na loja física. A integração casou a identidade pelo CPF, elegeu o ERP como origem do limite de crédito e o e-commerce como origem do e-mail de login. O SAC passou a abrir um único histórico.",
+      "jobBridge": "Escolha uma entidade que existe em dois sistemas, compare identificadores e liste atributos em conflito, com a regra de qual fonte prevalece.",
+      "check": "Como sabemos que estes dois registros são a mesma entidade, e qual fonte manda em cada atributo?",
+      "quiz": {
+        "prompt": "O SAC precisa ver um só histórico da cliente que está no e-commerce e no ERP. O que resolve isso?",
+        "correct": "Integração de dados: casar identidade e reconciliar fontes numa visão única.",
+        "wrong": [
+          "Normalizar uma única tabela do ERP, ignorando o e-commerce.",
+          "Criar índice no nome, porque busca rápida unifica cadastros diferentes.",
+          "Escrever uma história de usuário, porque o texto do backlog sincroniza os sistemas."
+        ],
+        "explain": "Integração trata múltiplas fontes e identidade. Normalização arruma um modelo. Índice acelera busca. História descreve necessidade; não reconcilia bases."
+      }
+    },
+    "data-management-data-architecture-data-pipelines": {
+      "summary": "Pipeline de dados é uma cadeia de etapas em que a saída de uma alimenta a seguinte: extrair, validar, transformar, carregar, publicar. As etapas podem rodar em lote ou em fluxo contínuo. Um pipeline bem desenhado tem ponto de falha visível: se a validação quebra, a carga não publica número pela metade. Em SI, pipeline é o caminho controlado do dado entre sistemas, com regra, ordem e monitoramento.",
+      "learn": [
+        "Desenhar as etapas do pipeline de uma ponta a outra, com entrada e saída de cada uma",
+        "Definir a validação que interrompe a cadeia quando o dado não está apto",
+        "Marcar frequência (lote ou contínuo) e o que o consumidor vê se uma etapa falhar"
+      ],
+      "example": "Toda madrugada, o pipeline da rede extrai vendas do PDV, valida se o total do cupom bate com os itens, converte o fuso das lojas e só então carrega o warehouse. Numa terça, a validação achou cupom sem item; a carga parou e o painel da manhã manteve o aviso de dado incompleto, em vez de mostrar margem pela metade.",
+      "jobBridge": "Desenhe o pipeline do relatório que a gestão usa e marque em qual etapa uma falha deve parar a publicação, não só gerar log.",
+      "check": "Quais são as etapas deste pipeline, e o que o consumidor vê se a validação falhar no meio do caminho?",
+      "quiz": {
+        "prompt": "Extrair, validar, transformar e só então carregar o warehouse. O que essa cadeia é?",
+        "correct": "Pipeline de dados: estágios encadeados em que a saída de um alimenta o próximo.",
+        "wrong": [
+          "Transação ACID de uma transferência bancária, porque toda sequência é transação.",
+          "Observação do caixa, porque acompanhar a venda substitui a carga noturna.",
+          "Organograma da empresa, porque a ordem das áreas já é o pipeline."
+        ],
+        "explain": "Pipeline encadeia processamento de dados com ordem e controle de falha. Transação protege uma unidade no SGBD. Observação e organograma não movem dado entre sistemas."
+      }
+    },
+    "data-management-data-architecture-data-governance": {
+      "summary": "Governança de dados é o sistema de políticas, papéis, padrões e práticas que decide como o dado é criado, gerido, compartilhado e reutilizado. Define quem decide, qual qualidade mínima vale, como se classifica sensibilidade e como se trata incidente. Governança não é só ferramenta: é direito de decisão e responsabilidade. Em SI, sem governança cada área exporta planilha, inventa definição e ninguém responde pelo vazamento ou pelo número errado.",
+      "learn": [
+        "Identificar políticas vigentes (acesso, qualidade, retenção, privacidade) e as que faltam",
+        "Nomear papéis de governança: dono, custodiante, comitê ou responsável por incidente",
+        "Aplicar uma regra de governança a um caso concreto de compartilhamento ou de definição conflitante"
+      ],
+      "example": "Na clínica, a política diz que dado de paciente só sai com base legal, que a diretoria clínica é dona, que CPF tem qualidade mínima e que incidente se reporta em 24 horas. Antes disso, cada setor mandava planilha para e-mail pessoal 'só para adiantar o convênio'. A governança não trocou o banco; mudou quem pode exportar, com qual qualidade e com qual rastro.",
+      "jobBridge": "Para um dado sensível da sua área, escreva quem pode acessar, quem pode exportar, qual qualidade mínima vale e a quem se reporta incidente.",
+      "check": "Quem decide o uso deste dado, qual política se aplica e o que acontece se a regra for quebrada?",
+      "quiz": {
+        "prompt": "Definir quem pode exportar dado de paciente e com qual qualidade mínima é assunto de quê?",
+        "correct": "Governança de dados: políticas, papéis e direitos de decisão sobre criação, uso e compartilhamento.",
+        "wrong": [
+          "Apenas firewall, porque governança de dado se resume a bloquear a rede.",
+          "Só índice no CPF, porque desempenho substitui regra de uso.",
+          "Desenho BPMN do processo, porque o fluxograma já autoriza a exportação."
+        ],
+        "explain": "Governança define decisão, política e responsabilidade sobre o dado. Firewall, índice e BPMN podem apoiar controles, mas não dizem quem pode usar o dado nem com qual qualidade."
+      }
+    },
+    "data-management-data-architecture-data-catalogs": {
+      "summary": "Catálogo de dados inventaria conjuntos de dados com metadado, dono, definição, qualidade e linhagem. O analista encontra o dado confiável sem caçar pasta compartilhada nem perguntar no corredor. Catálogo não armazena o fato de negócio no lugar do warehouse ou do lake; ele descreve e aponta. Em SI, catálogo reduz retrabalho, uso de tabela unofficial e decisão sobre número sem procedência.",
+      "learn": [
+        "Buscar no catálogo (ou montar uma ficha mínima) um conjunto de dados com definição, dono e atualização",
+        "Ler a linhagem: de qual sistema o dado veio e quais transformações sofreu",
+        "Distinguir a tabela oficial das cópias paralelas com nome parecido"
+      ],
+      "example": "A analista da controladoria procura 'faturamento líquido'. No catálogo aparecem três tabelas; a oficial é dw.fin.faturamento_liquido, dona controladoria, atualizada às 6h, com linhagem desde o ERP e a regra de devolução. Sem o catálogo, cada pessoa abria uma pasta diferente e a reunião discutia três faturamentos. O catálogo não calculou a margem; mostrou qual conjunto merecia confiança.",
+      "jobBridge": "Para o indicador da próxima reunião, registre no catálogo ou numa ficha equivalente: nome oficial, definição, dono, horário de atualização e origem.",
+      "check": "Qual conjunto de dados é o oficial para esta pergunta, quem é o dono e de onde o dado veio?",
+      "quiz": {
+        "prompt": "A analista precisa achar a tabela oficial de faturamento, com dono e horário de atualização. O que ela usa?",
+        "correct": "Catálogo de dados: inventário com metadado, dono e linhagem para achar dado confiável.",
+        "wrong": [
+          "Data lake sem documentação, porque qualquer arquivo bruto já é a fonte oficial.",
+          "A transação de venda no PDV, porque o cupom isolado explica o faturamento da rede.",
+          "Entrevista com o caixa, porque o operador do PDV substitui inventário e linhagem."
+        ],
+        "explain": "Catálogo aponta o conjunto certo, com dono e procedência. Lake sem inventário esconde o dado. Cupom e conversa no caixa não dizem qual tabela a diretoria deve usar."
+      }
+    }
+  }
+}

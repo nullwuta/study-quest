@@ -1,0 +1,110 @@
+{
+  "sectionId": "grok-bridge",
+  "nodes": {
+    "grok-bridge/introduction": {
+      "summary": "Um coding agent como o Grok Build acelera a exploração: lê arquivos, resume um fluxo e rascunha um patch. O diagnóstico de Sistemas de Informação continua com você: entender o problema, o impacto no trabalho e a restrição do negócio. O ciclo começa com o problema numa frase, escrita depois de olhar o sintoma; só então o agent entra para mapear o terreno. Pedir código no primeiro segundo mistura sintoma, palpite e solução no mesmo pedido e esconde o que ainda falta descobrir.",
+      "learn": [
+        "Escrever o problema e o impacto numa frase antes de abrir o agent",
+        "Usar o Grok Build para explorar código e resumir o fluxo, deixando a decisão de negócio com você",
+        "Separar o sintoma que o peer mostrou da solução que ainda não foi diagnosticada"
+      ],
+      "example": "O peer manda um print: o relatório de comissão da loja fecha com total zerado depois das 18h. Você anota o sintoma, o horário e quem fica sem o número, e pede ao agent para listar os arquivos que montam esse relatório.",
+      "jobBridge": "No próximo chamado, converse com o peer, feche o problema numa frase e use o agent para mapear arquivos e o fluxo; a decisão sobre o negócio fica com você.",
+      "check": "O que você escreve depois do print do peer, e só então pede ao Grok Build?",
+      "quiz": {
+        "prompt": "O peer manda um print de erro no relatório de comissão. Qual é a primeira ação alinhada com o ciclo?",
+        "correct": "Escrever o problema e o impacto numa frase e só então pedir exploração ao agent",
+        "wrong": [
+          "Pedir ao agent para reescrever o módulo inteiro a partir do print",
+          "Gerar código novo sem dizer o que quebrou nem quem é afetado",
+          "Abrir o agent e misturar este chamado com o ticket da manhã"
+        ],
+        "explain": "O agent acelera a exploração depois do diagnóstico. Sem a frase do problema e do impacto, o pedido vira palpite e o SI some do ciclo."
+      }
+    },
+    "grok-bridge/setting-up": {
+      "summary": "Configurar o Grok Build é abrir o Desktop, entrar no Agents Window e carregar só o repositório do pedido atual com um agent local. O agent lê o código dessa pasta; chat, abas e arquivos de outro ticket misturam o contexto. Conta e ambiente conferidos evitam que ele leia segredo ou código de outro cliente. Misturar tickets no mesmo chat faz o agent responder com evidência do problema errado.",
+      "learn": [
+        "Abrir o Grok Build Desktop, o Agents Window e um New Chat só no repositório do pedido atual",
+        "Conferir conta e ambiente antes de colar o pedido, com agent local nesse código",
+        "Fechar chat, abas e arquivos do ticket anterior antes de começar o próximo"
+      ],
+      "example": "Você termina o ajuste do cadastro de fornecedores. Antes do chamado da folha de pagamento, fecha o chat anterior, abre só o repositório da folha e confirma que a conta está na sessão certa. O agent passa a ver apenas os arquivos desse segundo pedido.",
+      "jobBridge": "No seu trabalho, um workspace limpo por problema: feche o contexto do ticket anterior antes de abrir o agent no chamado seguinte.",
+      "check": "O que você fecha e o que você abre antes de levar um ticket novo ao agent?",
+      "quiz": {
+        "prompt": "Você acabou o ticket de fornecedores e o próximo é a folha de pagamento. O que fazer no ambiente antes de pedir ajuda ao agent?",
+        "correct": "Fechar o contexto antigo, abrir só a pasta da folha e conferir a conta da sessão",
+        "wrong": [
+          "Manter o chat de fornecedores aberto e colar o pedido da folha no mesmo fio",
+          "Pedir ao agent para resolver os dois tickets juntos para ganhar tempo",
+          "Começar pelo patch da folha sem abrir o repositório desse pedido"
+        ],
+        "explain": "Workspace limpo impede que o agent misture arquivos, logs e decisões de tickets diferentes. Conta e pasta certas são o mínimo para o ciclo seguir."
+      }
+    },
+    "grok-bridge/first-task": {
+      "summary": "A primeira tarefa com o agent precisa ser pequena e verificável: ler um arquivo, explicar um fluxo ou propor um patch mínimo. Tarefa pequena tem critério de pronto: você consegue olhar o resultado e dizer se fechou. Pedido genérico do tipo faça tudo gera entrega grande, difícil de testar e fácil de aceitar no escuro. O ciclo pede o menor incremento que ainda ensina o sistema e cabe num teste.",
+      "learn": [
+        "Pedir o menor incremento testável: ler um arquivo, explicar um fluxo ou um patch mínimo",
+        "Escrever no prompt o critério de pronto antes de enviar a primeira tarefa",
+        "Recusar pedido genérico que não cabe num teste curto"
+      ],
+      "example": "O módulo de estoque da loja atrasa a reserva. Em vez de pedir para refatorar o módulo, você pede: explique a função que reserva o item e proponha um patch de cerca de dez linhas, com o passo para testar a reserva de um SKU.",
+      "jobBridge": "No próximo pedido ao agent, comece pelo menor incremento que dá para testar no mesmo dia, com o critério de pronto escrito no prompt.",
+      "check": "Qual pedido ao agent conta como primeira tarefa verificável neste chamado de estoque?",
+      "quiz": {
+        "prompt": "O estoque atrasa a reserva. Qual pedido ao agent é a primeira tarefa adequada?",
+        "correct": "Explicar a função de reserva e propor um patch mínimo com o passo de teste",
+        "wrong": [
+          "Refatorar o módulo inteiro de estoque e já publicar em produção",
+          "Reescrever o sistema da loja sem dizer o que pronto significa",
+          "Pedir uma solução genérica sem arquivo, fluxo nem teste"
+        ],
+        "explain": "Tarefa pequena e verificável deixa você conferir o resultado. Pedido amplo esconde falha e impede o ciclo de teste."
+      }
+    },
+    "grok-bridge/requirements-prompt": {
+      "summary": "O prompt de requisitos transforma a conversa com peer ou gerente num brief que o agent consegue seguir. O brief traz contexto, objetivo, restrições, critérios de aceite e o que fica fora de escopo. Você monta esse texto depois da conversa, com o combinado já fechado, e só então cola no agent. Gerar código sem critério de aceite deixa o agent inventar o pronto e você sem como recusar a entrega.",
+      "learn": [
+        "Montar o brief com contexto, objetivo, restrições, aceite e fora de escopo",
+        "Colar o brief no agent depois da conversa com peer ou gerente",
+        "Recusar gerar código enquanto o critério de aceite ainda não estiver escrito"
+      ],
+      "example": "Depois da conversa com a gerente, o combinado é: o cliente vê o status do pedido em até dois cliques; o prazo é sexta; o app atual permanece; aceite é o status aparecer na tela do pedido; fora de escopo é redesenhar o checkout. Você cola esse brief no agent e pede o patch da tela de status.",
+      "jobBridge": "Depois de falar com o gerente, escreva o brief completo e cole no agent antes de pedir qualquer geração de código.",
+      "check": "Quais partes do brief precisam estar escritas antes de pedir código ao agent?",
+      "quiz": {
+        "prompt": "A gerente pediu status do pedido em dois cliques, com prazo e sem mexer no checkout. Qual é a próxima ação?",
+        "correct": "Montar o brief com contexto, objetivo, restrições, aceite e fora de escopo e colar no agent",
+        "wrong": [
+          "Pedir código agora e completar o aceite depois que o patch chegar",
+          "Colar só a frase faz o status e deixar o agent adivinhar o escopo",
+          "Abrir o agent antes da conversa e gerar a tela sem restrição nem prazo"
+        ],
+        "explain": "O brief carrega o combinado da conversa. Sem aceite e fora de escopo, o agent preenche lacunas e a entrega deixa de ser verificável."
+      }
+    },
+    "grok-bridge/feedback-loop": {
+      "summary": "O ciclo fecha quando você testa, observa a falha e devolve evidência ao agent: mensagem de erro, passo que quebrou, print ou log. Feedback útil aponta o sintoma e o critério que ainda falhou, para a próxima iteração ser um ajuste focado. Pedido vago do tipo arruma aí faz o agent chutar outra solução sem saber o que o teste mostrou. O mesmo Feedback de Foundations vale aqui: a saída do teste volta como entrada da correção.",
+      "learn": [
+        "Rodar o teste e copiar a evidência da falha: erro, passo e resultado obtido",
+        "Pedir a correção apontando o sintoma e o critério de aceite que falhou",
+        "Registrar o retorno de produção ou do usuário como entrada da próxima iteração"
+      ],
+      "example": "O deploy da tela de status falhou no passo 3: a API devolveu 500 ao abrir o pedido 8841. Você cola o log, o número do pedido e o passo exato, e pede correção só desse retorno. Na iteração seguinte, você retesta o mesmo passo 3 antes de aceitar o patch.",
+      "jobBridge": "Depois do teste ou do uso em produção, registre a evidência da falha e use esse texto como input da próxima iteração no agent.",
+      "check": "O teste falhou no passo 3. O que você manda de volta ao agent, e o que você retesta depois?",
+      "quiz": {
+        "prompt": "O deploy falhou no passo 3 com erro 500 ao abrir o pedido 8841. O que você envia ao agent?",
+        "correct": "O log, o passo exato e o pedido 8841, pedindo correção focada nessa falha",
+        "wrong": [
+          "A frase arruma aí, sem log nem passo que quebrou",
+          "Um pedido novo para refazer a tela inteira sem retestar o passo 3",
+          "Nada: aceitar o deploy e esperar o usuário reclamar depois"
+        ],
+        "explain": "O loop precisa de evidência. Log, passo e identificador do pedido dizem ao agent o que falhou e permitem retestar o mesmo critério."
+      }
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "si": {
+    "scanned": 343,
+    "hydrated": 341,
+    "missing": 0,
+    "unavailable": [
+      {
+        "id": "systems-analysis-requirements-engineering-prioritization",
+        "title": "Prioritization",
+        "sectionId": "systems-analysis",
+        "videoId": "iZjLyHSxA1Q",
+        "titleStored": "MoSCoW Prioritization Technique | Requirements Engineering"
+      },
+      {
+        "id": "software-development-development-lifecycle-maintenance",
+        "title": "Maintenance",
+        "sectionId": "software-development",
+        "videoId": "ZQwHpcGmH4w",
+        "titleStored": "Software Maintenance | Corrective, Adaptive, Perfective & Preventive"
+      }
+    ],
+    "weakCount": 0,
+    "weak": [],
+    "videoQualityVersion": 6
+  },
+  "youtubeCursor": {
+    "grokBuild": {
+      "total": 22,
+      "ok": 11,
+      "bad": [
+        {
+          "topic": "Introduction",
+          "videoId": "kF2WQgk1LtY",
+          "title": "Cursor: coding agents tutorial (2026)",
+          "reason": "query coverage low"
+        },
+        {
+          "topic": "Introduction / Setting Up",
+          "videoId": "3289vhOUdKA",
+          "title": "Cursor AI Tutorial for Beginners",
+          "reason": "query coverage low"
+        },
+        {
+          "topic": "Setting Up",
+          "videoId": "FBEGyyyFlD4",
+          "title": "Cursor AI for Developers: The Ultimate Beginner’s Course",
+          "reason": "query coverage low"
+        },
+        {
+          "topic": "Ways to use / Surfaces",
+          "videoId": "4IskO3BKwNY",
+          "title": "Cursor 101",
+          "reason": "query coverage low"
+        },
+        {
+          "topic": "Models / Customization / Scaling",
+          "videoId": "z4xruISaBfc",
+          "title": "Cursor 201",
+          "reason": "longo sem sinal educacional"
+        },
+        {
+          "topic": "Models / Subagents",
+          "videoId": "hT00PYA298w",
+          "title": "Cursor 201 - May",
+          "reason": "longo sem sinal educacional"
+        },
+        {
+          "topic": "Project Instructions / Rules / AGENTS.md",
+          "videoId": "wwfJlSF34n8",
+          "title": "I figured out the best way to vibe code",
+          "reason": "rank rejected"
+        },
+        {
+          "topic": "Permissions & Safety",
+          "videoId": "tW6OWmYEX44",
+          "title": "Cursor for Security Teams",
+          "reason": "query coverage low"
+        },
+        {
+          "topic": "Customization / MCP in product",
+          "videoId": "yjK7zypCXs4",
+          "title": "Cursor 101 - March",
+          "reason": "longo sem sinal educacional"
+        },
+        {
+          "topic": "Advanced / full app (optional long)",
+          "videoId": "Qcxq4iXLZbY",
+          "title": "Full App Building Course with Cursor (3+ Hours)",
+          "reason": "vod/stream longo"
+        },
+        {
+          "topic": "Sessions / parallel chats",
+          "videoId": "nO9ly_ZDiUE",
+          "title": "How to Master AI-Driven Development in Cursor (Step-by-Step Workflow)",
+          "reason": "rank rejected"
+        }
+      ],
+      "missing": []
+    },
+    "slimevr": {
+      "total": 8,
+      "ok": 7,
+      "bad": [
+        {
+          "topic": "AutoBone",
+          "videoId": "z_HhxXvwkk8",
+          "title": "SlimeVR  Skeleton Auto-Configuration tutorial",
+          "reason": "query coverage low"
+        }
+      ],
+      "missing": []
+    },
+    "mcPack": {
+      "playlistId": "PLXxpBPse4hq8",
+      "mode": "minecraft",
+      "queryHint": "Minecraft mod tutorial",
+      "total": 65,
+      "bad": [
+        {
+          "videoId": "fbcj0IH2_MY",
+          "title": "The Ultimate Guide to Mekanism",
+          "durationSec": 6222,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "NQIAvYO_Ras",
+          "title": "Learn Minecraft's Best Mod! Create Mod Beginners Guide",
+          "durationSec": 1649,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "d2V3y1cwZmE",
+          "title": "The ultimate guide to interiors in Minecraft building",
+          "durationSec": 4943,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "6QdE-N_mNp0",
+          "title": "The Farmer's Delight Collection (Minecraft Mod Showcase | 1.20.1 & 1.19.2)",
+          "durationSec": 3512,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "gUryLBeHWRE",
+          "title": "My Most DETAILED Minecraft Build EVER",
+          "durationSec": 1675,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "t5RJ00_NPoU",
+          "title": "Minecraft. Ars Nouveau. How To.  (1.20.1)",
+          "durationSec": 5014,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "kk5rB6iyh_E",
+          "title": "The Ultimate Guide to Ars Nouveau",
+          "durationSec": 4388,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "xEyUtDLi-CQ",
+          "title": "Minecraft. How to Mana and Artifice. How To. 1.16.5",
+          "durationSec": 4379,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "yTAptNe8aM4",
+          "title": "The Ultimate Beginners Guide to Prominence 2",
+          "durationSec": 2303,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "AKwFkysqPzs",
+          "title": "Minecraft How To Guide for Mariculture Mod pt 3 Enchanting",
+          "durationSec": 2484,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "rbnERIj0AI0",
+          "title": "Inside the Twilight Forest Mod",
+          "durationSec": 4437,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "ZblA067j2Tw",
+          "title": "Guia Completo sobre Dragon Fire Add-On! (Melhor Mod de Dragão para Versão Bedrock?)",
+          "durationSec": 1578,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "Fuj3THEZUKk",
+          "title": "I Defeated EVERY BOSS in Minecraft",
+          "durationSec": 4810,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "8jw1XGaE2ks",
+          "title": "Mowzie's Mobs (Minecraft Mod Showcase | 1.20.1)",
+          "durationSec": 2619,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "GLehUQae2Ns",
+          "title": "Cisco's RPG Ultimate Melee Crit Build Guide",
+          "durationSec": 1433,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "54fPyLbyIdo",
+          "title": "I Completed All 146 Advancements In Alex's Caves",
+          "durationSec": 5503,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "-P_t-G9knlg",
+          "title": "The Ultimate Guide to Nature's Aura",
+          "durationSec": 2181,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "Nfgeno6aODg",
+          "title": "Minecraft if Mojang Added a Summoner Class",
+          "durationSec": 2309,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "8bmfzCwmiIc",
+          "title": "HOW TO USE SECRET ROOMS MOD LIKE A PRO - Adventures De Crazy - S2:EP6",
+          "durationSec": 2963,
+          "reason": "junk/off-signal"
+        },
+        {
+          "videoId": "7iM_Z9hfc08",
+          "title": "I Completed Minecraft's Most Relaxing Create Modpack",
+          "durationSec": 4819,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "Flp5CSBdBuw",
+          "title": "Aquaculture 2! - Full Mod Overview | Minecraft Java 1.16.5",
+          "durationSec": 1438,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "g9nyzEWksKM",
+          "title": "The Ultimate Guide to The Twilight Forest",
+          "durationSec": 2397,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "IwXUhlQsddI",
+          "title": "Minecraft Touhou Little Maid. Showcase (1.20.1)",
+          "durationSec": 1616,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "zeogCR22aAM",
+          "title": "✔️ MrCrayfish's Furniture Mod: The Modern Update! (Showcase)",
+          "durationSec": 1919,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "irl3EMpEQ0I",
+          "title": "MineColonies Complete Beginner Guide (2024 UPDATED)",
+          "durationSec": 1358,
+          "reason": "junk/off-signal"
+        },
+        {
+          "videoId": "mJDw9ROFa1o",
+          "title": "Ultimate Guide to Create Aeronautics",
+          "durationSec": 4282,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "RlYxjj7dtDc",
+          "title": "Going from 1.8 to 1.18+ cannoning: everything you need to know",
+          "durationSec": 2086,
+          "reason": "nao parece tutorial"
+        },
+        {
+          "videoId": "JlfJkxipVlU",
+          "title": "Minecraft Heroes Addon! A Complete Showcase [Palladium 1.20.1]",
+          "durationSec": 3940,
+          "reason": "junk/off-signal"
+        },
+        {
+          "videoId": "RSNL8o485iE",
+          "title": "Minecraft. Ice and Fire. How To. 1.16.5",
+          "durationSec": 5344,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "j9VBq4m018k",
+          "title": "I built my own custom FNAF map in Minecraft with mods (Management Wanted)",
+          "durationSec": 3309,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "IpST8nQ6vVY",
+          "title": "*NVIDIA GeForce GTX 745 in 30 GAMES   |  2021-2022",
+          "durationSec": 2731,
+          "reason": "nao parece tutorial"
+        },
+        {
+          "videoId": "hOH4utI_sJU",
+          "title": "I Built the Ultimate Switch Lite",
+          "durationSec": 1332,
+          "reason": "mod name missing"
+        },
+        {
+          "videoId": "7EFiYTmDiu4",
+          "title": "The Ultimate Guide to Vampirism",
+          "durationSec": 2473,
+          "reason": "mod name missing"
+        }
+      ],
+      "kept": 32
+    },
+    "mcRest": {
+      "playlistId": "PLQvWb3w9KjgA",
+      "error": "HttpError",
+      "detail": "<HttpError 404 when requesting https://youtube.googleapis.com/youtube/v3/playlistItems?part=snippet%2CcontentDetails&playlistId=PLQvWb3w9KjgA&maxResults=50&alt=json returned \"The p"
+    }
+  }
+}

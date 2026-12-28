@@ -1,0 +1,446 @@
+{
+  "sectionId": "system-design",
+  "nodes": {
+    "system-design-design-principles-modularity": {
+      "summary": "Modularidade é o grau em que as partes de um sistema podem ser separadas e recombinadas. O desenho quebra a complexidade em módulos com fronteira clara, cada um com uma responsabilidade que pode evoluir sem reescrever o todo. Módulos bem recortados permitem substituir uma peça, testar um pedaço e dividir o trabalho; um bloco único esconde dependências e torna qualquer mudança cara.",
+      "learn": [
+        "Dividir um sistema em módulos com fronteira e responsabilidade nomeadas",
+        "Mostrar uma peça que pode ser substituída sem reescrever o restante",
+        "Apontar o custo de um desenho monolítico sem recorte de módulos"
+      ],
+      "example": "A folha da Indústria Leme hoje é um único programa que cadastra funcionário, calcula hora extra, gera encargos e monta o arquivo do banco. Quando muda a regra de adicional noturno, o time retesta o arquivo bancário e o cadastro. O redesenho separa Cadastro, Cálculo, Encargos e Remessa: a alteração do adicional fica no Cálculo, e a remessa só recebe totais já fechados.",
+      "jobBridge": "No sistema em que você atua, desenhe quatro módulos com uma responsabilidade cada e marque uma mudança recente que obrigou a retestar partes que não deveriam ter sido afetadas.",
+      "check": "Quais módulos têm fronteira própria e qual mudança fica contida em um deles?",
+      "quiz": {
+        "prompt": "Na folha da Indústria Leme, mudar o adicional noturno obriga a retestar cadastro e arquivo do banco. Qual desenho aplica modularidade?",
+        "correct": "Separar Cadastro, Cálculo, Encargos e Remessa, de modo que a regra do adicional fique só no Cálculo",
+        "wrong": [
+          "Manter um único programa e apenas documentar o adicional em um comentário",
+          "Duplicar o cálculo dentro da remessa bancária para “facilitar” o arquivo",
+          "Trocar a linguagem do programa sem recortar responsabilidades"
+        ],
+        "explain": "Modularidade recorta partes recombináveis. Comentário, duplicação e troca de linguagem não criam fronteira. Com o Cálculo isolado, a mudança do adicional deixa de arrastar cadastro e remessa."
+      }
+    },
+    "system-design-design-principles-abstraction": {
+      "summary": "Abstração oferece acesso a um recurso escondendo detalhes que tornariam o uso mais difícil. Quem chama uma operação precisa saber o contrato — o que pede e o que recebe — e não o mecanismo interno. Tipos abstratos, interfaces e serviços são exemplos: o restante do sistema trabalha com o essencial e ignora a implementação até que alguém precise alterá-la.",
+      "learn": [
+        "Definir um contrato de uso que esconde a implementação interna",
+        "Mostrar dois consumidores que usam a mesma abstração sem conhecer o detalhe",
+        "Apontar um vazamento em que o chamador precisa conhecer o mecanismo escondido"
+      ],
+      "example": "O caixa da Farmácia Bem-Estar aceita PIX, boleto e cartão. O módulo de venda chama apenas cobrar(valor, meio). A implementação escolhe o adquirente, monta o QR ou gera a linha digitável. Quando o adquirente de cartão mudou na semana passada, a tela de venda continuou igual e só o conector interno foi trocado.",
+      "jobBridge": "Encontre uma chamada no seu código ou processo que conhece detalhe demais do vizinho e reescreva o contrato para expor só o que o consumidor precisa.",
+      "check": "O que o consumidor precisa saber deste recurso e o que pode permanecer escondido?",
+      "quiz": {
+        "prompt": "A venda da Farmácia Bem-Estar hoje monta o payload de cada adquirente. O adquirente de cartão vai mudar. Qual desenho usa abstração?",
+        "correct": "A venda chama cobrar(valor, meio) e a implementação esconde QR, boleto e adquirente",
+        "wrong": [
+          "A venda continua montando o payload de cada adquirente para “ter controle”",
+          "Cada tela de venda ganha um botão diferente ligado direto ao fornecedor",
+          "O detalhe do adquirente é copiado para o cadastro de produto"
+        ],
+        "explain": "Abstração expõe o contrato e esconde o mecanismo. Se a venda ainda monta payload ou fala direto com o fornecedor, o detalhe vazou e a troca do adquirente volta a quebrar o caixa."
+      }
+    },
+    "system-design-design-principles-cohesion": {
+      "summary": "Coesão mede o quanto os elementos dentro de um módulo pertencem uns aos outros: dados e operações que servem ao mesmo propósito. Coesão alta concentra no módulo o que muda junto; coesão baixa junta funções sem parentesco, como login, relatório e envio de e-mail na mesma classe. Coesão olha para dentro do módulo. Acoplamento, na aula seguinte, olha para a dependência entre módulos.",
+      "learn": [
+        "Julgar se as operações de um módulo servem ao mesmo propósito",
+        "Separar um módulo de baixa coesão em responsabilidades que mudam juntas",
+        "Distinguir coesão interna de acoplamento entre módulos"
+      ],
+      "example": "No ERP da Distribuidora Campo Belo, a classe RelatorioFinanceiro calcula DRE, autentica o usuário e dispara e-mail de cobrança. Quando o financeiro pede um novo agrupamento da DRE, o login e o e-mail entram no mesmo pacote de teste. Recortar Autenticacao, Cobranca e Dre deixa cada módulo coeso: a DRE muda com as contas, sem arrastar senha nem SMTP.",
+      "jobBridge": "Abra um módulo grande do seu sistema e liste as razões pelas quais ele muda; se houver mais de um motivo sem parentesco, proponha o recorte que aumenta a coesão.",
+      "check": "Os elementos deste módulo pertencem ao mesmo propósito ou foram juntados só por conveniência?",
+      "quiz": {
+        "prompt": "A classe RelatorioFinanceiro da Campo Belo calcula DRE, faz login e envia cobrança. Qual problema de desenho está em destaque?",
+        "correct": "Baixa coesão: operações sem o mesmo propósito convivem no mesmo módulo",
+        "wrong": [
+          "Alto acoplamento, porque coesão e acoplamento são o mesmo conceito",
+          "Falta de escalabilidade do servidor de relatórios",
+          "Excesso de abstração no contrato de autenticação"
+        ],
+        "explain": "Coesão olha para dentro: login, DRE e e-mail não pertencem juntos. Acoplamento seria a dependência desta classe com outros módulos. Misturar os dois termos esconde o recorte que a DRE precisa."
+      }
+    },
+    "system-design-design-principles-coupling": {
+      "summary": "Acoplamento é o grau de interdependência entre módulos: o quanto um precisa conhecer, chamar ou alterar o outro. Acoplamento baixo deixa cada lado evoluir atrás de um contrato estável; acoplamento alto aparece quando um módulo lê tabela interna, estrutura privada ou detalhe de implementação do vizinho. O alvo do desenho é reduzir dependência desnecessária entre módulos, não misturar isso com coesão, que mede o parentesco interno de cada um.",
+      "learn": [
+        "Identificar uma dependência entre dois módulos e o que cada lado conhece do outro",
+        "Propor um contrato que substitua leitura direta de estrutura interna",
+        "Distinguir acoplamento entre módulos de coesão dentro de um módulo"
+      ],
+      "example": "No e-commerce da Casa Aurora, o módulo Pedido lê direto a tabela interna do módulo Estoque, inclusive colunas de lote e reserva. Quando o estoque mudou o nome da coluna de lote, o checkout parou na sexta. O redesenho passou a chamar reservar(sku, quantidade) e consultarDisponibilidade(sku), e o pedido deixou de conhecer o esquema interno.",
+      "jobBridge": "Ache uma integração em que um módulo lê tabela, arquivo ou campo privado do outro e substitua esse acesso por uma operação de contrato, registrando o que o consumidor deixa de conhecer.",
+      "check": "O que este módulo conhece do vizinho e como reduzir essa dependência sem abrir o interior dele?",
+      "quiz": {
+        "prompt": "O módulo Pedido da Casa Aurora lê a tabela interna do Estoque e quebra quando uma coluna muda. Qual diagnóstico cabe?",
+        "correct": "Acoplamento alto entre Pedido e Estoque; um contrato de reserva esconde o esquema interno",
+        "wrong": [
+          "Baixa coesão do Estoque, porque qualquer falha entre módulos é falta de coesão",
+          "Problema de persona, porque o pedido não tem perfil de usuário",
+          "Falta de protótipo de tela no checkout"
+        ],
+        "explain": "Acoplamento é dependência entre módulos. Ler tabela alheia amarra Pedido ao interior do Estoque. Coesão falaria do parentesco interno de cada um; persona e protótipo são outras aulas."
+      }
+    },
+    "system-design-design-principles-scalability": {
+      "summary": "Escalabilidade é a capacidade do sistema de atender a um volume crescente de trabalho, em geral adicionando recursos. O desenho precisa dizer o que cresce — usuários, transações, dados — e como a capacidade acompanha esse crescimento sem degradar o serviço. Um sistema que funciona bem com cem usuários e trava com dez mil não é escalável, mesmo que a função esteja correta.",
+      "learn": [
+        "Nomear a dimensão de carga que cresce e o recurso que precisa acompanhar",
+        "Distinguir um gargalo de capacidade de um defeito funcional",
+        "Descrever uma estratégia de crescimento, como replicar instâncias ou particionar dados"
+      ],
+      "example": "O catálogo da Magazine Trilho aguenta o dia comum com duas instâncias. Na Black Friday, as buscas passam de 80 para 900 por segundo e a página de produto estoura o tempo. O time adiciona instâncias atrás do balanceador e coloca cache das fichas mais vistas. Na segunda depois da campanha, a busca voltou ao tempo do dia comum com as mesmas duas instâncias.",
+      "jobBridge": "Meça ou estime o pico da próxima campanha no sistema que você opera e escreva qual recurso precisa crescer — instâncias, cache, partição — para a função continuar respondendo.",
+      "check": "O que cresce nesta carga e como o sistema acompanha esse crescimento?",
+      "quiz": {
+        "prompt": "Na Black Friday, a busca da Magazine Trilho passa de 80 para 900 consultas por segundo e a página estoura, embora a função de busca esteja correta. O que está em jogo?",
+        "correct": "Escalabilidade: a capacidade atual não acompanha o volume; é preciso crescer recursos como instâncias e cache",
+        "wrong": [
+          "Falta de requisito funcional, porque a busca deixou de existir como função",
+          "Baixa coesão do módulo de catálogo, sem relação com volume",
+          "O problema se resolve apenas redesenhando a persona do comprador"
+        ],
+        "explain": "Escalabilidade trata de crescer com a carga. A função existe; o volume a derruba. Coesão e persona não adicionam capacidade no pico."
+      }
+    },
+    "system-design-design-principles-reliability": {
+      "summary": "Confiabilidade é a probabilidade de o sistema cumprir a função sem falha durante um período e em condições definidas. Em engenharia de confiabilidade, o desenho prevê falhas de rede, disco ou serviço vizinho e evita que um defeito parcial vire perda de transação ou indisponibilidade longa. Redundância, retentativa, fila e degradação controlada são meios; o fim é o serviço continuar correto quando algo quebra.",
+      "learn": [
+        "Descrever uma falha esperada e o comportamento do sistema diante dela",
+        "Propor um mecanismo que preserve a transação quando um vizinho cai por instantes",
+        "Distinguir confiabilidade de desempenho em pico, que é outra qualidade"
+      ],
+      "example": "O caixa PIX da Padaria Central confirma o pagamento com o banco. Na terça o gateway oscilou por trinta segundos: o pão já tinha sido entregue e o comprovante sumiu da tela. A fila gravou a intenção de cobrança, reenviou com a mesma chave e só liberou o cupom quando a consulta posterior mostrou o crédito. Nenhum cliente foi cobrado duas vezes.",
+      "jobBridge": "Escolha uma operação que não pode se perder no sistema em que você trabalha e escreva o que acontece se o serviço vizinho cair por meio minuto, incluindo como evitar duplicidade.",
+      "check": "Se este componente falhar por instantes, a operação continua correta e sem perda?",
+      "quiz": {
+        "prompt": "Na Padaria Central, o gateway PIX cai por trinta segundos depois que o pão foi entregue. Qual desenho protege a confiabilidade?",
+        "correct": "Gravar a intenção, retentar com a mesma chave de idempotência e só concluir quando a confirmação ou a consulta posterior provar o crédito",
+        "wrong": [
+          "Pedir ao cliente que pague de novo sempre que a tela travar",
+          "Aumentar o número de instâncias no pico, sem tratar a queda do gateway",
+          "Apagar o pedido para o caixa voltar a responder mais rápido"
+        ],
+        "explain": "Confiabilidade é cumprir a função sem falha nem perda. Idempotência e retentativa evitam cobrança dupla e venda órfã. Escalar o pico não cobre a queda; apagar o pedido destrói a transação."
+      }
+    },
+    "system-design-design-principles-maintainability": {
+      "summary": "Manutenibilidade é a característica de desenho que determina a facilidade de manter ou restaurar o sistema em condição de operação, dentro de um tempo e com um esforço aceitáveis. Código e configuração compreensíveis, módulos com fronteira, testes e registros claros encurtam correção e evolução. Um sistema difícil de manter transforma cada mudança de regra em risco de regressão e em janela longa de indisponibilidade.",
+      "learn": [
+        "Apontar o que torna uma mudança cara: acoplamento, falta de teste, regra espalhada",
+        "Propor um recorte que permita alterar uma regra sem reabrir o sistema inteiro",
+        "Relacionar tempo de correção com decisões de desenho, não só com esforço heroico"
+      ],
+      "example": "A regra de ICMS do checkout da Oficina Sul está copiada em seis telas e em dois relatórios. Quando a alíquota do estado mudou, o time caçou cada cópia, corrigiu uma e esqueceu outra, e o caixa ficou fora do ar na manhã seguinte. Depois de concentrar a regra num módulo fiscal, a troca seguinte da alíquota coube numa publicação curta, com o teste da alíquota passando.",
+      "jobBridge": "Escolha uma regra que já mudou no seu sistema e meça em quantos lugares ela está; proponha um único ponto de alteração e o teste que prova que o restante continua operando.",
+      "check": "Quanto esforço e risco uma mudança típica exige neste desenho para o sistema voltar a operar?",
+      "quiz": {
+        "prompt": "A alíquota de ICMS da Oficina Sul está copiada em seis telas. Depois da mudança, o caixa quebra porque uma cópia ficou antiga. O que o desenho precisa melhorar?",
+        "correct": "Manutenibilidade: concentrar a regra fiscal, testá-la e reduzir o tempo e o risco de restaurar o checkout",
+        "wrong": [
+          "Escalabilidade da Black Friday, porque qualquer falha é falta de instâncias",
+          "A persona do mecânico, sem mexer em onde a regra está copiada",
+          "O diagrama de contexto do fornecedor de peças"
+        ],
+        "explain": "Manutenibilidade é a facilidade de manter ou restaurar o sistema. Regra espalhada aumenta tempo e regressão. Pico, persona e contexto não encurtam a correção da alíquota."
+      }
+    },
+    "system-design-architecture-patterns-client-server": {
+      "summary": "O modelo cliente-servidor reparte o trabalho entre quem pede um recurso ou serviço — o cliente — e quem o fornece — o servidor. Clientes iniciam pedidos; o servidor concentra dados, regras compartilhadas ou capacidade que não cabe em cada estação. Vários clientes podem usar o mesmo servidor. Esse recorte fala de papéis na conversa, e não ainda de camadas internas de apresentação, negócio e dados.",
+      "learn": [
+        "Identificar quem é cliente e quem é servidor numa interação",
+        "Mostrar o que o cliente pede e o que o servidor devolve",
+        "Distinguir o recorte cliente-servidor da arquitetura em camadas"
+      ],
+      "example": "Na lotérica Ponto Certo, o totem do apostador lê o jogo, envia o pedido e mostra o comprovante. O servidor central guarda o concurso, valida o horário de fechamento e registra a aposta. Dez totens conversam com o mesmo servidor. Quando um totem perde a rede, o comprovante não sai, mas o resultado oficial continua no servidor.",
+      "jobBridge": "Numa aplicação que você usa, nomeie o cliente, o servidor e o pedido que atravessa a rede, sem ainda desenhar as camadas internas do servidor.",
+      "check": "Quem pede o serviço, quem o fornece e o que atravessa essa conversa?",
+      "quiz": {
+        "prompt": "Dez totens da lotérica Ponto Certo enviam apostas e o cadastro oficial fica num sistema central. Qual padrão descreve esse recorte?",
+        "correct": "Cliente-servidor: totens pedem o serviço; o servidor central valida e registra a aposta",
+        "wrong": [
+          "Arquitetura em camadas, porque qualquer sistema com tela já é três camadas",
+          "Microsserviços, porque existem vários totens",
+          "Arquitetura orientada a eventos, porque o apostador aperta um botão"
+        ],
+        "explain": "Cliente-servidor reparte quem pede e quem fornece. Camadas organizam o interior em níveis. Vários totens não são microsserviços, e um clique não transforma o desenho em eventos."
+      }
+    },
+    "system-design-architecture-patterns-layered-architecture": {
+      "summary": "A arquitetura em camadas organiza o software em níveis com responsabilidades distintas, em geral apresentação, regras de negócio e dados, às vezes com níveis físicos separados. Cada camada usa os serviços da camada abaixo e não deve pular para detalhes que não lhe cabem. Cliente-servidor diz quem pede e quem fornece na rede; camadas dizem como o trabalho se empilha dentro dessa aplicação. Uma aplicação cliente-servidor pode, ou não, ser bem partida em camadas.",
+      "learn": [
+        "Nomear as camadas e a responsabilidade de cada uma",
+        "Apontar uma violação em que a apresentação acessa o banco direto",
+        "Distinguir arquitetura em camadas do modelo cliente-servidor"
+      ],
+      "example": "O aplicativo da Farmácia Bem-Estar mostra a receita na tela. A regra “medicamento controlado exige receita válida” fica no meio do servidor, e o histórico fica no banco. Na semana passada a tela do balcão consultou a tabela de estoque direto e liberou um controlado sem receita. O relatório noturno, que passa pela mesma regra, recusou o mesmo item.",
+      "jobBridge": "Desenhe as camadas da aplicação em que você trabalha e marque qualquer ponto em que a tela ou o relatório fale com o banco sem passar pela regra de negócio.",
+      "check": "Quais camadas existem, o que cada uma pode pedir à de baixo e onde há atalho indevido?",
+      "quiz": {
+        "prompt": "No app da Farmácia Bem-Estar, a tela consulta direto a tabela de estoque e ignora a regra de medicamento controlado. Qual correção aplica arquitetura em camadas?",
+        "correct": "A apresentação pede à camada de negócio, que aplica a regra e só então usa a camada de dados",
+        "wrong": [
+          "Manter o atalho da tela ao banco, porque cliente-servidor já organiza o sistema",
+          "Criar um microsserviço por medicamento, sem separar apresentação e regra",
+          "Tratar camadas e cliente-servidor como o mesmo padrão"
+        ],
+        "explain": "Camadas empilham responsabilidades e impedem atalho da tela ao dado. Cliente-servidor só diz quem pede e quem fornece. Os dois padrões podem coexistir, mas não se substituem."
+      }
+    },
+    "system-design-architecture-patterns-service-oriented-architecture": {
+      "summary": "A arquitetura orientada a serviços organiza capacidades de negócio como serviços discretos e reutilizáveis, em vez de um monólito fechado. SOA é forte em integração: vários sistemas da empresa consomem o mesmo serviço de cliente, faturamento ou estoque, em geral com contratos formais e, em muitos desenhos, um barramento. Os serviços costumam ser mais grossos e compartilhados na organização. Microsserviços, na aula seguinte, privilegiam serviços finos, implantação independente e protocolos leves em torno de um produto.",
+      "learn": [
+        "Identificar um serviço de negócio reutilizável por mais de um sistema da organização",
+        "Descrever o contrato e o papel de integração de um serviço SOA",
+        "Distinguir SOA de microsserviços quanto a granularidade, reuso corporativo e implantação"
+      ],
+      "example": "O hospital Santa Inês tem prontuário, laboratório e faturamento de fornecedores diferentes. O serviço Paciente foi publicado uma vez: admissão, laboratório e contas consultam o mesmo contrato de identificação e convênio. Um barramento encaminha as chamadas e traduz formatos antigos. O laboratório parou de copiar o cadastro na planilha da madrugada.",
+      "jobBridge": "Liste dois sistemas da organização que duplicam o mesmo dado de negócio e descreva um serviço compartilhado com contrato único que ambos poderiam consumir.",
+      "check": "Qual capacidade de negócio vira serviço reutilizável e quais sistemas passam a consumi-lo?",
+      "quiz": {
+        "prompt": "Prontuário, laboratório e faturamento do Santa Inês precisam da mesma identificação de paciente, cada um com sistema próprio. Qual desenho é SOA nesta aula?",
+        "correct": "Publicar um serviço corporativo de Paciente, com contrato compartilhado, para os três sistemas integrarem sem copiar o cadastro",
+        "wrong": [
+          "Fatiar o prontuário em microsserviços finos com deploy independente, só para o produto novo",
+          "Manter três cadastros e sincronizar planilha toda noite",
+          "Tratar SOA e microsserviços como sinônimos, porque ambos usam a palavra serviço"
+        ],
+        "explain": "SOA integra a organização com serviços reutilizáveis e contratos estáveis. Microsserviços fatiam um produto em serviços finos e implantáveis à parte. Planilha noturna não é serviço. Os nomes não são intercambiáveis."
+      }
+    },
+    "system-design-architecture-patterns-microservices": {
+      "summary": "A arquitetura de microsserviços organiza a aplicação como um conjunto de serviços pequenos, pouco acoplados, cada um responsável por uma capacidade de negócio e implantável de forma independente, com protocolos leves e armazenamento próprio. O ganho é evoluir e escalar uma fatia sem publicar o monólito inteiro; o custo é a operação distribuída. Esse recorte é fino e do produto, distinto da SOA corporativa, em que serviços mais grossos são reutilizados na empresa, muitas vezes via barramento.",
+      "learn": [
+        "Recortar um produto em serviços finos com responsabilidade e implantação próprias",
+        "Mostrar uma mudança que pode ir ao ar sem republicar os demais serviços",
+        "Distinguir microsserviços de SOA quanto a granularidade, deploy e integração corporativa"
+      ],
+      "example": "A startup Rota Rápida entrega comida. Pedido, Restaurante, Entregador e Pagamento são serviços separados, cada um com banco e publicação próprios. Quando a taxa de entrega mudou na quinta, só o serviço de Pedido subiu de versão. O restaurante continuou recebendo comandas durante a publicação.",
+      "jobBridge": "No produto em que você atua, proponha um recorte de dois serviços que poderiam ser publicados em dias diferentes e liste o contrato mínimo entre eles.",
+      "check": "Quais serviços deste produto podem ser implantados à parte e qual contrato os mantém conversando?",
+      "quiz": {
+        "prompt": "A Rota Rápida precisa mudar a taxa de entrega sem republicar restaurante e pagamento. Qual desenho é de microsserviços?",
+        "correct": "Serviços finos de Pedido, Restaurante, Entregador e Pagamento, cada um com implantação independente e contrato leve",
+        "wrong": [
+          "Um serviço corporativo único de Cliente no barramento, reutilizado pela folha e pelo hospital da holding",
+          "Um monólito em camadas publicado sempre por inteiro",
+          "Chamar de microsserviço qualquer SOA, porque os dois padrões são iguais"
+        ],
+        "explain": "Microsserviços fatiam o produto em serviços implantáveis à parte. SOA corporativa reusa serviços mais grossos na empresa. Monólito em camadas ainda publica o todo. Os padrões não são sinônimos."
+      }
+    },
+    "system-design-architecture-patterns-event-driven-architecture": {
+      "summary": "A arquitetura orientada a eventos organiza o sistema em torno da produção e da detecção de acontecimentos. Um componente publica que algo ocorreu; outros reagem sem que o publicador precise conhecer todos os interessados. Isso reduz acoplamento temporal: estoque, nota fiscal e logística podem processar o mesmo fato no seu ritmo. O desenho exige nomear o evento, o significado e o que acontece se um consumidor atrasar ou falhar.",
+      "learn": [
+        "Nomear um evento de negócio e os consumidores que reagem a ele",
+        "Mostrar que o publicador não chama cada interessado de forma síncrona",
+        "Descrever o risco se um consumidor falhar depois que o evento já foi publicado"
+      ],
+      "example": "Quando o pagamento do pedido 8841 da Rota Rápida é confirmado, o serviço de Pagamento publica o evento PedidoPago. Estoque baixa o item, Fiscal emite a nota e Logística chama o entregador, cada um no seu tempo. O pagamento não espera a nota para responder ao cliente. Se o Fiscal estiver fora do ar, o evento permanece na fila e a nota sai depois, sem o caixa reenviar o PIX.",
+      "jobBridge": "Escolha um fato de negócio do seu sistema e escreva o evento, quem publica, quem reage e o que acontece se um consumidor estiver indisponível.",
+      "check": "Qual evento foi publicado, quem reage a ele e o publicador precisa esperar todos?",
+      "quiz": {
+        "prompt": "Na Rota Rápida, o pagamento confirma o pedido 8841 e a nota fiscal pode sair minutos depois, sem travar o cliente. Qual desenho cabe?",
+        "correct": "Publicar PedidoPago e deixar Estoque, Fiscal e Logística reagirem de forma assíncrona",
+        "wrong": [
+          "Fazer o pagamento chamar em sequência e esperar nota, estoque e entregador antes de responder",
+          "Guardar o pedido só na tela do caixa, sem fato compartilhado",
+          "Tratar o evento como sinônimo de microsserviço, sem publicar o acontecimento"
+        ],
+        "explain": "Orientação a eventos separa quem anuncia o fato de quem reage. Espera síncrona de todos os interessados acopla o caixa à nota. Microsserviço pode publicar eventos, mas o padrão desta aula é o acontecimento, não o recorte de deploy."
+      }
+    },
+    "system-design-architecture-patterns-cloud-native-architecture": {
+      "summary": "Arquitetura nativa de nuvem constrói e executa aplicações aproveitando o modelo da nuvem: ambientes dinâmicos, elasticidade, automação e serviços gerenciados. Contêineres, orquestração, verificação de saúde e implantação contínua permitem que instâncias nasçam e morram sem operação manual. O sistema é desenhado para falha de instância e para escala horizontal, e não como um servidor único “colocado na nuvem” sem mudar o jeito de operar.",
+      "learn": [
+        "Citar práticas nativas de nuvem: contêiner, saúde, elasticidade e automação",
+        "Distinguir aplicação redesenhada para a nuvem de um sistema legado só hospedado lá",
+        "Descrever o que acontece quando uma instância cai e outra assume"
+      ],
+      "example": "A agenda da Clínica Aurora passou a rodar em contêineres. O orquestrador sobe réplicas quando a segunda-feira lota, tira do balanceador a instância que falha na verificação de saúde e publica a versão nova sem desligar a agenda. No mês anterior, o mesmo sistema estava numa máquina virtual única na nuvem: quando a máquina reiniciava, a recepção parava.",
+      "jobBridge": "Olhe um serviço hospedado na nuvem e verifique se há verificação de saúde, réplicas e publicação sem parada; se não houver, registre o que ainda é só hospedagem, não desenho nativo.",
+      "check": "Este serviço escala e se recupera sozinho na nuvem, ou só foi instalado numa máquina remota?",
+      "quiz": {
+        "prompt": "A agenda da Clínica Aurora está numa única máquina virtual na nuvem e para quando a máquina reinicia. O que falta para um desenho nativo de nuvem?",
+        "correct": "Contêineres ou réplicas com verificação de saúde, elasticidade e publicação sem depender de uma máquina única",
+        "wrong": [
+          "Apenas mudar o contrato do datacenter, mantendo a máquina única e a operação manual",
+          "Desenhar personas da recepção, sem alterar implantação nem recuperação",
+          "Chamar de nativo qualquer sistema que tenha página na internet"
+        ],
+        "explain": "Nativo de nuvem usa o ambiente dinâmico: instância descartável, saúde, escala e automação. Máquina única na nuvem continua frágil. Persona e “ter site” não mudam o modo de executar o sistema."
+      }
+    },
+    "system-design-architecture-patterns-hybrid-architecture": {
+      "summary": "Arquitetura híbrida combina ambientes ou estilos que precisam coexistir: em geral, parte da carga permanece no datacenter ou no legado da organização e parte roda na nuvem, com integração explícita. O desenho define o que não pode sair — por lei, latência ou legado —, o que se beneficia da elasticidade externa e como os dois lados se autenticam, sincronizam e falham. Não é “usar nuvem” de forma genérica; é conviver com fronteira entre mundos.",
+      "learn": [
+        "Separar o que permanece no ambiente local e o que vai para a nuvem, com o motivo",
+        "Descrever a integração e o modo de falha entre os dois lados",
+        "Distinguir arquitetura híbrida de uma migração total para a nuvem"
+      ],
+      "example": "O Hospital Santa Inês mantém o prontuário no datacenter próprio, por exigência de residência dos dados clínicos e pelo legado do laboratório. O portal do paciente, com pico de resultado de exame, roda na nuvem e consulta o prontuário por um canal autenticado. Quando o link caiu na terça, o portal mostrou o último resultado em cache e avisou a indisponibilidade, sem gravar prontuário novo fora do hospital.",
+      "jobBridge": "Num sistema com legado e nuvem, escreva o que fica em cada lado, o dado que pode cruzar a fronteira e o que o lado externo faz quando o lado interno cai.",
+      "check": "O que permanece em cada ambiente e como os dois lados se integram quando um deles falha?",
+      "quiz": {
+        "prompt": "O Santa Inês precisa manter o prontuário no datacenter por regra clínica e, ao mesmo tempo, atender pico de resultados no portal do paciente. Qual desenho é híbrido?",
+        "correct": "Prontuário no ambiente local, portal elástico na nuvem e integração autenticada com regra de falha entre os dois",
+        "wrong": [
+          "Migrar prontuário e portal de uma vez para a nuvem, ignorando a regra de residência dos dados",
+          "Deixar tudo no datacenter e apenas aumentar o ar-condicionado da sala",
+          "Tratar híbrido como sinônimo de qualquer uso de nuvem, sem fronteira entre ambientes"
+        ],
+        "explain": "Híbrido é a convivência deliberada de ambientes, com o que cruza e o que não cruza a fronteira. Migração total ou só reforçar o datacenter não combinam os dois lados. Nuvem genérica não define o desenho."
+      }
+    },
+    "system-design-user-experience-user-research": {
+      "summary": "Pesquisa com usuários investiga comportamentos, necessidades e motivações por entrevistas, observação, questionários e outras escutas. O objetivo é entender como as pessoas realmente agem, não confirmar a opinião da equipe. Sem pesquisa, o desenho parte de suposição e descobre tarde que o fluxo da operação real é outro.",
+      "learn": [
+        "Escolher um método de pesquisa adequado à pergunta — entrevista, observação ou questionário",
+        "Registrar um comportamento observado que contradiz a suposição da equipe",
+        "Transformar um achado de pesquisa numa necessidade de desenho, sem pular para a tela"
+      ],
+      "example": "A equipe do prontuário da Clínica Aurora acreditava que as enfermeiras preenchiam a evolução no posto, com calma. A observação no plantão noturno mostrou outra cena: a evolução é ditada no corredor, com luva, enquanto o alarme toca. Duas enfermeiras largaram o tablet no carrinho e anotaram o essencial no papel para retomar depois.",
+      "jobBridge": "Na próxima decisão de interface, observe ou entreviste quem executa a tarefa no ambiente real e anote um fato que contradiga a suposição do time.",
+      "check": "O que as pessoas realmente fazem nesta tarefa e qual necessidade isso revela?",
+      "quiz": {
+        "prompt": "O time do prontuário da Clínica Aurora vai redesenhar a evolução sem falar com o plantão. Qual ação é pesquisa com usuários?",
+        "correct": "Observar o plantão noturno e registrar como a evolução é feita de fato, inclusive no corredor e com luva",
+        "wrong": [
+          "Escolher a cor do botão com base no gosto da equipe de desenvolvimento",
+          "Inventar uma persona só com o organograma, sem evidência de comportamento",
+          "Rodar um teste de usabilidade depois do sistema pronto e chamar isso de pesquisa inicial"
+        ],
+        "explain": "Pesquisa busca comportamento, necessidade e motivação reais. Gosto interno não é evidência. Persona sem dado é ficção vazia. Teste de usabilidade avalia um desenho; a pesquisa desta aula acontece para entender a tarefa."
+      }
+    },
+    "system-design-user-experience-personas": {
+      "summary": "Persona é uma caracterização semifictícia de um segmento típico de usuário, montada a partir de pesquisa, não de estereótipo inventado. Ela reúne objetivo, contexto, restrições e frustrações para o time decidir com alguém concreto em mente. Persona não é o organograma nem a média de todos os usuários: é um recorte útil para priorizar o desenho.",
+      "learn": [
+        "Montar uma persona com objetivo, contexto e restrição apoiados em evidência",
+        "Usar a persona para recusar uma função que não serve àquele segmento",
+        "Distinguir persona pesquisada de perfil demográfico solto"
+      ],
+      "example": "No agendamento do SUS municipal de Lagoa Serena, a persona Dona Maria tem 68 anos, usa só o celular da filha, enxerga mal de perto e precisa marcar retorno de hipertensão. Ela não baixa aplicativo novo na fila da UBS. O fluxo proposto pedia senha complexa no computador da unidade; com Dona Maria na mesa, o time passou a marcar o retorno por mensagem com poucos passos.",
+      "jobBridge": "Escreva uma persona do sistema em que você trabalha com objetivo, contexto e uma restrição observada, e use-a para aceitar ou recusar uma função da próxima entrega.",
+      "check": "Quem é esta persona, o que ela precisa concluir e qual restrição o desenho não pode ignorar?",
+      "quiz": {
+        "prompt": "O agendamento de Lagoa Serena ia exigir senha complexa no computador da UBS. A pesquisa mostrou usuárias como Dona Maria, 68 anos, só com celular emprestado. Como a persona entra na decisão?",
+        "correct": "Usar o objetivo e a restrição da persona para recusar o fluxo de senha no computador e priorizar um caminho viável no celular",
+        "wrong": [
+          "Tratar persona como foto ilustrativa, sem efeito sobre o fluxo",
+          "Criar uma persona “todo mundo”, misturando recepcionista, médico e paciente",
+          "Substituir a persona por um diagrama de classes do agendamento"
+        ],
+        "explain": "Persona concentra um segmento com objetivo e restrição para decidir o desenho. Enfeite, média de todos ou modelo de dados não cumprem esse papel."
+      }
+    },
+    "system-design-user-experience-information-architecture": {
+      "summary": "Arquitetura da informação é o desenho estrutural de ambientes de informação compartilhados: como o conteúdo é organizado, rotulado e navegado para ser encontrado e compreendido. Em portais e sistemas, ela define agrupamentos, nomes de menu e caminhos até a tarefa. Uma função correta com rótulo obscuro ou menu misturado continua difícil de achar.",
+      "learn": [
+        "Agrupar conteúdos e tarefas segundo o modelo mental de quem busca",
+        "Propor rótulos de navegação que a pessoa do público reconhece",
+        "Apontar um item perdido porque a estrutura mistura públicos ou sinônimos"
+      ],
+      "example": "O portal da Universidade do Cerrado misturava “Boletim”, “Histórico”, “Notas parciais” e “Secretaria” no mesmo menu para aluno, professor e técnico. O aluno procurava a nota da prova e abria chamado na secretaria. Depois da reorganização, o aluno entra em Notas, Matrícula e Documentos, e o chamado da secretaria sobre nota caiu na primeira semana.",
+      "jobBridge": "Peça a alguém do público para encontrar uma tarefa no sistema atual, anote onde se perde e proponha agrupamento e rótulo que encurtem esse caminho.",
+      "check": "Como o conteúdo está agrupado e rotulado para esta pessoa encontrar a tarefa?",
+      "quiz": {
+        "prompt": "No portal da Universidade do Cerrado, o aluno não acha a nota da prova porque o menu mistura secretaria, professor e sinônimos. O que precisa ser redesenhado?",
+        "correct": "A arquitetura da informação: públicos, agrupamentos e rótulos que tornem a nota encontrável",
+        "wrong": [
+          "Apenas a animação do botão, sem mexer em menu nem nomes",
+          "O modelo entidade-relacionamento das tabelas de nota",
+          "A escalabilidade do servidor no período de matrícula"
+        ],
+        "explain": "Arquitetura da informação organiza e nomeia o ambiente para achar e entender. Animação, DER e capacidade do servidor não resolvem menu misturado e rótulo que o aluno não reconhece."
+      }
+    },
+    "system-design-user-experience-interaction-design": {
+      "summary": "Design de interação define como a pessoa age sobre o produto e como o produto responde: controles, retorno, estados, erros e o fluxo da tarefa. O interesse não é só a forma visual; é o comportamento do diálogo ao longo do tempo. Um botão bonito que não confirma a ação, ou um erro que não diz o que fazer, falha na interação mesmo com layout alinhado.",
+      "learn": [
+        "Descrever a ação da pessoa, o retorno do sistema e o estado seguinte",
+        "Projetar o tratamento de um erro com mensagem e caminho de recuperação",
+        "Distinguir interação do agrupamento de conteúdo da arquitetura da informação"
+      ],
+      "example": "No aplicativo da operadora Vento Sul, cancelar o plano exigia cinco telas e, no fim, um “ok” sem dizer se o cancelamento valia no mesmo dia. O redesenho mostra o efeito da ação, pede confirmação com a data em que o plano encerra e, se a rede falhar, informa que o pedido não foi enviado e oferece tentar de novo. A pessoa sabe o que fez, o que o sistema fez e o que ainda pode fazer.",
+      "jobBridge": "Escolha uma tarefa crítica da interface e escreva ação, retorno de sucesso, retorno de erro e como a pessoa desfaz ou tenta de novo.",
+      "check": "O que a pessoa faz, o que o sistema responde e como ela se recupera se algo falhar?",
+      "quiz": {
+        "prompt": "No app da Vento Sul, depois de cancelar o plano a tela só mostra “ok”, sem data nem aviso se a rede falhou. Qual disciplina corrige isso?",
+        "correct": "Design de interação: confirmar o efeito, mostrar o estado e oferecer recuperação quando o envio falha",
+        "wrong": [
+          "Arquitetura da informação, só reordenando o menu sem tratar retorno da ação",
+          "Pesquisa com usuários, encerrada na entrevista, sem desenhar o diálogo",
+          "Escalabilidade do servidor, porque qualquer dúvida na tela é falta de instâncias"
+        ],
+        "explain": "Interação é o diálogo: ação, retorno, estado e erro. Menu, pesquisa prévia e capacidade ajudam em outras perguntas, mas não substituem o comportamento da tarefa de cancelar."
+      }
+    },
+    "system-design-user-experience-accessibility": {
+      "summary": "Acessibilidade digital garante que pessoas com deficiência consigam perceber, operar e compreender a interface. Os princípios das WCAG resumem o alvo: perceptível, operável, compreensível e robusto. Contraste, texto alternativo, uso só com teclado, rótulo de campo e compatibilidade com leitor de tela não são acabamento opcional; são condição para a tarefa existir para parte do público.",
+      "learn": [
+        "Verificar uma tarefa com teclado, leitor de tela ou contraste insuficiente",
+        "Corrigir um bloqueio concreto: campo sem rótulo, imagem sem texto, foco invisível",
+        "Relacionar a correção a um princípio WCAG — perceptível, operável, compreensível ou robusto"
+      ],
+      "example": "No formulário de matrícula da Universidade do Cerrado, o campo de CPF era só uma caixa cinza sem rótulo, e o botão de enviar só funcionava com o mouse. A estudante que usa leitor de tela ouvia “edição em branco” e não concluía a inscrição. Com rótulo associado, foco visível e envio pelo teclado, ela terminou a matrícula na tentativa seguinte.",
+      "jobBridge": "Percorra uma tarefa essencial do sistema só com o teclado e anote o primeiro ponto em que você não consegue perceber, operar ou entender o que fazer.",
+      "check": "Uma pessoa com deficiência consegue perceber, operar e compreender esta tarefa até o fim?",
+      "quiz": {
+        "prompt": "Na matrícula da Universidade do Cerrado, o campo de CPF não tem rótulo e o envio só funciona com o mouse. Quem usa leitor de tela não conclui. O que está falhando?",
+        "correct": "Acessibilidade: a tarefa precisa ser perceptível e operável, com rótulo, foco e uso por teclado",
+        "wrong": [
+          "Apenas o gosto visual do formulário, sem impacto em quem não usa mouse",
+          "A priorização pessoal da secretaria, sem relação com a interface",
+          "O diagrama de contexto do censo escolar"
+        ],
+        "explain": "Acessibilidade é a possibilidade de perceber, operar e compreender. Campo sem nome e envio só no mouse bloqueiam a tarefa. Estética, agenda interna e diagrama de contexto não destravam o leitor de tela."
+      }
+    },
+    "system-design-user-experience-prototyping": {
+      "summary": "Prototipação constrói uma amostra descartável ou evolutiva da interface e do fluxo para testar ideias com pessoas antes da implementação cara. O protótipo pode ser papel, clique ou fatia funcional; o valor está em aprender cedo se a tarefa faz sentido. Não é o sistema final nem um desenho só para aprovação estética: é um experimento barato sobre o fluxo.",
+      "learn": [
+        "Escolher o grau do protótipo — papel, clique ou fatia — conforme a dúvida a testar",
+        "Definir a tarefa que o protótipo precisa permitir observar",
+        "Usar o resultado do protótipo para mudar o fluxo antes de construir o sistema"
+      ],
+      "example": "A UBS de Porto das Pedras ia comprar totens de senha com tela colorida. Antes do pedido, a equipe montou um protótipo em papel: a pessoa idosa escolhia “consulta”, “vacina” ou “retirar exame” e recebia um cartão numerado. Três pessoas tocaram o cartaz de vacina achando que era propaganda. O fluxo ganhou ícone e palavra grande. O totem ainda não existia; o erro de leitura já tinha aparecido barato.",
+      "jobBridge": "Antes da próxima implementação de tela, monte um protótipo suficiente para alguém cumprir a tarefa e anote o primeiro ponto de hesitação.",
+      "check": "Qual dúvida de fluxo este protótipo permite testar antes da construção cara?",
+      "quiz": {
+        "prompt": "A UBS de Porto das Pedras ainda não comprou o totem. A equipe quer saber se a pessoa idosa entende as opções de senha. O que fazer?",
+        "correct": "Montar um protótipo barato do fluxo e observar pessoas reais escolhendo a senha antes da compra",
+        "wrong": [
+          "Comprar o totem definitivo e só então descobrir se as opções são compreensíveis",
+          "Desenhar o DER da fila de atendimento no lugar de um fluxo testável",
+          "Publicar a arquitetura em camadas do totem sem amostra da interface"
+        ],
+        "explain": "Protótipo existe para aprender cedo com uma amostra. Comprar o equipamento final ou modelar dados e camadas não mostra se a pessoa entende as opções."
+      }
+    },
+    "system-design-user-experience-usability-testing": {
+      "summary": "Teste de usabilidade avalia o produto pedindo que pessoas reais executem tarefas e observando onde hesitam, erram ou desistem. Ele dá evidência direta de uso, que opinião interna não substitui. O teste pode ocorrer com protótipo ou com sistema pronto; o ponto é a tarefa, a observação e o achado, não a demonstração conduzida pela equipe.",
+      "learn": [
+        "Definir tarefa, participante do público e critério de sucesso de um teste",
+        "Registrar um achado observado — erro, hesitação ou desistência — sem induzir a resposta",
+        "Distinguir teste de usabilidade de pesquisa exploratória feita antes de existir fluxo"
+      ],
+      "example": "Cinco associados da Cooperativa Vale do Café tentaram emitir a segunda via do boleto no aplicativo. Três não acharam o item, escondido em “Outros serviços”, e um emitiu o boleto da fatura errada porque o mês não estava visível. O time não explicou o caminho durante a tarefa. O achado foi o menu e o rótulo do mês, não a opinião de que “o app está moderno”.",
+      "jobBridge": "Peça a três pessoas do público para cumprir uma tarefa real sem ajuda e anote onde travam, o que tentam e se concluem.",
+      "check": "Onde as pessoas travaram nesta tarefa e o que isso diz sobre o desenho?",
+      "quiz": {
+        "prompt": "A Cooperativa Vale do Café quer saber se o associado consegue emitir a segunda via do boleto. Qual atividade é teste de usabilidade?",
+        "correct": "Pedir a associados que cumpram a tarefa no app, sem ensinar o caminho, e registrar onde não encontram o boleto",
+        "wrong": [
+          "A equipe demonstra o fluxo e pergunta se as pessoas gostaram das cores",
+          "Entrevistar associados sobre hábitos financeiros, sem tarefa no produto",
+          "Medir só o tempo de resposta do servidor ao gerar o PDF"
+        ],
+        "explain": "Teste de usabilidade observa a tarefa real. Demonstração conduzida, entrevista sem produto e métrica de servidor respondem outras perguntas e não mostram onde o associado se perde."
+      }
+    }
+  }
+}

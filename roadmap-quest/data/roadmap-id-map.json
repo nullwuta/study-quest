@@ -1,0 +1,4172 @@
+{
+  "version": 4,
+  "note": "SI: ai-roadmap + mongoId; topicId = '{topic}--{leaf}' (data-node-id da UI). Grok: official node id.",
+  "aiRoadmap": {
+    "slug": "information-systems-m21g9",
+    "mongoId": "6b117a3c58adcade47bce112"
+  },
+  "resources": {
+    "6b117a3c58adcade47bce112": {
+      "resourceType": "ai-roadmap",
+      "title": "Information Systems",
+      "kind": "ai",
+      "slug": "information-systems-m21g9"
+    },
+    "information-systems-m21g9": {
+      "resourceType": "roadmap",
+      "title": "Information Systems (legacy slug bucket)",
+      "kind": "ai-legacy"
+    },
+    "grok-build": {
+      "resourceType": "roadmap",
+      "title": "Grok Build",
+      "kind": "official"
+    }
+  },
+  "byQuestId": {
+    "foundations-core-concepts-data": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--data",
+      "title": "Data",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-data",
+        "data"
+      ]
+    },
+    "foundations-core-concepts-information": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--information",
+      "title": "Information",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-information",
+        "information"
+      ]
+    },
+    "foundations-core-concepts-knowledge": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--knowledge",
+      "title": "Knowledge",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-knowledge",
+        "knowledge"
+      ]
+    },
+    "foundations-core-concepts-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--systems",
+      "title": "Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-systems",
+        "systems"
+      ]
+    },
+    "foundations-core-concepts-processes": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--processes",
+      "title": "Processes",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-processes",
+        "processes"
+      ]
+    },
+    "foundations-core-concepts-feedback": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--feedback",
+      "title": "Feedback",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-feedback",
+        "feedback"
+      ]
+    },
+    "foundations-core-concepts-boundaries": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "core-concepts--boundaries",
+      "title": "Boundaries",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-core-concepts-boundaries",
+        "boundaries"
+      ]
+    },
+    "foundations-system-types-open-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--open-systems",
+      "title": "Open Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-open-systems",
+        "open-systems"
+      ]
+    },
+    "foundations-system-types-closed-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--closed-systems",
+      "title": "Closed Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-closed-systems",
+        "closed-systems"
+      ]
+    },
+    "foundations-system-types-sociotechnical-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--sociotechnical-systems",
+      "title": "Sociotechnical Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-sociotechnical-systems",
+        "sociotechnical-systems"
+      ]
+    },
+    "foundations-system-types-transaction-processing-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--transaction-processing-systems",
+      "title": "Transaction Processing Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-transaction-processing-systems",
+        "transaction-processing-systems"
+      ]
+    },
+    "foundations-system-types-management-information-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--management-information-systems",
+      "title": "Management Information Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-management-information-systems",
+        "management-information-systems"
+      ]
+    },
+    "foundations-system-types-decision-support-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--decision-support-systems",
+      "title": "Decision Support Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-decision-support-systems",
+        "decision-support-systems"
+      ]
+    },
+    "foundations-system-types-enterprise-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-types--enterprise-systems",
+      "title": "Enterprise Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-system-types-enterprise-systems",
+        "enterprise-systems"
+      ]
+    },
+    "foundations-information-system-components-hardware": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--hardware",
+      "title": "Hardware",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-hardware",
+        "hardware"
+      ]
+    },
+    "foundations-information-system-components-software": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--software",
+      "title": "Software",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-software",
+        "software"
+      ]
+    },
+    "foundations-information-system-components-data": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--data",
+      "title": "Data",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-data",
+        "data"
+      ]
+    },
+    "foundations-information-system-components-networks": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--networks",
+      "title": "Networks",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-networks",
+        "networks"
+      ]
+    },
+    "foundations-information-system-components-people": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--people",
+      "title": "People",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-people",
+        "people"
+      ]
+    },
+    "foundations-information-system-components-procedures": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--procedures",
+      "title": "Procedures",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-procedures",
+        "procedures"
+      ]
+    },
+    "foundations-information-system-components-governance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "information-system-components--governance",
+      "title": "Governance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "foundations-information-system-components-governance",
+        "governance"
+      ]
+    },
+    "organizational-context-business-fundamentals-organizational-structures": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--organizational-structures",
+      "title": "Organizational Structures",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-organizational-structures",
+        "organizational-structures"
+      ]
+    },
+    "organizational-context-business-fundamentals-business-functions": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--business-functions",
+      "title": "Business Functions",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-business-functions",
+        "business-functions"
+      ]
+    },
+    "organizational-context-business-fundamentals-business-processes": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--business-processes",
+      "title": "Business Processes",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-business-processes",
+        "business-processes"
+      ]
+    },
+    "organizational-context-business-fundamentals-value-chains": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--value-chains",
+      "title": "Value Chains",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-value-chains",
+        "value-chains"
+      ]
+    },
+    "organizational-context-business-fundamentals-stakeholders": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--stakeholders",
+      "title": "Stakeholders",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-stakeholders",
+        "stakeholders"
+      ]
+    },
+    "organizational-context-business-fundamentals-organizational-culture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--organizational-culture",
+      "title": "Organizational Culture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-organizational-culture",
+        "organizational-culture"
+      ]
+    },
+    "organizational-context-business-fundamentals-competitive-strategy": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-fundamentals--competitive-strategy",
+      "title": "Competitive Strategy",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-business-fundamentals-competitive-strategy",
+        "competitive-strategy"
+      ]
+    },
+    "organizational-context-process-analysis-process-mapping": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--process-mapping",
+      "title": "Process Mapping",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-process-mapping",
+        "process-mapping"
+      ]
+    },
+    "organizational-context-process-analysis-workflow-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--workflow-analysis",
+      "title": "Workflow Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-workflow-analysis",
+        "workflow-analysis"
+      ]
+    },
+    "organizational-context-process-analysis-process-modeling": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--process-modeling",
+      "title": "Process Modeling",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-process-modeling",
+        "process-modeling"
+      ]
+    },
+    "organizational-context-process-analysis-bottleneck-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--bottleneck-analysis",
+      "title": "Bottleneck Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-bottleneck-analysis",
+        "bottleneck-analysis"
+      ]
+    },
+    "organizational-context-process-analysis-performance-measures": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--performance-measures",
+      "title": "Performance Measures",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-performance-measures",
+        "performance-measures"
+      ]
+    },
+    "organizational-context-process-analysis-process-improvement": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--process-improvement",
+      "title": "Process Improvement",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-process-improvement",
+        "process-improvement"
+      ]
+    },
+    "organizational-context-process-analysis-business-process-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "process-analysis--business-process-management",
+      "title": "Business Process Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-process-analysis-business-process-management",
+        "business-process-management"
+      ]
+    },
+    "organizational-context-requirements-discovery-stakeholder-interviews": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--stakeholder-interviews",
+      "title": "Stakeholder Interviews",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-stakeholder-interviews",
+        "stakeholder-interviews"
+      ]
+    },
+    "organizational-context-requirements-discovery-workshops": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--workshops",
+      "title": "Workshops",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-workshops",
+        "workshops"
+      ]
+    },
+    "organizational-context-requirements-discovery-surveys": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--surveys",
+      "title": "Surveys",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-surveys",
+        "surveys"
+      ]
+    },
+    "organizational-context-requirements-discovery-observation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--observation",
+      "title": "Observation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-observation",
+        "observation"
+      ]
+    },
+    "organizational-context-requirements-discovery-document-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--document-analysis",
+      "title": "Document Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-document-analysis",
+        "document-analysis"
+      ]
+    },
+    "organizational-context-requirements-discovery-user-stories": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--user-stories",
+      "title": "User Stories",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-user-stories",
+        "user-stories"
+      ]
+    },
+    "organizational-context-requirements-discovery-requirements-traceability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-discovery--requirements-traceability",
+      "title": "Requirements Traceability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "organizational-context-requirements-discovery-requirements-traceability",
+        "requirements-traceability"
+      ]
+    },
+    "data-management-data-fundamentals-data-types": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--data-types",
+      "title": "Data Types",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-data-types",
+        "data-types"
+      ]
+    },
+    "data-management-data-fundamentals-data-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--data-models",
+      "title": "Data Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-data-models",
+        "data-models"
+      ]
+    },
+    "data-management-data-fundamentals-metadata": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--metadata",
+      "title": "Metadata",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-metadata",
+        "metadata"
+      ]
+    },
+    "data-management-data-fundamentals-data-quality": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--data-quality",
+      "title": "Data Quality",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-data-quality",
+        "data-quality"
+      ]
+    },
+    "data-management-data-fundamentals-data-lifecycle": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--data-lifecycle",
+      "title": "Data Lifecycle",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-data-lifecycle",
+        "data-lifecycle"
+      ]
+    },
+    "data-management-data-fundamentals-data-ownership": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--data-ownership",
+      "title": "Data Ownership",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-data-ownership",
+        "data-ownership"
+      ]
+    },
+    "data-management-data-fundamentals-master-data": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-fundamentals--master-data",
+      "title": "Master Data",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-fundamentals-master-data",
+        "master-data"
+      ]
+    },
+    "data-management-database-concepts-relational-databases": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--relational-databases",
+      "title": "Relational Databases",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-relational-databases",
+        "relational-databases"
+      ]
+    },
+    "data-management-database-concepts-tables-and-relationships": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--tables-and-relationships",
+      "title": "Tables and Relationships",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-tables-and-relationships",
+        "tables-and-relationships"
+      ]
+    },
+    "data-management-database-concepts-keys-and-constraints": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--keys-and-constraints",
+      "title": "Keys and Constraints",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-keys-and-constraints",
+        "keys-and-constraints"
+      ]
+    },
+    "data-management-database-concepts-normalization": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--normalization",
+      "title": "Normalization",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-normalization",
+        "normalization"
+      ]
+    },
+    "data-management-database-concepts-transactions": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--transactions",
+      "title": "Transactions",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-transactions",
+        "transactions"
+      ]
+    },
+    "data-management-database-concepts-indexes": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--indexes",
+      "title": "Indexes",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-indexes",
+        "indexes"
+      ]
+    },
+    "data-management-database-concepts-query-languages": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "database-concepts--query-languages",
+      "title": "Query Languages",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-database-concepts-query-languages",
+        "query-languages"
+      ]
+    },
+    "data-management-data-architecture-operational-databases": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--operational-databases",
+      "title": "Operational Databases",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-operational-databases",
+        "operational-databases"
+      ]
+    },
+    "data-management-data-architecture-data-warehouses": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--data-warehouses",
+      "title": "Data Warehouses",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-data-warehouses",
+        "data-warehouses"
+      ]
+    },
+    "data-management-data-architecture-data-lakes": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--data-lakes",
+      "title": "Data Lakes",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-data-lakes",
+        "data-lakes"
+      ]
+    },
+    "data-management-data-architecture-data-integration": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--data-integration",
+      "title": "Data Integration",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-data-integration",
+        "data-integration"
+      ]
+    },
+    "data-management-data-architecture-data-pipelines": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--data-pipelines",
+      "title": "Data Pipelines",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-data-pipelines",
+        "data-pipelines"
+      ]
+    },
+    "data-management-data-architecture-data-governance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--data-governance",
+      "title": "Data Governance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-data-governance",
+        "data-governance"
+      ]
+    },
+    "data-management-data-architecture-data-catalogs": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "data-architecture--data-catalogs",
+      "title": "Data Catalogs",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "data-management-data-architecture-data-catalogs",
+        "data-catalogs"
+      ]
+    },
+    "systems-analysis-analysis-techniques-scope-definition": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--scope-definition",
+      "title": "Scope Definition",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-scope-definition",
+        "scope-definition"
+      ]
+    },
+    "systems-analysis-analysis-techniques-feasibility-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--feasibility-analysis",
+      "title": "Feasibility Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-feasibility-analysis",
+        "feasibility-analysis"
+      ]
+    },
+    "systems-analysis-analysis-techniques-root-cause-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--root-cause-analysis",
+      "title": "Root Cause Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-root-cause-analysis",
+        "root-cause-analysis"
+      ]
+    },
+    "systems-analysis-analysis-techniques-context-diagrams": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--context-diagrams",
+      "title": "Context Diagrams",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-context-diagrams",
+        "context-diagrams"
+      ]
+    },
+    "systems-analysis-analysis-techniques-data-flow-diagrams": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--data-flow-diagrams",
+      "title": "Data Flow Diagrams",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-data-flow-diagrams",
+        "data-flow-diagrams"
+      ]
+    },
+    "systems-analysis-analysis-techniques-use-case-modeling": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--use-case-modeling",
+      "title": "Use Case Modeling",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-use-case-modeling",
+        "use-case-modeling"
+      ]
+    },
+    "systems-analysis-analysis-techniques-gap-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "analysis-techniques--gap-analysis",
+      "title": "Gap Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-analysis-techniques-gap-analysis",
+        "gap-analysis"
+      ]
+    },
+    "systems-analysis-requirements-engineering-functional-requirements": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--functional-requirements",
+      "title": "Functional Requirements",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-functional-requirements",
+        "functional-requirements"
+      ]
+    },
+    "systems-analysis-requirements-engineering-nonfunctional-requirements": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--nonfunctional-requirements",
+      "title": "Nonfunctional Requirements",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-nonfunctional-requirements",
+        "nonfunctional-requirements"
+      ]
+    },
+    "systems-analysis-requirements-engineering-constraints": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--constraints",
+      "title": "Constraints",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-constraints",
+        "constraints"
+      ]
+    },
+    "systems-analysis-requirements-engineering-acceptance-criteria": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--acceptance-criteria",
+      "title": "Acceptance Criteria",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-acceptance-criteria",
+        "acceptance-criteria"
+      ]
+    },
+    "systems-analysis-requirements-engineering-prioritization": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--prioritization",
+      "title": "Prioritization",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-prioritization",
+        "prioritization"
+      ]
+    },
+    "systems-analysis-requirements-engineering-validation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--validation",
+      "title": "Validation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-validation",
+        "validation"
+      ]
+    },
+    "systems-analysis-requirements-engineering-change-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "requirements-engineering--change-management",
+      "title": "Change Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-requirements-engineering-change-management",
+        "change-management"
+      ]
+    },
+    "systems-analysis-systems-modeling-entity-relationship-diagrams": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--entity-relationship-diagrams",
+      "title": "Entity Relationship Diagrams",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-entity-relationship-diagrams",
+        "entity-relationship-diagrams"
+      ]
+    },
+    "systems-analysis-systems-modeling-process-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--process-models",
+      "title": "Process Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-process-models",
+        "process-models"
+      ]
+    },
+    "systems-analysis-systems-modeling-state-diagrams": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--state-diagrams",
+      "title": "State Diagrams",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-state-diagrams",
+        "state-diagrams"
+      ]
+    },
+    "systems-analysis-systems-modeling-sequence-diagrams": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--sequence-diagrams",
+      "title": "Sequence Diagrams",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-sequence-diagrams",
+        "sequence-diagrams"
+      ]
+    },
+    "systems-analysis-systems-modeling-system-context-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--system-context-models",
+      "title": "System Context Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-system-context-models",
+        "system-context-models"
+      ]
+    },
+    "systems-analysis-systems-modeling-interface-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--interface-models",
+      "title": "Interface Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-interface-models",
+        "interface-models"
+      ]
+    },
+    "systems-analysis-systems-modeling-architecture-views": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "systems-modeling--architecture-views",
+      "title": "Architecture Views",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "systems-analysis-systems-modeling-architecture-views",
+        "architecture-views"
+      ]
+    },
+    "system-design-design-principles-modularity": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--modularity",
+      "title": "Modularity",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-modularity",
+        "modularity"
+      ]
+    },
+    "system-design-design-principles-abstraction": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--abstraction",
+      "title": "Abstraction",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-abstraction",
+        "abstraction"
+      ]
+    },
+    "system-design-design-principles-cohesion": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--cohesion",
+      "title": "Cohesion",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-cohesion",
+        "cohesion"
+      ]
+    },
+    "system-design-design-principles-coupling": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--coupling",
+      "title": "Coupling",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-coupling",
+        "coupling"
+      ]
+    },
+    "system-design-design-principles-scalability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--scalability",
+      "title": "Scalability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-scalability",
+        "scalability"
+      ]
+    },
+    "system-design-design-principles-reliability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--reliability",
+      "title": "Reliability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-reliability",
+        "reliability"
+      ]
+    },
+    "system-design-design-principles-maintainability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "design-principles--maintainability",
+      "title": "Maintainability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-design-principles-maintainability",
+        "maintainability"
+      ]
+    },
+    "system-design-architecture-patterns-client-server": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--client-server",
+      "title": "Client Server",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-client-server",
+        "client-server"
+      ]
+    },
+    "system-design-architecture-patterns-layered-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--layered-architecture",
+      "title": "Layered Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-layered-architecture",
+        "layered-architecture"
+      ]
+    },
+    "system-design-architecture-patterns-service-oriented-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--service-oriented-architecture",
+      "title": "Service-Oriented Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-service-oriented-architecture",
+        "service-oriented-architecture"
+      ]
+    },
+    "system-design-architecture-patterns-microservices": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--microservices",
+      "title": "Microservices",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-microservices",
+        "microservices"
+      ]
+    },
+    "system-design-architecture-patterns-event-driven-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--event-driven-architecture",
+      "title": "Event-Driven Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-event-driven-architecture",
+        "event-driven-architecture"
+      ]
+    },
+    "system-design-architecture-patterns-cloud-native-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--cloud-native-architecture",
+      "title": "Cloud-Native Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-cloud-native-architecture",
+        "cloud-native-architecture"
+      ]
+    },
+    "system-design-architecture-patterns-hybrid-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "architecture-patterns--hybrid-architecture",
+      "title": "Hybrid Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-architecture-patterns-hybrid-architecture",
+        "hybrid-architecture"
+      ]
+    },
+    "system-design-user-experience-user-research": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--user-research",
+      "title": "User Research",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-user-research",
+        "user-research"
+      ]
+    },
+    "system-design-user-experience-personas": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--personas",
+      "title": "Personas",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-personas",
+        "personas"
+      ]
+    },
+    "system-design-user-experience-information-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--information-architecture",
+      "title": "Information Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-information-architecture",
+        "information-architecture"
+      ]
+    },
+    "system-design-user-experience-interaction-design": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--interaction-design",
+      "title": "Interaction Design",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-interaction-design",
+        "interaction-design"
+      ]
+    },
+    "system-design-user-experience-accessibility": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--accessibility",
+      "title": "Accessibility",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-accessibility",
+        "accessibility"
+      ]
+    },
+    "system-design-user-experience-prototyping": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--prototyping",
+      "title": "Prototyping",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-prototyping",
+        "prototyping"
+      ]
+    },
+    "system-design-user-experience-usability-testing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "user-experience--usability-testing",
+      "title": "Usability Testing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "system-design-user-experience-usability-testing",
+        "usability-testing"
+      ]
+    },
+    "software-development-development-lifecycle-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--planning",
+      "title": "Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-planning",
+        "planning"
+      ]
+    },
+    "software-development-development-lifecycle-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--analysis",
+      "title": "Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-analysis",
+        "analysis"
+      ]
+    },
+    "software-development-development-lifecycle-design": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--design",
+      "title": "Design",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-design",
+        "design"
+      ]
+    },
+    "software-development-development-lifecycle-implementation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--implementation",
+      "title": "Implementation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-implementation",
+        "implementation"
+      ]
+    },
+    "software-development-development-lifecycle-testing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--testing",
+      "title": "Testing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-testing",
+        "testing"
+      ]
+    },
+    "software-development-development-lifecycle-deployment": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--deployment",
+      "title": "Deployment",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-deployment",
+        "deployment"
+      ]
+    },
+    "software-development-development-lifecycle-maintenance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-lifecycle--maintenance",
+      "title": "Maintenance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-lifecycle-maintenance",
+        "maintenance"
+      ]
+    },
+    "software-development-development-practices-version-control": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--version-control",
+      "title": "Version Control",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-version-control",
+        "version-control"
+      ]
+    },
+    "software-development-development-practices-code-reviews": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--code-reviews",
+      "title": "Code Reviews",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-code-reviews",
+        "code-reviews"
+      ]
+    },
+    "software-development-development-practices-continuous-integration": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--continuous-integration",
+      "title": "Continuous Integration",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-continuous-integration",
+        "continuous-integration"
+      ]
+    },
+    "software-development-development-practices-continuous-delivery": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--continuous-delivery",
+      "title": "Continuous Delivery",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-continuous-delivery",
+        "continuous-delivery"
+      ]
+    },
+    "software-development-development-practices-agile-methods": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--agile-methods",
+      "title": "Agile Methods",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-agile-methods",
+        "agile-methods"
+      ]
+    },
+    "software-development-development-practices-devops-practices": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--devops-practices",
+      "title": "DevOps Practices",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-devops-practices",
+        "devops-practices"
+      ]
+    },
+    "software-development-development-practices-documentation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "development-practices--documentation",
+      "title": "Documentation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-development-practices-documentation",
+        "documentation"
+      ]
+    },
+    "software-development-application-integration-application-programming-interfaces": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--application-programming-interfaces",
+      "title": "Application Programming Interfaces",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-application-programming-interfaces",
+        "application-programming-interfaces"
+      ]
+    },
+    "software-development-application-integration-message-queues": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--message-queues",
+      "title": "Message Queues",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-message-queues",
+        "message-queues"
+      ]
+    },
+    "software-development-application-integration-event-streams": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--event-streams",
+      "title": "Event Streams",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-event-streams",
+        "event-streams"
+      ]
+    },
+    "software-development-application-integration-data-exchange-formats": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--data-exchange-formats",
+      "title": "Data Exchange Formats",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-data-exchange-formats",
+        "data-exchange-formats"
+      ]
+    },
+    "software-development-application-integration-identity-integration": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--identity-integration",
+      "title": "Identity Integration",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-identity-integration",
+        "identity-integration"
+      ]
+    },
+    "software-development-application-integration-service-contracts": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--service-contracts",
+      "title": "Service Contracts",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-service-contracts",
+        "service-contracts"
+      ]
+    },
+    "software-development-application-integration-integration-testing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "application-integration--integration-testing",
+      "title": "Integration Testing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "software-development-application-integration-integration-testing",
+        "integration-testing"
+      ]
+    },
+    "infrastructure-computing-platforms-operating-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--operating-systems",
+      "title": "Operating Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-operating-systems",
+        "operating-systems"
+      ]
+    },
+    "infrastructure-computing-platforms-servers": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--servers",
+      "title": "Servers",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-servers",
+        "servers"
+      ]
+    },
+    "infrastructure-computing-platforms-virtual-machines": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--virtual-machines",
+      "title": "Virtual Machines",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-virtual-machines",
+        "virtual-machines"
+      ]
+    },
+    "infrastructure-computing-platforms-containers": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--containers",
+      "title": "Containers",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-containers",
+        "containers"
+      ]
+    },
+    "infrastructure-computing-platforms-storage-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--storage-systems",
+      "title": "Storage Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-storage-systems",
+        "storage-systems"
+      ]
+    },
+    "infrastructure-computing-platforms-cloud-platforms": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--cloud-platforms",
+      "title": "Cloud Platforms",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-cloud-platforms",
+        "cloud-platforms"
+      ]
+    },
+    "infrastructure-computing-platforms-edge-computing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "computing-platforms--edge-computing",
+      "title": "Edge Computing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-computing-platforms-edge-computing",
+        "edge-computing"
+      ]
+    },
+    "infrastructure-networks-network-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--network-models",
+      "title": "Network Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-network-models",
+        "network-models"
+      ]
+    },
+    "infrastructure-networks-routing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--routing",
+      "title": "Routing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-routing",
+        "routing"
+      ]
+    },
+    "infrastructure-networks-switching": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--switching",
+      "title": "Switching",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-switching",
+        "switching"
+      ]
+    },
+    "infrastructure-networks-wireless-networks": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--wireless-networks",
+      "title": "Wireless Networks",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-wireless-networks",
+        "wireless-networks"
+      ]
+    },
+    "infrastructure-networks-network-services": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--network-services",
+      "title": "Network Services",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-network-services",
+        "network-services"
+      ]
+    },
+    "infrastructure-networks-network-monitoring": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--network-monitoring",
+      "title": "Network Monitoring",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-network-monitoring",
+        "network-monitoring"
+      ]
+    },
+    "infrastructure-networks-connectivity-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "networks--connectivity-planning",
+      "title": "Connectivity Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-networks-connectivity-planning",
+        "connectivity-planning"
+      ]
+    },
+    "infrastructure-cloud-services-infrastructure-services": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--infrastructure-services",
+      "title": "Infrastructure Services",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-infrastructure-services",
+        "infrastructure-services"
+      ]
+    },
+    "infrastructure-cloud-services-platform-services": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--platform-services",
+      "title": "Platform Services",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-platform-services",
+        "platform-services"
+      ]
+    },
+    "infrastructure-cloud-services-software-services": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--software-services",
+      "title": "Software Services",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-software-services",
+        "software-services"
+      ]
+    },
+    "infrastructure-cloud-services-cloud-deployment-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--cloud-deployment-models",
+      "title": "Cloud Deployment Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-cloud-deployment-models",
+        "cloud-deployment-models"
+      ]
+    },
+    "infrastructure-cloud-services-resource-provisioning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--resource-provisioning",
+      "title": "Resource Provisioning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-resource-provisioning",
+        "resource-provisioning"
+      ]
+    },
+    "infrastructure-cloud-services-cost-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--cost-management",
+      "title": "Cost Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-cost-management",
+        "cost-management"
+      ]
+    },
+    "infrastructure-cloud-services-service-level-agreements": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cloud-services--service-level-agreements",
+      "title": "Service-Level Agreements",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "infrastructure-cloud-services-service-level-agreements",
+        "service-level-agreements"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-confidentiality": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--confidentiality",
+      "title": "Confidentiality",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-confidentiality",
+        "confidentiality"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-integrity": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--integrity",
+      "title": "Integrity",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-integrity",
+        "integrity"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-availability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--availability",
+      "title": "Availability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-availability",
+        "availability"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-identity-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--identity-management",
+      "title": "Identity Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-identity-management",
+        "identity-management"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-access-control": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--access-control",
+      "title": "Access Control",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-access-control",
+        "access-control"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-encryption": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--encryption",
+      "title": "Encryption",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-encryption",
+        "encryption"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-security-awareness": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "security-fundamentals--security-awareness",
+      "title": "Security Awareness",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-security-fundamentals-security-awareness",
+        "security-awareness"
+      ]
+    },
+    "security-and-privacy-risk-management-threat-identification": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--threat-identification",
+      "title": "Threat Identification",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-threat-identification",
+        "threat-identification"
+      ]
+    },
+    "security-and-privacy-risk-management-vulnerability-assessment": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--vulnerability-assessment",
+      "title": "Vulnerability Assessment",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-vulnerability-assessment",
+        "vulnerability-assessment"
+      ]
+    },
+    "security-and-privacy-risk-management-risk-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--risk-analysis",
+      "title": "Risk Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-risk-analysis",
+        "risk-analysis"
+      ]
+    },
+    "security-and-privacy-risk-management-risk-treatment": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--risk-treatment",
+      "title": "Risk Treatment",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-risk-treatment",
+        "risk-treatment"
+      ]
+    },
+    "security-and-privacy-risk-management-security-controls": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--security-controls",
+      "title": "Security Controls",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-security-controls",
+        "security-controls"
+      ]
+    },
+    "security-and-privacy-risk-management-incident-response": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--incident-response",
+      "title": "Incident Response",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-incident-response",
+        "incident-response"
+      ]
+    },
+    "security-and-privacy-risk-management-business-continuity": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "risk-management--business-continuity",
+      "title": "Business Continuity",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-risk-management-business-continuity",
+        "business-continuity"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-privacy-principles": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--privacy-principles",
+      "title": "Privacy Principles",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-privacy-principles",
+        "privacy-principles"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-data-protection": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--data-protection",
+      "title": "Data Protection",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-data-protection",
+        "data-protection"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-consent-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--consent-management",
+      "title": "Consent Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-consent-management",
+        "consent-management"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-records-retention": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--records-retention",
+      "title": "Records Retention",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-records-retention",
+        "records-retention"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-regulatory-requirements": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--regulatory-requirements",
+      "title": "Regulatory Requirements",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-regulatory-requirements",
+        "regulatory-requirements"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-audit-readiness": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--audit-readiness",
+      "title": "Audit Readiness",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-audit-readiness",
+        "audit-readiness"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-ethical-data-use": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "privacy-and-compliance--ethical-data-use",
+      "title": "Ethical Data Use",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "security-and-privacy-privacy-and-compliance-ethical-data-use",
+        "ethical-data-use"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-enterprise-resource-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--enterprise-resource-planning",
+      "title": "Enterprise Resource Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-enterprise-resource-planning",
+        "enterprise-resource-planning"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-customer-relationship-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--customer-relationship-management",
+      "title": "Customer Relationship Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-customer-relationship-management",
+        "customer-relationship-management"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-supply-chain-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--supply-chain-management",
+      "title": "Supply Chain Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-supply-chain-management",
+        "supply-chain-management"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-human-resource-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--human-resource-systems",
+      "title": "Human Resource Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-human-resource-systems",
+        "human-resource-systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-content-management-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--content-management-systems",
+      "title": "Content Management Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-content-management-systems",
+        "content-management-systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-collaboration-platforms": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--collaboration-platforms",
+      "title": "Collaboration Platforms",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-collaboration-platforms",
+        "collaboration-platforms"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-service-management-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-applications--service-management-systems",
+      "title": "Service Management Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-applications-service-management-systems",
+        "service-management-systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-business-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--business-architecture",
+      "title": "Business Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-business-architecture",
+        "business-architecture"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-data-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--data-architecture",
+      "title": "Data Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-data-architecture",
+        "data-architecture"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-application-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--application-architecture",
+      "title": "Application Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-application-architecture",
+        "application-architecture"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-technology-architecture": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--technology-architecture",
+      "title": "Technology Architecture",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-technology-architecture",
+        "technology-architecture"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-architecture-principles": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--architecture-principles",
+      "title": "Architecture Principles",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-architecture-principles",
+        "architecture-principles"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-capability-mapping": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--capability-mapping",
+      "title": "Capability Mapping",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-capability-mapping",
+        "capability-mapping"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-architecture-governance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-architecture--architecture-governance",
+      "title": "Architecture Governance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-architecture-architecture-governance",
+        "architecture-governance"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-system-interoperability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--system-interoperability",
+      "title": "System Interoperability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-system-interoperability",
+        "system-interoperability"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-shared-data-services": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--shared-data-services",
+      "title": "Shared Data Services",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-shared-data-services",
+        "shared-data-services"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-enterprise-service-bus": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--enterprise-service-bus",
+      "title": "Enterprise Service Bus",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-enterprise-service-bus",
+        "enterprise-service-bus"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-api-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--api-management",
+      "title": "API Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-api-management",
+        "api-management"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-identity-federation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--identity-federation",
+      "title": "Identity Federation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-identity-federation",
+        "identity-federation"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-legacy-integration": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--legacy-integration",
+      "title": "Legacy Integration",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-legacy-integration",
+        "legacy-integration"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-integration-governance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "enterprise-integration--integration-governance",
+      "title": "Integration Governance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "enterprise-systems-enterprise-integration-integration-governance",
+        "integration-governance"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-reporting": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--reporting",
+      "title": "Reporting",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-reporting",
+        "reporting"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-dashboards": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--dashboards",
+      "title": "Dashboards",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-dashboards",
+        "dashboards"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-key-performance-indicators": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--key-performance-indicators",
+      "title": "Key Performance Indicators",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-key-performance-indicators",
+        "key-performance-indicators"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-data-visualization": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--data-visualization",
+      "title": "Data Visualization",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-data-visualization",
+        "data-visualization"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-olap": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--olap",
+      "title": "OLAP",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-olap",
+        "olap"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-self-service-analytics": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--self-service-analytics",
+      "title": "Self-Service Analytics",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-self-service-analytics",
+        "self-service-analytics"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-performance-monitoring": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "business-intelligence--performance-monitoring",
+      "title": "Performance Monitoring",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-business-intelligence-performance-monitoring",
+        "performance-monitoring"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-decision-models": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--decision-models",
+      "title": "Decision Models",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-decision-models",
+        "decision-models"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-scenario-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--scenario-analysis",
+      "title": "Scenario Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-scenario-analysis",
+        "scenario-analysis"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-forecasting": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--forecasting",
+      "title": "Forecasting",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-forecasting",
+        "forecasting"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-optimization": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--optimization",
+      "title": "Optimization",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-optimization",
+        "optimization"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-decision-trees": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--decision-trees",
+      "title": "Decision Trees",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-decision-trees",
+        "decision-trees"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-expert-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--expert-systems",
+      "title": "Expert Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-expert-systems",
+        "expert-systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-decision-governance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "decision-support--decision-governance",
+      "title": "Decision Governance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-decision-support-decision-governance",
+        "decision-governance"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-machine-learning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--machine-learning",
+      "title": "Machine Learning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-machine-learning",
+        "machine-learning"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-natural-language-processing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--natural-language-processing",
+      "title": "Natural Language Processing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-natural-language-processing",
+        "natural-language-processing"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-generative-ai": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--generative-ai",
+      "title": "Generative AI",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-generative-ai",
+        "generative-ai"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-predictive-analytics": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--predictive-analytics",
+      "title": "Predictive Analytics",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-predictive-analytics",
+        "predictive-analytics"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-model-evaluation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--model-evaluation",
+      "title": "Model Evaluation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-model-evaluation",
+        "model-evaluation"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-responsible-ai": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--responsible-ai",
+      "title": "Responsible AI",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-responsible-ai",
+        "responsible-ai"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-ai-governance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "artificial-intelligence--ai-governance",
+      "title": "AI Governance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "analytics-and-decision-support-artificial-intelligence-ai-governance",
+        "ai-governance"
+      ]
+    },
+    "project-and-service-management-project-management-project-scope": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--project-scope",
+      "title": "Project Scope",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-project-scope",
+        "project-scope"
+      ]
+    },
+    "project-and-service-management-project-management-work-breakdown-structures": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--work-breakdown-structures",
+      "title": "Work Breakdown Structures",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-work-breakdown-structures",
+        "work-breakdown-structures"
+      ]
+    },
+    "project-and-service-management-project-management-scheduling": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--scheduling",
+      "title": "Scheduling",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-scheduling",
+        "scheduling"
+      ]
+    },
+    "project-and-service-management-project-management-budgeting": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--budgeting",
+      "title": "Budgeting",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-budgeting",
+        "budgeting"
+      ]
+    },
+    "project-and-service-management-project-management-risk-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--risk-management",
+      "title": "Risk Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-risk-management",
+        "risk-management"
+      ]
+    },
+    "project-and-service-management-project-management-stakeholder-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--stakeholder-management",
+      "title": "Stakeholder Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-stakeholder-management",
+        "stakeholder-management"
+      ]
+    },
+    "project-and-service-management-project-management-project-evaluation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "project-management--project-evaluation",
+      "title": "Project Evaluation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-project-management-project-evaluation",
+        "project-evaluation"
+      ]
+    },
+    "project-and-service-management-agile-delivery-scrum": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--scrum",
+      "title": "Scrum",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-scrum",
+        "scrum"
+      ]
+    },
+    "project-and-service-management-agile-delivery-kanban": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--kanban",
+      "title": "Kanban",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-kanban",
+        "kanban"
+      ]
+    },
+    "project-and-service-management-agile-delivery-iteration-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--iteration-planning",
+      "title": "Iteration Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-iteration-planning",
+        "iteration-planning"
+      ]
+    },
+    "project-and-service-management-agile-delivery-backlog-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--backlog-management",
+      "title": "Backlog Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-backlog-management",
+        "backlog-management"
+      ]
+    },
+    "project-and-service-management-agile-delivery-retrospectives": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--retrospectives",
+      "title": "Retrospectives",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-retrospectives",
+        "retrospectives"
+      ]
+    },
+    "project-and-service-management-agile-delivery-product-ownership": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--product-ownership",
+      "title": "Product Ownership",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-product-ownership",
+        "product-ownership"
+      ]
+    },
+    "project-and-service-management-agile-delivery-delivery-metrics": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "agile-delivery--delivery-metrics",
+      "title": "Delivery Metrics",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-agile-delivery-delivery-metrics",
+        "delivery-metrics"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-strategy": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--service-strategy",
+      "title": "Service Strategy",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-service-strategy",
+        "service-strategy"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-design": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--service-design",
+      "title": "Service Design",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-service-design",
+        "service-design"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-transition": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--service-transition",
+      "title": "Service Transition",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-service-transition",
+        "service-transition"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-operation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--service-operation",
+      "title": "Service Operation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-service-operation",
+        "service-operation"
+      ]
+    },
+    "project-and-service-management-it-service-management-incident-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--incident-management",
+      "title": "Incident Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-incident-management",
+        "incident-management"
+      ]
+    },
+    "project-and-service-management-it-service-management-problem-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--problem-management",
+      "title": "Problem Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-problem-management",
+        "problem-management"
+      ]
+    },
+    "project-and-service-management-it-service-management-change-enablement": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-service-management--change-enablement",
+      "title": "Change Enablement",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "project-and-service-management-it-service-management-change-enablement",
+        "change-enablement"
+      ]
+    },
+    "implementation-and-operations-system-implementation-solution-configuration": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--solution-configuration",
+      "title": "Solution Configuration",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-solution-configuration",
+        "solution-configuration"
+      ]
+    },
+    "implementation-and-operations-system-implementation-data-migration": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--data-migration",
+      "title": "Data Migration",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-data-migration",
+        "data-migration"
+      ]
+    },
+    "implementation-and-operations-system-implementation-user-acceptance-testing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--user-acceptance-testing",
+      "title": "User Acceptance Testing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-user-acceptance-testing",
+        "user-acceptance-testing"
+      ]
+    },
+    "implementation-and-operations-system-implementation-deployment-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--deployment-planning",
+      "title": "Deployment Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-deployment-planning",
+        "deployment-planning"
+      ]
+    },
+    "implementation-and-operations-system-implementation-cutover-strategies": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--cutover-strategies",
+      "title": "Cutover Strategies",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-cutover-strategies",
+        "cutover-strategies"
+      ]
+    },
+    "implementation-and-operations-system-implementation-user-training": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--user-training",
+      "title": "User Training",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-user-training",
+        "user-training"
+      ]
+    },
+    "implementation-and-operations-system-implementation-adoption-support": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-implementation--adoption-support",
+      "title": "Adoption Support",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-implementation-adoption-support",
+        "adoption-support"
+      ]
+    },
+    "implementation-and-operations-system-operations-monitoring": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--monitoring",
+      "title": "Monitoring",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-monitoring",
+        "monitoring"
+      ]
+    },
+    "implementation-and-operations-system-operations-capacity-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--capacity-planning",
+      "title": "Capacity Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-capacity-planning",
+        "capacity-planning"
+      ]
+    },
+    "implementation-and-operations-system-operations-backup-and-recovery": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--backup-and-recovery",
+      "title": "Backup and Recovery",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-backup-and-recovery",
+        "backup-and-recovery"
+      ]
+    },
+    "implementation-and-operations-system-operations-patch-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--patch-management",
+      "title": "Patch Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-patch-management",
+        "patch-management"
+      ]
+    },
+    "implementation-and-operations-system-operations-configuration-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--configuration-management",
+      "title": "Configuration Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-configuration-management",
+        "configuration-management"
+      ]
+    },
+    "implementation-and-operations-system-operations-service-desk": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--service-desk",
+      "title": "Service Desk",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-service-desk",
+        "service-desk"
+      ]
+    },
+    "implementation-and-operations-system-operations-operational-documentation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "system-operations--operational-documentation",
+      "title": "Operational Documentation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-system-operations-operational-documentation",
+        "operational-documentation"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-availability-objectives": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--availability-objectives",
+      "title": "Availability Objectives",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-availability-objectives",
+        "availability-objectives"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-resilience": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--resilience",
+      "title": "Resilience",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-resilience",
+        "resilience"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-fault-tolerance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--fault-tolerance",
+      "title": "Fault Tolerance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-fault-tolerance",
+        "fault-tolerance"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-disaster-recovery": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--disaster-recovery",
+      "title": "Disaster Recovery",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-disaster-recovery",
+        "disaster-recovery"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-observability": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--observability",
+      "title": "Observability",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-observability",
+        "observability"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-service-level-objectives": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--service-level-objectives",
+      "title": "Service-Level Objectives",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-service-level-objectives",
+        "service-level-objectives"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-post-incident-reviews": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "reliability-engineering--post-incident-reviews",
+      "title": "Post-Incident Reviews",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "implementation-and-operations-reliability-engineering-post-incident-reviews",
+        "post-incident-reviews"
+      ]
+    },
+    "governance-and-strategy-it-governance-decision-rights": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--decision-rights",
+      "title": "Decision Rights",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-decision-rights",
+        "decision-rights"
+      ]
+    },
+    "governance-and-strategy-it-governance-policy-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--policy-management",
+      "title": "Policy Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-policy-management",
+        "policy-management"
+      ]
+    },
+    "governance-and-strategy-it-governance-control-frameworks": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--control-frameworks",
+      "title": "Control Frameworks",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-control-frameworks",
+        "control-frameworks"
+      ]
+    },
+    "governance-and-strategy-it-governance-performance-oversight": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--performance-oversight",
+      "title": "Performance Oversight",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-performance-oversight",
+        "performance-oversight"
+      ]
+    },
+    "governance-and-strategy-it-governance-portfolio-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--portfolio-management",
+      "title": "Portfolio Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-portfolio-management",
+        "portfolio-management"
+      ]
+    },
+    "governance-and-strategy-it-governance-vendor-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--vendor-management",
+      "title": "Vendor Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-vendor-management",
+        "vendor-management"
+      ]
+    },
+    "governance-and-strategy-it-governance-assurance": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "it-governance--assurance",
+      "title": "Assurance",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-it-governance-assurance",
+        "assurance"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-strategic-alignment": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--strategic-alignment",
+      "title": "Strategic Alignment",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-strategic-alignment",
+        "strategic-alignment"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-digital-transformation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--digital-transformation",
+      "title": "Digital Transformation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-digital-transformation",
+        "digital-transformation"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-technology-roadmaps": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--technology-roadmaps",
+      "title": "Technology Roadmaps",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-technology-roadmaps",
+        "technology-roadmaps"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-innovation-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--innovation-management",
+      "title": "Innovation Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-innovation-management",
+        "innovation-management"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-investment-planning": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--investment-planning",
+      "title": "Investment Planning",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-investment-planning",
+        "investment-planning"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-benefits-realization": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--benefits-realization",
+      "title": "Benefits Realization",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-benefits-realization",
+        "benefits-realization"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-change-leadership": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "digital-strategy--change-leadership",
+      "title": "Change Leadership",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-digital-strategy-change-leadership",
+        "change-leadership"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-responsible-technology": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--responsible-technology",
+      "title": "Responsible Technology",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-responsible-technology",
+        "responsible-technology"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-algorithmic-fairness": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--algorithmic-fairness",
+      "title": "Algorithmic Fairness",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-algorithmic-fairness",
+        "algorithmic-fairness"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-digital-accessibility": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--digital-accessibility",
+      "title": "Digital Accessibility",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-digital-accessibility",
+        "digital-accessibility"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-environmental-impact": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--environmental-impact",
+      "title": "Environmental Impact",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-environmental-impact",
+        "environmental-impact"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-sustainable-procurement": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--sustainable-procurement",
+      "title": "Sustainable Procurement",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-sustainable-procurement",
+        "sustainable-procurement"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-workforce-impacts": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--workforce-impacts",
+      "title": "Workforce Impacts",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-workforce-impacts",
+        "workforce-impacts"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-professional-conduct": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ethics-and-sustainability--professional-conduct",
+      "title": "Professional Conduct",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "governance-and-strategy-ethics-and-sustainability-professional-conduct",
+        "professional-conduct"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-research-design": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--research-design",
+      "title": "Research Design",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-research-design",
+        "research-design"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-case-studies": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--case-studies",
+      "title": "Case Studies",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-case-studies",
+        "case-studies"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-surveys-and-experiments": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--surveys-and-experiments",
+      "title": "Surveys and Experiments",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-surveys-and-experiments",
+        "surveys-and-experiments"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-system-evaluation": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--system-evaluation",
+      "title": "System Evaluation",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-system-evaluation",
+        "system-evaluation"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-technology-adoption": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--technology-adoption",
+      "title": "Technology Adoption",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-technology-adoption",
+        "technology-adoption"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-impact-assessment": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--impact-assessment",
+      "title": "Impact Assessment",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-impact-assessment",
+        "impact-assessment"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-evidence-based-practice": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "research-and-evaluation--evidence-based-practice",
+      "title": "Evidence-Based Practice",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-research-and-evaluation-evidence-based-practice",
+        "evidence-based-practice"
+      ]
+    },
+    "advanced-topics-emerging-systems-internet-of-things": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--internet-of-things",
+      "title": "Internet of Things",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-internet-of-things",
+        "internet-of-things"
+      ]
+    },
+    "advanced-topics-emerging-systems-digital-twins": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--digital-twins",
+      "title": "Digital Twins",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-digital-twins",
+        "digital-twins"
+      ]
+    },
+    "advanced-topics-emerging-systems-blockchain-applications": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--blockchain-applications",
+      "title": "Blockchain Applications",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-blockchain-applications",
+        "blockchain-applications"
+      ]
+    },
+    "advanced-topics-emerging-systems-autonomous-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--autonomous-systems",
+      "title": "Autonomous Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-autonomous-systems",
+        "autonomous-systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-spatial-computing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--spatial-computing",
+      "title": "Spatial Computing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-spatial-computing",
+        "spatial-computing"
+      ]
+    },
+    "advanced-topics-emerging-systems-quantum-information-systems": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--quantum-information-systems",
+      "title": "Quantum Information Systems",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-quantum-information-systems",
+        "quantum-information-systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-human-centered-ai": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "emerging-systems--human-centered-ai",
+      "title": "Human-Centered AI",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-emerging-systems-human-centered-ai",
+        "human-centered-ai"
+      ]
+    },
+    "advanced-topics-capstone-practice-problem-framing": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--problem-framing",
+      "title": "Problem Framing",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-problem-framing",
+        "problem-framing"
+      ]
+    },
+    "advanced-topics-capstone-practice-stakeholder-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--stakeholder-analysis",
+      "title": "Stakeholder Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-stakeholder-analysis",
+        "stakeholder-analysis"
+      ]
+    },
+    "advanced-topics-capstone-practice-solution-proposal": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--solution-proposal",
+      "title": "Solution Proposal",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-solution-proposal",
+        "solution-proposal"
+      ]
+    },
+    "advanced-topics-capstone-practice-prototype-development": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--prototype-development",
+      "title": "Prototype Development",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-prototype-development",
+        "prototype-development"
+      ]
+    },
+    "advanced-topics-capstone-practice-evaluation-plan": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--evaluation-plan",
+      "title": "Evaluation Plan",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-evaluation-plan",
+        "evaluation-plan"
+      ]
+    },
+    "advanced-topics-capstone-practice-implementation-roadmap": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--implementation-roadmap",
+      "title": "Implementation Roadmap",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-implementation-roadmap",
+        "implementation-roadmap"
+      ]
+    },
+    "advanced-topics-capstone-practice-presentation-and-reflection": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--presentation-and-reflection",
+      "title": "Presentation and Reflection",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-presentation-and-reflection",
+        "presentation-and-reflection"
+      ]
+    },
+    "advanced-topics-capstone-practice-business-analysis": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--business-analysis",
+      "title": "Business Analysis",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-business-analysis",
+        "business-analysis"
+      ]
+    },
+    "advanced-topics-capstone-practice-database-management": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--database-management",
+      "title": "Database Management",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-database-management",
+        "database-management"
+      ]
+    },
+    "advanced-topics-capstone-practice-cybersecurity": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--cybersecurity",
+      "title": "Cybersecurity",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-cybersecurity",
+        "cybersecurity"
+      ]
+    },
+    "advanced-topics-capstone-practice-data-analytics": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "capstone-practice--data-analytics",
+      "title": "Data Analytics",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "advanced-topics-capstone-practice-data-analytics",
+        "data-analytics"
+      ]
+    },
+    "cidadania-conceito": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cidadania--cidadania",
+      "title": "Cidadania",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "cidadania-conceito",
+        "cidadania"
+      ]
+    },
+    "democracia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cidadania--democracia",
+      "title": "Democracia",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "democracia",
+        "democracia"
+      ]
+    },
+    "direitos-deveres": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cidadania--direitos-e-deveres",
+      "title": "Direitos e deveres",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "direitos-deveres",
+        "direitos-e-deveres"
+      ]
+    },
+    "participacao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cidadania--participacao",
+      "title": "Participação",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "participacao",
+        "participacao"
+      ]
+    },
+    "direitos-humanos": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "direitos-e-convivencia--direitos-humanos",
+      "title": "Direitos humanos",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "direitos-humanos",
+        "direitos-humanos"
+      ]
+    },
+    "dignidade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "direitos-e-convivencia--dignidade",
+      "title": "Dignidade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "dignidade",
+        "dignidade"
+      ]
+    },
+    "igualdade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "direitos-e-convivencia--igualdade-e-equidade",
+      "title": "Igualdade e equidade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "igualdade",
+        "igualdade-e-equidade"
+      ]
+    },
+    "inclusao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "direitos-e-convivencia--inclusao",
+      "title": "Inclusão",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "inclusao",
+        "inclusao"
+      ]
+    },
+    "etica": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "etica-e-responsabilidade--etica",
+      "title": "Ética",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "etica",
+        "etica"
+      ]
+    },
+    "responsabilidade-social": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "etica-e-responsabilidade--responsabilidade-social",
+      "title": "Responsabilidade social",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "responsabilidade-social",
+        "responsabilidade-social"
+      ]
+    },
+    "terceiro-setor": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "etica-e-responsabilidade--terceiro-setor",
+      "title": "Terceiro setor",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "terceiro-setor",
+        "terceiro-setor"
+      ]
+    },
+    "politicas-publicas": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "etica-e-responsabilidade--politicas-publicas",
+      "title": "Políticas públicas",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "politicas-publicas",
+        "politicas-publicas"
+      ]
+    },
+    "trabalho-decente": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "trabalho-e-organizacao--trabalho-decente",
+      "title": "Trabalho decente",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "trabalho-decente",
+        "trabalho-decente"
+      ]
+    },
+    "rse": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "trabalho-e-organizacao--responsabilidade-social-empresarial",
+      "title": "Responsabilidade social empresarial",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "rse",
+        "responsabilidade-social-empresarial"
+      ]
+    },
+    "transparencia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "trabalho-e-organizacao--transparencia",
+      "title": "Transparência",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "transparencia",
+        "transparencia"
+      ]
+    },
+    "prestacao-contas": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "trabalho-e-organizacao--prestacao-de-contas",
+      "title": "Prestação de contas",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "prestacao-contas",
+        "prestacao-de-contas"
+      ]
+    },
+    "impacto-tecnologia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "tecnologia-e-sociedade--impacto-social-da-tecnologia",
+      "title": "Impacto social da tecnologia",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "impacto-tecnologia",
+        "impacto-social-da-tecnologia"
+      ]
+    },
+    "privacidade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "tecnologia-e-sociedade--privacidade",
+      "title": "Privacidade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "privacidade",
+        "privacidade"
+      ]
+    },
+    "acessibilidade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "tecnologia-e-sociedade--acessibilidade-digital",
+      "title": "Acessibilidade digital",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "acessibilidade",
+        "acessibilidade-digital"
+      ]
+    },
+    "sustentabilidade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "tecnologia-e-sociedade--sustentabilidade",
+      "title": "Sustentabilidade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "sustentabilidade",
+        "sustentabilidade"
+      ]
+    },
+    "sociologia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "olhar-das-ciencias-sociais--sociologia",
+      "title": "Sociologia",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "sociologia",
+        "sociologia"
+      ]
+    },
+    "antropologia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "olhar-das-ciencias-sociais--antropologia",
+      "title": "Antropologia",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "antropologia",
+        "antropologia"
+      ]
+    },
+    "individuo-sociedade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "olhar-das-ciencias-sociais--individuo-e-sociedade",
+      "title": "Indivíduo e sociedade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "individuo-sociedade",
+        "individuo-e-sociedade"
+      ]
+    },
+    "socializacao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "olhar-das-ciencias-sociais--socializacao",
+      "title": "Socialização",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "socializacao",
+        "socializacao"
+      ]
+    },
+    "cultura-conceito": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cultura--cultura",
+      "title": "Cultura",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "cultura-conceito",
+        "cultura"
+      ]
+    },
+    "etnocentrismo": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cultura--etnocentrismo",
+      "title": "Etnocentrismo",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "etnocentrismo",
+        "etnocentrismo"
+      ]
+    },
+    "relativismo": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cultura--relativismo-cultural",
+      "title": "Relativismo cultural",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "relativismo",
+        "relativismo-cultural"
+      ]
+    },
+    "identidade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cultura--identidade",
+      "title": "Identidade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "identidade",
+        "identidade"
+      ]
+    },
+    "diversidade-cultural": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "diversidade--diversidade-cultural",
+      "title": "Diversidade cultural",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "diversidade-cultural",
+        "diversidade-cultural"
+      ]
+    },
+    "relacoes-etnico-raciais": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "diversidade--relacoes-etnico-raciais",
+      "title": "Relações étnico-raciais",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "relacoes-etnico-raciais",
+        "relacoes-etnico-raciais"
+      ]
+    },
+    "cultura-afro": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "diversidade--cultura-afro-brasileira",
+      "title": "Cultura afro-brasileira",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "cultura-afro",
+        "cultura-afro-brasileira"
+      ]
+    },
+    "povos-indigenas": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "diversidade--povos-indigenas",
+      "title": "Povos indígenas",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "povos-indigenas",
+        "povos-indigenas"
+      ]
+    },
+    "desigualdade-social": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "desigualdade-e-vida-social--desigualdade-social",
+      "title": "Desigualdade social",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "desigualdade-social",
+        "desigualdade-social"
+      ]
+    },
+    "trabalho": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "desigualdade-e-vida-social--trabalho",
+      "title": "Trabalho",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "trabalho",
+        "trabalho"
+      ]
+    },
+    "consumo": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "desigualdade-e-vida-social--consumo",
+      "title": "Consumo",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "consumo",
+        "consumo"
+      ]
+    },
+    "movimentos-sociais": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "desigualdade-e-vida-social--movimentos-sociais",
+      "title": "Movimentos sociais",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "movimentos-sociais",
+        "movimentos-sociais"
+      ]
+    },
+    "alteridade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "pessoas-e-sistemas--alteridade",
+      "title": "Alteridade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "alteridade",
+        "alteridade"
+      ]
+    },
+    "observacao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "pessoas-e-sistemas--observacao",
+      "title": "Observação",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "observacao",
+        "observacao"
+      ]
+    },
+    "processo-trabalho": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "pessoas-e-sistemas--processo-de-trabalho",
+      "title": "Processo de trabalho",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "processo-trabalho",
+        "processo-de-trabalho"
+      ]
+    },
+    "exclusao-digital": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "pessoas-e-sistemas--exclusao-digital",
+      "title": "Exclusão digital",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "exclusao-digital",
+        "exclusao-digital"
+      ]
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-proposicao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "frase-e-valor--proposicao",
+      "title": "Proposição",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-proposicoes-proposicoes-base-proposicao",
+        "proposicao"
+      ]
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-conectivos": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "frase-e-valor--conectivos-logicos",
+      "title": "Conectivos lógicos",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-proposicoes-proposicoes-base-conectivos",
+        "conectivos-logicos"
+      ]
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-negacao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "frase-e-valor--negacao",
+      "title": "Negação",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-proposicoes-proposicoes-base-negacao",
+        "negacao"
+      ]
+    },
+    "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "frase-e-valor--tabela-verdade",
+      "title": "Tabela-verdade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade",
+        "tabela-verdade"
+      ]
+    },
+    "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "premissa-e-conclusao--premissa-e-conclusao",
+      "title": "Premissa e conclusão",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao",
+        "premissa-e-conclusao"
+      ]
+    },
+    "raciocinio-logico-argumentos-argumentos-base-validade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "premissa-e-conclusao--validade",
+      "title": "Validade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-argumentos-argumentos-base-validade",
+        "validade"
+      ]
+    },
+    "raciocinio-logico-argumentos-argumentos-base-falacia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "premissa-e-conclusao--falacia",
+      "title": "Falácia",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-argumentos-argumentos-base-falacia",
+        "falacia"
+      ]
+    },
+    "raciocinio-logico-argumentos-argumentos-base-condicional": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "premissa-e-conclusao--condicional",
+      "title": "Condicional",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-argumentos-argumentos-base-condicional",
+        "condicional"
+      ]
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-predicado": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "todo-e-algum--predicado",
+      "title": "Predicado",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-quantificadores-quantificadores-base-predicado",
+        "predicado"
+      ]
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "todo-e-algum--quantificador-universal",
+      "title": "Quantificador universal",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal",
+        "quantificador-universal"
+      ]
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "todo-e-algum--quantificador-existencial",
+      "title": "Quantificador existencial",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial",
+        "quantificador-existencial"
+      ]
+    },
+    "raciocinio-logico-quantificadores-quantificadores-base-inferencia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "todo-e-algum--inferencia",
+      "title": "Inferência",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "raciocinio-logico-quantificadores-quantificadores-base-inferencia",
+        "inferencia"
+      ]
+    },
+    "leitura-producao-textos-leitura-leitura-base-ideia-principal": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ler-com-criterio--ideia-principal",
+      "title": "Ideia principal",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-leitura-leitura-base-ideia-principal",
+        "ideia-principal"
+      ]
+    },
+    "leitura-producao-textos-leitura-leitura-base-inferencia-leitura": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ler-com-criterio--inferencia-na-leitura",
+      "title": "Inferência na leitura",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-leitura-leitura-base-inferencia-leitura",
+        "inferencia-na-leitura"
+      ]
+    },
+    "leitura-producao-textos-leitura-leitura-base-genero-textual": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ler-com-criterio--genero-textual",
+      "title": "Gênero textual",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-leitura-leitura-base-genero-textual",
+        "genero-textual"
+      ]
+    },
+    "leitura-producao-textos-leitura-leitura-base-publico-proposito": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "ler-com-criterio--publico-e-proposito",
+      "title": "Público e propósito",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-leitura-leitura-base-publico-proposito",
+        "publico-e-proposito"
+      ]
+    },
+    "leitura-producao-textos-producao-producao-base-tese": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "escrever-com-eixo--tese",
+      "title": "Tese",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-producao-producao-base-tese",
+        "tese"
+      ]
+    },
+    "leitura-producao-textos-producao-producao-base-paragrafo": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "escrever-com-eixo--paragrafo",
+      "title": "Parágrafo",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-producao-producao-base-paragrafo",
+        "paragrafo"
+      ]
+    },
+    "leitura-producao-textos-producao-producao-base-coesao": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "escrever-com-eixo--coesao",
+      "title": "Coesão",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-producao-producao-base-coesao",
+        "coesao"
+      ]
+    },
+    "leitura-producao-textos-producao-producao-base-coerencia": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "escrever-com-eixo--coerencia",
+      "title": "Coerência",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-producao-producao-base-coerencia",
+        "coerencia"
+      ]
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resumo": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "formas-de-entrega--resumo",
+      "title": "Resumo",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resumo",
+        "resumo"
+      ]
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resenha": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "formas-de-entrega--resenha",
+      "title": "Resenha",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resenha",
+        "resenha"
+      ]
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-relatorio": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "formas-de-entrega--relatorio",
+      "title": "Relatório",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-textos-trabalho-textos-trabalho-base-relatorio",
+        "relatorio"
+      ]
+    },
+    "leitura-producao-textos-textos-trabalho-textos-trabalho-base-revisao-texto": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "formas-de-entrega--revisao-de-texto",
+      "title": "Revisão de texto",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "leitura-producao-textos-textos-trabalho-textos-trabalho-base-revisao-texto",
+        "revisao-de-texto"
+      ]
+    },
+    "lgpd-texto-dados-pessoais-dados-base-dado-pessoal": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "o-que-a-lei-protege--dado-pessoal",
+      "title": "Dado pessoal",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-dados-pessoais-dados-base-dado-pessoal",
+        "dado-pessoal"
+      ]
+    },
+    "lgpd-texto-dados-pessoais-dados-base-dado-sensivel": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "o-que-a-lei-protege--dado-pessoal-sensivel",
+      "title": "Dado pessoal sensível",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-dados-pessoais-dados-base-dado-sensivel",
+        "dado-pessoal-sensivel"
+      ]
+    },
+    "lgpd-texto-dados-pessoais-dados-base-titular": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "o-que-a-lei-protege--titular",
+      "title": "Titular",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-dados-pessoais-dados-base-titular",
+        "titular"
+      ]
+    },
+    "lgpd-texto-dados-pessoais-dados-base-tratamento": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "o-que-a-lei-protege--tratamento",
+      "title": "Tratamento",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-dados-pessoais-dados-base-tratamento",
+        "tratamento"
+      ]
+    },
+    "lgpd-texto-bases-direitos-bases-base-base-legal": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "quando-o-tratamento-cabe--base-legal",
+      "title": "Base legal",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-bases-direitos-bases-base-base-legal",
+        "base-legal"
+      ]
+    },
+    "lgpd-texto-bases-direitos-bases-base-consentimento": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "quando-o-tratamento-cabe--consentimento",
+      "title": "Consentimento",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-bases-direitos-bases-base-consentimento",
+        "consentimento"
+      ]
+    },
+    "lgpd-texto-bases-direitos-bases-base-direitos-titular": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "quando-o-tratamento-cabe--direitos-do-titular",
+      "title": "Direitos do titular",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-bases-direitos-bases-base-direitos-titular",
+        "direitos-do-titular"
+      ]
+    },
+    "lgpd-texto-bases-direitos-bases-base-controlador-operador": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "quando-o-tratamento-cabe--controlador-e-operador",
+      "title": "Controlador e operador",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-bases-direitos-bases-base-controlador-operador",
+        "controlador-e-operador"
+      ]
+    },
+    "lgpd-texto-deveres-deveres-base-anpd": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cuidado-e-resposta--anpd",
+      "title": "ANPD",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-deveres-deveres-base-anpd",
+        "anpd"
+      ]
+    },
+    "lgpd-texto-deveres-deveres-base-incidente": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cuidado-e-resposta--incidente-de-seguranca",
+      "title": "Incidente de segurança",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-deveres-deveres-base-incidente",
+        "incidente-de-seguranca"
+      ]
+    },
+    "lgpd-texto-deveres-deveres-base-relatorio-impacto": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cuidado-e-resposta--relatorio-de-impacto",
+      "title": "Relatório de impacto",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-deveres-deveres-base-relatorio-impacto",
+        "relatorio-de-impacto"
+      ]
+    },
+    "lgpd-texto-deveres-deveres-base-necessidade": {
+      "resourceType": "ai-roadmap",
+      "resourceId": "6b117a3c58adcade47bce112",
+      "topicId": "cuidado-e-resposta--necessidade",
+      "title": "Necessidade",
+      "slug": "information-systems-m21g9",
+      "altTopicIds": [
+        "lgpd-texto-deveres-deveres-base-necessidade",
+        "necessidade"
+      ]
+    },
+    "grok-bridge/introduction": {
+      "resourceType": "roadmap",
+      "resourceId": "grok-build",
+      "topicId": "oNWzylHvsYZg6nLEwPT4F",
+      "title": "Introduction"
+    },
+    "grok-bridge/setting-up": {
+      "resourceType": "roadmap",
+      "resourceId": "grok-build",
+      "topicId": "XApGUujmnvp2VYUyEj1Kc",
+      "title": "Setting Up"
+    },
+    "grok-bridge/first-task": {
+      "resourceType": "roadmap",
+      "resourceId": "grok-build",
+      "topicId": "YcaUyGhh6uE6kEf1Xmz1w",
+      "title": "Your First Task"
+    },
+    "grok-bridge/requirements-prompt": {
+      "resourceType": "roadmap",
+      "resourceId": "grok-build",
+      "topicId": "Dutj1C19nrbonQ7OpqBnv",
+      "title": "Write Effective Prompts"
+    },
+    "grok-bridge/feedback-loop": {
+      "resourceType": "roadmap",
+      "resourceId": "grok-build",
+      "topicId": "PN71zvKZuIyqo7n1IetCD",
+      "title": "Plan, Edit & Test"
+    }
+  }
+}

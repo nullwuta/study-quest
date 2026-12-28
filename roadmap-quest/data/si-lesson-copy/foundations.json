@@ -1,0 +1,446 @@
+{
+  "sectionId": "foundations",
+  "nodes": {
+    "foundations-core-concepts-data": {
+      "summary": "Em Sistemas de Informação, dado é o fato bruto: um valor, um horário, um código ou um registro ainda sem pergunta de negócio. O número 38,2 ou o código SKU-441 sozinho não diz o que aconteceu nem o que fazer. Na pirâmide DIKW, o dado é o ponto de partida: ele vira informação quando ganha contexto e só depois vira conhecimento. O trabalho de SI começa por capturar e guardar o fato com fidelidade, unidade e origem.",
+      "learn": [
+        "Apontar, numa lista de registros, o que ainda é fato bruto e o que já é interpretação",
+        "Registrar um valor com unidade, momento e origem, sem misturar opinião no mesmo campo",
+        "Explicar por que um número isolado ainda não responde à pergunta do negócio"
+      ],
+      "example": "No plantão da clínica Horizonte, a planilha da triagem guarda só isto: 07h12 — 36,8; 07h40 — 38,2; 08h05 — 37,1. A coordenadora ainda não sabe se a ala está em alerta; ela só tem as medições empilhadas, sem limiar, sem nome do paciente e sem conclusão.",
+      "jobBridge": "Na próxima coleta, grave o fato (valor, hora, quem mediu) em campo próprio e deixe a conclusão do plantão para outro lugar.",
+      "check": "Por que 38,2 na planilha da triagem ainda não responde se a ala da Horizonte está em alerta?",
+      "quiz": {
+        "prompt": "A coordenadora da Horizonte precisa decidir se isola a ala. O que a planilha de triagem oferece neste momento?",
+        "correct": "Só as medições cruas, ainda sem contexto de decisão",
+        "wrong": [
+          "Um relatório de risco já interpretado para a ala",
+          "O padrão clínico que a enfermeira usa para agir",
+          "Um processo completo de isolamento de pacientes"
+        ],
+        "explain": "38,2 sozinho é o registro da medição. Falta a pergunta, a comparação com o limiar e o propósito da decisão; isso ainda é o ponto de partida da pirâmide DIKW, o fato bruto."
+      }
+    },
+    "foundations-core-concepts-information": {
+      "summary": "Informação é o dado que já responde a uma pergunta: tem contexto, recorte e propósito. O valor 38,2 vira informação quando sabemos de quem é, em que horário e que o limiar da ala é 38,0. Em SI, o sistema existe para transformar registros em mensagens úteis para quem decide. Sem essa passagem, o relatório só empilha fatos e a decisão continua no escuro.",
+      "learn": [
+        "Juntar um dado com unidade, sujeito, tempo e a pergunta que ele responde",
+        "Distinguir uma tabela de medições de um indicador pronto para decisão",
+        "Dizer qual pergunta de negócio uma informação responde e o que ela deixa de fora"
+      ],
+      "example": "Às 9h, a coordenação da clínica Horizonte lê no painel: 3 de 12 pacientes do plantão da manhã passaram de 38 °C. O recorte aponta horário, ala e proporção; a coordenadora já consegue comparar com o combinado da equipe e decidir se chama reforço.",
+      "jobBridge": "Antes de mandar um relatório, escreva a pergunta que ele responde e o recorte (quem, quando, onde). Se o número não responder a essa pergunta, acrescente contexto.",
+      "check": "O que o painel das 9h acrescenta às medições isoladas da triagem da Horizonte?",
+      "quiz": {
+        "prompt": "A coordenadora abre o painel das 9h e lê que 3 de 12 pacientes passaram de 38 °C no plantão da manhã. O que esse recorte já permite?",
+        "correct": "Comparar um dado contextualizado com o combinado da ala e decidir o próximo passo",
+        "wrong": [
+          "Tratar o painel como se ainda fosse só a lista crua das medições",
+          "Substituir a regra prática da enfermeira só com o percentual do dia",
+          "Desenhar a fronteira física do prédio da clínica"
+        ],
+        "explain": "O número agora tem sujeito, janela de tempo e proporção. Isso informa a coordenadora. O painel responde à pergunta do plantão; ainda falta o conhecimento de quem já viu o mesmo padrão em outras manhãs."
+      }
+    },
+    "foundations-core-concepts-knowledge": {
+      "summary": "Conhecimento, em SI, é o que a pessoa ou a organização consegue usar para agir: padrões, regras de ouro, experiência acumulada e saber fazer. Informação diz o que aconteceu neste plantão; conhecimento diz o que costuma acontecer e o que fazer em seguida. Um bom sistema guarda regras, exceções e histórico para o time não depender só da memória de quem está de plantão.",
+      "learn": [
+        "Separar um indicador pontual da regra prática que a equipe usa para agir",
+        "Registrar uma regra de decisão que hoje vive só na cabeça de uma pessoa",
+        "Explicar que conhecimento inclui saber fazer, além de ter lido o número"
+      ],
+      "example": "A enfermeira Clara vê o painel da Horizonte e lembra que, nesta ala, febre acima de 38 °C depois de antibiótico costuma ser reação, e não infecção nova. Ela pede revisão da prescrição e segura o isolamento do leito até a farmácia responder.",
+      "jobBridge": "Na próxima decisão repetida, anote a regra que a pessoa experiente aplicou: quando dispara, o que fazer e quando não fazer, para o time consultar depois.",
+      "check": "O que Clara usa, além do painel das 9h, para pedir revisão da prescrição em vez de isolar o leito?",
+      "quiz": {
+        "prompt": "Clara lê o painel da manhã e, lembrando do padrão da ala após antibiótico, pede revisão da prescrição. O que ela acionou para chegar a essa ação?",
+        "correct": "Um padrão prático acumulado que transforma o indicador em conduta",
+        "wrong": [
+          "Apenas o valor cru da última medição da triagem",
+          "Só o percentual do painel, sem nenhuma regra de experiência",
+          "O cadastro físico dos leitos da clínica Horizonte"
+        ],
+        "explain": "O painel informa o recorte do plantão. A conduta de revisar a prescrição vem da familiaridade de Clara com o padrão daquela ala: conhecimento aplicado."
+      }
+    },
+    "foundations-core-concepts-systems": {
+      "summary": "Um sistema é um conjunto de partes que interagem segundo regras para produzir um resultado que nenhuma parte entrega sozinha. Em SI, olhar o sistema significa ver entradas, processamento, saídas e as relações entre pessoas, dados e tecnologia. Tratar cada peça isolada esconde o efeito colateral: mudar uma regra de estoque altera o caixa, o prazo e o cliente.",
+      "learn": [
+        "Listar as partes que precisam trabalhar juntas para o resultado aparecer",
+        "Apontar uma dependência: o que quebra quando uma parte muda",
+        "Descrever entrada, processamento e saída do conjunto, não de uma peça só"
+      ],
+      "example": "Na padaria Trigo Vivo, o pedido no balcão só vira pão quente se o caixa registrar, o forno tiver vaga, o estoque de farinha existir e o entregador receber o horário. Quando o forno queima, o caixa continua vendendo e a fila cresce na calçada.",
+      "jobBridge": "No próximo pedido de melhoria, desenhe as partes envolvidas e uma seta de dependência antes de propor mudança em uma tela ou um relatório.",
+      "check": "Por que vender no caixa da Trigo Vivo não garante o pão na mão do cliente quando o forno queima?",
+      "quiz": {
+        "prompt": "O forno da Trigo Vivo queima, mas o caixa segue aceitando pedidos e a fila cresce. Qual leitura descreve o conjunto?",
+        "correct": "As partes dependem umas das outras; o caixa sozinho não entrega o pão",
+        "wrong": [
+          "O problema fica só no caixa, porque foi ali que o cliente pagou",
+          "Basta listar o hardware do forno para explicar a fila",
+          "O atraso é um número solto, sem relação com estoque nem entrega"
+        ],
+        "explain": "Sistema é o conjunto inter-relacionado. Caixa, forno, estoque e entrega só cumprem o objetivo juntos; otimizar uma parte isolada desloca o problema."
+      }
+    },
+    "foundations-core-concepts-processes": {
+      "summary": "Processo é a sequência de atividades, feita por pessoas ou equipamentos, que transforma uma entrada em um produto ou serviço para alguém. Em SI, mapear o processo mostra onde o sistema deve apoiar: o que entra, quem faz, em que ordem e qual saída precisa sair. Sem a sequência, a ferramenta automatiza um pedaço e deixa o restante no improviso.",
+      "learn": [
+        "Ordenar as atividades do início ao resultado entregue ao cliente",
+        "Nomear quem executa cada passo e o que entra e sai em cada um",
+        "Apontar o passo em que o trabalho hoje trava ou gera retrabalho"
+      ],
+      "example": "Na biblioteca municipal, um livro devolvido passa por conferir o código, checar atraso, repor na estante e, se houver multa, gerar o aviso. Quando a conferência pula o código, o exemplar some no sistema mesmo estando sobre a mesa do balcão.",
+      "jobBridge": "Pegue um fluxo real da sua área e escreva os passos em ordem, com o responsável de cada um, antes de pedir qualquer tela nova.",
+      "check": "Qual sequência a biblioteca precisa cumprir para o livro voltar a circular sem sumir do acervo?",
+      "quiz": {
+        "prompt": "O livro voltou à biblioteca, mas ninguém conferiu o código antes de repor na estante. O que falhou no fluxo?",
+        "correct": "A ordem das atividades que devolvem o exemplar ao acervo",
+        "wrong": [
+          "A temperatura do ar-condicionado da sala de leitura",
+          "O modelo de processador do computador do balcão",
+          "A lei de direitos autorais da obra devolvida"
+        ],
+        "explain": "Processo é a sequência estruturada. Pular a conferência quebra a cadeia entre devolução, registro e reposição, mesmo com o livro fisicamente presente."
+      }
+    },
+    "foundations-core-concepts-feedback": {
+      "summary": "Feedback acontece quando a saída de um sistema volta como nova entrada e altera o próximo ciclo. O retorno pode equilibrar, corrigindo um desvio, ou reforçar, amplificando uma tendência. Em SI, relatórios, alertas e reclamações só servem se retornarem ao processo e mudarem a próxima ação. Medir e arquivar, sem alterar a operação, deixa o ciclo aberto.",
+      "learn": [
+        "Identificar a saída que deveria voltar como entrada do próximo ciclo",
+        "Distinguir um retorno que corrige um desvio de um retorno que só arquiva o número",
+        "Dizer o que mudaria na próxima rodada se o feedback fosse usado"
+      ],
+      "example": "A sala de servidores do hospital São Lucas passa de 28 °C. O sensor dispara alerta para o plantão, a equipe reduz a carga de um rack e a temperatura cai. O próximo ciclo começa com a sala já mais fria, porque o alerta voltou como ordem de ação.",
+      "jobBridge": "Escolha um indicador da operação atual e combine quem olha o resultado e o que essa pessoa deve mudar na próxima execução.",
+      "check": "O que faz o alerta de temperatura do São Lucas fechar o ciclo, em vez de só gravar o número?",
+      "quiz": {
+        "prompt": "A sala de servidores esquenta, o sensor avisa o plantão e a equipe reduz a carga do rack. O que fechou o ciclo?",
+        "correct": "A temperatura alta voltou como entrada e mudou a próxima ação da equipe",
+        "wrong": [
+          "O sensor gravou o número num histórico que ninguém consulta",
+          "A equipe comprou um servidor novo sem olhar o alerta",
+          "O log da temperatura foi arquivado e a carga do rack ficou igual"
+        ],
+        "explain": "Feedback exige retorno que influencia o comportamento seguinte. A saída (sala quente) voltou ao plantão e alterou a carga; o circuito se fechou."
+      }
+    },
+    "foundations-core-concepts-boundaries": {
+      "summary": "A fronteira do sistema é a linha que separa o que pertence ao sistema em análise do que fica no ambiente. Ela define o que controlamos, o que só observamos e quais trocas entram e saem. Em SI, desenhar a fronteira evita misturar responsabilidade: matrícula escolar e transporte municipal podem conversar e ainda assim ser sistemas distintos. Sem essa linha, o escopo cresce sem critério.",
+      "learn": [
+        "Traçar o que está dentro do sistema em análise e o que fica no ambiente",
+        "Listar as trocas que atravessam essa fronteira, na entrada e na saída",
+        "Recusar um pedido que pertence a outro sistema e só se relaciona com este"
+      ],
+      "example": "A secretaria da escola Aurora pede um sistema da escola. O analista marca dentro da fronteira matrícula, notas e frequência. Merenda e ônibus ficam de fora; o censo municipal entra como dado recebido. A prefeitura continua dona do itinerário do ônibus.",
+      "jobBridge": "Na próxima demanda, escreva em duas colunas o que o sistema cobre e o que só troca informação com ele, antes de estimar prazo.",
+      "check": "Por que o ônibus escolar fica no ambiente, e não dentro da fronteira do sistema de matrícula da Aurora?",
+      "quiz": {
+        "prompt": "A prefeitura cuida do ônibus; a escola Aurora registra matrícula, notas e frequência. Onde fica o transporte neste recorte?",
+        "correct": "Fora da fronteira do sistema escolar, no ambiente com o qual ele pode trocar dados",
+        "wrong": [
+          "Dentro do mesmo sistema, porque ambos atendem alunos",
+          "Como um valor cru da planilha de notas da Aurora",
+          "Como o passo interno de lançar a frequência da turma"
+        ],
+        "explain": "A fronteira delimita o objeto de análise. Transporte é outro sistema no ambiente; pode haver troca da lista de alunos, mas controle e responsabilidade são outros."
+      }
+    },
+    "foundations-system-types-open-systems": {
+      "summary": "Sistema aberto, na teoria de sistemas usada em SI, é o que troca informação, material ou outros fluxos com o ambiente através da fronteira. Organizações e sistemas de informação quase sempre são abertos: recebem pedidos, normas e insumos e devolvem serviços, relatórios e efeitos no mercado. Ignorar essas trocas faz o desenho interno parecer estável enquanto o ambiente já mudou.",
+      "learn": [
+        "Citar pelo menos uma entrada e uma saída que atravessam a fronteira",
+        "Mostrar como uma mudança no ambiente altera o funcionamento interno",
+        "Distinguir o que o sistema controla do que ele só recebe de fora"
+      ],
+      "example": "A cooperativa Rota 12 recebe GPS dos ônibus, reclamações no aplicativo e a tabela de horários da prefeitura; devolve localização ao passageiro e relatório de pontualidade ao município. Quando a prefeitura muda o itinerário, a escala da garagem precisa se redesenhar no mesmo dia.",
+      "jobBridge": "Liste as fontes externas que alimentam o sistema do seu próximo ticket e o que o sistema devolve a cada uma delas.",
+      "check": "Por que a Rota 12 não consegue planejar a escala olhando só o que acontece dentro da garagem?",
+      "quiz": {
+        "prompt": "A prefeitura altera o itinerário da linha 12 e o aplicativo dos passageiros passa a cobrar outro ponto. O que isso mostra sobre o sistema da cooperativa?",
+        "correct": "Ele recebe entradas do ambiente e precisa reagir a essa troca pela fronteira",
+        "wrong": [
+          "Ele opera isolado e só depende da oficina interna",
+          "A mudança externa fica fora de qualquer efeito na escala",
+          "Só o motor do ônibus importa para o planejamento da linha"
+        ],
+        "explain": "Sistema aberto interage com o ambiente. Itinerário e demanda de passageiros entram pela fronteira e forçam ajuste na operação da cooperativa."
+      }
+    },
+    "foundations-system-types-closed-systems": {
+      "summary": "Em SI e na teoria de sistemas organizacional, sistema fechado é o que tem pouca ou nenhuma troca com o ambiente: opera com o que já está dentro da fronteira. Na física, o termo costuma descrever outra coisa — um sistema que pode trocar energia e ainda assim não troca matéria. Aqui o contraste útil é prático: um sistema isolado de clientes, fornecedores e reguladores envelhece porque deixa de receber sinal externo. Quase nenhum sistema de informação real é totalmente fechado; o grau de fechamento, porém, muda o risco.",
+      "learn": [
+        "Identificar um sistema que quase não recebe entrada nem devolve saída ao ambiente",
+        "Explicar o risco de decidir só com o estado interno, sem sinal de fora",
+        "Contrastar, em uma frase, o uso de fechado em SI com o uso em termodinâmica"
+      ],
+      "example": "O laboratório de metrologia da fundição Lastro processa ensaios numa ilha: só o chefe interno libera a ordem, o resultado volta para o mesmo chefe e nenhum cliente, fornecedor ou sistema da qualidade consulta o andamento. Quando a norma externa muda, a ilha segue o roteiro antigo até alguém de fora forçar a troca.",
+      "jobBridge": "Se o sistema que você for analisar quase não fala com o ambiente, anote quem está fora e qual sinal externo hoje não entra.",
+      "check": "Por que a ilha de metrologia da Lastro reage tarde a uma norma nova?",
+      "quiz": {
+        "prompt": "O laboratório só aceita ordem do chefe interno e ninguém de fora vê o resultado. Qual é o traço principal desse arranjo em SI?",
+        "correct": "Pouca troca com o ambiente além da fronteira da ilha",
+        "wrong": [
+          "Troca contínua de pedidos com clientes e fornecedores",
+          "Abertura total ao mercado e aos órgãos reguladores",
+          "Um fluxo de vendas aberto ao público no chão de fábrica"
+        ],
+        "explain": "Em SI, fechado descreve isolamento relativo do ambiente. A ilha guarda entrada e saída no circuito interno; a norma externa não chega a tempo. Em termodinâmica, fechado trata de matéria e energia, outro recorte."
+      }
+    },
+    "foundations-system-types-sociotechnical-systems": {
+      "summary": "Sistema sociotécnico reconhece que o resultado depende da interação entre pessoas e tecnologia no trabalho. Instalar um equipamento sem mudar papel, treino e rotina gera fila, contorno e retrabalho. Em SI, sucesso inclui o operador conseguir executar o processo real com aquela ferramenta, além do software funcionar no laboratório.",
+      "learn": [
+        "Nomear a parte social e a parte técnica que precisam andar juntas",
+        "Apontar um fracasso em que a tecnologia funcionava e o trabalho travou",
+        "Propor um ajuste de rotina ou de papel, além de mudança de tela"
+      ],
+      "example": "O cartório da Rua das Palmeiras instalou totens de senha. A ficha sai, mas o escrevente continua chamando por nome no grito porque ninguém combinou quem atende a fila prioritária. O hardware está no ar e o atendimento piorou na porta.",
+      "jobBridge": "Depois de um rollout, observe vinte minutos o posto real e anote onde a pessoa contorna a ferramenta; esse contorno é evidência sociotécnica.",
+      "check": "Por que o totem de senha do cartório da Rua das Palmeiras não resolveu a fila?",
+      "quiz": {
+        "prompt": "O totem do cartório imprime senha, mas o escrevente ainda chama no grito. Qual diagnóstico descreve o trabalho real?",
+        "correct": "A tecnologia entrou sem ajuste de papel, regra e rotina das pessoas",
+        "wrong": [
+          "O problema está só no modelo de processador do totem",
+          "Basta trocar a cor da senha impressa na ficha",
+          "A fila é um número solto, sem relação com o atendimento"
+        ],
+        "explain": "O recorte sociotécnico olha o encaixe entre trabalho humano e tecnologia. Senha sem regra de atendimento deixa a parte social no hábito antigo."
+      }
+    },
+    "foundations-system-types-transaction-processing-systems": {
+      "summary": "Sistema de processamento de transações (TPS) registra o evento operacional no momento em que ele ocorre: venda, pagamento, entrada de estoque, ponto do funcionário. Ele precisa ser rápido, confiável e fiel ao fato — quantidade, horário, quem fez. Relatórios gerenciais e análises vêm depois; o TPS é a fonte que alimenta o restante da cadeia.",
+      "learn": [
+        "Reconhecer um evento operacional que precisa ficar registrado na hora",
+        "Listar os campos mínimos de uma transação fiel ao que aconteceu",
+        "Distinguir o registro da operação do relatório que o gerente lê depois"
+      ],
+      "example": "Na farmácia Bem-Estar, cada venda no caixa grava SKU, quantidade, horário, operador e forma de pagamento. Se o caixa deixar o lançamento para o fim do expediente, o estoque de dipirona fecha errado à noite e a reposição sai atrasada.",
+      "jobBridge": "No próximo evento operacional, confira se ele gera registro imediato com identidade, quantidade e momento; sem isso, o restante da cadeia parte de um fato incompleto.",
+      "check": "Por que a Bem-Estar precisa gravar a venda no instante do caixa, e não só no fechamento do dia?",
+      "quiz": {
+        "prompt": "O caixa da Bem-Estar registra na hora SKU, quantidade e pagamento de cada venda. Qual papel esse registro cumpre?",
+        "correct": "Capturar o evento operacional no momento em que ele ocorre",
+        "wrong": [
+          "Simular cenários de preço para a diretoria da rede",
+          "Montar o painel semanal de margem por categoria",
+          "Integrar compras, folha e contabilidade numa suíte única"
+        ],
+        "explain": "TPS captura a transação no momento do evento. Painel gerencial, simulação e suíte integrada cumprem outros papéis e dependem desse registro fiel."
+      }
+    },
+    "foundations-system-types-management-information-systems": {
+      "summary": "Sistema de informação gerencial (MIS) transforma registros operacionais em informação periódica para coordenar, controlar e decidir no dia a dia da gestão. Ele responde perguntas recorrentes: o que vendeu, o que atrasou, onde o custo passou do combinado. O MIS organiza o que já aconteceu para o gerente agir; o registro da transação continua sendo outro sistema.",
+      "learn": [
+        "Formular uma pergunta gerencial recorrente que o relatório precisa responder",
+        "Ligar o número do painel às transações que o originaram",
+        "Usar o relatório para uma ação de coordenação ou controle, além do arquivo"
+      ],
+      "example": "Toda segunda, a rede de óticas Foco Claro recebe vendas por loja, ticket médio e itens parados. A gerente da unidade Centro vê que armações infantis pararam e redistribui o estoque para a loja do shopping antes do fim de semana.",
+      "jobBridge": "Peça o relatório que o gestor já usa e escreva a decisão semanal que ele deveria disparar. Se o relatório não dispara nenhuma ação, ele ainda não cumpre o papel de MIS.",
+      "check": "Que decisão a gerente da Foco Claro toma a partir do relatório de segunda-feira?",
+      "quiz": {
+        "prompt": "Toda segunda a gerente recebe vendas por loja e itens parados, e redistribui estoque. Qual papel esse relatório cumpre?",
+        "correct": "Apoiar controle e decisão gerencial com informação periódica do que já ocorreu",
+        "wrong": [
+          "Registrar cada venda no instante em que o caixa fecha o cupom",
+          "Simular o efeito de um desconto que ainda não foi aplicado",
+          "Operar a catraca física da porta da loja Centro"
+        ],
+        "explain": "MIS entrega informação regular para gestão. O caixa registra a transação; o relatório de segunda resume o ocorrido para coordenar estoque e resultado."
+      }
+    },
+    "foundations-system-types-decision-support-systems": {
+      "summary": "Sistema de apoio à decisão (DSS) ajuda a enfrentar um problema pouco estruturado: comparar cenários, testar hipóteses e ver consequências antes de escolher. O MIS resume o que já ocorreu; o DSS trabalha com modelos, simulações e perguntas do tipo e se. A decisão continua com a pessoa; o sistema ilumina alternativas e o critério de cada uma.",
+      "learn": [
+        "Formular uma pergunta de cenário que um relatório fixo não responde",
+        "Comparar pelo menos duas alternativas com critério explícito",
+        "Deixar claro que o sistema apoia a escolha e a pessoa decide"
+      ],
+      "example": "A diretora da cooperativa de leite Vale do Campo precisa decidir se abre uma rota noturna. O sistema cruza custo de diesel, volume estimado e atraso atual, e mostra dois cenários: rota noturna com 8% a mais de custo, ou manter o horário e perder 12% do volume. Ela escolhe depois de ver os dois.",
+      "jobBridge": "Na próxima decisão com trade-off, escreva as alternativas e o critério (custo, prazo, risco) e use a ferramenta só para comparar esses cenários.",
+      "check": "Por que o relatório semanal de volume de leite não basta para a Vale do Campo decidir a rota noturna?",
+      "quiz": {
+        "prompt": "A diretora compara o custo da rota noturna com a perda de volume no horário atual. O que ela está usando para escolher?",
+        "correct": "Uma comparação de cenários que apoia uma escolha pouco estruturada",
+        "wrong": [
+          "O registro de cada coleta no momento em que o caminhão chega",
+          "O cadastro físico dos tanques da cooperativa",
+          "Um relatório fixo que só lista o volume da semana passada"
+        ],
+        "explain": "DSS entra quando a decisão exige simular alternativas. O relatório do passado informa o volume já coletado; ele não testa o cenário da rota noturna."
+      }
+    },
+    "foundations-system-types-enterprise-systems": {
+      "summary": "Sistema empresarial integra processos de várias áreas numa plataforma comum: pedido, estoque, produção, finanças e pessoas passam a compartilhar o mesmo fato. O ganho é acabar com cadastros paralelos e atrasos entre departamentos. O custo é a dependência: uma regra errada no núcleo se espalha pela empresa inteira.",
+      "learn": [
+        "Mostrar um fato que nasce numa área e precisa valer em outra sem redigitação",
+        "Identificar o cadastro que várias áreas consultam como fonte comum",
+        "Apontar o risco de manter planilhas paralelas fora da plataforma integrada"
+      ],
+      "example": "Na metalúrgica Sulferro, o vendedor fecha um pedido de 200 eixos. O mesmo registro baixa o estoque, reserva capacidade na usinagem e gera o título a receber. Antes, vendas, planejamento e financeiro digitavam o pedido de novo em três planilhas e o prazo divergia.",
+      "jobBridge": "Rastreie um pedido real da origem até o financeiro e marque cada ponto em que alguém redigita o mesmo fato.",
+      "check": "O que muda na Sulferro quando o pedido de 200 eixos deixa de ser redigitado em três planilhas?",
+      "quiz": {
+        "prompt": "Um pedido de 200 eixos baixa estoque, reserva usinagem e gera título a receber a partir do mesmo registro. Que arranjo isso descreve?",
+        "correct": "Uma plataforma que integra processos de várias áreas da empresa",
+        "wrong": [
+          "Só o caixa que registra a venda no balcão da metalúrgica",
+          "Um termostato isolado da sala de servidores",
+          "A planilha local de um único setor de vendas"
+        ],
+        "explain": "Sistema empresarial atravessa departamentos com um fato compartilhado. O caixa ou a planilha setorial cobrem só um recorte e obrigam redigitação."
+      }
+    },
+    "foundations-information-system-components-hardware": {
+      "summary": "Hardware é a parte física do sistema de informação: computadores, leitores, impressoras, servidores, sensores e o cabeamento no ponto de uso. Sem o dispositivo certo no posto, software e dado não chegam à operação. Em SI, analisar hardware é perguntar se a capacidade, a disponibilidade e o local do equipamento sustentam o processo.",
+      "learn": [
+        "Identificar o equipamento físico sem o qual o processo para no posto",
+        "Distinguir falha de dispositivo de falha de programa ou de procedimento",
+        "Relacionar o hardware ao local onde a pessoa realmente opera"
+      ],
+      "example": "Na portaria do condomínio Alameda, a catraca usa leitor biométrico. O software de acesso está no ar e o cadastro de moradores está íntegro, mas o leitor deixa de reconhecer digitais molhadas na chuva. A fila cresce na calçada enquanto o servidor responde.",
+      "jobBridge": "No próximo incidente de sistema fora, cheque primeiro se o dispositivo no posto (leitor, impressora, coletor) está operando antes de abrir o código.",
+      "check": "Por que o acesso da Alameda parou na chuva mesmo com o software de controle no ar?",
+      "quiz": {
+        "prompt": "O controle de acesso responde, o cadastro está correto, mas o leitor da catraca falha na chuva. Onde está o gargalo?",
+        "correct": "No equipamento físico do ponto de entrada do condomínio",
+        "wrong": [
+          "Na regra de quem pode cadastrar um morador novo",
+          "No processo da assembleia anual do condomínio",
+          "No significado gerencial do relatório de visitas"
+        ],
+        "explain": "Hardware é o componente físico. Cadastro e software podem estar certos enquanto o leitor no posto impede a operação."
+      }
+    },
+    "foundations-information-system-components-software": {
+      "summary": "Software é o conjunto de programas e instruções que faz o hardware executar o trabalho do sistema de informação. Inclui aplicativo, sistema operacional e, no sentido amplo de SI, as especificações que dizem o que o programa deve fazer. Uma falha de software aparece mesmo com máquina ligada e dado correto: a regra de negócio deixa de rodar como o processo precisa.",
+      "learn": [
+        "Apontar a instrução ou o programa que deveria executar o passo do processo",
+        "Separar defeito de programa de defeito de equipamento no mesmo posto",
+        "Descrever o que o usuário tenta fazer quando o aplicativo falha"
+      ],
+      "example": "No laboratório Vista, o técnico confirma o exame no tablet. A tela gira e volta ao formulário vazio; o aparelho liga, a rede responde e o pedido do paciente está certo. O botão confirmar deixa de gravar o resultado e o laudo fica parado.",
+      "jobBridge": "Reproduza o passo exato do usuário (tela, botão, mensagem) antes de culpar rede ou cadastro; software falha no comportamento do programa.",
+      "check": "O que o técnico do Vista observa que aponta falha do programa, com o tablet ligado e o pedido correto?",
+      "quiz": {
+        "prompt": "Tablet liga, rede responde, pedido do paciente está correto, mas confirmar deixa de gravar o exame. Qual componente falhou?",
+        "correct": "O programa que deveria executar a confirmação do exame",
+        "wrong": [
+          "O cadastro do paciente, que está completo no pedido",
+          "O leitor biométrico da portaria do prédio",
+          "A política de quem aprova o laudo na chefia"
+        ],
+        "explain": "Software instrui a execução. Hardware e dado estavam disponíveis; o comportamento do aplicativo quebrou no passo de gravar o resultado."
+      }
+    },
+    "foundations-information-system-components-data": {
+      "summary": "Como componente do sistema de informação, dados são o ativo que hardware, software, pessoas e procedimentos criam, guardam e usam: cadastros, transações, históricos e documentos. Nesta aula o ponto é o acervo que o SI precisa manter com qualidade, acesso e responsabilidade. Dado desatualizado ou duplicado faz o sistema inteiro produzir contrato, relatório ou decisão errada mesmo com boa tecnologia. Na pirâmide DIKW, dado é o fato bruto; aqui, dados são o componente persistente do SI.",
+      "learn": [
+        "Nomear o conjunto de registros que o sistema precisa manter para o processo funcionar",
+        "Apontar um cadastro operacional sem o qual as outras peças do SI não servem",
+        "Checar se o registro está completo, atual e no lugar que o processo consulta"
+      ],
+      "example": "A locadora Via Norte só emite contrato se a ficha do veículo tiver placa, chassi, seguro e quilometragem atual. A frota está no pátio e o sistema abre, mas o carro 17 está com quilometragem de três meses atrás; o contrato sairia com um número velho.",
+      "jobBridge": "Escolha um cadastro crítico do próximo ticket e confira se os campos que o processo usa estão preenchidos e atualizados.",
+      "check": "Por que a Via Norte não deve emitir o contrato do carro 17 só porque o sistema abriu?",
+      "quiz": {
+        "prompt": "O contrato da Via Norte depende de placa, chassi, seguro e quilometragem atualizados do veículo. O que esse conjunto representa no SI?",
+        "correct": "O ativo de registros que o sistema guarda e o processo consulta",
+        "wrong": [
+          "Apenas o processador do computador do balcão da locadora",
+          "Só o programa que imprime o contrato na impressora",
+          "A habilidade do atendente de negociar o preço da diária"
+        ],
+        "explain": "Como componente, dados são o conteúdo persistente do SI. Hardware e software processam esse ativo; sem o registro fiel da frota, o contrato mente. Isso é o acervo do sistema, distinto do fato bruto isolado da pirâmide DIKW."
+      }
+    },
+    "foundations-information-system-components-networks": {
+      "summary": "Rede é o componente que liga computadores, dispositivos e sistemas para trocar dados. Em SI, a rede faz o pedido da filial chegar ao estoque da matriz e o pagamento do caixa chegar ao banco. Falha de rede aparece como sistema fora do ar mesmo quando o servidor e o software da outra ponta estão bem.",
+      "learn": [
+        "Identificar as pontas que precisam conversar para o processo completar",
+        "Distinguir queda de conexão de erro de programa no posto local",
+        "Dizer qual troca de dados para quando o enlace cai"
+      ],
+      "example": "A filial da papelaria Traço & Cia no centro perde o enlace com a matriz no pico do almoço. O PDV local abre e o operador entra na tela, mas o preço e o estoque central deixam de responder. A venda trava com o caixa ligado e o programa visível.",
+      "jobBridge": "No próximo chamado de sistema fora do ar, teste se o posto alcança o serviço remoto antes de reinstalar o aplicativo local.",
+      "check": "Por que o PDV da filial da Traço & Cia abre e mesmo assim a venda não conclui no almoço?",
+      "quiz": {
+        "prompt": "O caixa da filial liga, o programa abre, mas preço e estoque da matriz deixam de responder após queda do enlace. O que falhou?",
+        "correct": "A ligação que leva os dados entre a filial e a matriz",
+        "wrong": [
+          "O cadastro local do operador do caixa da filial",
+          "A regra de desconto definida pela diretoria",
+          "O monitor físico do caixa, que permanece aceso"
+        ],
+        "explain": "Rede é o componente de comunicação. O posto local funciona; a troca de dados com a outra ponta é que parou."
+      }
+    },
+    "foundations-information-system-components-people": {
+      "summary": "Pessoas, como componente do SI, são quem usa, opera, analisa e é dono do processo: usuários, operadores, analistas e responsáveis pelo resultado. O sistema só produz valor quando essas pessoas sabem o papel, o momento e o critério de cada ação. Ignorar o componente humano transforma um sistema tecnicamente correto em retrabalho e dado sujo.",
+      "learn": [
+        "Nomear quem usa, quem opera, quem analisa e quem é dono do processo",
+        "Apontar um erro que nasce de papel indefinido, e não de código",
+        "Dizer o que cada papel precisa saber para o fluxo fechar nas exceções"
+      ],
+      "example": "No setor de devoluções da loja Norte, a operadora lança o estorno, a analista confere o motivo e o dono do processo, o supervisor, deveria aprovar acima de R$ 200. Como ninguém deixou claro que a aprovação era dele, a operadora devolveu R$ 350 sozinha e o caixa fechou com diferença.",
+      "jobBridge": "No próximo fluxo, escreva os quatro papéis (usuário, operador, analista, dono) e quem decide nas exceções.",
+      "check": "Por que o estorno de R$ 350 saiu sem o supervisor na loja Norte?",
+      "quiz": {
+        "prompt": "A operadora estornou R$ 350 sozinha porque ninguém definiu quem aprova a exceção. Qual componente do SI falhou?",
+        "correct": "Os papéis das pessoas que operam o fluxo e são donas do processo",
+        "wrong": [
+          "O modelo do monitor do caixa da loja Norte",
+          "A versão do sistema operacional do PDV",
+          "A bitola do cabo de rede que liga a loja"
+        ],
+        "explain": "Pessoas em SI são usuários, operadores, analistas e donos do processo. O estorno dependia de um papel humano indefinido; o equipamento estava em ordem."
+      }
+    },
+    "foundations-information-system-components-procedures": {
+      "summary": "Procedimento é a instrução de como executar uma ou mais atividades do processo: a ordem dos passos, o que fazer em cada um, quem faz e o que registrar. O processo descreve o fluxo de ponta a ponta; o procedimento descreve o jeito padronizado de cumprir um trecho. Sem procedimento, cada operador inventa um atalho e o sistema recebe dado inconsistente.",
+      "learn": [
+        "Escrever os passos de um trecho do processo na ordem em que devem ocorrer",
+        "Incluir o que registrar e o que fazer se algo sair do esperado",
+        "Comparar o jeito real do operador com o passo documentado"
+      ],
+      "example": "Na abertura do caixa do cinema Estrela, o procedimento pede: contar o fundo, lançar o valor no PDV, conferir o comprovante e só então liberar o primeiro ingresso. No sábado, o operador pulou a contagem e o turno fechou R$ 40 a menos.",
+      "jobBridge": "Pegue um trecho crítico do processo e escreva o procedimento em passos numerados, incluindo o que fazer quando o caixa não fecha.",
+      "check": "Qual passo o operador do cinema Estrela pulou, e por que isso gerou a diferença de R$ 40?",
+      "quiz": {
+        "prompt": "O operador liberou ingressos sem contar o fundo do caixa. O que faltou seguir na abertura do turno?",
+        "correct": "A sequência documentada de passos da abertura do caixa",
+        "wrong": [
+          "A política de quem pode ver o faturamento anual da rede",
+          "O cadastro dos filmes em cartaz naquela semana",
+          "A decisão de abrir uma nova sala no shopping"
+        ],
+        "explain": "Procedimento instrui como executar a atividade. O processo de venda existia; faltou o jeito padronizado de abrir o caixa, começando pela contagem do fundo."
+      }
+    },
+    "foundations-information-system-components-governance": {
+      "summary": "Governança de SI é o conjunto de regras, papéis e decisões sobre quem pode criar, alterar, acessar e descartar informação e tecnologia. Ela define responsabilidade: quem autoriza uma mudança de preço, quem audita o log, quem responde se o dado vazar. Sem governança, cada área altera o sistema no improviso e ninguém sabe qual versão é a oficial.",
+      "learn": [
+        "Nomear quem autoriza uma mudança crítica no sistema ou no dado",
+        "Apontar a regra de acesso ou de retenção que hoje está implícita",
+        "Dizer quem responde se a regra de alteração for quebrada"
+      ],
+      "example": "Na rede de clínicas Prisma, qualquer recepcionista alterava o valor da consulta particular na tabela. Depois de dois preços diferentes no mesmo dia, a diretoria definiu: só o financeiro muda a tabela, a alteração fica no log por cinco anos e a recepção só consulta.",
+      "jobBridge": "Escolha um dado ou uma permissão sensível e escreva quem pode alterar, quem aprova e por quanto tempo o registro precisa ficar disponível.",
+      "check": "O que a Prisma passou a controlar quando tirou da recepção a alteração do preço da consulta?",
+      "quiz": {
+        "prompt": "Depois de dois preços diferentes no mesmo dia, só o financeiro pode mudar a tabela e a alteração fica registrada. O que isso estabelece na Prisma?",
+        "correct": "Quem decide, quem altera o preço e como a mudança fica rastreável",
+        "wrong": [
+          "O modelo do computador usado na recepção da clínica",
+          "O cabo que liga a clínica Prisma à internet",
+          "O passo de imprimir o comprovante do paciente"
+        ],
+        "explain": "Governança distribui autoridade e responsabilidade sobre o SI. O preço passou a ter dono, regra de alteração e rastro, em vez de improviso na recepção."
+      }
+    }
+  }
+}

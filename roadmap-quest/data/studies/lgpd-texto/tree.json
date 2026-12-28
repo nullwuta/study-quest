@@ -1,0 +1,94 @@
+{
+  "slug": "lgpd-texto",
+  "title": "LGPD — texto da lei",
+  "sourceKind": "local",
+  "sections": [
+    {
+      "id": "lgpd-texto-dados-pessoais",
+      "title": "Dados pessoais",
+      "unlockedByDefault": true,
+      "topics": [
+        {
+          "id": "lgpd-texto-dados-base",
+          "title": "O que a lei protege",
+          "children": [
+            {
+              "id": "lgpd-texto-dados-pessoais-dados-base-dado-pessoal",
+              "title": "Dado pessoal"
+            },
+            {
+              "id": "lgpd-texto-dados-pessoais-dados-base-dado-sensivel",
+              "title": "Dado pessoal sensível"
+            },
+            {
+              "id": "lgpd-texto-dados-pessoais-dados-base-titular",
+              "title": "Titular"
+            },
+            {
+              "id": "lgpd-texto-dados-pessoais-dados-base-tratamento",
+              "title": "Tratamento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lgpd-texto-bases-direitos",
+      "title": "Bases e direitos",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "lgpd-texto-bases-base",
+          "title": "Quando o tratamento cabe",
+          "children": [
+            {
+              "id": "lgpd-texto-bases-direitos-bases-base-base-legal",
+              "title": "Base legal"
+            },
+            {
+              "id": "lgpd-texto-bases-direitos-bases-base-consentimento",
+              "title": "Consentimento"
+            },
+            {
+              "id": "lgpd-texto-bases-direitos-bases-base-direitos-titular",
+              "title": "Direitos do titular"
+            },
+            {
+              "id": "lgpd-texto-bases-direitos-bases-base-controlador-operador",
+              "title": "Controlador e operador"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lgpd-texto-deveres",
+      "title": "Deveres",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "lgpd-texto-deveres-base",
+          "title": "Cuidado e resposta",
+          "children": [
+            {
+              "id": "lgpd-texto-deveres-deveres-base-anpd",
+              "title": "ANPD"
+            },
+            {
+              "id": "lgpd-texto-deveres-deveres-base-incidente",
+              "title": "Incidente de segurança"
+            },
+            {
+              "id": "lgpd-texto-deveres-deveres-base-relatorio-impacto",
+              "title": "Relatório de impacto"
+            },
+            {
+              "id": "lgpd-texto-deveres-deveres-base-necessidade",
+              "title": "Necessidade"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

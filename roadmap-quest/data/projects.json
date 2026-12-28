@@ -1,0 +1,3616 @@
+{
+  "version": 6,
+  "xpPass": 120,
+  "passRatio": 1,
+  "note": "v6: caso novo por seção; campo sem dica de gabarito; gabarito oculto.",
+  "projects": [
+    {
+      "id": "proj-foundations",
+      "afterSectionId": "foundations",
+      "title": "Mapa do sistema no balcão",
+      "eyebrow": "Mini-projeto · Foundations",
+      "scenario": "Na oficina Roda Clara, o cliente deixa a moto, o mecânico anota o defeito num caderno e a peça só sai do estoque quando alguém lembra de baixar. Na sexta a fila cresce, duas motos saem sem recibo e o dono não sabe qual serviço mais voltou com reclamação.",
+      "goal": "Monte o mapa do atendimento. O cenário traz o caso. Os campos pedem a leitura. Sem código.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto — o site só valida.",
+      "fields": [
+        {
+          "id": "inputs",
+          "label": "O que entra no atendimento",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "processes",
+          "label": "O que a oficina faz com o que entra",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "outputs",
+          "label": "O que sai para o cliente ou para o dono",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "feedback",
+          "label": "O que deveria voltar e corrigir o próximo atendimento",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "boundary",
+          "label": "Limite do sistema",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "loja-cliente",
+              "label": "Balcão, oficina e caderno ficam no recorte; cliente e fornecedor de peça ficam no entorno"
+            },
+            {
+              "value": "tudo",
+              "label": "A rua inteira e a prefeitura entram no mesmo recorte do atendimento"
+            },
+            {
+              "value": "so-app",
+              "label": "Só a tela do sistema entra; pessoas e caderno ficam de fora"
+            }
+          ]
+        },
+        {
+          "id": "data_ex",
+          "label": "Um registro ainda sem pergunta",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "info_ex",
+          "label": "Um recorte que já responde uma pergunta",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "knowledge_ex",
+          "label": "Uma decisão que usa esse recorte",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "inputs": {
+          "anyOf": [
+            [
+              "cliente",
+              "moto",
+              "defeito",
+              "pedido"
+            ],
+            [
+              "peca",
+              "peça",
+              "estoque"
+            ],
+            [
+              "reclamacao",
+              "reclamação"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "processes": {
+          "anyOf": [
+            [
+              "anotar",
+              "registrar",
+              "caderno"
+            ],
+            [
+              "baixar",
+              "estoque",
+              "peca",
+              "peça"
+            ],
+            [
+              "entregar",
+              "recibo"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "outputs": {
+          "anyOf": [
+            [
+              "moto",
+              "servico",
+              "serviço"
+            ],
+            [
+              "recibo"
+            ],
+            [
+              "reclamacao",
+              "reclamação",
+              "relatorio",
+              "relatório"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "feedback": {
+          "anyOf": [
+            [
+              "reclamacao",
+              "reclamação",
+              "voltou"
+            ],
+            [
+              "fila",
+              "atraso"
+            ],
+            [
+              "estoque",
+              "faltou",
+              "peca",
+              "peça"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "boundary": {
+          "equals": "loja-cliente"
+        },
+        "data_ex": {
+          "anyOf": [
+            [
+              "caderno",
+              "anotacao",
+              "anotação",
+              "defeito",
+              "hora",
+              "numero",
+              "número"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "info_ex": {
+          "anyOf": [
+            [
+              "sexta",
+              "fila",
+              "recibo",
+              "servico",
+              "serviço",
+              "reclam"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "knowledge_ex": {
+          "anyOf": [
+            [
+              "baixar",
+              "recibo",
+              "estoque",
+              "reclam",
+              "reforcar",
+              "reforçar",
+              "mudar"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Data",
+        "Information",
+        "Knowledge",
+        "Systems",
+        "Processes",
+        "Feedback",
+        "Boundaries",
+        "Open Systems",
+        "Closed Systems",
+        "Sociotechnical Systems"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — DIKW pyramid",
+          "url": "https://en.wikipedia.org/wiki/DIKW_pyramid"
+        },
+        {
+          "title": "Wikipedia — Information",
+          "url": "https://en.wikipedia.org/wiki/Information"
+        },
+        {
+          "title": "Role of information systems (open textbook)",
+          "url": "https://ecampusontario.pressbooks.pub/informationsystemscdn/chapter/1-4-the-role-of-information-systems/"
+        },
+        {
+          "title": "Wikipedia — Knowledge",
+          "url": "https://en.wikipedia.org/wiki/Knowledge"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-grok",
+      "afterSectionId": "grok-bridge",
+      "title": "Brief do agent (sem código)",
+      "eyebrow": "Mini-projeto · Grok Build",
+      "scenario": "A coordenadora da clínica Horizonte diz: “o painel da manhã está confuso”. Ainda não há lista do que a recepção precisa ver, nem critério de pronto. Você vai pedir ajuda ao agent.",
+      "goal": "Feche o pedido antes de qualquer exploração. Sem código.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: brief preenchido. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "objetivo",
+          "label": "O que precisa mudar",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "contexto",
+          "label": "Quem usa e onde trava",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "restricoes",
+          "label": "O que não pode ser ignorado",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "aceite",
+          "label": "Como a recepção confere que melhorou",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "fora",
+          "label": "O que fica para depois",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "proximo_passo",
+          "label": "Primeiro passo com o agent",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "mini",
+              "label": "Pedir ao agent para listar o que o painel mostra hoje e o que a recepção procura"
+            },
+            {
+              "value": "rewrite",
+              "label": "Pedir a reescrita do painel inteiro a partir da frase da coordenadora"
+            },
+            {
+              "value": "ignore",
+              "label": "Pedir código novo antes de dizer quem usa o painel"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "objetivo": {
+          "anyOf": [
+            [
+              "painel",
+              "manha",
+              "manhã",
+              "recepcao",
+              "recepção",
+              "claro",
+              "confus"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "contexto": {
+          "anyOf": [
+            [
+              "recepcao",
+              "recepção",
+              "coorden"
+            ],
+            [
+              "painel",
+              "manha",
+              "manhã",
+              "confus"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "restricoes": {
+          "anyOf": [
+            [
+              "codigo",
+              "código",
+              "criterio",
+              "critério",
+              "pronto",
+              "lista"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "aceite": {
+          "anyOf": [
+            [
+              "recepcao",
+              "recepção",
+              "encontrar",
+              "painel",
+              "criterio",
+              "critério"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "fora": {
+          "anyOf": [
+            [
+              "codigo",
+              "código",
+              "reescrever",
+              "painel inteiro",
+              "app",
+              "sistema"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "proximo_passo": {
+          "equals": "mini"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Introduction",
+        "Setting Up",
+        "First task",
+        "Requirements prompt",
+        "Test → feedback → iterate"
+      ],
+      "relatedReads": [
+        {
+          "title": "learn.grok.com — What is Grok Build",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/what-is-grok-build"
+        },
+        {
+          "title": "learn.grok.com — Open a codebase you know in Grok Build",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/open-a-codebase-you-know-in-grok-build"
+        },
+        {
+          "title": "learn.grok.com — Find the work an agent can do for you",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/decide-where-an-agent-fits-your-work/find-the-work-an-agent-can-do-for-you"
+        },
+        {
+          "title": "learn.grok.com — Give the agent what it needs to do good work",
+          "url": "https://learn.grok.com/learn/course/getting-started-with-grok-build/get-work-done-with-an-agent/give-the-agent-what-it-needs-to-do-good-work"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-org",
+      "afterSectionId": "organizational-context",
+      "title": "Quem mexe no quê",
+      "eyebrow": "Mini-projeto · Organizational Context",
+      "scenario": "Na transportadora Vale Norte, o motorista quer sair cedo, o conferente quer rever cada volume e o cliente cobra atraso. O dono ainda não escolheu o que medir nesta semana.",
+      "goal": "Separe quem é afetado, onde o fluxo trava e o que medir.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "stakeholders",
+          "label": "Quem entra nesta decisão",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "processo",
+          "label": "Fluxo que concentra o atrito",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "dor",
+          "label": "O que se perde se o atrito continuar",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "metrica",
+          "label": "Como saber se a semana melhorou",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "prioridade",
+          "label": "Prioridade correta",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "erro-fila",
+              "label": "Reduzir volume conferido errado e atraso na saída"
+            },
+            {
+              "value": "likes",
+              "label": "Aumentar publicação da marca nas redes"
+            },
+            {
+              "value": "rewrite",
+              "label": "Trocar o sistema antes de mapear a saída da carga"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "stakeholders": {
+          "anyOf": [
+            [
+              "dono"
+            ],
+            [
+              "motorista"
+            ],
+            [
+              "conferente",
+              "cliente"
+            ]
+          ],
+          "minGroups": 3
+        },
+        "processo": {
+          "anyOf": [
+            [
+              "saida",
+              "saída",
+              "carga",
+              "confer",
+              "volume",
+              "expedicao",
+              "expedição"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "dor": {
+          "anyOf": [
+            [
+              "atraso",
+              "erro",
+              "volume",
+              "cliente",
+              "fila"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "metrica": {
+          "anyOf": [
+            [
+              "atraso",
+              "erro",
+              "tempo",
+              "saida",
+              "saída",
+              "volume"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "prioridade": {
+          "equals": "erro-fila"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Organizational Structures",
+        "Business Functions",
+        "Business Processes",
+        "Value Chains",
+        "Stakeholders",
+        "Organizational Culture",
+        "Competitive Strategy",
+        "Process Mapping",
+        "Workflow Analysis",
+        "Process Modeling"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Organizational structure",
+          "url": "https://en.wikipedia.org/wiki/Organizational_structure"
+        },
+        {
+          "title": "Wikipedia — Functional organization",
+          "url": "https://en.wikipedia.org/wiki/Functional_organization"
+        },
+        {
+          "title": "Wikipedia — Business process",
+          "url": "https://en.wikipedia.org/wiki/Business_process"
+        },
+        {
+          "title": "Wikipedia — Value chain",
+          "url": "https://en.wikipedia.org/wiki/Value_chain"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-data",
+      "afterSectionId": "data-management",
+      "title": "Do caderno ao modelo",
+      "eyebrow": "Mini-projeto · Data Management",
+      "scenario": "A livraria Página Viva anota em caderno: Ana levou dois exemplares de um título às 10h; Rui levou o mesmo título às 11h; Ana voltou às 16h para trocar um exemplar. O caixa mistura nome, título e quantidade na mesma linha.",
+      "goal": "Separe o que precisa de identidade própria. Sem SQL completo.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: modelo nos campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "entities",
+          "label": "Entidades",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "keys",
+          "label": "Chaves",
+          "hint": "Responda a partir do cenário.",
+          "type": "pairs",
+          "placeholder": ""
+        },
+        {
+          "id": "pedido_fk",
+          "label": "Pedido → cliente",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "cliente_id",
+              "label": "Ligar a venda ao cadastro da pessoa por um identificador"
+            },
+            {
+              "value": "nome_texto",
+              "label": "Repetir o nome em texto livre em cada venda"
+            },
+            {
+              "value": "mesa_so",
+              "label": "Usar só o horário da venda como ligação"
+            }
+          ]
+        },
+        {
+          "id": "itens",
+          "label": "Itens do pedido",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "item",
+              "label": "Cada título da venda numa linha própria, com quantidade"
+            },
+            {
+              "value": "coluna",
+              "label": "Guardar todos os títulos numa única coluna de texto"
+            },
+            {
+              "value": "duas",
+              "label": "Abrir uma venda nova para cada título, sempre"
+            }
+          ]
+        },
+        {
+          "id": "qualidade",
+          "label": "Risco de qualidade",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "entities": {
+          "anyOf": [
+            [
+              "cliente",
+              "pessoa"
+            ],
+            [
+              "titulo",
+              "título",
+              "livro",
+              "exemplar"
+            ],
+            [
+              "venda",
+              "pedido"
+            ],
+            [
+              "item",
+              "itens",
+              "quantidade"
+            ]
+          ],
+          "minGroups": 3
+        },
+        "keys": {
+          "pairGroups": [
+            {
+              "keyAny": [
+                "cliente",
+                "pessoa"
+              ],
+              "valAny": [
+                "id",
+                "cliente_id"
+              ]
+            },
+            {
+              "keyAny": [
+                "titulo",
+                "título",
+                "livro"
+              ],
+              "valAny": [
+                "id",
+                "titulo_id",
+                "isbn"
+              ]
+            },
+            {
+              "keyAny": [
+                "venda",
+                "pedido"
+              ],
+              "valAny": [
+                "id",
+                "venda_id",
+                "numero",
+                "número"
+              ]
+            }
+          ],
+          "minPairs": 2
+        },
+        "pedido_fk": {
+          "equals": "cliente_id"
+        },
+        "itens": {
+          "equals": "item"
+        },
+        "qualidade": {
+          "anyOf": [
+            [
+              "duplic",
+              "integridade",
+              "texto livre",
+              "inconsist",
+              "anomalia",
+              "integrity"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Data Types",
+        "Data Models",
+        "Metadata",
+        "Data Quality",
+        "Data Lifecycle",
+        "Data Ownership",
+        "Master Data",
+        "Relational Databases",
+        "Tables and Relationships",
+        "Keys and Constraints"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Data type",
+          "url": "https://en.wikipedia.org/wiki/Data_type"
+        },
+        {
+          "title": "Wikipedia — Data model",
+          "url": "https://en.wikipedia.org/wiki/Data_model"
+        },
+        {
+          "title": "Wikipedia — Data modeling",
+          "url": "https://en.wikipedia.org/wiki/Data_modeling"
+        },
+        {
+          "title": "Wikipedia — Metadata",
+          "url": "https://en.wikipedia.org/wiki/Metadata"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-analysis",
+      "afterSectionId": "systems-analysis",
+      "title": "Requisitos do pedido digital",
+      "eyebrow": "Mini-projeto · Systems Analysis",
+      "scenario": "Na clínica Horizonte, a recepção diz: “marco o retorno no papel e a enfermagem só descobre quando o paciente já está na sala”. Ainda não há entrevista com a enfermagem.",
+      "goal": "Transforme o relato em requisitos conferíveis. Não desenhe a tela.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: requisitos estruturados. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "func",
+          "label": "Requisitos funcionais",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "nfr",
+          "label": "Não-funcionais",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "fora",
+          "label": "Fora de escopo",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "aceite",
+          "label": "Aceite",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "proximo",
+          "label": "Próximo artefato",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "modelo",
+              "label": "Conferir o relato com a enfermagem antes de desenhar"
+            },
+            {
+              "value": "codigo",
+              "label": "Começar a tela inteira com o relato da recepção"
+            },
+            {
+              "value": "ignorar",
+              "label": "Copiar o fluxo de outra clínica sem nova conversa"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "func": {
+          "anyOf": [
+            [
+              "retorno",
+              "marcar",
+              "registrar"
+            ],
+            [
+              "enfermagem",
+              "sala",
+              "papel"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "nfr": {
+          "anyOf": [
+            [
+              "claro",
+              "rapido",
+              "rápido",
+              "simples",
+              "confiavel",
+              "confiável",
+              "tempo"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "fora": {
+          "anyOf": [
+            [
+              "tela",
+              "aplicativo",
+              "pagamento",
+              "desenho",
+              "codigo",
+              "código"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "aceite": {
+          "anyOf": [
+            [
+              "enfermagem",
+              "retorno",
+              "sala",
+              "status",
+              "papel"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "proximo": {
+          "equals": "modelo"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Scope Definition",
+        "Feasibility Analysis",
+        "Root Cause Analysis",
+        "Context Diagrams",
+        "Data Flow Diagrams",
+        "Use Case Modeling",
+        "Gap Analysis",
+        "Functional Requirements",
+        "Nonfunctional Requirements",
+        "Constraints"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Scope (project management)",
+          "url": "https://en.wikipedia.org/wiki/Scope_(project_management)"
+        },
+        {
+          "title": "Wikipedia — Feasibility study",
+          "url": "https://en.wikipedia.org/wiki/Feasibility_study"
+        },
+        {
+          "title": "Wikipedia — Root-cause analysis",
+          "url": "https://en.wikipedia.org/wiki/Root-cause_analysis"
+        },
+        {
+          "title": "Wikipedia — System context diagram",
+          "url": "https://en.wikipedia.org/wiki/System_context_diagram"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-design",
+      "afterSectionId": "system-design",
+      "title": "Desenho lógico do balcão",
+      "eyebrow": "Mini-projeto · System Design",
+      "scenario": "Escopo fechado: a recepção registra a chegada, a enfermagem vê a fila e o caixa confirma o atendimento. Delivery e aplicativo do paciente ficaram de fora.",
+      "goal": "Desenhe papéis, partes e o ponto em que o fluxo pode se perder.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: desenho nos campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "atores",
+          "label": "Atores",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "componentes",
+          "label": "Componentes",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "fluxo",
+          "label": "Fluxo",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "falha",
+          "label": "Falha crítica",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "pedido-sumir",
+              "label": "A chegada é registrada e a enfermagem não vê o paciente na fila"
+            },
+            {
+              "value": "delivery",
+              "label": "O aplicativo do paciente atrasa o aviso de delivery"
+            },
+            {
+              "value": "rede",
+              "label": "A página da clínica perde alcance nas redes"
+            }
+          ]
+        },
+        {
+          "id": "mitigacao",
+          "label": "Mitigação",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "atores": {
+          "anyOf": [
+            [
+              "recepcao",
+              "recepção",
+              "balcao",
+              "balcão"
+            ],
+            [
+              "enfermagem",
+              "posto"
+            ],
+            [
+              "caixa"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "componentes": {
+          "anyOf": [
+            [
+              "registro",
+              "chegada",
+              "cadastro"
+            ],
+            [
+              "fila",
+              "status"
+            ],
+            [
+              "caixa",
+              "atendimento",
+              "confirm"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "fluxo": {
+          "anyOf": [
+            [
+              "registrar",
+              "chegada",
+              "recepcao",
+              "recepção"
+            ],
+            [
+              "fila",
+              "enfermagem",
+              "ver"
+            ],
+            [
+              "caixa",
+              "confirm",
+              "atendimento"
+            ]
+          ],
+          "minGroups": 3
+        },
+        "falha": {
+          "equals": "pedido-sumir"
+        },
+        "mitigacao": {
+          "anyOf": [
+            [
+              "status",
+              "fila",
+              "confirm",
+              "registro",
+              "aviso"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Modularity",
+        "Abstraction",
+        "Cohesion",
+        "Coupling",
+        "Scalability",
+        "Reliability",
+        "Maintainability",
+        "Client Server",
+        "Layered Architecture",
+        "Service-Oriented Architecture"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Modularity",
+          "url": "https://en.wikipedia.org/wiki/Modularity"
+        },
+        {
+          "title": "Wikipedia — Abstraction (computer science)",
+          "url": "https://en.wikipedia.org/wiki/Abstraction_(computer_science)"
+        },
+        {
+          "title": "Wikipedia — Cohesion (computer science)",
+          "url": "https://en.wikipedia.org/wiki/Cohesion_(computer_science)"
+        },
+        {
+          "title": "Wikipedia — Coupling (computer programming)",
+          "url": "https://en.wikipedia.org/wiki/Coupling_(computer_programming)"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-software",
+      "afterSectionId": "software-development",
+      "title": "Incremento pronto pra testar",
+      "eyebrow": "Mini-projeto · Software Development",
+      "scenario": "A primeira fatia combinada é registrar a chegada e mostrar o status na fila. O gerente pede, na mesma semana, pagamento online, aplicativo e relatório anual.",
+      "goal": "Feche a fatia, o teste e o que fica de fora.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: plano do incremento. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "incremento",
+          "label": "Incremento",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "fora",
+          "label": "Fora desta fatia",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "teste",
+          "label": "Teste",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "pronto",
+          "label": "Definição de pronto",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "negociacao",
+          "label": "Resposta ao gerente",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "fatia",
+              "label": "Entregar a fatia combinada e registrar o restante para depois"
+            },
+            {
+              "value": "tudo",
+              "label": "Prometer pagamento, aplicativo e relatório no mesmo prazo"
+            },
+            {
+              "value": "sumir",
+              "label": "Pausar a fatia até o sistema completo existir"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "incremento": {
+          "anyOf": [
+            [
+              "chegada",
+              "registrar",
+              "status",
+              "fila"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "fora": {
+          "anyOf": [
+            [
+              "pagamento",
+              "aplicativo",
+              "relatorio",
+              "relatório",
+              "online"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "teste": {
+          "anyOf": [
+            [
+              "chegada",
+              "status",
+              "fila",
+              "registrar"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "pronto": {
+          "anyOf": [
+            [
+              "teste",
+              "revis",
+              "aceite",
+              "fila",
+              "status"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "negociacao": {
+          "equals": "fatia"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Planning",
+        "Analysis",
+        "Design",
+        "Implementation",
+        "Testing",
+        "Deployment",
+        "Maintenance",
+        "Version Control",
+        "Code Reviews",
+        "Continuous Integration"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Project planning",
+          "url": "https://en.wikipedia.org/wiki/Project_planning"
+        },
+        {
+          "title": "Wikipedia — Systems analysis",
+          "url": "https://en.wikipedia.org/wiki/Systems_analysis"
+        },
+        {
+          "title": "Wikipedia — Software design",
+          "url": "https://en.wikipedia.org/wiki/Software_design"
+        },
+        {
+          "title": "Wikipedia — Software construction",
+          "url": "https://en.wikipedia.org/wiki/Software_construction"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-infra",
+      "afterSectionId": "infrastructure",
+      "title": "Onde roda o pedido",
+      "eyebrow": "Mini-projeto · Infrastructure",
+      "scenario": "A recepção usa o sistema no balcão e a enfermagem no posto. No pico da manhã a rede da clínica cai por alguns minutos e o registro da chegada para.",
+      "goal": "Diga onde o serviço precisa continuar e o que observar no pico.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: decisões de infra. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "onde",
+          "label": "Onde roda",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "risco",
+          "label": "Risco no rush",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "mitigacao",
+          "label": "Mitigação",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "monitor",
+          "label": "Monitorar",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "prio",
+          "label": "Prioridade de infra",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "disponibilidade",
+              "label": "Manter o registro da chegada durante o pico"
+            },
+            {
+              "value": "k8s",
+              "label": "Montar várias regiões antes de tratar a queda da manhã"
+            },
+            {
+              "value": "ignore",
+              "label": "Deixar a rede como está e seguir no papel sem plano"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "onde": {
+          "anyOf": [
+            [
+              "nuvem",
+              "cloud",
+              "local",
+              "servidor",
+              "host",
+              "vps",
+              "web"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "risco": {
+          "anyOf": [
+            [
+              "rede",
+              "internet",
+              "queda",
+              "offline",
+              "latencia",
+              "latência",
+              "pico",
+              "latency"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "mitigacao": {
+          "anyOf": [
+            [
+              "offline",
+              "retry",
+              "fila",
+              "cache",
+              "backup",
+              "fallback",
+              "backlog",
+              "fila de trabalho",
+              "caching",
+              "copia",
+              "cópia",
+              "restore"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "monitor": {
+          "anyOf": [
+            [
+              "erro",
+              "latencia",
+              "latência",
+              "uptime",
+              "pedido",
+              "log",
+              "alerta",
+              "latency",
+              "logging",
+              "logs",
+              "trilha"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "prio": {
+          "equals": "disponibilidade"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Operating Systems",
+        "Servers",
+        "Virtual Machines",
+        "Containers",
+        "Storage Systems",
+        "Cloud Platforms",
+        "Edge Computing",
+        "Network Models",
+        "Routing",
+        "Switching"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Operating system",
+          "url": "https://en.wikipedia.org/wiki/Operating_system"
+        },
+        {
+          "title": "Wikipedia — Server (computing)",
+          "url": "https://en.wikipedia.org/wiki/Server_(computing)"
+        },
+        {
+          "title": "Wikipedia — Virtual machine",
+          "url": "https://en.wikipedia.org/wiki/Virtual_machine"
+        },
+        {
+          "title": "Wikipedia — OS-level virtualization",
+          "url": "https://en.wikipedia.org/wiki/OS-level_virtualization"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-security",
+      "afterSectionId": "security-and-privacy",
+      "title": "Acesso e dado do cliente",
+      "eyebrow": "Mini-projeto · Security and Privacy",
+      "scenario": "O cadastro agora guarda nome, telefone e motivo da consulta. A coordenação quer uma senha única para a recepção inteira, para ninguém atrasar o login.",
+      "goal": "Separe o dado a proteger e o acesso mínimo.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: controles. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "dados",
+          "label": "Dados sensíveis",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "controles",
+          "label": "Controles",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "riscos",
+          "label": "Riscos se compartilhar senha",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "resposta",
+          "label": "Resposta ao dono",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "conta-individual",
+              "label": "Conta por pessoa, com perfil, mesmo que o login do primeiro dia seja mais lento"
+            },
+            {
+              "value": "compartilhar",
+              "label": "Manter a senha única da recepção para ganhar tempo"
+            },
+            {
+              "value": "desligar",
+              "label": "Tirar o login e deixar o cadastro aberto no balcão"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "dados": {
+          "anyOf": [
+            [
+              "telefone",
+              "nome",
+              "motivo",
+              "consulta",
+              "pessoal",
+              "saude",
+              "saúde"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "controles": {
+          "anyOf": [
+            [
+              "usuario",
+              "usuário",
+              "perfil",
+              "senha",
+              "acesso",
+              "conta",
+              "permiss"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "riscos": {
+          "anyOf": [
+            [
+              "vazamento",
+              "rastre",
+              "culpa",
+              "auditoria",
+              "abuso",
+              "cadastro"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "resposta": {
+          "equals": "conta-individual"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Identity Management",
+        "Access Control",
+        "Encryption",
+        "Security Awareness",
+        "Threat Identification",
+        "Vulnerability Assessment",
+        "Risk Analysis"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Confidentiality",
+          "url": "https://en.wikipedia.org/wiki/Confidentiality"
+        },
+        {
+          "title": "Wikipedia — Data integrity",
+          "url": "https://en.wikipedia.org/wiki/Data_integrity"
+        },
+        {
+          "title": "Wikipedia — Availability",
+          "url": "https://en.wikipedia.org/wiki/Availability"
+        },
+        {
+          "title": "Wikipedia — Identity and access management",
+          "url": "https://en.wikipedia.org/wiki/Identity_and_access_management"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-enterprise",
+      "afterSectionId": "enterprise-systems",
+      "title": "Integrar ou não o estoque",
+      "eyebrow": "Mini-projeto · Enterprise Systems",
+      "scenario": "O fornecedor oferece ligar o estoque da farmácia ao pedido da clínica ainda esta semana. O cadastro de item da clínica e o do fornecedor não usam o mesmo código.",
+      "goal": "Decida se a integração entra agora e sob qual condição.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: decisão estruturada. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "beneficio",
+          "label": "Benefício",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "risco",
+          "label": "Risco/acoplamento",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "prereq",
+          "label": "Pré-requisito",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "decisao",
+          "label": "Decisão agora",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "piloto",
+              "label": "Começar por um piloto pequeno, com critério de sucesso, antes de ligar tudo"
+            },
+            {
+              "value": "full",
+              "label": "Ligar o estoque inteiro esta semana, sem alinhar os códigos"
+            },
+            {
+              "value": "nunca",
+              "label": "Recusar qualquer integração, mesmo depois dos códigos alinhados"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "beneficio": {
+          "anyOf": [
+            [
+              "estoque",
+              "farmacia",
+              "farmácia",
+              "pedido",
+              "falta",
+              "tempo"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "risco": {
+          "anyOf": [
+            [
+              "codigo",
+              "código",
+              "depend",
+              "acopl",
+              "falha",
+              "fornecedor"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "prereq": {
+          "anyOf": [
+            [
+              "codigo",
+              "código",
+              "cadastro",
+              "alinhar",
+              "piloto",
+              "dado"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "decisao": {
+          "equals": "piloto"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Enterprise Resource Planning",
+        "Customer Relationship Management",
+        "Supply Chain Management",
+        "Human Resource Systems",
+        "Content Management Systems",
+        "Collaboration Platforms",
+        "Service Management Systems",
+        "Business Architecture",
+        "Data Architecture",
+        "Application Architecture"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Enterprise resource planning",
+          "url": "https://en.wikipedia.org/wiki/Enterprise_resource_planning"
+        },
+        {
+          "title": "Wikipedia — Customer relationship management",
+          "url": "https://en.wikipedia.org/wiki/Customer_relationship_management"
+        },
+        {
+          "title": "Wikipedia — Supply chain management",
+          "url": "https://en.wikipedia.org/wiki/Supply_chain_management"
+        },
+        {
+          "title": "Wikipedia — Human resource management system",
+          "url": "https://en.wikipedia.org/wiki/Human_resource_management_system"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-analytics",
+      "afterSectionId": "analytics-and-decision-support",
+      "title": "Pergunta que o dono precisa",
+      "eyebrow": "Mini-projeto · Analytics",
+      "scenario": "A coordenação pergunta quais horários da segunda concentram falta na coleta. Hoje a resposta está espalhada em planilhas com nomes diferentes para o mesmo exame.",
+      "goal": "Feche a pergunta, o dado necessário e a decisão que ela permite.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: desenho analítico mínimo. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "pergunta",
+          "label": "Pergunta analítica",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "dados",
+          "label": "Dados necessários",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "indicador",
+          "label": "Indicador",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "decisao",
+          "label": "Decisão",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "armadilha",
+          "label": "Armadilha",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "vaidade",
+              "label": "Publicar um painel grande sem ligar o número a uma decisão da coleta"
+            },
+            {
+              "value": "acao",
+              "label": "Ligar o indicador à escala e ao material da segunda"
+            },
+            {
+              "value": "tudo",
+              "label": "Montar dezenas de gráficos antes de nomear a pergunta"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "pergunta": {
+          "anyOf": [
+            [
+              "falta",
+              "segunda",
+              "horario",
+              "horário",
+              "coleta"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "dados": {
+          "anyOf": [
+            [
+              "horario",
+              "horário",
+              "falta",
+              "exame",
+              "segunda",
+              "planilha"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "indicador": {
+          "anyOf": [
+            [
+              "falta",
+              "horario",
+              "horário",
+              "quantidade",
+              "qtd",
+              "concentra"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "decisao": {
+          "anyOf": [
+            [
+              "escala",
+              "material",
+              "horario",
+              "horário",
+              "coleta",
+              "segunda"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "armadilha": {
+          "equals": "vaidade"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Reporting",
+        "Dashboards",
+        "Key Performance Indicators",
+        "Data Visualization",
+        "OLAP",
+        "Self-Service Analytics",
+        "Performance Monitoring",
+        "Decision Models",
+        "Scenario Analysis",
+        "Forecasting"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Report",
+          "url": "https://en.wikipedia.org/wiki/Report"
+        },
+        {
+          "title": "Wikipedia — Dashboard (computing)",
+          "url": "https://en.wikipedia.org/wiki/Dashboard_(computing)"
+        },
+        {
+          "title": "Wikipedia — Performance indicator",
+          "url": "https://en.wikipedia.org/wiki/Performance_indicator"
+        },
+        {
+          "title": "Wikipedia — Data and information visualization",
+          "url": "https://en.wikipedia.org/wiki/Data_and_information_visualization"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-project",
+      "afterSectionId": "project-and-service-management",
+      "title": "Plano da semana",
+      "eyebrow": "Mini-projeto · Project and Service",
+      "scenario": "Há cinco dias para estabilizar a fila da coleta. No terceiro dia a coordenação quer incluir o relatório anual no mesmo prazo.",
+      "goal": "Monte o plano curto e a resposta à mudança de escopo.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: plano. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "objetivo",
+          "label": "Objetivo da semana",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "tarefas",
+          "label": "Tarefas",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "risco",
+          "label": "Risco",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "comms",
+          "label": "Comunicação",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "escopo",
+          "label": "Se o gerente mudar escopo",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "negociar",
+              "label": "Combinar o que entra, o que sai e o efeito no prazo"
+            },
+            {
+              "value": "aceitar",
+              "label": "Aceitar o relatório e manter o prazo sem avisar o efeito"
+            },
+            {
+              "value": "parar",
+              "label": "Interromper a fila da coleta no mesmo dia"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "objetivo": {
+          "anyOf": [
+            [
+              "fila",
+              "coleta",
+              "estavel",
+              "estável",
+              "cinco",
+              "prazo"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "tarefas": {
+          "anyOf": [
+            [
+              "fila",
+              "coleta",
+              "teste",
+              "status",
+              "estabil"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "risco": {
+          "anyOf": [
+            [
+              "escopo",
+              "relatorio",
+              "relatório",
+              "prazo",
+              "coorden"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "comms": {
+          "anyOf": [
+            [
+              "diario",
+              "diário",
+              "check",
+              "alinhar",
+              "coorden",
+              "prazo"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "escopo": {
+          "equals": "negociar"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Project Scope",
+        "Work Breakdown Structures",
+        "Scheduling",
+        "Budgeting",
+        "Risk Management",
+        "Stakeholder Management",
+        "Project Evaluation",
+        "Scrum",
+        "Kanban",
+        "Iteration Planning"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Scope (project management)",
+          "url": "https://en.wikipedia.org/wiki/Scope_(project_management)"
+        },
+        {
+          "title": "Wikipedia — Work Breakdown Structures",
+          "url": "https://en.wikipedia.org/wiki/Work_breakdown_structure"
+        },
+        {
+          "title": "Wikipedia — Schedule (project management)",
+          "url": "https://en.wikipedia.org/wiki/Schedule_(project_management)"
+        },
+        {
+          "title": "Wikipedia — Project cost management",
+          "url": "https://en.wikipedia.org/wiki/Project_cost_management"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-ops",
+      "afterSectionId": "implementation-and-operations",
+      "title": "Subir sem derrubar o rush",
+      "eyebrow": "Mini-projeto · Implementation and Operations",
+      "scenario": "A troca do sistema da coleta está marcada para o sábado de maior movimento. Se falhar, a recepção volta ao papel, mas ninguém combinou quem autoriza essa volta.",
+      "goal": "Feche janela, checagem, volta atrás e quem responde.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: plano operacional. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "janela",
+          "label": "Janela",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "check",
+          "label": "Checklist",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "rollback",
+          "label": "Rollback",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "suporte",
+          "label": "Suporte",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "horario",
+          "label": "Horário",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "fora-pico",
+              "label": "Subir fora do pico, com volta atrás combinada"
+            },
+            {
+              "value": "rush",
+              "label": "Subir no meio do sábado de maior movimento para testar de verdade"
+            },
+            {
+              "value": "sem-plano",
+              "label": "Subir sem checagem e decidir a volta só se a fila parar"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "janela": {
+          "anyOf": [
+            [
+              "sabado",
+              "sábado",
+              "pico",
+              "fora",
+              "movimento",
+              "manha",
+              "manhã"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "check": {
+          "anyOf": [
+            [
+              "backup",
+              "teste",
+              "checklist",
+              "papel",
+              "treino"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "rollback": {
+          "anyOf": [
+            [
+              "voltar",
+              "papel",
+              "anterior",
+              "desfazer",
+              "backup"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "suporte": {
+          "anyOf": [
+            [
+              "recepcao",
+              "recepção",
+              "coorden",
+              "autoriz",
+              "plantao",
+              "plantão",
+              "equipe"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "horario": {
+          "equals": "fora-pico"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Solution Configuration",
+        "Data Migration",
+        "User Acceptance Testing",
+        "Deployment Planning",
+        "Cutover Strategies",
+        "User Training",
+        "Adoption Support",
+        "Monitoring",
+        "Capacity Planning",
+        "Backup and Recovery"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Commercial off-the-shelf",
+          "url": "https://en.wikipedia.org/wiki/Commercial_off-the-shelf"
+        },
+        {
+          "title": "Wikipedia — Data migration",
+          "url": "https://en.wikipedia.org/wiki/Data_migration"
+        },
+        {
+          "title": "Wikipedia — Acceptance testing",
+          "url": "https://en.wikipedia.org/wiki/Acceptance_testing"
+        },
+        {
+          "title": "Wikipedia — Software deployment — Deployment activities",
+          "url": "https://en.wikipedia.org/wiki/Software_deployment#Deployment_activities"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-governance",
+      "afterSectionId": "governance-and-strategy",
+      "title": "Governança mínima",
+      "eyebrow": "Mini-projeto · Governance",
+      "scenario": "O sistema da clínica cresceu. A direção quer liberar o cadastro completo para todo mundo do plantão, para o atendimento não parar quando alguém falta.",
+      "goal": "Separe quem decide, o controle mínimo e o risco dessa liberação.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: governança mínima. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "papel_dono",
+          "label": "Papel do dono",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "objetivo",
+              "label": "Definir o objetivo do plantão e aceitar o risco que sobrar"
+            },
+            {
+              "value": "root",
+              "label": "Entrar com a senha ampla e alterar o cadastro direto"
+            },
+            {
+              "value": "nada",
+              "label": "Deixar o acesso do plantão sem decisão da direção"
+            }
+          ]
+        },
+        {
+          "id": "controles",
+          "label": "Controles",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "riscos",
+          "label": "Riscos se liberar tudo",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "metricas",
+          "label": "Métricas",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "objetivo_negocio",
+          "label": "Objetivo de negócio",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "papel_dono": {
+          "equals": "objetivo"
+        },
+        "controles": {
+          "anyOf": [
+            [
+              "acesso",
+              "perfil",
+              "permiss",
+              "conta"
+            ],
+            [
+              "backup",
+              "log",
+              "auditoria"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "riscos": {
+          "anyOf": [
+            [
+              "vazamento",
+              "cadastro",
+              "acesso",
+              "plantao",
+              "plantão"
+            ],
+            [
+              "alterar",
+              "apagar",
+              "perda"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "metricas": {
+          "anyOf": [
+            [
+              "falta",
+              "plantao",
+              "plantão",
+              "atendimento",
+              "acesso",
+              "tempo"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "objetivo_negocio": {
+          "anyOf": [
+            [
+              "atendimento",
+              "plantao",
+              "plantão",
+              "falta",
+              "cadastro",
+              "cuidado"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Decision Rights",
+        "Policy Management",
+        "Control Frameworks",
+        "Performance Oversight",
+        "Portfolio Management",
+        "Vendor Management",
+        "Assurance",
+        "Strategic Alignment",
+        "Digital Transformation",
+        "Technology Roadmaps"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Responsibility assignment matrix",
+          "url": "https://en.wikipedia.org/wiki/Responsibility_assignment_matrix"
+        },
+        {
+          "title": "Wikipedia — Policy",
+          "url": "https://en.wikipedia.org/wiki/Policy"
+        },
+        {
+          "title": "Wikipedia — Internal control",
+          "url": "https://en.wikipedia.org/wiki/Internal_control"
+        },
+        {
+          "title": "Wikipedia — Corporate governance of information technology",
+          "url": "https://en.wikipedia.org/wiki/Corporate_governance_of_information_technology"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-advanced",
+      "afterSectionId": "advanced-topics",
+      "title": "Próximo passo com IA no ciclo",
+      "eyebrow": "Mini-projeto · Advanced Topics",
+      "scenario": "A equipe quer usar o agent para acelerar o relatório de faltas. O texto gerado às vezes inventa um número que a planilha não tem.",
+      "goal": "Escolha onde a ajuda entra e o que continua com a pessoa.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: caso de uso delimitado. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "caso",
+          "label": "Caso de uso",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "humano",
+          "label": "Humano decide",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "risco",
+          "label": "Risco",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "sucesso",
+          "label": "Sucesso",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "postura",
+          "label": "Postura correta",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "verificar",
+              "label": "Gerar o rascunho, conferir o número na planilha e só então usar"
+            },
+            {
+              "value": "cego",
+              "label": "Colar o texto gerado no relatório sem conferir"
+            },
+            {
+              "value": "proibir",
+              "label": "Proibir qualquer rascunho, mesmo com conferência"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "caso": {
+          "anyOf": [
+            [
+              "relatorio",
+              "relatório",
+              "rascunho",
+              "falta",
+              "texto"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "humano": {
+          "anyOf": [
+            [
+              "numero",
+              "número",
+              "planilha",
+              "confer",
+              "aceite",
+              "publicar"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "risco": {
+          "anyOf": [
+            [
+              "invent",
+              "numero",
+              "número",
+              "errado",
+              "planilha"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "sucesso": {
+          "anyOf": [
+            [
+              "confer",
+              "planilha",
+              "erro",
+              "tempo",
+              "retrabalho",
+              "numero",
+              "número"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "postura": {
+          "equals": "verificar"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Research Design",
+        "Case Studies",
+        "Surveys and Experiments",
+        "System Evaluation",
+        "Technology Adoption",
+        "Impact Assessment",
+        "Evidence-Based Practice",
+        "Internet of Things",
+        "Digital Twins",
+        "Blockchain Applications"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Research design",
+          "url": "https://en.wikipedia.org/wiki/Research_design"
+        },
+        {
+          "title": "Wikipedia — Case study",
+          "url": "https://en.wikipedia.org/wiki/Case_study"
+        },
+        {
+          "title": "Wikipedia — Experiment",
+          "url": "https://en.wikipedia.org/wiki/Experiment"
+        },
+        {
+          "title": "Wikipedia — Program evaluation",
+          "url": "https://en.wikipedia.org/wiki/Program_evaluation"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-cidadania-responsabilidade",
+      "afterSectionId": "cidadania-responsabilidade",
+      "title": "Caso · Cidadania e Responsabilidade Social",
+      "eyebrow": "Desafio · Cidadania e Responsabilidade Social",
+      "scenario": "Na escola Aurora, a merenda chega fria há duas semanas. Os responsáveis reclamam no grupo e ninguém registrou o pedido na secretaria. A reunião do conselho é na quinta.",
+      "goal": "Leia o caso com os conceitos da seção. O cenário não traz a solução.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. O gabarito fica oculto.",
+      "fields": [
+        {
+          "id": "conceitos",
+          "label": "Conceitos que o caso pede",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "ordem",
+          "label": "Ordem de uso",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "conceito",
+              "label": "Nomear o direito, o canal e o dever de resposta antes de qualquer atalho"
+            },
+            {
+              "value": "atalho",
+              "label": "Levar a reclamação direto ao grupo, sem registro"
+            },
+            {
+              "value": "pular",
+              "label": "Esperar a próxima falha sem usar a seção"
+            }
+          ]
+        },
+        {
+          "id": "checagem",
+          "label": "Como saber se a leitura ficou no caso",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "conceitos": {
+          "anyOf": [
+            [
+              "Cidadania",
+              "cidadania"
+            ],
+            [
+              "Democracia",
+              "democracia"
+            ],
+            [
+              "Direitos e deveres",
+              "direitos e deveres"
+            ],
+            [
+              "Participação",
+              "participação"
+            ],
+            [
+              "Direitos humanos",
+              "direitos humanos"
+            ],
+            [
+              "Dignidade",
+              "dignidade"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "ordem": {
+          "equals": "conceito"
+        },
+        "checagem": {
+          "anyOf": [
+            [
+              "caso"
+            ],
+            [
+              "criterio",
+              "critério"
+            ],
+            [
+              "efeito",
+              "resultado"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Cidadania",
+        "Democracia",
+        "Direitos e deveres",
+        "Participação",
+        "Direitos humanos",
+        "Dignidade",
+        "Igualdade e equidade",
+        "Inclusão",
+        "Ética",
+        "Responsabilidade social"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Cidadania",
+          "url": "https://pt.wikipedia.org/wiki/Cidadania"
+        },
+        {
+          "title": "Constituição Federal — art. 1º a 5º",
+          "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+        },
+        {
+          "title": "Wikipedia — Democracia",
+          "url": "https://pt.wikipedia.org/wiki/Democracia"
+        },
+        {
+          "title": "Wikipedia — Direitos fundamentais",
+          "url": "https://pt.wikipedia.org/wiki/Direitos_fundamentais"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-estudos-socioantropologicos",
+      "afterSectionId": "estudos-socioantropologicos",
+      "title": "Caso · Estudos Socioantropológicos",
+      "eyebrow": "Desafio · Estudos Socioantropológicos",
+      "scenario": "No turno da noite do hospital, a equipe nova copia o jeito da equipe antiga de pular a pausa. Quem chega depois de três meses já trata isso como regra, mesmo sem norma escrita.",
+      "goal": "Leia o caso com os conceitos da seção. O cenário não traz a solução.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. O gabarito fica oculto.",
+      "fields": [
+        {
+          "id": "conceitos",
+          "label": "Conceitos que o caso pede",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        },
+        {
+          "id": "ordem",
+          "label": "Ordem de uso",
+          "hint": "Responda a partir do cenário.",
+          "type": "choice",
+          "options": [
+            {
+              "value": "conceito",
+              "label": "Nomear o aprendizado do grupo e a regra informal antes de culpar a pessoa"
+            },
+            {
+              "value": "atalho",
+              "label": "Tratar o caso só como falha individual de quem chegou depois"
+            },
+            {
+              "value": "pular",
+              "label": "Ignorar o turno e seguir sem a seção"
+            }
+          ]
+        },
+        {
+          "id": "checagem",
+          "label": "Como saber se a leitura ficou no caso",
+          "hint": "Responda a partir do cenário.",
+          "type": "tokens",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "conceitos": {
+          "anyOf": [
+            [
+              "Sociologia",
+              "sociologia"
+            ],
+            [
+              "Antropologia",
+              "antropologia"
+            ],
+            [
+              "Indivíduo e sociedade",
+              "indivíduo e sociedade"
+            ],
+            [
+              "Socialização",
+              "socialização"
+            ],
+            [
+              "Cultura",
+              "cultura"
+            ],
+            [
+              "Etnocentrismo",
+              "etnocentrismo"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "ordem": {
+          "equals": "conceito"
+        },
+        "checagem": {
+          "anyOf": [
+            [
+              "caso"
+            ],
+            [
+              "criterio",
+              "critério"
+            ],
+            [
+              "efeito",
+              "resultado"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ],
+      "factAnchors": [
+        "Sociologia",
+        "Antropologia",
+        "Indivíduo e sociedade",
+        "Socialização",
+        "Cultura",
+        "Etnocentrismo",
+        "Relativismo cultural",
+        "Identidade",
+        "Diversidade cultural",
+        "Relações étnico-raciais"
+      ],
+      "relatedReads": [
+        {
+          "title": "Wikipedia — Sociologia",
+          "url": "https://pt.wikipedia.org/wiki/Sociologia"
+        },
+        {
+          "title": "Wikipedia — Antropologia",
+          "url": "https://pt.wikipedia.org/wiki/Antropologia"
+        },
+        {
+          "title": "Wikipedia — Sociedade",
+          "url": "https://pt.wikipedia.org/wiki/Sociedade"
+        },
+        {
+          "title": "Wikipedia — Socialização",
+          "url": "https://pt.wikipedia.org/wiki/Socializa%C3%A7%C3%A3o"
+        }
+      ],
+      "factSource": "aulas da seção"
+    },
+    {
+      "id": "proj-raciocinio-logico-proposicoes",
+      "afterSectionId": "raciocinio-logico",
+      "title": "Conferir a regra do caixa",
+      "eyebrow": "Mini-projeto · proposicoes",
+      "scenario": "A secretaria da escola Aurora libera a segunda via só quando a taxa está paga e o nome está na lista do dia. Hoje a taxa de Lia entrou e o nome dela não aparece. A atendente quer liberar mesmo assim e diz: “libera agora”.",
+      "goal": "Classifique as frases e diga se a liberação vale.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "prop",
+          "label": "Frase do caso que pode ser conferida",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "ordem",
+          "label": "Frase do caso que manda fazer algo",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "conectivo",
+          "label": "Conectivo da regra",
+          "type": "choice",
+          "options": [
+            {
+              "value": "e",
+              "label": "Taxa paga junto com o nome na lista do dia"
+            },
+            {
+              "value": "ou",
+              "label": "Taxa paga, mesmo sem o nome na lista"
+            },
+            {
+              "value": "nao",
+              "label": "A falta do nome libera a segunda via"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "vale",
+          "label": "A liberação de Rui vale?",
+          "type": "choice",
+          "options": [
+            {
+              "value": "nao",
+              "label": "A segunda via de Lia ainda não fecha a regra"
+            },
+            {
+              "value": "sim",
+              "label": "A taxa que entrou basta para liberar"
+            },
+            {
+              "value": "talvez",
+              "label": "A fila do dia substitui a lista"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        }
+      ],
+      "answer": {
+        "prop": {
+          "anyOf": [
+            [
+              "taxa",
+              "paga",
+              "entrou"
+            ],
+            [
+              "lista",
+              "nome"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "ordem": {
+          "anyOf": [
+            [
+              "libera",
+              "liberar",
+              "agora"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "conectivo": {
+          "equals": "e"
+        },
+        "vale": {
+          "equals": "nao"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-raciocinio-logico-argumentos",
+      "afterSectionId": "raciocinio-logico",
+      "title": "Separar o argumento do atraso",
+      "eyebrow": "Mini-projeto · argumentos",
+      "scenario": "O laudo do laboratório atrasou. A coordenação conclui que o equipamento falhou. A coleta saiu depois do horário e ninguém conferiu o transporte interno.",
+      "goal": "Marque premissa, conclusão e a falha do argumento.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "conclusao",
+          "label": "O que a coordenação quer sustentar",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "faltou",
+          "label": "Etapa que o caso ainda não conferiu",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "falacia",
+          "label": "Falha principal",
+          "type": "choice",
+          "options": [
+            {
+              "value": "salto",
+              "label": "A conclusão sobre o equipamento vai além do que o caso conferiu"
+            },
+            {
+              "value": "valido",
+              "label": "O atraso já confirma a falha do equipamento"
+            },
+            {
+              "value": "tabela",
+              "label": "Falta só organizar as duas frases numa tabela"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        }
+      ],
+      "answer": {
+        "conclusao": {
+          "anyOf": [
+            [
+              "equipamento",
+              "falhou",
+              "falha"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "faltou": {
+          "anyOf": [
+            [
+              "coleta"
+            ],
+            [
+              "transporte",
+              "interno",
+              "horario",
+              "horário"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "falacia": {
+          "equals": "salto"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-raciocinio-logico-quantificadores",
+      "afterSectionId": "raciocinio-logico",
+      "title": "Todo pedido e um contraexemplo",
+      "eyebrow": "Mini-projeto · quantificadores",
+      "scenario": "A farmácia Bem-Estar afirma que toda venda paga gera cupom. A auditoria separou a venda 28, paga e sem cupom. Em seguida pediu uma prova de falha, sem transformar a venda 28 em regra de todas as lojas.",
+      "goal": "Use universal, existencial e inferência na venda 28 da farmácia.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "universal",
+          "label": "O que o pedido 19 faz com o “todo”",
+          "type": "choice",
+          "options": [
+            {
+              "value": "derruba",
+              "label": "A venda 28 contradiz a afirmação de toda venda paga"
+            },
+            {
+              "value": "confirma",
+              "label": "A venda 28 confirma a afirmação da farmácia"
+            },
+            {
+              "value": "irrelevante",
+              "label": "A venda 28 não muda a afirmação da farmácia"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "existe",
+          "label": "O que a venda 28 permite afirmar",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "nao",
+          "label": "O que a venda 28 não permite afirmar",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "universal": {
+          "equals": "derruba"
+        },
+        "existe": {
+          "anyOf": [
+            [
+              "venda",
+              "cupom",
+              "28",
+              "alguma",
+              "existe",
+              "pelo menos"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "nao": {
+          "anyOf": [
+            [
+              "todas",
+              "todo",
+              "loja",
+              "lojas",
+              "regra"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-leitura-producao-textos-leitura",
+      "afterSectionId": "leitura-producao-textos",
+      "title": "Ler o recado da portaria",
+      "eyebrow": "Mini-projeto · leitura",
+      "scenario": "O mural da escola Aurora diz: a reunião com as famílias começa às 19h no pátio. No mesmo cartaz, a secretaria anotou a troca do bebedouro e o cardápio de quinta. Quem vai à reunião precisa sair de casa no horário certo.",
+      "goal": "Separe ideia principal, gênero e público.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "ideia",
+          "label": "O ponto que esse cartaz precisa entregar",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "genero",
+          "label": "Gênero do recado",
+          "type": "choice",
+          "options": [
+            {
+              "value": "aviso",
+              "label": "Comunicado com ação, lugar e horário"
+            },
+            {
+              "value": "ata",
+              "label": "Registro do que foi decidido numa reunião"
+            },
+            {
+              "value": "resenha",
+              "label": "Julgamento do cardápio com critério"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "publico",
+          "label": "Quem esse cartaz precisa alcançar",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "ideia": {
+          "anyOf": [
+            [
+              "reuniao",
+              "reunião",
+              "familias",
+              "famílias"
+            ],
+            [
+              "19",
+              "19h",
+              "patio",
+              "pátio"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "genero": {
+          "equals": "aviso"
+        },
+        "publico": {
+          "anyOf": [
+            [
+              "familia",
+              "família",
+              "familias",
+              "famílias",
+              "responsavel",
+              "responsável"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-leitura-producao-textos-producao",
+      "afterSectionId": "leitura-producao-textos",
+      "title": "Reescrever o relatório da Horizonte",
+      "eyebrow": "Mini-projeto · producao",
+      "scenario": "O rascunho da clínica junta a fila da coleta e a troca da maca. Escreve “ela atrasou” sem dizer quem. No fim, afirma que o material acabou e que há caixa lacrada sobrando.",
+      "goal": "Corrija tese, parágrafo, coesão e coerência.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "tese",
+          "label": "Uma posição que o texto pode sustentar",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "partir",
+          "label": "O que fazer com fila e elevador",
+          "type": "choice",
+          "options": [
+            {
+              "value": "partir",
+              "label": "Separar em dois parágrafos"
+            },
+            {
+              "value": "juntar",
+              "label": "Manter no mesmo bloco"
+            },
+            {
+              "value": "apagar",
+              "label": "Apagar os dois assuntos"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "coesao",
+          "label": "O ponto em que o leitor perde o referente",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "coerencia",
+          "label": "O ponto em que o texto se contradiz",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "tese": {
+          "anyOf": [
+            [
+              "fila",
+              "coleta",
+              "maca",
+              "atras"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "partir": {
+          "equals": "partir"
+        },
+        "coesao": {
+          "anyOf": [
+            [
+              "ela",
+              "pronome",
+              "referente",
+              "quem"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "coerencia": {
+          "anyOf": [
+            [
+              "material",
+              "acabou"
+            ],
+            [
+              "caixa",
+              "lacrada",
+              "sobr",
+              "contrad"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-leitura-producao-textos-textos-trabalho",
+      "afterSectionId": "leitura-producao-textos",
+      "title": "Escolher o gênero da rota 12",
+      "eyebrow": "Mini-projeto · textos-trabalho",
+      "scenario": "A coordenação pede três textos: cinco linhas fiéis à ata da coleta, um julgamento do manual novo com critério, e o registro de 18 kits recebidos e 2 sem lacre.",
+      "goal": "Ligue cada pedido ao gênero certo.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "cinco",
+          "label": "Cinco linhas fiéis à ata",
+          "type": "choice",
+          "options": [
+            {
+              "value": "resumo",
+              "label": "Texto curto que guarda o que a ata disse"
+            },
+            {
+              "value": "resenha",
+              "label": "Texto que julga a ata"
+            },
+            {
+              "value": "relatorio",
+              "label": "Texto que opina sobre a reunião"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "juizo",
+          "label": "Julgar o manual com critério",
+          "type": "choice",
+          "options": [
+            {
+              "value": "resenha",
+              "label": "Texto que avalia o manual com critério"
+            },
+            {
+              "value": "resumo",
+              "label": "Texto que só encurta o manual"
+            },
+            {
+              "value": "aviso",
+              "label": "Texto que marca horário"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "volumes",
+          "label": "Registrar 18 volumes e 2 sem canhoto",
+          "type": "choice",
+          "options": [
+            {
+              "value": "relatorio",
+              "label": "Texto que registra o que chegou e o que faltou"
+            },
+            {
+              "value": "resenha",
+              "label": "Texto que julga o fornecedor"
+            },
+            {
+              "value": "resumo",
+              "label": "Texto que resume a ata"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        }
+      ],
+      "answer": {
+        "cinco": {
+          "equals": "resumo"
+        },
+        "juizo": {
+          "equals": "resenha"
+        },
+        "volumes": {
+          "equals": "relatorio"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-lgpd-texto-dados-pessoais",
+      "afterSectionId": "lgpd-texto",
+      "title": "Classificar a planilha da Horizonte",
+      "eyebrow": "Mini-projeto · dados-pessoais",
+      "scenario": "A planilha da clínica traz o código interno 772, o telefone, o resultado do exame e o CNPJ do laboratório. Rui pede cópia do próprio registro. A recepção diz que o arquivo pertence à clínica.",
+      "goal": "Classifique dado, titular e tratamento.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "pessoal",
+          "label": "Campos que alcançam a pessoa",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "sensivel",
+          "label": "Campo que pede cuidado maior",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "titular",
+          "label": "Titular do prontuário",
+          "type": "choice",
+          "options": [
+            {
+              "value": "lia",
+              "label": "Rui, a pessoa do registro"
+            },
+            {
+              "value": "clinica",
+              "label": "A clínica, dona do arquivo"
+            },
+            {
+              "value": "recepcao",
+              "label": "A recepção que atendeu o pedido"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        }
+      ],
+      "answer": {
+        "pessoal": {
+          "anyOf": [
+            [
+              "772",
+              "codigo",
+              "código"
+            ],
+            [
+              "telefone",
+              "nome"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "sensivel": {
+          "anyOf": [
+            [
+              "exame",
+              "resultado",
+              "saude",
+              "saúde"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "titular": {
+          "equals": "lia"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-lgpd-texto-bases-direitos",
+      "afterSectionId": "lgpd-texto",
+      "title": "Base, aceite e papéis",
+      "eyebrow": "Mini-projeto · bases-direitos",
+      "scenario": "A clínica trata o registro de Rui para o atendimento. A escola Aurora marca sozinha o aceite de mensagens e condiciona a matrícula. A Nuvem Sul guarda o registro e quer usar a lista em produto próprio. Rui pede para saber com quem o registro foi compartilhado.",
+      "goal": "Aponte base, falha de consentimento, papel e direito.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "base",
+          "label": "Base do tratamento no atendimento de Rui",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "aceite",
+          "label": "O que falha no aceite da Aurora",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "papel",
+          "label": "Papel da Nuvem Sul",
+          "type": "choice",
+          "options": [
+            {
+              "value": "operador",
+              "label": "Guarda o registro e segue a instrução da clínica"
+            },
+            {
+              "value": "titular",
+              "label": "É a pessoa a quem o registro se refere"
+            },
+            {
+              "value": "anpd",
+              "label": "Fiscaliza o tratamento em nome do Estado"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        },
+        {
+          "id": "direito",
+          "label": "O que Rui está pedindo",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        }
+      ],
+      "answer": {
+        "base": {
+          "anyOf": [
+            [
+              "atendimento",
+              "cuidado",
+              "saude",
+              "saúde",
+              "tutela",
+              "registro"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "aceite": {
+          "anyOf": [
+            [
+              "marcada",
+              "matricula",
+              "matrícula",
+              "livre",
+              "condicion",
+              "mensagem"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "papel": {
+          "equals": "operador"
+        },
+        "direito": {
+          "anyOf": [
+            [
+              "compartilh",
+              "saber",
+              "acesso",
+              "quem"
+            ]
+          ],
+          "minGroups": 1
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    },
+    {
+      "id": "proj-lgpd-texto-deveres",
+      "afterSectionId": "lgpd-texto",
+      "title": "Incidente e mínimo necessário",
+      "eyebrow": "Mini-projeto · deveres",
+      "scenario": "A planilha com nome e exame foi para o grupo errado. A equipe apagou a mensagem e encerrou o assunto. A cantina pede CPF e foto para vender o lanche do dia.",
+      "goal": "Trate incidente, necessidade e autoridade.",
+      "constraints": [
+        "Responda a partir do cenário.",
+        "Use o vocabulário da seção.",
+        "Sem código."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "incidente",
+          "label": "O que ainda falta depois de apagar a mensagem",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "minimo",
+          "label": "O que a cantina está pedindo além do necessário",
+          "type": "tokens",
+          "hint": "Responda a partir do cenário.",
+          "placeholder": ""
+        },
+        {
+          "id": "anpd",
+          "label": "Papel da ANPD",
+          "type": "choice",
+          "options": [
+            {
+              "value": "autoridade",
+              "label": "Órgão que fiscaliza o cumprimento da lei"
+            },
+            {
+              "value": "suporte",
+              "label": "Equipe que conserta o sistema da recepção"
+            },
+            {
+              "value": "titular",
+              "label": "Pessoa dona do dado vazado"
+            }
+          ],
+          "hint": "Responda a partir do cenário."
+        }
+      ],
+      "answer": {
+        "incidente": {
+          "anyOf": [
+            [
+              "registrar",
+              "registro"
+            ],
+            [
+              "conter",
+              "comunicar",
+              "avaliar",
+              "incidente"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "minimo": {
+          "anyOf": [
+            [
+              "cpf"
+            ],
+            [
+              "foto"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "anpd": {
+          "equals": "autoridade"
+        }
+      },
+      "hintsOnFail": [
+        "Releia o cenário e o campo que não fechou.",
+        "A resposta precisa caber no caso, não numa definição solta."
+      ]
+    }
+  ],
+  "reviewed": true
+}

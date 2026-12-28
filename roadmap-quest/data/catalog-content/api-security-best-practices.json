@@ -1,0 +1,2802 @@
+{
+  "slug": "api-security-best-practices",
+  "title": "API Security Best Practices",
+  "type": "best-practice",
+  "order": [
+    "yYvrBJrKs1b-gyEHyt7Ob",
+    "C6J0eqzxIYLdKlo28ZRYc",
+    "SBK0hs0rux8-mqSKsqndr",
+    "2ziT0ayzmngfebQq94PES",
+    "DPDLmx-aVLDPfewdiMHuT",
+    "mcBf7BjmXsVZCAa5S4jc8",
+    "7JBV-oougmjFXkgIPhpx6",
+    "fxvDFFc8dEC4sDnSIeZAx",
+    "-_4qiPzluJDGjcvSpMi6A",
+    "fdRJXqKiarlYf2v-Fqlcq",
+    "zgsmv8Qi2V_8l-pBcCDwn",
+    "dRnLoQlAzdZdFta6oM2vT",
+    "9y-u2zM_xSTfmQ-h1xjH9",
+    "mynveG_grVKfXxCRK1ly4",
+    "S7PPL3WfUyz9TFZG2RImx",
+    "rUl35oohzpnjG5gqp8Ub9",
+    "M3-EUeZPJgFZVSisl3Vl3",
+    "N2kOrRMDdEasVaIOdPwBJ",
+    "5emeN8q_1J2Jev9PZyJmt",
+    "jZQw6szag6kqnKMJcyMn4",
+    "NpeUMIE6WHXtdLmrKsj06",
+    "6S4sP7kSkU1egOYKWOhIb",
+    "sPbwEWGMrgkyRXNKndhIg",
+    "c-K_qAC9pv8GcSXoGTJtz",
+    "MEjyUwXIEJcO76TUDGnt6",
+    "dG33P2LWb3vl-fUbpBC68",
+    "VdBbVmfQjExI0WSs_A6a4",
+    "43zou39MEAZ2uOUnImff5",
+    "D-35R8kaXn4u20zJ7Qf7i",
+    "1opNC_XCwX7Da3-GPVJ-O",
+    "Nfo_auccXqjJx8VYQoGOo",
+    "dv1lz30pSbWny_RDR2qWr",
+    "KMq_es7-52LFZTm6CYGRC",
+    "Z1l5h00cGn1wFrb8YUaI4",
+    "v_5nMiomMJ_1H-JvIEQPu",
+    "CMXBTH-WNtCbqhkV-3e_a",
+    "zawBF9V6faECF_XE9grFq",
+    "gUWPNJQggySy1LXelJlv4",
+    "13SEAfogV7cGa9rjNrxQp",
+    "DStd0pP_6tjfRmk4AYvcx",
+    "gDV5W2XEz_75jrhjY6rDO",
+    "c0D5ZxZ6QqfvS4ZinOXUC",
+    "iltiDQTdDdeIg_kFm0xLy",
+    "WdENzArXVmP0SY5TkBide",
+    "psyKbe6sem8cad4uCYT_b",
+    "BQVO3ZBEa278bCnbrQYt_",
+    "rcaI-akUoZ6wx3g3kjRlu",
+    "ewv239-PhmS0CfaSIsipK",
+    "fJFqu_Qf83uU6bDzKIisx",
+    "9lTY_u6oWnIeINnr2rHAy",
+    "roThiEYd4PmES9HBd4PoM",
+    "NmNGwBGrdPfPzpUAnfLT2",
+    "HdUBCNKET6_Clifl8FnWC",
+    "hU4GXxxS_bTckzbItQO-l",
+    "78z_CO8aLi6OZPVK_M9FN",
+    "8QZQrxfFLRiyA9Gwcv5VQ",
+    "09FVB7917BswySQlKnygg",
+    "IZR0rllc_Ww6BM6HwDlXr"
+  ],
+  "nodes": {
+    "yYvrBJrKs1b-gyEHyt7Ob": {
+      "title": "Authentication",
+      "kind": "checklist-group",
+      "summary": "“Authentication” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Authentication” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Authentication”",
+        "Nomear o risco se “Authentication” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Authentication” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Authentication” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Authentication” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Authentication” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Authentication” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Authentication”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Authentication”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "C6J0eqzxIYLdKlo28ZRYc": {
+      "title": "Avoid ‘Basic Authentication’, use standard (e.g. JWT)",
+      "kind": "checklist",
+      "summary": "“Avoid ‘Basic Authentication’, use standard (e.g. JWT)” (grupo: Authentication) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid ‘Basic Authentication’, use standard (e.g. JWT)” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid ‘Basic Authentication’, use standard (e.g. JWT)”",
+        "Nomear o risco se “Avoid ‘Basic Authentication’, use standard (e.g. JWT)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid ‘Basic Authentication’, use standard (e.g. JWT)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid ‘Basic Authentication’, use standard (e.g. JWT)” no grupo “Authentication” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Avoid ‘Basic Authentication’, use standard (e.g. JWT)”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Avoid ‘Basic Authentication’, use standard (e.g. JWT)”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Avoid ‘Basic Authentication’, use standard (e.g. JWT)” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Avoid ‘Basic Authentication’, use standard (e.g. JWT)” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Avoid ‘Basic Authentication’, use standard (e.g. JWT)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid ‘Basic Authentication’, use standard (e.g. JWT)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid ‘Basic Authentication’, use standard (e.g. JWT)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "SBK0hs0rux8-mqSKsqndr": {
+      "title": "Do not reinvent the wheel in authentication mechanisms",
+      "kind": "checklist",
+      "summary": "“Do not reinvent the wheel in authentication mechanisms” (grupo: Authentication) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Do not reinvent the wheel in authentication mechanisms” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Do not reinvent the wheel in authentication mechanisms”",
+        "Nomear o risco se “Do not reinvent the wheel in authentication mechanisms” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Do not reinvent the wheel in authentication mechanisms” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Do not reinvent the wheel in authentication mechanisms” no grupo “Authentication” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Do not reinvent the wheel in authentication mechanisms”?",
+        "options": [
+          "Marcar Done em “Do not reinvent the wheel in authentication mechanisms” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Do not reinvent the wheel in authentication mechanisms” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Do not reinvent the wheel in authentication mechanisms”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Do not reinvent the wheel in authentication mechanisms” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Do not reinvent the wheel in authentication mechanisms”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Do not reinvent the wheel in authentication mechanisms”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2ziT0ayzmngfebQq94PES": {
+      "title": "Use ‘Max Retry’ and jail features in login",
+      "kind": "checklist",
+      "summary": "“Use ‘Max Retry’ and jail features in login” (grupo: Authentication) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use ‘Max Retry’ and jail features in login” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use ‘Max Retry’ and jail features in login”",
+        "Nomear o risco se “Use ‘Max Retry’ and jail features in login” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use ‘Max Retry’ and jail features in login” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use ‘Max Retry’ and jail features in login” no grupo “Authentication” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use ‘Max Retry’ and jail features in login” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Use ‘Max Retry’ and jail features in login”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use ‘Max Retry’ and jail features in login”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Use ‘Max Retry’ and jail features in login” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use ‘Max Retry’ and jail features in login”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use ‘Max Retry’ and jail features in login”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "DPDLmx-aVLDPfewdiMHuT": {
+      "title": "Use encryption on all sensitive data",
+      "kind": "checklist",
+      "summary": "“Use encryption on all sensitive data” (grupo: Authentication) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use encryption on all sensitive data” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use encryption on all sensitive data”",
+        "Nomear o risco se “Use encryption on all sensitive data” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use encryption on all sensitive data” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use encryption on all sensitive data” no grupo “Authentication” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use encryption on all sensitive data” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use encryption on all sensitive data”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use encryption on all sensitive data”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Use encryption on all sensitive data” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use encryption on all sensitive data”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use encryption on all sensitive data”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mcBf7BjmXsVZCAa5S4jc8": {
+      "title": "Access Control",
+      "kind": "checklist-group",
+      "summary": "“Access Control” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Access Control” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Access Control”",
+        "Nomear o risco se “Access Control” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Access Control” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Access Control” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Access Control” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Access Control”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Access Control”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap api-security-best-practices, “Access Control” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Access Control”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Access Control”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "7JBV-oougmjFXkgIPhpx6": {
+      "title": "Limit requests (throttling) to avoid DDoS / brute force",
+      "kind": "checklist",
+      "summary": "“Limit requests (throttling) to avoid DDoS / brute force” (grupo: Access Control) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Limit requests (throttling) to avoid DDoS / brute force” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Limit requests (throttling) to avoid DDoS / brute force”",
+        "Nomear o risco se “Limit requests (throttling) to avoid DDoS / brute force” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Limit requests (throttling) to avoid DDoS / brute force” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Limit requests (throttling) to avoid DDoS / brute force” no grupo “Access Control” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Limit requests (throttling) to avoid DDoS / brute force” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Limit requests (throttling) to avoid DDoS / brute force” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Limit requests (throttling) to avoid DDoS / brute force” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Limit requests (throttling) to avoid DDoS / brute force”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Limit requests (throttling) to avoid DDoS / brute force”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "fxvDFFc8dEC4sDnSIeZAx": {
+      "title": "Use HTTPS on server side and secure ciphers",
+      "kind": "checklist",
+      "summary": "“Use HTTPS on server side and secure ciphers” (grupo: Access Control) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use HTTPS on server side and secure ciphers” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use HTTPS on server side and secure ciphers”",
+        "Nomear o risco se “Use HTTPS on server side and secure ciphers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use HTTPS on server side and secure ciphers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use HTTPS on server side and secure ciphers” no grupo “Access Control” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use HTTPS on server side and secure ciphers” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Use HTTPS on server side and secure ciphers” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Use HTTPS on server side and secure ciphers” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use HTTPS on server side and secure ciphers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use HTTPS on server side and secure ciphers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-_4qiPzluJDGjcvSpMi6A": {
+      "title": "Use HSTS header with SSL to avoid SSL strip attacks",
+      "kind": "checklist",
+      "summary": "“Use HSTS header with SSL to avoid SSL strip attacks” (grupo: Access Control) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use HSTS header with SSL to avoid SSL strip attacks” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use HSTS header with SSL to avoid SSL strip attacks”",
+        "Nomear o risco se “Use HSTS header with SSL to avoid SSL strip attacks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use HSTS header with SSL to avoid SSL strip attacks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use HSTS header with SSL to avoid SSL strip attacks” no grupo “Access Control” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use HSTS header with SSL to avoid SSL strip attacks”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Use HSTS header with SSL to avoid SSL strip attacks”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use HSTS header with SSL to avoid SSL strip attacks” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use HSTS header with SSL to avoid SSL strip attacks” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Use HSTS header with SSL to avoid SSL strip attacks” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use HSTS header with SSL to avoid SSL strip attacks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use HSTS header with SSL to avoid SSL strip attacks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "fdRJXqKiarlYf2v-Fqlcq": {
+      "title": "Turn off directory listings",
+      "kind": "checklist",
+      "summary": "“Turn off directory listings” (grupo: Access Control) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Turn off directory listings” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Turn off directory listings”",
+        "Nomear o risco se “Turn off directory listings” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Turn off directory listings” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Turn off directory listings” no grupo “Access Control” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Turn off directory listings”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Turn off directory listings”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Turn off directory listings” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Turn off directory listings” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Turn off directory listings” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Turn off directory listings”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Turn off directory listings”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "zgsmv8Qi2V_8l-pBcCDwn": {
+      "title": "Private APIs should only be accessible from safe-listed IPs",
+      "kind": "checklist",
+      "summary": "“Private APIs should only be accessible from safe-listed IPs” (grupo: Access Control) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Private APIs should only be accessible from safe-listed IPs” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Private APIs should only be accessible from safe-listed IPs”",
+        "Nomear o risco se “Private APIs should only be accessible from safe-listed IPs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Private APIs should only be accessible from safe-listed IPs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Private APIs should only be accessible from safe-listed IPs” no grupo “Access Control” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Private APIs should only be accessible from safe-listed IPs”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Private APIs should only be accessible from safe-listed IPs” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Private APIs should only be accessible from safe-listed IPs” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Private APIs should only be accessible from safe-listed IPs”"
+        ],
+        "answer": 2,
+        "explain": "“Private APIs should only be accessible from safe-listed IPs” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Private APIs should only be accessible from safe-listed IPs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Private APIs should only be accessible from safe-listed IPs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "dRnLoQlAzdZdFta6oM2vT": {
+      "title": "Input",
+      "kind": "checklist-group",
+      "summary": "“Input” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Input” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Input”",
+        "Nomear o risco se “Input” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Input” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Input” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Input” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Input”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Input”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Input” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Input”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Input”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9y-u2zM_xSTfmQ-h1xjH9": {
+      "title": "Limit requests (throttling) to avoid DDoS / brute force",
+      "kind": "checklist",
+      "summary": "“Limit requests (throttling) to avoid DDoS / brute force” (grupo: Input) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Limit requests (throttling) to avoid DDoS / brute force” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Limit requests (throttling) to avoid DDoS / brute force”",
+        "Nomear o risco se “Limit requests (throttling) to avoid DDoS / brute force” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Limit requests (throttling) to avoid DDoS / brute force” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Limit requests (throttling) to avoid DDoS / brute force” no grupo “Input” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Limit requests (throttling) to avoid DDoS / brute force” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Limit requests (throttling) to avoid DDoS / brute force” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Limit requests (throttling) to avoid DDoS / brute force” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Limit requests (throttling) to avoid DDoS / brute force”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Limit requests (throttling) to avoid DDoS / brute force”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mynveG_grVKfXxCRK1ly4": {
+      "title": "Use HTTPS on server side and secure ciphers",
+      "kind": "checklist",
+      "summary": "“Use HTTPS on server side and secure ciphers” (grupo: Input) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use HTTPS on server side and secure ciphers” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use HTTPS on server side and secure ciphers”",
+        "Nomear o risco se “Use HTTPS on server side and secure ciphers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use HTTPS on server side and secure ciphers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use HTTPS on server side and secure ciphers” no grupo “Input” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use HTTPS on server side and secure ciphers” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Use HTTPS on server side and secure ciphers”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use HTTPS on server side and secure ciphers”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Use HTTPS on server side and secure ciphers” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use HTTPS on server side and secure ciphers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use HTTPS on server side and secure ciphers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "S7PPL3WfUyz9TFZG2RImx": {
+      "title": "Use HSTS header with SSL to avoid SSL strip attacks",
+      "kind": "checklist",
+      "summary": "“Use HSTS header with SSL to avoid SSL strip attacks” (grupo: Input) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use HSTS header with SSL to avoid SSL strip attacks” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use HSTS header with SSL to avoid SSL strip attacks”",
+        "Nomear o risco se “Use HSTS header with SSL to avoid SSL strip attacks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use HSTS header with SSL to avoid SSL strip attacks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use HSTS header with SSL to avoid SSL strip attacks” no grupo “Input” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use HSTS header with SSL to avoid SSL strip attacks” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use HSTS header with SSL to avoid SSL strip attacks”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use HSTS header with SSL to avoid SSL strip attacks”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap api-security-best-practices, “Use HSTS header with SSL to avoid SSL strip attacks” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use HSTS header with SSL to avoid SSL strip attacks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use HSTS header with SSL to avoid SSL strip attacks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rUl35oohzpnjG5gqp8Ub9": {
+      "title": "Turn off directory listings",
+      "kind": "checklist",
+      "summary": "“Turn off directory listings” (grupo: Input) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Turn off directory listings” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Turn off directory listings”",
+        "Nomear o risco se “Turn off directory listings” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Turn off directory listings” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Turn off directory listings” no grupo “Input” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Turn off directory listings”?",
+        "options": [
+          "Marcar Done em “Turn off directory listings” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Turn off directory listings” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Turn off directory listings”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Turn off directory listings” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Turn off directory listings”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Turn off directory listings”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "M3-EUeZPJgFZVSisl3Vl3": {
+      "title": "Private APIs should only be accessible from safe-listed IPs",
+      "kind": "checklist",
+      "summary": "“Private APIs should only be accessible from safe-listed IPs” (grupo: Input) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Private APIs should only be accessible from safe-listed IPs” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Private APIs should only be accessible from safe-listed IPs”",
+        "Nomear o risco se “Private APIs should only be accessible from safe-listed IPs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Private APIs should only be accessible from safe-listed IPs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Private APIs should only be accessible from safe-listed IPs” no grupo “Input” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Private APIs should only be accessible from safe-listed IPs”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Private APIs should only be accessible from safe-listed IPs” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Private APIs should only be accessible from safe-listed IPs”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Private APIs should only be accessible from safe-listed IPs” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Private APIs should only be accessible from safe-listed IPs” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Private APIs should only be accessible from safe-listed IPs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Private APIs should only be accessible from safe-listed IPs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "N2kOrRMDdEasVaIOdPwBJ": {
+      "title": "Output",
+      "kind": "checklist-group",
+      "summary": "“Output” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Output” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Output”",
+        "Nomear o risco se “Output” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Output” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Output” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Output” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Output” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Output”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Output”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5emeN8q_1J2Jev9PZyJmt": {
+      "title": "Send X-Content-Type-Options: nosniff header",
+      "kind": "checklist",
+      "summary": "“Send X-Content-Type-Options: nosniff header” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Send X-Content-Type-Options: nosniff header” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Send X-Content-Type-Options: nosniff header”",
+        "Nomear o risco se “Send X-Content-Type-Options: nosniff header” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Send X-Content-Type-Options: nosniff header” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Send X-Content-Type-Options: nosniff header” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Send X-Content-Type-Options: nosniff header” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Send X-Content-Type-Options: nosniff header” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Send X-Content-Type-Options: nosniff header” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Send X-Content-Type-Options: nosniff header”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Send X-Content-Type-Options: nosniff header”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jZQw6szag6kqnKMJcyMn4": {
+      "title": "Send X-Frame-Options: deny header",
+      "kind": "checklist",
+      "summary": "“Send X-Frame-Options: deny header” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Send X-Frame-Options: deny header” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Send X-Frame-Options: deny header”",
+        "Nomear o risco se “Send X-Frame-Options: deny header” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Send X-Frame-Options: deny header” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Send X-Frame-Options: deny header” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Send X-Frame-Options: deny header”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Send X-Frame-Options: deny header” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Send X-Frame-Options: deny header”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Send X-Frame-Options: deny header” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Send X-Frame-Options: deny header” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Send X-Frame-Options: deny header”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Send X-Frame-Options: deny header”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NpeUMIE6WHXtdLmrKsj06": {
+      "title": "Send Content-Security-Policy: default-src 'none' header",
+      "kind": "checklist",
+      "summary": "“Send Content-Security-Policy: default-src 'none' header” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Send Content-Security-Policy: default-src 'none' header” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Send Content-Security-Policy: default-src 'none' header”",
+        "Nomear o risco se “Send Content-Security-Policy: default-src 'none' header” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Send Content-Security-Policy: default-src 'none' header” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Send Content-Security-Policy: default-src 'none' header” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Send Content-Security-Policy: default-src 'none' header”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Send Content-Security-Policy: default-src 'none' header”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Send Content-Security-Policy: default-src 'none' header” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Send Content-Security-Policy: default-src 'none' header” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Send Content-Security-Policy: default-src 'none' header” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Send Content-Security-Policy: default-src 'none' header”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Send Content-Security-Policy: default-src 'none' header”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6S4sP7kSkU1egOYKWOhIb": {
+      "title": "Remove fingerprinting headers (e.g. x-powered-by)",
+      "kind": "checklist",
+      "summary": "“Remove fingerprinting headers (e.g. x-powered-by)” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Remove fingerprinting headers (e.g. x-powered-by)” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Remove fingerprinting headers (e.g. x-powered-by)”",
+        "Nomear o risco se “Remove fingerprinting headers (e.g. x-powered-by)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Remove fingerprinting headers (e.g. x-powered-by)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Remove fingerprinting headers (e.g. x-powered-by)” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Remove fingerprinting headers (e.g. x-powered-by)”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Remove fingerprinting headers (e.g. x-powered-by)” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Remove fingerprinting headers (e.g. x-powered-by)” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Remove fingerprinting headers (e.g. x-powered-by)”"
+        ],
+        "answer": 2,
+        "explain": "“Remove fingerprinting headers (e.g. x-powered-by)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Remove fingerprinting headers (e.g. x-powered-by)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Remove fingerprinting headers (e.g. x-powered-by)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "sPbwEWGMrgkyRXNKndhIg": {
+      "title": "Force content-type for your response",
+      "kind": "checklist",
+      "summary": "“Force content-type for your response” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Force content-type for your response” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Force content-type for your response”",
+        "Nomear o risco se “Force content-type for your response” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Force content-type for your response” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Force content-type for your response” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Force content-type for your response”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Force content-type for your response” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Force content-type for your response” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Force content-type for your response”"
+        ],
+        "answer": 2,
+        "explain": "“Force content-type for your response” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Force content-type for your response”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Force content-type for your response”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "c-K_qAC9pv8GcSXoGTJtz": {
+      "title": "Avoid returning sensitive data (credentials, tokens, etc)",
+      "kind": "checklist",
+      "summary": "“Avoid returning sensitive data (credentials, tokens, etc)” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid returning sensitive data (credentials, tokens, etc)” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid returning sensitive data (credentials, tokens, etc)”",
+        "Nomear o risco se “Avoid returning sensitive data (credentials, tokens, etc)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid returning sensitive data (credentials, tokens, etc)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid returning sensitive data (credentials, tokens, etc)” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Avoid returning sensitive data (credentials, tokens, etc)”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Avoid returning sensitive data (credentials, tokens, etc)”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Avoid returning sensitive data (credentials, tokens, etc)” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Avoid returning sensitive data (credentials, tokens, etc)” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Avoid returning sensitive data (credentials, tokens, etc)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid returning sensitive data (credentials, tokens, etc)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid returning sensitive data (credentials, tokens, etc)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "MEjyUwXIEJcO76TUDGnt6": {
+      "title": "Return proper response codes as per the operation",
+      "kind": "checklist",
+      "summary": "“Return proper response codes as per the operation” (grupo: Output) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Return proper response codes as per the operation” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Return proper response codes as per the operation”",
+        "Nomear o risco se “Return proper response codes as per the operation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Return proper response codes as per the operation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Return proper response codes as per the operation” no grupo “Output” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Return proper response codes as per the operation” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Return proper response codes as per the operation” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Return proper response codes as per the operation” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Return proper response codes as per the operation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Return proper response codes as per the operation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "dG33P2LWb3vl-fUbpBC68": {
+      "title": "Monitoring",
+      "kind": "checklist-group",
+      "summary": "“Monitoring” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Monitoring” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Monitoring”",
+        "Nomear o risco se “Monitoring” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Monitoring” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Monitoring” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Monitoring”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Monitoring” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Monitoring” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Monitoring”"
+        ],
+        "answer": 2,
+        "explain": "“Monitoring” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Monitoring”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Monitoring”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "VdBbVmfQjExI0WSs_A6a4": {
+      "title": "Use centralized logins for all services and components",
+      "kind": "checklist",
+      "summary": "“Use centralized logins for all services and components” (grupo: Monitoring) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use centralized logins for all services and components” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use centralized logins for all services and components”",
+        "Nomear o risco se “Use centralized logins for all services and components” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use centralized logins for all services and components” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use centralized logins for all services and components” no grupo “Monitoring” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use centralized logins for all services and components” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Use centralized logins for all services and components” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Use centralized logins for all services and components” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use centralized logins for all services and components”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use centralized logins for all services and components”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "43zou39MEAZ2uOUnImff5": {
+      "title": "Use agents to monitor all requests, responses, and errors",
+      "kind": "checklist",
+      "summary": "“Use agents to monitor all requests, responses, and errors” (grupo: Monitoring) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use agents to monitor all requests, responses, and errors” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use agents to monitor all requests, responses, and errors”",
+        "Nomear o risco se “Use agents to monitor all requests, responses, and errors” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use agents to monitor all requests, responses, and errors” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use agents to monitor all requests, responses, and errors” no grupo “Monitoring” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use agents to monitor all requests, responses, and errors” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use agents to monitor all requests, responses, and errors”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use agents to monitor all requests, responses, and errors”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Use agents to monitor all requests, responses, and errors” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use agents to monitor all requests, responses, and errors”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use agents to monitor all requests, responses, and errors”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "D-35R8kaXn4u20zJ7Qf7i": {
+      "title": "Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc",
+      "kind": "checklist",
+      "summary": "“Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” (grupo: Monitoring) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc”",
+        "Nomear o risco se “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” no grupo “Monitoring” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use alerts for SMS, Slack, Email, Kibana, CloudWatch, etc”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "1opNC_XCwX7Da3-GPVJ-O": {
+      "title": "Ensure you aren’t logging any sensitive data",
+      "kind": "checklist",
+      "summary": "“Ensure you aren’t logging any sensitive data” (grupo: Monitoring) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Ensure you aren’t logging any sensitive data” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Ensure you aren’t logging any sensitive data”",
+        "Nomear o risco se “Ensure you aren’t logging any sensitive data” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Ensure you aren’t logging any sensitive data” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Ensure you aren’t logging any sensitive data” no grupo “Monitoring” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Ensure you aren’t logging any sensitive data” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Ensure you aren’t logging any sensitive data”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Ensure you aren’t logging any sensitive data”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap api-security-best-practices, “Ensure you aren’t logging any sensitive data” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Ensure you aren’t logging any sensitive data”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Ensure you aren’t logging any sensitive data”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Nfo_auccXqjJx8VYQoGOo": {
+      "title": "Use an IDS and/or IPS system to monitor everything",
+      "kind": "checklist",
+      "summary": "“Use an IDS and/or IPS system to monitor everything” (grupo: Monitoring) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use an IDS and/or IPS system to monitor everything” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use an IDS and/or IPS system to monitor everything”",
+        "Nomear o risco se “Use an IDS and/or IPS system to monitor everything” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use an IDS and/or IPS system to monitor everything” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use an IDS and/or IPS system to monitor everything” no grupo “Monitoring” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use an IDS and/or IPS system to monitor everything”?",
+        "options": [
+          "Marcar Done em “Use an IDS and/or IPS system to monitor everything” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use an IDS and/or IPS system to monitor everything” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use an IDS and/or IPS system to monitor everything”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Use an IDS and/or IPS system to monitor everything” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use an IDS and/or IPS system to monitor everything”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use an IDS and/or IPS system to monitor everything”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "dv1lz30pSbWny_RDR2qWr": {
+      "title": "JSON Web Tokens (JWT)",
+      "kind": "checklist-group",
+      "summary": "“JSON Web Tokens (JWT)” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “JSON Web Tokens (JWT)” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “JSON Web Tokens (JWT)”",
+        "Nomear o risco se “JSON Web Tokens (JWT)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “JSON Web Tokens (JWT)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “JSON Web Tokens (JWT)” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “JSON Web Tokens (JWT)” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “JSON Web Tokens (JWT)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “JSON Web Tokens (JWT)”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “JSON Web Tokens (JWT)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “JSON Web Tokens (JWT)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “JSON Web Tokens (JWT)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "KMq_es7-52LFZTm6CYGRC": {
+      "title": "Use good JWT Secret to make brute-force attacks difficult",
+      "kind": "checklist",
+      "summary": "“Use good JWT Secret to make brute-force attacks difficult” (grupo: JSON Web Tokens (JWT) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use good JWT Secret to make brute-force attacks difficult” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use good JWT Secret to make brute-force attacks difficult”",
+        "Nomear o risco se “Use good JWT Secret to make brute-force attacks difficult” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use good JWT Secret to make brute-force attacks difficult” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use good JWT Secret to make brute-force attacks difficult” no grupo “JSON Web Tokens (JWT” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use good JWT Secret to make brute-force attacks difficult”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use good JWT Secret to make brute-force attacks difficult” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use good JWT Secret to make brute-force attacks difficult” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use good JWT Secret to make brute-force attacks difficult”"
+        ],
+        "answer": 2,
+        "explain": "“Use good JWT Secret to make brute-force attacks difficult” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use good JWT Secret to make brute-force attacks difficult”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use good JWT Secret to make brute-force attacks difficult”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Z1l5h00cGn1wFrb8YUaI4": {
+      "title": "Do not extract the algorithm from the header, use backend",
+      "kind": "checklist",
+      "summary": "“Do not extract the algorithm from the header, use backend” (grupo: JSON Web Tokens (JWT) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Do not extract the algorithm from the header, use backend” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Do not extract the algorithm from the header, use backend”",
+        "Nomear o risco se “Do not extract the algorithm from the header, use backend” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Do not extract the algorithm from the header, use backend” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Do not extract the algorithm from the header, use backend” no grupo “JSON Web Tokens (JWT” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Do not extract the algorithm from the header, use backend” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Do not extract the algorithm from the header, use backend”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Do not extract the algorithm from the header, use backend”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Do not extract the algorithm from the header, use backend” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Do not extract the algorithm from the header, use backend”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Do not extract the algorithm from the header, use backend”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "v_5nMiomMJ_1H-JvIEQPu": {
+      "title": "Make token expiration (TTL, RTTL) as short as possible",
+      "kind": "checklist",
+      "summary": "“Make token expiration (TTL, RTTL) as short as possible” (grupo: JSON Web Tokens (JWT) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Make token expiration (TTL, RTTL) as short as possible” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Make token expiration (TTL, RTTL) as short as possible”",
+        "Nomear o risco se “Make token expiration (TTL, RTTL) as short as possible” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Make token expiration (TTL, RTTL) as short as possible” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Make token expiration (TTL, RTTL) as short as possible” no grupo “JSON Web Tokens (JWT” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Make token expiration (TTL, RTTL) as short as possible” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Make token expiration (TTL, RTTL) as short as possible”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Make token expiration (TTL, RTTL) as short as possible”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Make token expiration (TTL, RTTL) as short as possible” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Make token expiration (TTL, RTTL) as short as possible”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Make token expiration (TTL, RTTL) as short as possible”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "CMXBTH-WNtCbqhkV-3e_a": {
+      "title": "Avoid storing sensitive data in JWT payload",
+      "kind": "checklist",
+      "summary": "“Avoid storing sensitive data in JWT payload” (grupo: JSON Web Tokens (JWT) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid storing sensitive data in JWT payload” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid storing sensitive data in JWT payload”",
+        "Nomear o risco se “Avoid storing sensitive data in JWT payload” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid storing sensitive data in JWT payload” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid storing sensitive data in JWT payload” no grupo “JSON Web Tokens (JWT” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid storing sensitive data in JWT payload” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Avoid storing sensitive data in JWT payload” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Avoid storing sensitive data in JWT payload” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid storing sensitive data in JWT payload”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid storing sensitive data in JWT payload”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "zawBF9V6faECF_XE9grFq": {
+      "title": "Keep the payload small to reduce the size of the JWT",
+      "kind": "checklist",
+      "summary": "“Keep the payload small to reduce the size of the JWT” (grupo: JSON Web Tokens (JWT) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep the payload small to reduce the size of the JWT” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Keep the payload small to reduce the size of the JWT”",
+        "Nomear o risco se “Keep the payload small to reduce the size of the JWT” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep the payload small to reduce the size of the JWT” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep the payload small to reduce the size of the JWT” no grupo “JSON Web Tokens (JWT” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Keep the payload small to reduce the size of the JWT”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Keep the payload small to reduce the size of the JWT”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Keep the payload small to reduce the size of the JWT” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Keep the payload small to reduce the size of the JWT” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Keep the payload small to reduce the size of the JWT” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep the payload small to reduce the size of the JWT”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep the payload small to reduce the size of the JWT”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "gUWPNJQggySy1LXelJlv4": {
+      "title": "OAuth",
+      "kind": "checklist-group",
+      "summary": "“OAuth” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “OAuth” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “OAuth”",
+        "Nomear o risco se “OAuth” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “OAuth” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “OAuth” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “OAuth”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “OAuth”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “OAuth” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “OAuth” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“OAuth” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “OAuth”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “OAuth”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "13SEAfogV7cGa9rjNrxQp": {
+      "title": "Always validate redirect_uri on server-side",
+      "kind": "checklist",
+      "summary": "“Always validate redirect_uri on server-side” (grupo: OAuth) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Always validate redirect_uri on server-side” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Always validate redirect_uri on server-side”",
+        "Nomear o risco se “Always validate redirect_uri on server-side” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Always validate redirect_uri on server-side” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Always validate redirect_uri on server-side” no grupo “OAuth” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Always validate redirect_uri on server-side” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Always validate redirect_uri on server-side”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Always validate redirect_uri on server-side”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Always validate redirect_uri on server-side” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Always validate redirect_uri on server-side”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Always validate redirect_uri on server-side”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "DStd0pP_6tjfRmk4AYvcx": {
+      "title": "Avoid response_type=token and try to exchange for code",
+      "kind": "checklist",
+      "summary": "“Avoid response_type=token and try to exchange for code” (grupo: OAuth) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid response_type=token and try to exchange for code” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid response_type=token and try to exchange for code”",
+        "Nomear o risco se “Avoid response_type=token and try to exchange for code” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid response_type=token and try to exchange for code” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid response_type=token and try to exchange for code” no grupo “OAuth” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid response_type=token and try to exchange for code” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Avoid response_type=token and try to exchange for code” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Avoid response_type=token and try to exchange for code” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid response_type=token and try to exchange for code”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid response_type=token and try to exchange for code”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "gDV5W2XEz_75jrhjY6rDO": {
+      "title": "Use state parameter to prevent CSRF attacks",
+      "kind": "checklist",
+      "summary": "“Use state parameter to prevent CSRF attacks” (grupo: OAuth) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use state parameter to prevent CSRF attacks” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use state parameter to prevent CSRF attacks”",
+        "Nomear o risco se “Use state parameter to prevent CSRF attacks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use state parameter to prevent CSRF attacks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use state parameter to prevent CSRF attacks” no grupo “OAuth” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use state parameter to prevent CSRF attacks” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Use state parameter to prevent CSRF attacks”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use state parameter to prevent CSRF attacks”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Use state parameter to prevent CSRF attacks” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use state parameter to prevent CSRF attacks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use state parameter to prevent CSRF attacks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "c0D5ZxZ6QqfvS4ZinOXUC": {
+      "title": "Have default scope, and validate scope for each application",
+      "kind": "checklist",
+      "summary": "“Have default scope, and validate scope for each application” (grupo: OAuth) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Have default scope, and validate scope for each application” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Have default scope, and validate scope for each application”",
+        "Nomear o risco se “Have default scope, and validate scope for each application” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Have default scope, and validate scope for each application” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Have default scope, and validate scope for each application” no grupo “OAuth” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Have default scope, and validate scope for each application” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Have default scope, and validate scope for each application” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Have default scope, and validate scope for each application” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Have default scope, and validate scope for each application”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Have default scope, and validate scope for each application”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "iltiDQTdDdeIg_kFm0xLy": {
+      "title": "Processing",
+      "kind": "checklist-group",
+      "summary": "“Processing” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Processing” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Processing”",
+        "Nomear o risco se “Processing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Processing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Processing” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Processing”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Processing”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Processing” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Processing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Processing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "WdENzArXVmP0SY5TkBide": {
+      "title": "Check if all endpoints are protected behind authentication to avoid broken authentication process",
+      "kind": "checklist",
+      "summary": "“Check if all endpoints are protected behind authentication to avoid broken authentication process” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Check if all endpoints are protected behind authentication to avoid broken authentication process” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Check if all endpoints are protected behind authentication to avoid broken authentication process”",
+        "Nomear o risco se “Check if all endpoints are protected behind authentication to avoid broken authentication process” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Check if all endpoints are protected behind authentication to avoid broken authentication process” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Check if all endpoints are protected behind authentication to avoid broken authentication process” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Check if all endpoints are protected behind authentication to avoid broken authentication process” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Check if all endpoints are protected behind authentication to avoid broken authentication process” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Check if all endpoints are protected behind authentication to avoid broken authentication process” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Check if all endpoints are protected behind authentication to avoid broken authentication process”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Check if all endpoints are protected behind authentication to avoid broken authentication process”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "psyKbe6sem8cad4uCYT_b": {
+      "title": "Avoid user’s personal ID in resource URLs (e.g., users/242/orders)",
+      "kind": "checklist",
+      "summary": "“Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)”",
+        "Nomear o risco se “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid user’s personal ID in resource URLs (e.g., users/242/orders)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "BQVO3ZBEa278bCnbrQYt_": {
+      "title": "Prefer using UUID over auto-increment IDs",
+      "kind": "checklist",
+      "summary": "“Prefer using UUID over auto-increment IDs” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Prefer using UUID over auto-increment IDs” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Prefer using UUID over auto-increment IDs”",
+        "Nomear o risco se “Prefer using UUID over auto-increment IDs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Prefer using UUID over auto-increment IDs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Prefer using UUID over auto-increment IDs” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Prefer using UUID over auto-increment IDs” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Prefer using UUID over auto-increment IDs” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Prefer using UUID over auto-increment IDs” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Prefer using UUID over auto-increment IDs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Prefer using UUID over auto-increment IDs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rcaI-akUoZ6wx3g3kjRlu": {
+      "title": "Disable entity parsing if parsing XML to avoid XXE attacks",
+      "kind": "checklist",
+      "summary": "“Disable entity parsing if parsing XML to avoid XXE attacks” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Disable entity parsing if parsing XML to avoid XXE attacks” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Disable entity parsing if parsing XML to avoid XXE attacks”",
+        "Nomear o risco se “Disable entity parsing if parsing XML to avoid XXE attacks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Disable entity parsing if parsing XML to avoid XXE attacks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Disable entity parsing if parsing XML to avoid XXE attacks” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Disable entity parsing if parsing XML to avoid XXE attacks” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Disable entity parsing if parsing XML to avoid XXE attacks” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Disable entity parsing if parsing XML to avoid XXE attacks” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Disable entity parsing if parsing XML to avoid XXE attacks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Disable entity parsing if parsing XML to avoid XXE attacks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ewv239-PhmS0CfaSIsipK": {
+      "title": "Disable entity expansion if using XML, YAML, or similar",
+      "kind": "checklist",
+      "summary": "“Disable entity expansion if using XML, YAML, or similar” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Disable entity expansion if using XML, YAML, or similar” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Disable entity expansion if using XML, YAML, or similar”",
+        "Nomear o risco se “Disable entity expansion if using XML, YAML, or similar” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Disable entity expansion if using XML, YAML, or similar” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Disable entity expansion if using XML, YAML, or similar” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Disable entity expansion if using XML, YAML, or similar”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Disable entity expansion if using XML, YAML, or similar” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Disable entity expansion if using XML, YAML, or similar” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Disable entity expansion if using XML, YAML, or similar”"
+        ],
+        "answer": 2,
+        "explain": "“Disable entity expansion if using XML, YAML, or similar” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Disable entity expansion if using XML, YAML, or similar”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Disable entity expansion if using XML, YAML, or similar”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "fJFqu_Qf83uU6bDzKIisx": {
+      "title": "Use a CDN for file uploads",
+      "kind": "checklist",
+      "summary": "“Use a CDN for file uploads” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use a CDN for file uploads” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use a CDN for file uploads”",
+        "Nomear o risco se “Use a CDN for file uploads” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use a CDN for file uploads” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use a CDN for file uploads” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use a CDN for file uploads”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Use a CDN for file uploads”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use a CDN for file uploads” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Use a CDN for file uploads” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Use a CDN for file uploads” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use a CDN for file uploads”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use a CDN for file uploads”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9lTY_u6oWnIeINnr2rHAy": {
+      "title": "Avoid HTTP blocking when handling large amounts of data",
+      "kind": "checklist",
+      "summary": "“Avoid HTTP blocking when handling large amounts of data” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid HTTP blocking when handling large amounts of data” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Avoid HTTP blocking when handling large amounts of data”",
+        "Nomear o risco se “Avoid HTTP blocking when handling large amounts of data” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid HTTP blocking when handling large amounts of data” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid HTTP blocking when handling large amounts of data” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Avoid HTTP blocking when handling large amounts of data” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Avoid HTTP blocking when handling large amounts of data”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Avoid HTTP blocking when handling large amounts of data”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Avoid HTTP blocking when handling large amounts of data” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid HTTP blocking when handling large amounts of data”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid HTTP blocking when handling large amounts of data”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "roThiEYd4PmES9HBd4PoM": {
+      "title": "Make sure debug mode is off in production",
+      "kind": "checklist",
+      "summary": "“Make sure debug mode is off in production” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Make sure debug mode is off in production” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Make sure debug mode is off in production”",
+        "Nomear o risco se “Make sure debug mode is off in production” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Make sure debug mode is off in production” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Make sure debug mode is off in production” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Make sure debug mode is off in production” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Make sure debug mode is off in production”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Make sure debug mode is off in production”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap api-security-best-practices, “Make sure debug mode is off in production” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Make sure debug mode is off in production”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Make sure debug mode is off in production”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NmNGwBGrdPfPzpUAnfLT2": {
+      "title": "Use non-executable stacks when available",
+      "kind": "checklist",
+      "summary": "“Use non-executable stacks when available” (grupo: Processing) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use non-executable stacks when available” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use non-executable stacks when available”",
+        "Nomear o risco se “Use non-executable stacks when available” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use non-executable stacks when available” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use non-executable stacks when available” no grupo “Processing” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use non-executable stacks when available” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use non-executable stacks when available”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use non-executable stacks when available”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap api-security-best-practices, “Use non-executable stacks when available” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use non-executable stacks when available”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use non-executable stacks when available”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HdUBCNKET6_Clifl8FnWC": {
+      "title": "CI / CD",
+      "kind": "checklist-group",
+      "summary": "“CI / CD” no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “CI / CD” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “CI / CD”",
+        "Nomear o risco se “CI / CD” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “CI / CD” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “CI / CD” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “CI / CD”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “CI / CD”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “CI / CD” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “CI / CD” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“CI / CD” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “CI / CD”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “CI / CD”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hU4GXxxS_bTckzbItQO-l": {
+      "title": "Audit your design and implementation with unit/integration tests",
+      "kind": "checklist",
+      "summary": "“Audit your design and implementation with unit/integration tests” (grupo: CI / CD) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Audit your design and implementation with unit/integration tests” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Audit your design and implementation with unit/integration tests”",
+        "Nomear o risco se “Audit your design and implementation with unit/integration tests” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Audit your design and implementation with unit/integration tests” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Audit your design and implementation with unit/integration tests” no grupo “CI / CD” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Audit your design and implementation with unit/integration tests” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Audit your design and implementation with unit/integration tests”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Audit your design and implementation with unit/integration tests”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap api-security-best-practices, “Audit your design and implementation with unit/integration tests” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Audit your design and implementation with unit/integration tests”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Audit your design and implementation with unit/integration tests”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "78z_CO8aLi6OZPVK_M9FN": {
+      "title": "Use a code review process and disregard self-approval",
+      "kind": "checklist",
+      "summary": "“Use a code review process and disregard self-approval” (grupo: CI / CD) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use a code review process and disregard self-approval” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Use a code review process and disregard self-approval”",
+        "Nomear o risco se “Use a code review process and disregard self-approval” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use a code review process and disregard self-approval” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use a code review process and disregard self-approval” no grupo “CI / CD” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use a code review process and disregard self-approval” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Use a code review process and disregard self-approval”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use a code review process and disregard self-approval”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap api-security-best-practices, “Use a code review process and disregard self-approval” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use a code review process and disregard self-approval”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use a code review process and disregard self-approval”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "8QZQrxfFLRiyA9Gwcv5VQ": {
+      "title": "Continuously run security analysis on your code",
+      "kind": "checklist",
+      "summary": "“Continuously run security analysis on your code” (grupo: CI / CD) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Continuously run security analysis on your code” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Continuously run security analysis on your code”",
+        "Nomear o risco se “Continuously run security analysis on your code” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Continuously run security analysis on your code” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Continuously run security analysis on your code” no grupo “CI / CD” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Continuously run security analysis on your code” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Continuously run security analysis on your code”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Continuously run security analysis on your code”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap api-security-best-practices, “Continuously run security analysis on your code” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Continuously run security analysis on your code”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Continuously run security analysis on your code”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "09FVB7917BswySQlKnygg": {
+      "title": "Check your dependencies for known vulnerabilities",
+      "kind": "checklist",
+      "summary": "“Check your dependencies for known vulnerabilities” (grupo: CI / CD) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Check your dependencies for known vulnerabilities” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Check your dependencies for known vulnerabilities”",
+        "Nomear o risco se “Check your dependencies for known vulnerabilities” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Check your dependencies for known vulnerabilities” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Check your dependencies for known vulnerabilities” no grupo “CI / CD” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Check your dependencies for known vulnerabilities” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Check your dependencies for known vulnerabilities”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Check your dependencies for known vulnerabilities”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap api-security-best-practices, “Check your dependencies for known vulnerabilities” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Check your dependencies for known vulnerabilities”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Check your dependencies for known vulnerabilities”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "IZR0rllc_Ww6BM6HwDlXr": {
+      "title": "Design a rollback solution for deployments",
+      "kind": "checklist",
+      "summary": "“Design a rollback solution for deployments” (grupo: CI / CD) no roadmap API Security Best Practices. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Design a rollback solution for deployments” em uma frase no contexto de API Security Best Practices",
+        "Dar um exemplo concreto do seu ciclo com “Design a rollback solution for deployments”",
+        "Nomear o risco se “Design a rollback solution for deployments” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Design a rollback solution for deployments” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Design a rollback solution for deployments” no grupo “CI / CD” (roadmap api-security-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Design a rollback solution for deployments” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Design a rollback solution for deployments” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Design a rollback solution for deployments” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Design a rollback solution for deployments”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Design a rollback solution for deployments”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/api-security-best-practices",
+          "url": "https://roadmap.sh/api-security-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=0%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T04:11:32.940521+00:00"
+}

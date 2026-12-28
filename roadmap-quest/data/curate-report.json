@@ -1,0 +1,26 @@
+{
+  "curated": 303,
+  "keptOfficial": 303,
+  "videosAssigned": 303,
+  "weakVideo": [],
+  "hintCounts": {
+    "dado": 46,
+    "info": 12,
+    "sistema": 54,
+    "processo": 14,
+    "analytics": 16,
+    "enterprise": 23,
+    "design": 58,
+    "componente": 13,
+    "infra": 21,
+    "governança": 23,
+    "geral": 54,
+    "requisito": 21,
+    "projeto": 44,
+    "segurança": 25,
+    "qualidade": 3,
+    "ops": 7
+  },
+  "withFacts": 298,
+  "withoutFacts": 0
+}

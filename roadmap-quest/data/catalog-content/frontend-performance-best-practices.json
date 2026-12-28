@@ -1,0 +1,2082 @@
+{
+  "slug": "frontend-performance-best-practices",
+  "title": "Frontend Performance",
+  "type": "best-practice",
+  "order": [
+    "dk5oqYDVXzqB0tdIkU2A5",
+    "27xsPpV4u4yezcEmGK5Xs",
+    "2XVQD0JZvsCYZVKraD54Y",
+    "OXTHp9g-wyUbstyTGiO4L",
+    "KBHBLlfJjK-DukX_ASaXx",
+    "FFNZnHpnoYmr5VAxqaOyG",
+    "zyjXRhKgI622BycKrze9N",
+    "4xn27HOUWZl6qYrDvFB7h",
+    "oAj3ozjnRvX1Z9OLwG4Qj",
+    "tt4_fSVARFtL8A_f-yqw6",
+    "o7qz9TOpIENBWLo-hPaPn",
+    "4il2KA0BOVH5fNuGdVU5V",
+    "nSq8qRH_fOWu2F5zXseZR",
+    "hBke-ewWxXKTO16s3kwm1",
+    "xk6RvctZbyMg8NUKLXvwj",
+    "W5aW-t4WKiT2dMF6L9jqz",
+    "iSVL1c0WHtqVmoOeC7Wao",
+    "oRlzwfGRj2Ey1ee1mgn7R",
+    "v0uy2c-ESk0MvGdEbfD1K",
+    "x7TLvySdfd4KxSsfuADcY",
+    "cTDSB0w4XaZGWxPBC69RB",
+    "YIV1H4LteziFGxiN6fAfK",
+    "1g1AWj7aDQPqsRgrm4dRy",
+    "V3RKW8b3RUzhPqprv-ErO",
+    "nXvX3fKcqj32mDObwgR4W",
+    "y-c2gBZykGJEuBNlYWpfN",
+    "iESIaLdFIJIXarhDri4ye",
+    "IgmkgCEXi7NcUDWL-9YSu",
+    "4HDX6E1dZAugmzt4-ZSfY",
+    "ROsYlaUYcyvCCFpbmidtU",
+    "kStE4xOYrwEyeDtDS-CmF",
+    "FqSrYYAghxmd_2qAOUOjg",
+    "A9U9PkO0YP5nisoTDicr7",
+    "hRfYLGUWsIZ5xgIqgTzur",
+    "7yikZoLe7nZlowgJrDKVK",
+    "BsI7vBm2YM8p0ufVUpTHJ",
+    "G9pGBRtF8zJVus_sIhYnL",
+    "8Zm5d5oQ-kJmaJm4uBXmj",
+    "xfrHv_2dFWv9QnS16WgWW",
+    "Thlg_4D-wyZG4-6gFKfto",
+    "XfyjsGw1Zkj3lFrWV9pAt",
+    "YCxhG3YO3ruhsIEsB7kHb",
+    "1kLQvHYItsbI7HAmAYAzt"
+  ],
+  "nodes": {
+    "dk5oqYDVXzqB0tdIkU2A5": {
+      "title": "High Priority",
+      "kind": "checklist-group",
+      "summary": "“High Priority” no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “High Priority” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “High Priority”",
+        "Nomear o risco se “High Priority” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “High Priority” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “High Priority” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “High Priority” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “High Priority” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “High Priority”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “High Priority”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "27xsPpV4u4yezcEmGK5Xs": {
+      "title": "Keep your page weight < 1500 KB (ideally < 500 kb)",
+      "kind": "checklist",
+      "summary": "“Keep your page weight < 1500 KB (ideally < 500 kb)” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep your page weight < 1500 KB (ideally < 500 kb)” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep your page weight < 1500 KB (ideally < 500 kb)”",
+        "Nomear o risco se “Keep your page weight < 1500 KB (ideally < 500 kb)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep your page weight < 1500 KB (ideally < 500 kb)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep your page weight < 1500 KB (ideally < 500 kb)” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Keep your page weight < 1500 KB (ideally < 500 kb)” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Keep your page weight < 1500 KB (ideally < 500 kb)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Keep your page weight < 1500 KB (ideally < 500 kb)”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap frontend-performance-best-practices, “Keep your page weight < 1500 KB (ideally < 500 kb)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep your page weight < 1500 KB (ideally < 500 kb)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep your page weight < 1500 KB (ideally < 500 kb)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2XVQD0JZvsCYZVKraD54Y": {
+      "title": "Keep your page load time < 3 seconds",
+      "kind": "checklist",
+      "summary": "“Keep your page load time < 3 seconds” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep your page load time < 3 seconds” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep your page load time < 3 seconds”",
+        "Nomear o risco se “Keep your page load time < 3 seconds” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep your page load time < 3 seconds” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep your page load time < 3 seconds” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Keep your page load time < 3 seconds”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Keep your page load time < 3 seconds” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Keep your page load time < 3 seconds” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Keep your page load time < 3 seconds”"
+        ],
+        "answer": 2,
+        "explain": "“Keep your page load time < 3 seconds” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep your page load time < 3 seconds”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep your page load time < 3 seconds”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "OXTHp9g-wyUbstyTGiO4L": {
+      "title": "GZIP / Brotli compression is enabled",
+      "kind": "checklist",
+      "summary": "“GZIP / Brotli compression is enabled” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GZIP / Brotli compression is enabled” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “GZIP / Brotli compression is enabled”",
+        "Nomear o risco se “GZIP / Brotli compression is enabled” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GZIP / Brotli compression is enabled” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GZIP / Brotli compression is enabled” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “GZIP / Brotli compression is enabled” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “GZIP / Brotli compression is enabled” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “GZIP / Brotli compression is enabled” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GZIP / Brotli compression is enabled”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GZIP / Brotli compression is enabled”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "KBHBLlfJjK-DukX_ASaXx": {
+      "title": "Minimize HTTP Requests",
+      "kind": "checklist",
+      "summary": "“Minimize HTTP Requests” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minimize HTTP Requests” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minimize HTTP Requests”",
+        "Nomear o risco se “Minimize HTTP Requests” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minimize HTTP Requests” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minimize HTTP Requests” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Minimize HTTP Requests” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Minimize HTTP Requests”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Minimize HTTP Requests”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Minimize HTTP Requests” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minimize HTTP Requests”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minimize HTTP Requests”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "FFNZnHpnoYmr5VAxqaOyG": {
+      "title": "Compress your images / keep the image count low",
+      "kind": "checklist",
+      "summary": "“Compress your images / keep the image count low” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Compress your images / keep the image count low” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Compress your images / keep the image count low”",
+        "Nomear o risco se “Compress your images / keep the image count low” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Compress your images / keep the image count low” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Compress your images / keep the image count low” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Compress your images / keep the image count low” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Compress your images / keep the image count low”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Compress your images / keep the image count low”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap frontend-performance-best-practices, “Compress your images / keep the image count low” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Compress your images / keep the image count low”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Compress your images / keep the image count low”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "zyjXRhKgI622BycKrze9N": {
+      "title": "Set HTTP cache headers properly",
+      "kind": "checklist",
+      "summary": "“Set HTTP cache headers properly” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set HTTP cache headers properly” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Set HTTP cache headers properly”",
+        "Nomear o risco se “Set HTTP cache headers properly” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set HTTP cache headers properly” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set HTTP cache headers properly” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Set HTTP cache headers properly” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Set HTTP cache headers properly” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Set HTTP cache headers properly” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set HTTP cache headers properly”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set HTTP cache headers properly”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4xn27HOUWZl6qYrDvFB7h": {
+      "title": "Keep the Time To First Byte < 1.3 seconds",
+      "kind": "checklist",
+      "summary": "“Keep the Time To First Byte < 1.3 seconds” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep the Time To First Byte < 1.3 seconds” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep the Time To First Byte < 1.3 seconds”",
+        "Nomear o risco se “Keep the Time To First Byte < 1.3 seconds” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep the Time To First Byte < 1.3 seconds” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep the Time To First Byte < 1.3 seconds” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Keep the Time To First Byte < 1.3 seconds” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Keep the Time To First Byte < 1.3 seconds” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Keep the Time To First Byte < 1.3 seconds” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep the Time To First Byte < 1.3 seconds”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep the Time To First Byte < 1.3 seconds”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "oAj3ozjnRvX1Z9OLwG4Qj": {
+      "title": "Non Blocking JavaScript: Use async / defer",
+      "kind": "checklist",
+      "summary": "“Non Blocking JavaScript: Use async / defer” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Non Blocking JavaScript: Use async / defer” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Non Blocking JavaScript: Use async / defer”",
+        "Nomear o risco se “Non Blocking JavaScript: Use async / defer” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Non Blocking JavaScript: Use async / defer” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Non Blocking JavaScript: Use async / defer” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Non Blocking JavaScript: Use async / defer” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Non Blocking JavaScript: Use async / defer”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Non Blocking JavaScript: Use async / defer”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap frontend-performance-best-practices, “Non Blocking JavaScript: Use async / defer” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Non Blocking JavaScript: Use async / defer”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Non Blocking JavaScript: Use async / defer”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "tt4_fSVARFtL8A_f-yqw6": {
+      "title": "Minify your JavaScript",
+      "kind": "checklist",
+      "summary": "“Minify your JavaScript” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minify your JavaScript” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minify your JavaScript”",
+        "Nomear o risco se “Minify your JavaScript” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minify your JavaScript” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minify your JavaScript” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Minify your JavaScript” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Minify your JavaScript”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Minify your JavaScript”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Minify your JavaScript” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minify your JavaScript”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minify your JavaScript”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "o7qz9TOpIENBWLo-hPaPn": {
+      "title": "Minified CSS - Remove comments, whitespaces etc",
+      "kind": "checklist",
+      "summary": "“Minified CSS - Remove comments, whitespaces etc” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minified CSS - Remove comments, whitespaces etc” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minified CSS - Remove comments, whitespaces etc”",
+        "Nomear o risco se “Minified CSS - Remove comments, whitespaces etc” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minified CSS - Remove comments, whitespaces etc” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minified CSS - Remove comments, whitespaces etc” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Minified CSS - Remove comments, whitespaces etc”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Minified CSS - Remove comments, whitespaces etc”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Minified CSS - Remove comments, whitespaces etc” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Minified CSS - Remove comments, whitespaces etc” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Minified CSS - Remove comments, whitespaces etc” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minified CSS - Remove comments, whitespaces etc”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minified CSS - Remove comments, whitespaces etc”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4il2KA0BOVH5fNuGdVU5V": {
+      "title": "Inline the Critical CSS (above the fold CSS)",
+      "kind": "checklist",
+      "summary": "“Inline the Critical CSS (above the fold CSS)” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Inline the Critical CSS (above the fold CSS)” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Inline the Critical CSS (above the fold CSS)”",
+        "Nomear o risco se “Inline the Critical CSS (above the fold CSS)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Inline the Critical CSS (above the fold CSS)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Inline the Critical CSS (above the fold CSS)” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Inline the Critical CSS (above the fold CSS)” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Inline the Critical CSS (above the fold CSS)”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Inline the Critical CSS (above the fold CSS)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Inline the Critical CSS (above the fold CSS)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Inline the Critical CSS (above the fold CSS)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Inline the Critical CSS (above the fold CSS)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "nSq8qRH_fOWu2F5zXseZR": {
+      "title": "CSS files are non-blocking",
+      "kind": "checklist",
+      "summary": "“CSS files are non-blocking” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “CSS files are non-blocking” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “CSS files are non-blocking”",
+        "Nomear o risco se “CSS files are non-blocking” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “CSS files are non-blocking” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “CSS files are non-blocking” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “CSS files are non-blocking” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “CSS files are non-blocking”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “CSS files are non-blocking”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap frontend-performance-best-practices, “CSS files are non-blocking” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “CSS files are non-blocking”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “CSS files are non-blocking”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hBke-ewWxXKTO16s3kwm1": {
+      "title": "Use HTTPs on your website",
+      "kind": "checklist",
+      "summary": "“Use HTTPs on your website” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use HTTPs on your website” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use HTTPs on your website”",
+        "Nomear o risco se “Use HTTPs on your website” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use HTTPs on your website” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use HTTPs on your website” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use HTTPs on your website” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Use HTTPs on your website”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use HTTPs on your website”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Use HTTPs on your website” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use HTTPs on your website”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use HTTPs on your website”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "xk6RvctZbyMg8NUKLXvwj": {
+      "title": "Choose your image format appropriately",
+      "kind": "checklist",
+      "summary": "“Choose your image format appropriately” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Choose your image format appropriately” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Choose your image format appropriately”",
+        "Nomear o risco se “Choose your image format appropriately” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Choose your image format appropriately” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Choose your image format appropriately” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Choose your image format appropriately”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Choose your image format appropriately” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Choose your image format appropriately” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Choose your image format appropriately”"
+        ],
+        "answer": 2,
+        "explain": "“Choose your image format appropriately” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Choose your image format appropriately”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Choose your image format appropriately”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "W5aW-t4WKiT2dMF6L9jqz": {
+      "title": "Avoid requesting unreachable files (404)",
+      "kind": "checklist",
+      "summary": "“Avoid requesting unreachable files (404)” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid requesting unreachable files (404)” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Avoid requesting unreachable files (404)”",
+        "Nomear o risco se “Avoid requesting unreachable files (404)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid requesting unreachable files (404)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid requesting unreachable files (404)” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Avoid requesting unreachable files (404)”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Avoid requesting unreachable files (404)”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Avoid requesting unreachable files (404)” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Avoid requesting unreachable files (404)” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Avoid requesting unreachable files (404)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid requesting unreachable files (404)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid requesting unreachable files (404)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "iSVL1c0WHtqVmoOeC7Wao": {
+      "title": "Serve files from the same protocol",
+      "kind": "checklist",
+      "summary": "“Serve files from the same protocol” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Serve files from the same protocol” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Serve files from the same protocol”",
+        "Nomear o risco se “Serve files from the same protocol” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Serve files from the same protocol” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Serve files from the same protocol” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Serve files from the same protocol” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Serve files from the same protocol” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Serve files from the same protocol” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Serve files from the same protocol”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Serve files from the same protocol”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "oRlzwfGRj2Ey1ee1mgn7R": {
+      "title": "Minimize number of iframes",
+      "kind": "checklist",
+      "summary": "“Minimize number of iframes” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minimize number of iframes” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minimize number of iframes”",
+        "Nomear o risco se “Minimize number of iframes” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minimize number of iframes” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minimize number of iframes” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Minimize number of iframes”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Minimize number of iframes” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Minimize number of iframes” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Minimize number of iframes”"
+        ],
+        "answer": 2,
+        "explain": "“Minimize number of iframes” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minimize number of iframes”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minimize number of iframes”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "v0uy2c-ESk0MvGdEbfD1K": {
+      "title": "Avoid the embedded / inline CSS",
+      "kind": "checklist",
+      "summary": "“Avoid the embedded / inline CSS” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid the embedded / inline CSS” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Avoid the embedded / inline CSS”",
+        "Nomear o risco se “Avoid the embedded / inline CSS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid the embedded / inline CSS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid the embedded / inline CSS” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid the embedded / inline CSS” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Avoid the embedded / inline CSS” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Avoid the embedded / inline CSS” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid the embedded / inline CSS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid the embedded / inline CSS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "x7TLvySdfd4KxSsfuADcY": {
+      "title": "Analyse stylesheets complexity",
+      "kind": "checklist",
+      "summary": "“Analyse stylesheets complexity” (grupo: High Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Analyse stylesheets complexity” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Analyse stylesheets complexity”",
+        "Nomear o risco se “Analyse stylesheets complexity” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Analyse stylesheets complexity” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Analyse stylesheets complexity” no grupo “High Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Analyse stylesheets complexity”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Analyse stylesheets complexity” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Analyse stylesheets complexity”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Analyse stylesheets complexity” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Analyse stylesheets complexity” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Analyse stylesheets complexity”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Analyse stylesheets complexity”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "cTDSB0w4XaZGWxPBC69RB": {
+      "title": "Medium Priority",
+      "kind": "checklist-group",
+      "summary": "“Medium Priority” no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Medium Priority” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Medium Priority”",
+        "Nomear o risco se “Medium Priority” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Medium Priority” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Medium Priority”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Medium Priority” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Medium Priority”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Medium Priority” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Medium Priority” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Medium Priority”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Medium Priority”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YIV1H4LteziFGxiN6fAfK": {
+      "title": "Minified HTML - Remove comments and whitespaces",
+      "kind": "checklist",
+      "summary": "“Minified HTML - Remove comments and whitespaces” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minified HTML - Remove comments and whitespaces” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minified HTML - Remove comments and whitespaces”",
+        "Nomear o risco se “Minified HTML - Remove comments and whitespaces” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minified HTML - Remove comments and whitespaces” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minified HTML - Remove comments and whitespaces” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Minified HTML - Remove comments and whitespaces” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Minified HTML - Remove comments and whitespaces” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Minified HTML - Remove comments and whitespaces” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minified HTML - Remove comments and whitespaces”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minified HTML - Remove comments and whitespaces”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "1g1AWj7aDQPqsRgrm4dRy": {
+      "title": "Use Content Delivery Network",
+      "kind": "checklist",
+      "summary": "“Use Content Delivery Network” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use Content Delivery Network” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use Content Delivery Network”",
+        "Nomear o risco se “Use Content Delivery Network” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use Content Delivery Network” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use Content Delivery Network” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use Content Delivery Network” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use Content Delivery Network” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Use Content Delivery Network” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use Content Delivery Network”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use Content Delivery Network”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "V3RKW8b3RUzhPqprv-ErO": {
+      "title": "Prefer using vector image rather than bitmap images",
+      "kind": "checklist",
+      "summary": "“Prefer using vector image rather than bitmap images” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Prefer using vector image rather than bitmap images” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Prefer using vector image rather than bitmap images”",
+        "Nomear o risco se “Prefer using vector image rather than bitmap images” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Prefer using vector image rather than bitmap images” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Prefer using vector image rather than bitmap images” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Prefer using vector image rather than bitmap images” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Prefer using vector image rather than bitmap images”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Prefer using vector image rather than bitmap images”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap frontend-performance-best-practices, “Prefer using vector image rather than bitmap images” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Prefer using vector image rather than bitmap images”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Prefer using vector image rather than bitmap images”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "nXvX3fKcqj32mDObwgR4W": {
+      "title": "Set width and height attributes on images (aspect ratio)",
+      "kind": "checklist",
+      "summary": "“Set width and height attributes on images (aspect ratio)” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set width and height attributes on images (aspect ratio)” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Set width and height attributes on images (aspect ratio)”",
+        "Nomear o risco se “Set width and height attributes on images (aspect ratio)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set width and height attributes on images (aspect ratio)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set width and height attributes on images (aspect ratio)” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Set width and height attributes on images (aspect ratio)”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Set width and height attributes on images (aspect ratio)” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Set width and height attributes on images (aspect ratio)”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Set width and height attributes on images (aspect ratio)” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Set width and height attributes on images (aspect ratio)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set width and height attributes on images (aspect ratio)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set width and height attributes on images (aspect ratio)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "y-c2gBZykGJEuBNlYWpfN": {
+      "title": "Avoid using Base64 images",
+      "kind": "checklist",
+      "summary": "“Avoid using Base64 images” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid using Base64 images” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Avoid using Base64 images”",
+        "Nomear o risco se “Avoid using Base64 images” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid using Base64 images” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid using Base64 images” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Avoid using Base64 images” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Avoid using Base64 images”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Avoid using Base64 images”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Avoid using Base64 images” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid using Base64 images”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid using Base64 images”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "iESIaLdFIJIXarhDri4ye": {
+      "title": "Offscreen images are loaded lazily",
+      "kind": "checklist",
+      "summary": "“Offscreen images are loaded lazily” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Offscreen images are loaded lazily” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Offscreen images are loaded lazily”",
+        "Nomear o risco se “Offscreen images are loaded lazily” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Offscreen images are loaded lazily” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Offscreen images are loaded lazily” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Offscreen images are loaded lazily”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Offscreen images are loaded lazily”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Offscreen images are loaded lazily” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Offscreen images are loaded lazily” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Offscreen images are loaded lazily” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Offscreen images are loaded lazily”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Offscreen images are loaded lazily”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "IgmkgCEXi7NcUDWL-9YSu": {
+      "title": "Ensure to serve images that are close to your display size",
+      "kind": "checklist",
+      "summary": "“Ensure to serve images that are close to your display size” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Ensure to serve images that are close to your display size” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Ensure to serve images that are close to your display size”",
+        "Nomear o risco se “Ensure to serve images that are close to your display size” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Ensure to serve images that are close to your display size” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Ensure to serve images that are close to your display size” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Ensure to serve images that are close to your display size” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Ensure to serve images that are close to your display size”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Ensure to serve images that are close to your display size”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap frontend-performance-best-practices, “Ensure to serve images that are close to your display size” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Ensure to serve images that are close to your display size”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Ensure to serve images that are close to your display size”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4HDX6E1dZAugmzt4-ZSfY": {
+      "title": "Avoid multiple inline JavaScript snippets <script>",
+      "kind": "checklist",
+      "summary": "“Avoid multiple inline JavaScript snippets <script>” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid multiple inline JavaScript snippets <script>” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Avoid multiple inline JavaScript snippets <script>”",
+        "Nomear o risco se “Avoid multiple inline JavaScript snippets <script>” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid multiple inline JavaScript snippets <script>” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid multiple inline JavaScript snippets <script>” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid multiple inline JavaScript snippets <script>” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Avoid multiple inline JavaScript snippets <script>” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Avoid multiple inline JavaScript snippets <script>” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid multiple inline JavaScript snippets <script>”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid multiple inline JavaScript snippets <script>”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ROsYlaUYcyvCCFpbmidtU": {
+      "title": "Keep your dependencies up to date",
+      "kind": "checklist",
+      "summary": "“Keep your dependencies up to date” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep your dependencies up to date” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep your dependencies up to date”",
+        "Nomear o risco se “Keep your dependencies up to date” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep your dependencies up to date” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep your dependencies up to date” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Keep your dependencies up to date” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Keep your dependencies up to date” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Keep your dependencies up to date” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep your dependencies up to date”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep your dependencies up to date”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kStE4xOYrwEyeDtDS-CmF": {
+      "title": "Check for performance problems in your JavaScript files",
+      "kind": "checklist",
+      "summary": "“Check for performance problems in your JavaScript files” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Check for performance problems in your JavaScript files” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Check for performance problems in your JavaScript files”",
+        "Nomear o risco se “Check for performance problems in your JavaScript files” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Check for performance problems in your JavaScript files” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Check for performance problems in your JavaScript files” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Check for performance problems in your JavaScript files” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Check for performance problems in your JavaScript files”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Check for performance problems in your JavaScript files”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Check for performance problems in your JavaScript files” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Check for performance problems in your JavaScript files”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Check for performance problems in your JavaScript files”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "FqSrYYAghxmd_2qAOUOjg": {
+      "title": "Service Workers for caching / performing heavy tasks",
+      "kind": "checklist",
+      "summary": "“Service Workers for caching / performing heavy tasks” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Service Workers for caching / performing heavy tasks” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Service Workers for caching / performing heavy tasks”",
+        "Nomear o risco se “Service Workers for caching / performing heavy tasks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Service Workers for caching / performing heavy tasks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Service Workers for caching / performing heavy tasks” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Service Workers for caching / performing heavy tasks” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Service Workers for caching / performing heavy tasks”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Service Workers for caching / performing heavy tasks”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap frontend-performance-best-practices, “Service Workers for caching / performing heavy tasks” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Service Workers for caching / performing heavy tasks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Service Workers for caching / performing heavy tasks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "A9U9PkO0YP5nisoTDicr7": {
+      "title": "Cookie size should be less than 4096 bytes",
+      "kind": "checklist",
+      "summary": "“Cookie size should be less than 4096 bytes” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Cookie size should be less than 4096 bytes” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Cookie size should be less than 4096 bytes”",
+        "Nomear o risco se “Cookie size should be less than 4096 bytes” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Cookie size should be less than 4096 bytes” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Cookie size should be less than 4096 bytes” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Cookie size should be less than 4096 bytes” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Cookie size should be less than 4096 bytes”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Cookie size should be less than 4096 bytes”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap frontend-performance-best-practices, “Cookie size should be less than 4096 bytes” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Cookie size should be less than 4096 bytes”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Cookie size should be less than 4096 bytes”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hRfYLGUWsIZ5xgIqgTzur": {
+      "title": "Keep the cookie count less than 20",
+      "kind": "checklist",
+      "summary": "“Keep the cookie count less than 20” (grupo: Medium Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep the cookie count less than 20” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep the cookie count less than 20”",
+        "Nomear o risco se “Keep the cookie count less than 20” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep the cookie count less than 20” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep the cookie count less than 20” no grupo “Medium Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Keep the cookie count less than 20” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Keep the cookie count less than 20”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Keep the cookie count less than 20”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap frontend-performance-best-practices, “Keep the cookie count less than 20” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep the cookie count less than 20”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep the cookie count less than 20”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "7yikZoLe7nZlowgJrDKVK": {
+      "title": "Low Priority",
+      "kind": "checklist-group",
+      "summary": "“Low Priority” no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Low Priority” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Low Priority”",
+        "Nomear o risco se “Low Priority” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Low Priority” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Low Priority” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Low Priority” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Low Priority” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Low Priority”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Low Priority”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "BsI7vBm2YM8p0ufVUpTHJ": {
+      "title": "Pre-load URLs where possible",
+      "kind": "checklist",
+      "summary": "“Pre-load URLs where possible” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Pre-load URLs where possible” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Pre-load URLs where possible”",
+        "Nomear o risco se “Pre-load URLs where possible” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Pre-load URLs where possible” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Pre-load URLs where possible” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Pre-load URLs where possible” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Pre-load URLs where possible”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Pre-load URLs where possible”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap frontend-performance-best-practices, “Pre-load URLs where possible” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Pre-load URLs where possible”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Pre-load URLs where possible”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "G9pGBRtF8zJVus_sIhYnL": {
+      "title": "Concatenate CSS into a single file",
+      "kind": "checklist",
+      "summary": "“Concatenate CSS into a single file” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Concatenate CSS into a single file” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Concatenate CSS into a single file”",
+        "Nomear o risco se “Concatenate CSS into a single file” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Concatenate CSS into a single file” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Concatenate CSS into a single file” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Concatenate CSS into a single file” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Concatenate CSS into a single file”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Concatenate CSS into a single file”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap frontend-performance-best-practices, “Concatenate CSS into a single file” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Concatenate CSS into a single file”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Concatenate CSS into a single file”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "8Zm5d5oQ-kJmaJm4uBXmj": {
+      "title": "Remove unused CSS",
+      "kind": "checklist",
+      "summary": "“Remove unused CSS” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Remove unused CSS” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Remove unused CSS”",
+        "Nomear o risco se “Remove unused CSS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Remove unused CSS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Remove unused CSS” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Remove unused CSS”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Remove unused CSS” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Remove unused CSS” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Remove unused CSS”"
+        ],
+        "answer": 2,
+        "explain": "“Remove unused CSS” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Remove unused CSS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Remove unused CSS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "xfrHv_2dFWv9QnS16WgWW": {
+      "title": "Use WOFF2 font format",
+      "kind": "checklist",
+      "summary": "“Use WOFF2 font format” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use WOFF2 font format” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use WOFF2 font format”",
+        "Nomear o risco se “Use WOFF2 font format” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use WOFF2 font format” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use WOFF2 font format” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use WOFF2 font format” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use WOFF2 font format”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use WOFF2 font format”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap frontend-performance-best-practices, “Use WOFF2 font format” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use WOFF2 font format”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use WOFF2 font format”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Thlg_4D-wyZG4-6gFKfto": {
+      "title": "Use preconnect to load your fonts faster",
+      "kind": "checklist",
+      "summary": "“Use preconnect to load your fonts faster” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use preconnect to load your fonts faster” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use preconnect to load your fonts faster”",
+        "Nomear o risco se “Use preconnect to load your fonts faster” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use preconnect to load your fonts faster” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use preconnect to load your fonts faster” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use preconnect to load your fonts faster”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Use preconnect to load your fonts faster” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use preconnect to load your fonts faster”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use preconnect to load your fonts faster” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Use preconnect to load your fonts faster” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use preconnect to load your fonts faster”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use preconnect to load your fonts faster”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "XfyjsGw1Zkj3lFrWV9pAt": {
+      "title": "Keep the web font size under 300kb",
+      "kind": "checklist",
+      "summary": "“Keep the web font size under 300kb” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep the web font size under 300kb” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep the web font size under 300kb”",
+        "Nomear o risco se “Keep the web font size under 300kb” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep the web font size under 300kb” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep the web font size under 300kb” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Keep the web font size under 300kb” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Keep the web font size under 300kb”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Keep the web font size under 300kb”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap frontend-performance-best-practices, “Keep the web font size under 300kb” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep the web font size under 300kb”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep the web font size under 300kb”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YCxhG3YO3ruhsIEsB7kHb": {
+      "title": "Prevent Flash or Invisible Text",
+      "kind": "checklist",
+      "summary": "“Prevent Flash or Invisible Text” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Prevent Flash or Invisible Text” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Prevent Flash or Invisible Text”",
+        "Nomear o risco se “Prevent Flash or Invisible Text” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Prevent Flash or Invisible Text” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Prevent Flash or Invisible Text” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Prevent Flash or Invisible Text” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Prevent Flash or Invisible Text”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Prevent Flash or Invisible Text”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap frontend-performance-best-practices, “Prevent Flash or Invisible Text” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Prevent Flash or Invisible Text”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Prevent Flash or Invisible Text”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "1kLQvHYItsbI7HAmAYAzt": {
+      "title": "Keep an eye on the size of dependencies",
+      "kind": "checklist",
+      "summary": "“Keep an eye on the size of dependencies” (grupo: Low Priority) no roadmap Frontend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep an eye on the size of dependencies” em uma frase no contexto de Frontend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep an eye on the size of dependencies”",
+        "Nomear o risco se “Keep an eye on the size of dependencies” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep an eye on the size of dependencies” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep an eye on the size of dependencies” no grupo “Low Priority” (roadmap frontend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Keep an eye on the size of dependencies” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Keep an eye on the size of dependencies” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Keep an eye on the size of dependencies” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep an eye on the size of dependencies”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep an eye on the size of dependencies”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/frontend-performance-best-practices",
+          "url": "https://roadmap.sh/frontend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=0%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T04:13:22.810534+00:00"
+}

@@ -1,0 +1,27 @@
+{
+  "files": [
+    "advanced-topics.json",
+    "analytics-and-decision-support.json",
+    "data-management.json",
+    "enterprise-systems.json",
+    "foundations.json",
+    "governance-and-strategy.json",
+    "grok-bridge.json",
+    "implementation-and-operations.json",
+    "infrastructure.json",
+    "organizational-context.json",
+    "project-and-service-management.json",
+    "security-and-privacy.json",
+    "software-development.json",
+    "system-design.json",
+    "systems-analysis.json"
+  ],
+  "expected": 303,
+  "found": 303,
+  "missing": [],
+  "extra": [],
+  "problems": [],
+  "repeatedExamples": {},
+  "repeatedSummaries": {},
+  "repeatedExampleStarts": {}
+}

@@ -1,0 +1,653 @@
+{
+  "version": 4,
+  "note": "Grade da faculdade como cobertura opcional. A disciplina só lista aulas de SI que cobrem aquele conteúdo. Leitura e Produção de Textos, Raciocínio Lógico e o texto da LGPD entram como seções da trilha de SI.",
+  "modules": [
+    {
+      "id": "arquitetura-tech-soft-skills",
+      "name": "Arquitetura Tech e Soft Skills",
+      "disciplines": [
+        {
+          "id": "leitura-producao-textos",
+          "name": "Leitura e Produção de Textos",
+          "skip": false,
+          "siSections": [
+            "Leitura e Produção de Textos"
+          ]
+        },
+        {
+          "id": "fundamentos-computacionais",
+          "name": "Fundamentos Computacionais",
+          "siTopics": [
+            "foundations-core-concepts",
+            "foundations-system-types"
+          ],
+          "siLessons": [
+            "foundations-information-system-components-software",
+            "foundations-information-system-components-data",
+            "foundations-information-system-components-networks",
+            "foundations-information-system-components-people",
+            "foundations-information-system-components-procedures",
+            "foundations-information-system-components-governance"
+          ],
+          "gap": "A SI cobre conceitos e componentes de sistema. Não cobre lógica de programação nem matemática.",
+          "skip": false
+        },
+        {
+          "id": "arquitetura-computadores",
+          "name": "Arquitetura de Computadores",
+          "siTopics": [
+            "infrastructure-computing-platforms"
+          ],
+          "siLessons": [
+            "foundations-information-system-components-hardware"
+          ],
+          "gap": "A SI cobre hardware e plataformas. Não cobre organização de CPU, memória e conjunto de instruções.",
+          "futureTrack": "computer-science",
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "logica-programacao",
+      "name": "Lógica de Programação Aplicada e Resolução de Problemas",
+      "disciplines": [
+        {
+          "id": "algoritmos-programacao",
+          "name": "Algoritmos e Programação",
+          "gap": "A trilha de SI não ensina lógica, algoritmos nem uma linguagem. Isso fica para uma trilha do roadmap.sh, como Python.",
+          "futureTrack": "python",
+          "skip": false
+        },
+        {
+          "id": "raciocinio-logico",
+          "name": "Raciocínio Lógico",
+          "skip": false,
+          "siSections": [
+            "Raciocínio Lógico"
+          ]
+        },
+        {
+          "id": "estatistica",
+          "name": "Estatística",
+          "siLessons": [
+            "analytics-and-decision-support-business-intelligence-key-performance-indicators",
+            "analytics-and-decision-support-decision-support-forecasting",
+            "analytics-and-decision-support-decision-support-scenario-analysis",
+            "analytics-and-decision-support-artificial-intelligence-model-evaluation"
+          ],
+          "gap": "A SI cobre indicadores, previsão e avaliação de modelo. Faltam probabilidade, distribuições, inferência e regressão.",
+          "futureTrack": "data-analyst",
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "so-modelagem-web",
+      "name": "Sistemas Operacionais, Modelagem de Dados e Web",
+      "disciplines": [
+        {
+          "id": "sistemas-operacionais",
+          "name": "Sistemas Operacionais",
+          "siLessons": [
+            "infrastructure-computing-platforms-operating-systems",
+            "infrastructure-computing-platforms-servers",
+            "infrastructure-computing-platforms-virtual-machines",
+            "infrastructure-computing-platforms-containers"
+          ],
+          "gap": "A SI apresenta sistemas operacionais e plataformas. Não cobre processos, memória, escalonamento e sistema de arquivos.",
+          "futureTrack": "linux",
+          "skip": false
+        },
+        {
+          "id": "modelagem-bd",
+          "name": "Modelagem e Desenvolvimento de Banco de Dados",
+          "siTopics": [
+            "data-management-data-fundamentals",
+            "data-management-database-concepts"
+          ],
+          "gap": "A SI cobre modelagem e conceitos de banco. A prática de SQL fica para a trilha SQL do roadmap.sh.",
+          "futureTrack": "sql",
+          "skip": false
+        },
+        {
+          "id": "ferramentas-web",
+          "name": "Ferramentas de Desenvolvimento Web",
+          "siTopics": [
+            "system-design-user-experience"
+          ],
+          "siLessons": [
+            "software-development-application-integration-application-programming-interfaces",
+            "software-development-application-integration-data-exchange-formats"
+          ],
+          "gap": "A SI cobre experiência do usuário e integração por API. Não ensina HTML, CSS nem JavaScript.",
+          "futureTrack": "javascript",
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "prog-bd-seguranca",
+      "name": "Programação, Banco de Dados e Segurança",
+      "disciplines": [
+        {
+          "id": "programacao-bd",
+          "name": "Programação e Banco de Dados",
+          "siTopics": [
+            "data-management-database-concepts"
+          ],
+          "gap": "A SI cobre conceitos de banco e consulta. Não ensina programação de aplicação com banco.",
+          "futureTrack": "sql",
+          "skip": false
+        },
+        {
+          "id": "fundamentos-seguranca",
+          "name": "Fundamentos de Segurança da Informação",
+          "siTopics": [
+            "security-and-privacy-security-fundamentals",
+            "security-and-privacy-risk-management"
+          ],
+          "gap": "A SI cobre conceitos de segurança e risco. Não cobre segurança de aplicações, Zero Trust nem DevSecOps em profundidade.",
+          "futureTrack": "cyber-security",
+          "skip": false
+        },
+        {
+          "id": "visualizacao-dados",
+          "name": "Visualização de Dados",
+          "siLessons": [
+            "analytics-and-decision-support-business-intelligence-reporting",
+            "analytics-and-decision-support-business-intelligence-dashboards",
+            "analytics-and-decision-support-business-intelligence-data-visualization",
+            "analytics-and-decision-support-business-intelligence-olap",
+            "analytics-and-decision-support-business-intelligence-self-service-analytics"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "estruturas-oo",
+      "name": "Estruturas de Dados e Orientação a Objetos",
+      "disciplines": [
+        {
+          "id": "estrutura-dados",
+          "name": "Estrutura de Dados",
+          "gap": "A trilha de SI não ensina listas, pilhas, filas, árvores nem grafos. Chaves e índices de banco não substituem essa disciplina.",
+          "futureTrack": "datastructures-and-algorithms",
+          "skip": false
+        },
+        {
+          "id": "poo",
+          "name": "Programação Orientada a Objetos",
+          "gap": "A SI não ensina programação orientada a objetos. Coesão e acoplamento são princípios de desenho, não essa disciplina.",
+          "futureTrack": "java",
+          "skip": false
+        },
+        {
+          "id": "modelagem-sistemas",
+          "name": "Modelagem de Sistemas",
+          "siTopics": [
+            "organizational-context-process-analysis",
+            "organizational-context-requirements-discovery",
+            "systems-analysis-analysis-techniques",
+            "systems-analysis-requirements-engineering",
+            "systems-analysis-systems-modeling"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "cloud-inovacao",
+      "name": "Cloud Computing e Inovação",
+      "disciplines": [
+        {
+          "id": "computacao-nuvem",
+          "name": "Computação em Nuvem",
+          "siTopics": [
+            "infrastructure-cloud-services"
+          ],
+          "siLessons": [
+            "infrastructure-computing-platforms-cloud-platforms",
+            "system-design-architecture-patterns-cloud-native-architecture"
+          ],
+          "gap": "A SI cobre serviços, modelos e desenho cloud-native. Não cobre infraestrutura como código.",
+          "futureTrack": "docker",
+          "skip": false
+        },
+        {
+          "id": "empreendedorismo-inovacao",
+          "name": "Empreendedorismo e Inovação",
+          "siTopics": [
+            "governance-and-strategy-digital-strategy"
+          ],
+          "siLessons": [
+            "organizational-context-business-fundamentals-competitive-strategy",
+            "organizational-context-business-fundamentals-value-chains"
+          ],
+          "skip": false
+        },
+        {
+          "id": "inteligencia-artificial",
+          "name": "Inteligência Artificial",
+          "siTopics": [
+            "analytics-and-decision-support-artificial-intelligence"
+          ],
+          "siLessons": [
+            "advanced-topics-emerging-systems-human-centered-ai"
+          ],
+          "gap": "A SI cobre IA no nível conceitual. Não cobre uso de API, RAG nem agentes.",
+          "futureTrack": "ai-engineer",
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "engenharia-paradigmas",
+      "name": "Engenharia de Software e Paradigmas",
+      "disciplines": [
+        {
+          "id": "engenharia-software",
+          "name": "Engenharia de Software",
+          "siTopics": [
+            "organizational-context-requirements-discovery",
+            "systems-analysis-requirements-engineering",
+            "software-development-development-lifecycle",
+            "software-development-development-practices",
+            "project-and-service-management-project-management",
+            "system-design-design-principles",
+            "system-design-architecture-patterns",
+            "implementation-and-operations-system-implementation"
+          ],
+          "gap": "A SI cobre ciclo, práticas, desenho e implantação. Git, testes automatizados e CI/CD aparecem como conceito, sem prática de repositório.",
+          "futureTrack": "git-github",
+          "skip": false
+        },
+        {
+          "id": "paradigmas-programacao",
+          "name": "Paradigmas de Programação",
+          "gap": "A trilha de SI não ensina paradigmas de programação.",
+          "skip": false
+        },
+        {
+          "id": "estudos-socioantropologicos",
+          "name": "Estudos Socioantropológicos",
+          "siSections": [
+            "Estudos Socioantropológicos"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "admin-dados-servicos",
+      "name": "Administração de Dados e Serviços",
+      "disciplines": [
+        {
+          "id": "admin-bd",
+          "name": "Administração de Banco de Dados",
+          "siTopics": [
+            "data-management-data-architecture"
+          ],
+          "siLessons": [
+            "implementation-and-operations-system-operations-backup-and-recovery",
+            "implementation-and-operations-system-operations-capacity-planning",
+            "data-management-database-concepts-transactions",
+            "data-management-database-concepts-indexes"
+          ],
+          "skip": false
+        },
+        {
+          "id": "gerenciamento-servicos-ti",
+          "name": "Gerenciamento de Serviços de TI",
+          "siTopics": [
+            "project-and-service-management-it-service-management",
+            "implementation-and-operations-system-operations"
+          ],
+          "skip": false
+        },
+        {
+          "id": "data-mining",
+          "name": "Data mining",
+          "siLessons": [
+            "analytics-and-decision-support-artificial-intelligence-machine-learning",
+            "analytics-and-decision-support-artificial-intelligence-predictive-analytics",
+            "analytics-and-decision-support-decision-support-decision-trees",
+            "analytics-and-decision-support-business-intelligence-olap"
+          ],
+          "gap": "A SI cobre mineração no nível de conceito e apoio à decisão. Não cobre um fluxo prático de mineração.",
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "qualidade-nao-relacional",
+      "name": "Qualidade de Software e Dados Não Relacionais",
+      "disciplines": [
+        {
+          "id": "teste-software",
+          "name": "Teste de Software",
+          "siLessons": [
+            "software-development-development-lifecycle-testing",
+            "software-development-application-integration-integration-testing",
+            "implementation-and-operations-system-implementation-user-acceptance-testing",
+            "software-development-development-practices-code-reviews"
+          ],
+          "gap": "A SI cobre o papel do teste. Não cobre escrita de testes automatizados.",
+          "futureTrack": "qa",
+          "skip": false
+        },
+        {
+          "id": "bd-nao-relacional",
+          "name": "Banco de Dados Não Relacional",
+          "siLessons": [
+            "data-management-data-architecture-data-lakes",
+            "data-management-data-fundamentals-data-models"
+          ],
+          "gap": "A SI cita data lakes e modelos de dados. Não ensina bancos de documento, chave-valor ou grafo.",
+          "futureTrack": "mongodb",
+          "skip": false
+        },
+        {
+          "id": "integracao-aplicacoes",
+          "name": "Integração de Aplicações",
+          "siTopics": [
+            "software-development-application-integration",
+            "enterprise-systems-enterprise-integration"
+          ],
+          "siLessons": [
+            "system-design-architecture-patterns-service-oriented-architecture",
+            "system-design-architecture-patterns-event-driven-architecture",
+            "system-design-architecture-patterns-microservices"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "distribuidos-cidadania",
+      "name": "Sistemas Distribuídos, Cidadania e Responsabilidade Social",
+      "disciplines": [
+        {
+          "id": "sistemas-distribuidos",
+          "name": "Sistemas Distribuídos",
+          "siTopics": [
+            "infrastructure-networks"
+          ],
+          "siLessons": [
+            "system-design-architecture-patterns-microservices",
+            "system-design-architecture-patterns-client-server",
+            "system-design-architecture-patterns-event-driven-architecture",
+            "software-development-application-integration-message-queues",
+            "software-development-application-integration-event-streams"
+          ],
+          "gap": "A SI cobre redes, serviços e mensagens. Não cobre consistência e tolerância a falhas no nível de implementação.",
+          "skip": false
+        },
+        {
+          "id": "confiabilidade-sistemas",
+          "name": "Confiabilidade de Sistemas",
+          "siTopics": [
+            "implementation-and-operations-reliability-engineering"
+          ],
+          "siLessons": [
+            "security-and-privacy-security-fundamentals-availability"
+          ],
+          "skip": false
+        },
+        {
+          "id": "cidadania-responsabilidade",
+          "name": "Cidadania e Responsabilidade Social",
+          "siSections": [
+            "Cidadania e Responsabilidade Social"
+          ],
+          "gap": "A seção cobre o tema geral. Não substitui o estudo de leis e casos concretos.",
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "infra-governanca",
+      "name": "Infraestrutura Avançada e Governança de TI",
+      "disciplines": [
+        {
+          "id": "infraestrutura-ti",
+          "name": "Infraestrutura de TI",
+          "siTopics": [
+            "infrastructure-computing-platforms",
+            "infrastructure-cloud-services"
+          ],
+          "gap": "A SI cobre plataformas e nuvem. Não cobre Kubernetes nem infraestrutura como código.",
+          "futureTrack": "kubernetes",
+          "skip": false
+        },
+        {
+          "id": "governanca-ti",
+          "name": "Governança de Tecnologia da Informação",
+          "siTopics": [
+            "governance-and-strategy-it-governance"
+          ],
+          "skip": false
+        },
+        {
+          "id": "infraestrutura-redes",
+          "name": "Infraestrutura de Redes",
+          "siTopics": [
+            "infrastructure-networks"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "inteligencia-analitica",
+      "name": "Inteligência Analítica",
+      "disciplines": [
+        {
+          "id": "data-mining-2",
+          "name": "Data Mining",
+          "siLessons": [
+            "analytics-and-decision-support-artificial-intelligence-machine-learning",
+            "analytics-and-decision-support-decision-support-decision-trees",
+            "analytics-and-decision-support-business-intelligence-olap",
+            "data-management-data-architecture-data-warehouses"
+          ],
+          "gap": "A SI cobre mineração e armazém de dados no nível de conceito. Não cobre um fluxo prático de mineração.",
+          "skip": false
+        },
+        {
+          "id": "sistemas-especialistas",
+          "name": "Sistemas Especialistas",
+          "siLessons": [
+            "analytics-and-decision-support-decision-support-expert-systems",
+            "analytics-and-decision-support-decision-support-decision-models",
+            "analytics-and-decision-support-decision-support-decision-governance"
+          ],
+          "skip": false
+        },
+        {
+          "id": "fundamentos-bi",
+          "name": "Fundamentos de Inteligência de Negócios",
+          "siTopics": [
+            "analytics-and-decision-support-business-intelligence",
+            "analytics-and-decision-support-decision-support"
+          ],
+          "siLessons": [
+            "data-management-data-architecture-data-warehouses"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "gestao-projetos-negocios",
+      "name": "Gestão de Projetos e Negócios Digitais",
+      "disciplines": [
+        {
+          "id": "gestao-projetos",
+          "name": "Gestão de Projetos",
+          "siTopics": [
+            "project-and-service-management-project-management"
+          ],
+          "skip": false
+        },
+        {
+          "id": "modelos-negocios",
+          "name": "Modelos de Negócios Inovadores",
+          "siTopics": [
+            "organizational-context-business-fundamentals",
+            "governance-and-strategy-digital-strategy"
+          ],
+          "skip": false
+        },
+        {
+          "id": "governanca-dados",
+          "name": "Governança de Dados",
+          "siLessons": [
+            "data-management-data-fundamentals-data-ownership",
+            "data-management-data-fundamentals-master-data",
+            "data-management-data-architecture-data-governance",
+            "data-management-data-architecture-data-catalogs",
+            "data-management-data-fundamentals-data-lifecycle"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "big-data-iot",
+      "name": "Big Data e Iot",
+      "disciplines": [
+        {
+          "id": "fundamentos-big-data-iot",
+          "name": "Fundamentos de Big Data e Internet das Coisas",
+          "siLessons": [
+            "advanced-topics-emerging-systems-internet-of-things",
+            "infrastructure-computing-platforms-edge-computing",
+            "data-management-data-architecture-data-lakes",
+            "data-management-data-architecture-data-pipelines",
+            "data-management-data-architecture-data-integration"
+          ],
+          "skip": false
+        },
+        {
+          "id": "interfaces-bd",
+          "name": "Interfaces de Banco de Dados",
+          "siLessons": [
+            "data-management-database-concepts-query-languages",
+            "software-development-application-integration-application-programming-interfaces",
+            "software-development-application-integration-data-exchange-formats"
+          ],
+          "gap": "A SI cobre consulta e API. Não ensina uma ferramenta de interface de banco.",
+          "skip": false
+        },
+        {
+          "id": "analise-exploratoria-dw",
+          "name": "Análise Exploratória de Dados e Data Warehouse",
+          "siLessons": [
+            "data-management-data-architecture-data-warehouses",
+            "analytics-and-decision-support-business-intelligence-olap",
+            "analytics-and-decision-support-business-intelligence-reporting",
+            "analytics-and-decision-support-business-intelligence-dashboards",
+            "data-management-data-fundamentals-data-quality"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "empreendedorismo-tech-ia",
+      "name": "Empreendedorismo Tech, Startups e IA",
+      "disciplines": [
+        {
+          "id": "startups-ageis",
+          "name": "Startups, Inovação e Métodos Ágeis",
+          "siTopics": [
+            "project-and-service-management-agile-delivery"
+          ],
+          "siLessons": [
+            "organizational-context-business-fundamentals-competitive-strategy",
+            "governance-and-strategy-digital-strategy-innovation-management"
+          ],
+          "skip": false
+        },
+        {
+          "id": "ia-2",
+          "name": "Inteligência Artificial",
+          "siTopics": [
+            "analytics-and-decision-support-artificial-intelligence"
+          ],
+          "siLessons": [
+            "advanced-topics-emerging-systems-human-centered-ai"
+          ],
+          "gap": "A SI cobre IA no nível conceitual. Não cobre uso de API, RAG nem agentes.",
+          "futureTrack": "ai-engineer",
+          "skip": false
+        },
+        {
+          "id": "ihc",
+          "name": "Interação Homem-Computador",
+          "siTopics": [
+            "system-design-user-experience"
+          ],
+          "skip": false
+        }
+      ]
+    },
+    {
+      "id": "estrategia-etica-redes",
+      "name": "Estratégia, Ética e Redes/TI",
+      "disciplines": [
+        {
+          "id": "sistemas-informacoes-gerenciais",
+          "name": "Sistemas de Informações Gerenciais",
+          "siLessons": [
+            "foundations-system-types-transaction-processing-systems",
+            "foundations-system-types-management-information-systems",
+            "foundations-system-types-decision-support-systems",
+            "foundations-system-types-enterprise-systems"
+          ],
+          "siTopics": [
+            "enterprise-systems-enterprise-applications",
+            "enterprise-systems-enterprise-architecture",
+            "analytics-and-decision-support-business-intelligence"
+          ],
+          "skip": false
+        },
+        {
+          "id": "direito-etica",
+          "name": "Direito e Ética na Computação",
+          "siTopics": [
+            "governance-and-strategy-ethics-and-sustainability",
+            "security-and-privacy-privacy-and-compliance"
+          ],
+          "skip": false,
+          "siLessons": [
+            "lgpd-texto-dados-pessoais-dados-base-dado-pessoal",
+            "lgpd-texto-dados-pessoais-dados-base-dado-sensivel",
+            "lgpd-texto-dados-pessoais-dados-base-titular",
+            "lgpd-texto-dados-pessoais-dados-base-tratamento",
+            "lgpd-texto-bases-direitos-bases-base-base-legal",
+            "lgpd-texto-bases-direitos-bases-base-consentimento",
+            "lgpd-texto-bases-direitos-bases-base-direitos-titular",
+            "lgpd-texto-bases-direitos-bases-base-controlador-operador",
+            "lgpd-texto-deveres-deveres-base-anpd",
+            "lgpd-texto-deveres-deveres-base-incidente",
+            "lgpd-texto-deveres-deveres-base-relatorio-impacto",
+            "lgpd-texto-deveres-deveres-base-necessidade"
+          ]
+        },
+        {
+          "id": "fundamentos-redes",
+          "name": "Fundamentos de Redes de Computadores",
+          "siTopics": [
+            "infrastructure-networks"
+          ],
+          "siLessons": [
+            "foundations-information-system-components-networks"
+          ],
+          "skip": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "slug": "ai-data-scientist",
+  "title": "AI and Data Scientist Roadmap",
+  "type": "role",
+  "order": [
+    "aStaDENn5PhEa-cFvNzXa",
+    "4WZL_fzJ3cZdWLLDoWN8D",
+    "Gd2egqKZPnbPW1W2jw4j8",
+    "XLDWuSt4tI4gnmqMFdpmy",
+    "l1027SBZxTHKzqWw98Ee-",
+    "kBdt_t2SvVsY3blfubWIz",
+    "cjvVLN0XjrKPn6o20oMmc",
+    "Qa85hEVe2kz62k9Pj4QCA",
+    "SWEAVNGiQp5sTm3NWp4n5",
+    "ILGi2zpuyTGfkyZjua9jv"
+  ],
+  "nodes": {
+    "aStaDENn5PhEa-cFvNzXa": {
+      "title": "Mathematics",
+      "kind": "topic",
+      "summary": "“Mathematics” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Mathematics” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Mathematics”",
+        "Nomear o risco se “Mathematics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Mathematics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Mathematics” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Mathematics” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Mathematics”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Mathematics”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap ai-data-scientist, “Mathematics” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Mathematics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Mathematics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Linear Algebra (Khan Academy)",
+          "url": "https://www.khanacademy.org/math/linear-algebra",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Multivariable Calculus (Khan Academy)",
+          "url": "https://www.khanacademy.org/math/multivariable-calculus",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Mathematics for Machine Learning - Deisenroth, Faisal, Ong",
+          "url": "https://mml-book.github.io/",
+          "type": "book",
+          "source": "roadmap-official",
+          "resourceType": "book"
+        },
+        {
+          "title": "Calculus Online Textbook - Gilbert Strang (MIT)",
+          "url": "https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf",
+          "type": "book",
+          "source": "roadmap-official",
+          "resourceType": "book"
+        },
+        {
+          "title": "Linear Algebra Done Right - Sheldon Axler",
+          "url": "https://linear.axler.net/LADR4e.pdf",
+          "type": "book",
+          "source": "roadmap-official",
+          "resourceType": "book"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "",
+          "title": "Essence of Linear Algebra (3Blue1Brown)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "",
+          "title": "Essence of Calculus (3Blue1Brown)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 5,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4WZL_fzJ3cZdWLLDoWN8D": {
+      "title": "Statistics",
+      "kind": "topic",
+      "summary": "“Statistics” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Statistics” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Statistics”",
+        "Nomear o risco se “Statistics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Statistics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Statistics” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Statistics” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Statistics”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Statistics”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap ai-data-scientist, “Statistics” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Statistics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Statistics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Statistics and Probability (Khan Academy)",
+          "url": "https://www.khanacademy.org/math/statistics-probability",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "OpenIntro Statistics (free textbook)",
+          "url": "https://www.openintro.org/book/os/",
+          "type": "book",
+          "source": "roadmap-official",
+          "resourceType": "book"
+        },
+        {
+          "title": "Statistics with Python Specialization",
+          "url": "https://www.coursera.org/specializations/statistics-with-python",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "",
+          "title": "StatQuest with Josh Starmer",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/@statquest",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Gd2egqKZPnbPW1W2jw4j8": {
+      "title": "Econometrics",
+      "kind": "topic",
+      "summary": "“Econometrics” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Econometrics” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Econometrics”",
+        "Nomear o risco se “Econometrics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Econometrics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Econometrics” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Econometrics” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Econometrics” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Econometrics” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Econometrics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Econometrics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Econometrics: Methods and Applications",
+          "url": "https://www.coursera.org/learn/erasmus-econometrics",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Econometrics (MIT OpenCourseWare)",
+          "url": "https://ocw.mit.edu/courses/14-382-econometrics-spring-2017/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Lecture Notes and Short Texts in Econometrics",
+          "url": "https://economicsnetwork.ac.uk/teaching/Lecture%20Notes%20and%20Short%20Texts/Econometrics",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "XLDWuSt4tI4gnmqMFdpmy": {
+      "title": "Coding",
+      "kind": "topic",
+      "summary": "“Coding” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Coding” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Coding”",
+        "Nomear o risco se “Coding” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Coding” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Coding” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Coding” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Coding”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Coding”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap ai-data-scientist, “Coding” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Coding”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Coding”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Python for Data Science, AI & Development",
+          "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Kaggle Learn: Python",
+          "url": "https://www.kaggle.com/learn/python",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Introduction to Data Science with Python (Harvard)",
+          "url": "https://pll.harvard.edu/course/introduction-data-science-python",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Python Data Science Handbook",
+          "url": "https://jakevdp.github.io/PythonDataScienceHandbook/",
+          "type": "book",
+          "source": "roadmap-official",
+          "resourceType": "book"
+        },
+        {
+          "title": "The Python Tutorial",
+          "url": "https://docs.python.org/3/tutorial/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "The R Manuals (CRAN)",
+          "url": "https://cran.r-project.org/manuals.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 6,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "l1027SBZxTHKzqWw98Ee-": {
+      "title": "Exploratory Data Analysis",
+      "kind": "topic",
+      "summary": "“Exploratory Data Analysis” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Exploratory Data Analysis” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Exploratory Data Analysis”",
+        "Nomear o risco se “Exploratory Data Analysis” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Exploratory Data Analysis” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Exploratory Data Analysis” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Exploratory Data Analysis” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Exploratory Data Analysis” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Exploratory Data Analysis” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Exploratory Data Analysis”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Exploratory Data Analysis”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Exploratory Data Analysis with Python and Pandas",
+          "url": "https://www.coursera.org/projects/exploratory-data-analysis-python-pandas",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "pandas User Guide: Essential Basic Functionality",
+          "url": "https://pandas.pydata.org/docs/user_guide/basics.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Exploratory Data Analysis in Python",
+          "url": "https://towardsdatascience.com/exploratory-data-analysis-in-python-c9a77dfa39ce/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Step-by-Step Exploratory Data Analysis (EDA) using Python",
+          "url": "https://www.analyticsvidhya.com/blog/2022/07/step-by-step-exploratory-data-analysis-eda-using-python/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kBdt_t2SvVsY3blfubWIz": {
+      "title": "Machine Learning",
+      "kind": "topic",
+      "summary": "“Machine Learning” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Machine Learning” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Machine Learning”",
+        "Nomear o risco se “Machine Learning” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Machine Learning” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Machine Learning” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Machine Learning” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Machine Learning”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Machine Learning”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap ai-data-scientist, “Machine Learning” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Machine Learning”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Machine Learning”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Machine Learning Roadmap",
+          "url": "https://roadmap.sh/machine-learning",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "cjvVLN0XjrKPn6o20oMmc": {
+      "title": "Deep Learning",
+      "kind": "topic",
+      "summary": "“Deep Learning” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Deep Learning” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Deep Learning”",
+        "Nomear o risco se “Deep Learning” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Deep Learning” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Deep Learning” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Deep Learning” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Deep Learning” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Deep Learning” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Deep Learning”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Deep Learning”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Machine Learning Roadmap",
+          "url": "https://roadmap.sh/machine-learning",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Qa85hEVe2kz62k9Pj4QCA": {
+      "title": "MLOps",
+      "kind": "topic",
+      "summary": "“MLOps” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “MLOps” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “MLOps”",
+        "Nomear o risco se “MLOps” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “MLOps” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “MLOps” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “MLOps” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “MLOps” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “MLOps” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “MLOps”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “MLOps”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated MLOps Roadmap",
+          "url": "https://roadmap.sh/mlops",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "SWEAVNGiQp5sTm3NWp4n5": {
+      "title": "AI Engineering",
+      "kind": "topic",
+      "summary": "“AI Engineering” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “AI Engineering” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “AI Engineering”",
+        "Nomear o risco se “AI Engineering” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “AI Engineering” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “AI Engineering” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “AI Engineering” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “AI Engineering” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “AI Engineering” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “AI Engineering”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “AI Engineering”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated AI Engineer Roadmap",
+          "url": "https://roadmap.sh/ai-engineer",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "qYNweeDHiyU",
+          "title": "AI, Machine Learning, Deep Learning and Generative AI Explained",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=qYNweeDHiyU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ILGi2zpuyTGfkyZjua9jv": {
+      "title": "Vibe Coding",
+      "kind": "topic",
+      "summary": "“Vibe Coding” no roadmap AI and Data Scientist Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Vibe Coding” em uma frase no contexto de AI and Data Scientist Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Vibe Coding”",
+        "Nomear o risco se “Vibe Coding” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Vibe Coding” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Vibe Coding” (roadmap ai-data-scientist). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Vibe Coding” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Vibe Coding” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Vibe Coding” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Vibe Coding”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Vibe Coding”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Vibe Coding Roadmap",
+          "url": "https://roadmap.sh/vibe-coding",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "roadmap.sh/ai-data-scientist",
+          "url": "https://roadmap.sh/ai-data-scientist"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=30%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T03:36:15.736300+00:00"
+}

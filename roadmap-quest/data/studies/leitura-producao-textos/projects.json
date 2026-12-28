@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "xpPass": 120,
+  "passRatio": 1,
+  "projects": [
+    {
+      "id": "proj-leitura-producao-textos-leitura",
+      "afterSectionId": "leitura-producao-textos-leitura",
+      "title": "Ler o recado da portaria",
+      "eyebrow": "Mini-projeto · leitura",
+      "scenario": "A portaria da Horizonte mandou um recado: visitas saem às 17h. No mesmo papel, alguém anotou que o estoque de luvas caiu. A família precisa saber só a hora de sair.",
+      "goal": "Separe ideia principal, gênero e público.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "ideia",
+          "label": "Ideia principal do recado",
+          "type": "tokens",
+          "hint": "O ponto da portaria",
+          "placeholder": "visitas saem 17h"
+        },
+        {
+          "id": "genero",
+          "label": "Gênero do recado",
+          "type": "choice",
+          "options": [
+            {
+              "value": "aviso",
+              "label": "Aviso com ação e horário"
+            },
+            {
+              "value": "ata",
+              "label": "Ata de reunião"
+            },
+            {
+              "value": "resenha",
+              "label": "Resenha do estoque"
+            }
+          ]
+        },
+        {
+          "id": "publico",
+          "label": "Público deste recado",
+          "type": "tokens",
+          "hint": "Quem precisa decidir",
+          "placeholder": "familia visita"
+        }
+      ],
+      "answer": {
+        "ideia": {
+          "anyOf": [
+            [
+              "visita",
+              "visitas"
+            ],
+            [
+              "17",
+              "17h"
+            ]
+          ],
+          "minGroups": 2
+        },
+        "genero": {
+          "equals": "aviso"
+        },
+        "publico": {
+          "anyOf": [
+            [
+              "familia",
+              "família",
+              "visita",
+              "visitas"
+            ]
+          ],
+          "minGroups": 1
+        }
+      }
+    },
+    {
+      "id": "proj-leitura-producao-textos-producao",
+      "afterSectionId": "leitura-producao-textos-producao",
+      "title": "Reescrever o relatório da Horizonte",
+      "eyebrow": "Mini-projeto · producao",
+      "scenario": "O rascunho junta fila da manhã e troca do elevador. Diz “ele atrasou” sem dizer quem. No fim, afirma que o estoque acabou e que há peça de sobra.",
+      "goal": "Corrija tese, parágrafo, coesão e coerência.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "tese",
+          "label": "Uma tese possível",
+          "type": "tokens",
+          "hint": "Posição com recorte",
+          "placeholder": "fila da manhã cresceu"
+        },
+        {
+          "id": "partir",
+          "label": "O que fazer com fila e elevador",
+          "type": "choice",
+          "options": [
+            {
+              "value": "partir",
+              "label": "Separar em dois parágrafos"
+            },
+            {
+              "value": "juntar",
+              "label": "Manter no mesmo bloco"
+            },
+            {
+              "value": "apagar",
+              "label": "Apagar os dois assuntos"
+            }
+          ]
+        },
+        {
+          "id": "coesao",
+          "label": "Falha de coesão",
+          "type": "tokens",
+          "hint": "Pronome sem referente",
+          "placeholder": "ele"
+        },
+        {
+          "id": "coerencia",
+          "label": "Falha de coerência",
+          "type": "tokens",
+          "hint": "Contradição",
+          "placeholder": "estoque acabou e peca de sobra"
+        }
+      ],
+      "answer": {
+        "tese": {
+          "anyOf": [
+            [
+              "fila"
+            ],
+            [
+              "manha",
+              "manhã",
+              "atraso",
+              "cresceu"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "partir": {
+          "equals": "partir"
+        },
+        "coesao": {
+          "anyOf": [
+            [
+              "ele",
+              "pronome",
+              "referente"
+            ]
+          ],
+          "minGroups": 1
+        },
+        "coerencia": {
+          "anyOf": [
+            [
+              "estoque"
+            ],
+            [
+              "sobra",
+              "contradicao",
+              "contradição"
+            ]
+          ],
+          "minGroups": 1
+        }
+      }
+    },
+    {
+      "id": "proj-leitura-producao-textos-textos-trabalho",
+      "afterSectionId": "leitura-producao-textos-textos-trabalho",
+      "title": "Escolher o gênero da rota 12",
+      "eyebrow": "Mini-projeto · textos-trabalho",
+      "scenario": "A Vale precisa de três textos: um que corte a ata em cinco linhas, um que julgue o manual com critério e um que registre 18 volumes e 2 sem canhoto.",
+      "goal": "Ligue cada pedido ao gênero certo.",
+      "constraints": [
+        "Use o vocabulário das aulas desta seção.",
+        "Responda a partir do cenário dado."
+      ],
+      "inputNote": "ENTRADA: o cenário acima.",
+      "outputNote": "SAÍDA: preencha os campos. Gabarito oculto.",
+      "fields": [
+        {
+          "id": "cinco",
+          "label": "Cinco linhas fiéis à ata",
+          "type": "choice",
+          "options": [
+            {
+              "value": "resumo",
+              "label": "Resumo"
+            },
+            {
+              "value": "resenha",
+              "label": "Resenha"
+            },
+            {
+              "value": "relatorio",
+              "label": "Relatório"
+            }
+          ]
+        },
+        {
+          "id": "juizo",
+          "label": "Julgar o manual com critério",
+          "type": "choice",
+          "options": [
+            {
+              "value": "resenha",
+              "label": "Resenha"
+            },
+            {
+              "value": "resumo",
+              "label": "Resumo"
+            },
+            {
+              "value": "aviso",
+              "label": "Aviso"
+            }
+          ]
+        },
+        {
+          "id": "volumes",
+          "label": "Registrar 18 volumes e 2 sem canhoto",
+          "type": "choice",
+          "options": [
+            {
+              "value": "relatorio",
+              "label": "Relatório"
+            },
+            {
+              "value": "resenha",
+              "label": "Resenha"
+            },
+            {
+              "value": "resumo",
+              "label": "Resumo com opinião"
+            }
+          ]
+        }
+      ],
+      "answer": {
+        "cinco": {
+          "equals": "resumo"
+        },
+        "juizo": {
+          "equals": "resenha"
+        },
+        "volumes": {
+          "equals": "relatorio"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "scanned": 338,
+  "weak": 134,
+  "samples": [
+    {
+      "id": "foundations-core-concepts-information",
+      "title": "Information",
+      "sectionId": "foundations",
+      "video": "Unit 1 - LO4 Conveying information to individuals and other",
+      "terms": [
+        "convey",
+        "interpretation",
+        "signals"
+      ]
+    },
+    {
+      "id": "foundations-core-concepts-knowledge",
+      "title": "Knowledge",
+      "sectionId": "foundations",
+      "video": "Plato | True Justified Belief |Concept of Knowledge  | Definition of Knowledge|Philosophy Simplified",
+      "terms": [
+        "justification",
+        "belief",
+        "controversies"
+      ]
+    },
+    {
+      "id": "foundations-core-concepts-systems",
+      "title": "Systems",
+      "sectionId": "foundations",
+      "video": "Systems Thinking In Action – Scope & Boundaries",
+      "terms": [
+        "boundaries",
+        "constraints",
+        "described"
+      ]
+    },
+    {
+      "id": "foundations-core-concepts-processes",
+      "title": "Processes",
+      "sectionId": "foundations",
+      "video": "6.2 Sequence Activities Process | Project Time Management Knowledge Area | PMP® Training",
+      "terms": [
+        "business",
+        "activities",
+        "sequence"
+      ]
+    },
+    {
+      "id": "foundations-core-concepts-feedback",
+      "title": "Feedback",
+      "sectionId": "foundations",
+      "video": "Feedback loops: How nature gets its rhythms - Anje-Margriet Neutel",
+      "terms": [
+        "effect",
+        "first",
+        "influences"
+      ]
+    },
+    {
+      "id": "foundations-information-system-components-software",
+      "title": "Software",
+      "sectionId": "foundations",
+      "video": "All Major Software Architecture Patterns Explained in 7 Minutes | Meaning, Design, Models & Examples",
+      "terms": [
+        "computer",
+        "consists",
+        "design"
+      ]
+    },
+    {
+      "id": "foundations-information-system-components-data",
+      "title": "Data",
+      "sectionId": "foundations",
+      "video": "Excel Data Analysis Full Course Tutorial (7+ Hours)",
+      "terms": [
+        "digital",
+        "string",
+        "binary"
+      ]
+    },
+    {
+      "id": "foundations-information-system-components-networks",
+      "title": "Networks",
+      "sectionId": "foundations",
+      "video": "Components of ICT Explained | Hardware, Software, Data, Networks, People & Procedures",
+      "terms": [
+        "hosts",
+        "network",
+        "computer"
+      ]
+    },
+    {
+      "id": "foundations-information-system-components-people",
+      "title": "People",
+      "sectionId": "foundations",
+      "video": "How people rationalize fraud - Kelly Richmond Pope",
+      "terms": [
+        "term",
+        "claims",
+        "collective"
+      ]
+    },
+    {
+      "id": "foundations-information-system-components-procedures",
+      "title": "Procedures",
+      "sectionId": "foundations",
+      "video": "7 Steps to Write Standard Operating Procedures that ACTUALLY Work",
+      "terms": [
+        "procedure",
+        "detail",
+        "document"
+      ]
+    },
+    {
+      "id": "foundations-information-system-components-governance",
+      "title": "Governance",
+      "sectionId": "foundations",
+      "video": "UBS - Control and Governance Group 29",
+      "terms": [
+        "group",
+        "different",
+        "furthermore"
+      ]
+    },
+    {
+      "id": "organizational-context-business-fundamentals-stakeholders",
+      "title": "Stakeholders",
+      "sectionId": "organizational-context",
+      "video": "Get Project Stakeholders on Your Side - Project Management Training",
+      "terms": [
+        "corporate",
+        "business",
+        "edward"
+      ]
+    },
+    {
+      "id": "organizational-context-process-analysis-workflow-analysis",
+      "title": "Workflow Analysis",
+      "sectionId": "organizational-context",
+      "video": "Alteryx Macros Explained for Beginners 2026 | Workflow Automation, Interface Tools, YXMC vs YXMD",
+      "terms": [
+        "automation",
+        "before",
+        "delays"
+      ]
+    },
+    {
+      "id": "organizational-context-requirements-discovery-workshops",
+      "title": "Workshops",
+      "sectionId": "organizational-context",
+      "video": "All about Car Workshops in GTA San Andreas Multiplayer | SAMP WTLS",
+      "terms": [
+        "requirements",
+        "agree",
+        "conflicts"
+      ]
+    },
+    {
+      "id": "organizational-context-requirements-discovery-observation",
+      "title": "Observation",
+      "sectionId": "organizational-context",
+      "video": "Observational Studies",
+      "terms": [
+        "observational",
+        "control",
+        "group"
+      ]
+    },
+    {
+      "id": "data-management-data-fundamentals-metadata",
+      "title": "Metadata",
+      "sectionId": "data-management",
+      "video": "Metadata Management Explained: The Key to Understanding Your Data",
+      "terms": [
+        "resources",
+        "different",
+        "author"
+      ]
+    },
+    {
+      "id": "data-management-database-concepts-normalization",
+      "title": "Normalization",
+      "sectionId": "data-management",
+      "video": "Learn Database Normalization Fast | 1NF, 2NF, 3NF Explained Simply (2025)",
+      "terms": [
+        "database",
+        "british",
+        "codd"
+      ]
+    },
+    {
+      "id": "data-management-database-concepts-transactions",
+      "title": "Transactions",
+      "sectionId": "data-management",
+      "video": "Database Transactions (ACID)",
+      "terms": [
+        "database",
+        "transaction",
+        "work"
+      ]
+    },
+    {
+      "id": "data-management-database-concepts-indexes",
+      "title": "Indexes",
+      "sectionId": "data-management",
+      "video": "Vector Databases simply explained! (Embeddings & Indexes)",
+      "terms": [
+        "index",
+        "table",
+        "database"
+      ]
+    },
+    {
+      "id": "data-management-data-architecture-operational-databases",
+      "title": "Operational Databases",
+      "sectionId": "data-management",
+      "video": "#2. Differences b/w Operational Database & Data warehouse ( OLTP vs OLAP ) |DWDM|",
+      "terms": [
+        "oltp",
+        "online",
+        "olap"
+      ]
+    },
+    {
+      "id": "systems-analysis-analysis-techniques-scope-definition",
+      "title": "Scope Definition",
+      "sectionId": "systems-analysis",
+      "video": "How to scope AI workshops: the 7-line deliverable that prevents delays",
+      "terms": [
+        "deliver",
+        "growth",
+        "preventing"
+      ]
+    },
+    {
+      "id": "systems-analysis-requirements-engineering-nonfunctional-requirements",
+      "title": "Nonfunctional Requirements",
+      "sectionId": "systems-analysis",
+      "video": "Functional and Nonfunctional Requirements - Georgia Tech - Software Development Process",
+      "terms": [
+        "non-functional",
+        "architectural",
+        "architecture"
+      ]
+    },
+    {
+      "id": "systems-analysis-requirements-engineering-constraints",
+      "title": "Constraints",
+      "sectionId": "systems-analysis",
+      "video": "Lec-8: Integrity Constraints in Database with Examples",
+      "terms": [
+        "satisfy",
+        "candidate",
+        "condition"
+      ]
+    },
+    {
+      "id": "systems-analysis-requirements-engineering-prioritization",
+      "title": "Prioritization",
+      "sectionId": "systems-analysis",
+      "video": "How to Prioritize Your Tasks with the Prioritization Matrix",
+      "terms": [
+        "priority",
+        "action",
+        "activities"
+      ]
+    },
+    {
+      "id": "systems-analysis-requirements-engineering-validation",
+      "title": "Validation",
+      "sectionId": "systems-analysis",
+      "video": "MS Access - Tables Part 2: Validation Rules",
+      "terms": [
+        "built",
+        "checks",
+        "against"
+      ]
+    },
+    {
+      "id": "systems-analysis-systems-modeling-interface-models",
+      "title": "Interface Models",
+      "sectionId": "systems-analysis",
+      "video": "Brain-Computer Interface: No Open Brain Surgery Required 🧠",
+      "terms": [
+        "computer",
+        "devices",
+        "exchange"
+      ]
+    },
+    {
+      "id": "systems-analysis-systems-modeling-architecture-views",
+      "title": "Architecture Views",
+      "sectionId": "systems-analysis",
+      "video": "Better Code Reviews in 6 SIMPLE STEPS",
+      "terms": [
+        "developed",
+        "engineering",
+        "adls"
+      ]
+    },
+    {
+      "id": "system-design-design-principles-modularity",
+      "title": "Modularity",
+      "sectionId": "system-design",
+      "video": "Modularity In System Design | Architecture Basics",
+      "terms": [
+        "complexity",
+        "composability",
+        "despite"
+      ]
+    },
+    {
+      "id": "system-design-design-principles-abstraction",
+      "title": "Abstraction",
+      "sectionId": "system-design",
+      "video": "💡 Data Abstraction in OOP Explained Simply! | Abstract Classes & Interfaces | Real-World Examples 🔥",
+      "terms": [
+        "access",
+        "details",
+        "examples"
+      ]
+    },
+    {
+      "id": "system-design-design-principles-coupling",
+      "title": "Coupling",
+      "sectionId": "system-design",
+      "video": "Coupling and Uncoupling Tutorial",
+      "terms": [
+        "cohesion",
+        "high",
+        "modules"
+      ]
+    },
+    {
+      "id": "system-design-design-principles-scalability",
+      "title": "Scalability",
+      "sectionId": "system-design",
+      "video": "Scalability in Cloud Computing",
+      "terms": [
+        "packages",
+        "scalable",
+        "adding"
+      ]
+    },
+    {
+      "id": "system-design-design-principles-reliability",
+      "title": "Reliability",
+      "sectionId": "system-design",
+      "video": "Reliability | System design",
+      "terms": [
+        "defined",
+        "engineering",
+        "function"
+      ]
+    },
+    {
+      "id": "system-design-design-principles-maintainability",
+      "title": "Maintainability",
+      "sectionId": "system-design",
+      "video": "The 4 Pillars Every System Design Depends On | Scalability Reliability Availability Maintainability",
+      "terms": [
+        "specified",
+        "characteristic",
+        "condition"
+      ]
+    },
+    {
+      "id": "system-design-architecture-patterns-microservices",
+      "title": "Microservices",
+      "sectionId": "system-design",
+      "video": "System Design Explained Simply for Beginners - Part 1| APIs, Microservices & Architecture",
+      "terms": [
+        "architecture",
+        "pattern",
+        "services"
+      ]
+    },
+    {
+      "id": "system-design-architecture-patterns-hybrid-architecture",
+      "title": "Hybrid Architecture",
+      "sectionId": "system-design",
+      "video": "Local AI + Cloud AI Is INSANE - Hybrid Computer FULL Tutorial",
+      "terms": [
+        "cloud",
+        "international",
+        "organization"
+      ]
+    },
+    {
+      "id": "system-design-user-experience-personas",
+      "title": "Personas",
+      "sectionId": "system-design",
+      "video": "How to Create A User Persona in 2026 [FULL GUIDE]",
+      "terms": [
+        "persona",
+        "design",
+        "user"
+      ]
+    },
+    {
+      "id": "system-design-user-experience-information-architecture",
+      "title": "Information Architecture",
+      "sectionId": "system-design",
+      "video": "Client Server Architecture | System Design Interview Basics",
+      "terms": [
+        "activities",
+        "design",
+        "richard"
+      ]
+    },
+    {
+      "id": "system-design-user-experience-accessibility",
+      "title": "Accessibility",
+      "sectionId": "system-design",
+      "video": "WCAG (Web Content Accessibility Guidelines) explained in 3 mins",
+      "terms": [
+        "digital",
+        "wcag",
+        "disabilities"
+      ]
+    },
+    {
+      "id": "system-design-user-experience-prototyping",
+      "title": "Prototyping",
+      "sectionId": "system-design",
+      "video": "Product Development Prototyping | 5 Kinds of Prototypes",
+      "terms": [
+        "before",
+        "builds",
+        "evolutionary"
+      ]
+    },
+    {
+      "id": "system-design-user-experience-usability-testing",
+      "title": "Usability Testing",
+      "sectionId": "system-design",
+      "video": "Usability Testing 101",
+      "terms": [
+        "users",
+        "product",
+        "design"
+      ]
+    }
+  ],
+  "videoQualityVersion": 4
+}

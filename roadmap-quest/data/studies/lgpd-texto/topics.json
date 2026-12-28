@@ -1,0 +1,703 @@
+{
+  "version": 1,
+  "schema": "study-topics",
+  "studyId": "lgpd-texto",
+  "nodes": {
+    "lgpd-texto-dados-pessoais-dados-base-dado-pessoal": {
+      "title": "Dado pessoal",
+      "sectionId": "lgpd-texto-dados-pessoais",
+      "topicId": "lgpd-texto-dados-base",
+      "summary": "Dado pessoal é a informação relacionada a pessoa natural identificada ou identificável. Nome, CPF e um código de prontuário que aponta para alguém entram nesse campo. Dado de empresa, sozinho, não é dado pessoal. A LGPD começa quando o registro permite chegar à pessoa.",
+      "learn": [
+        "Dizer se um registro identifica ou torna identificável uma pessoa",
+        "Separar dado de pessoa e dado só da empresa",
+        "Apontar o risco de um código interno que ainda aponta para alguém"
+      ],
+      "example": "A planilha da clínica Horizonte tem “pac. 441” e, noutra aba, o nome ligado a 441. O código sozinho já identifica a pessoa quando a clínica consegue cruzar as abas.",
+      "jobBridge": "Na próxima planilha, marque cada coluna que identifica ou permite identificar uma pessoa.",
+      "check": "Por que “pac. 441” já pode ser dado pessoal na Horizonte?",
+      "videos": [
+        {
+          "videoId": "B5T3JtNJkWs",
+          "title": "LGPD Artigo 5°",
+          "channel": "Assuntos sobre tecnologia para concursos públicos",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=B5T3JtNJkWs",
+          "why": "local · Dado pessoal"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Os_dados_pessoais",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD dado pessoal definição lei 13709"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Os_dados_pessoais",
+        "extract": "São informações de pessoas naturais vivas que, direta ou indiretamente, identificam um indivíduo. A informação direta é aquela que permite a imediata individualização da pessoa. A informação indireta é a que permite por meio da reunião de informações, chegar à identificação do sujeito. Para facilitar o entendimento observe os exemplos: identificação direta: um cliente, ao fazer uma compra on-line, informa seu nome completo e CPF, ou seja, a loja virtual com essas informações consegue identificar o indivíduo que realizou a compra. identificação indireta: uma empresa não cadastrou o nome completo ou o CPF de um cliente, a princípio, a companhia não teria como identificá-lo. Porém, utilizando outras informações que possui, é possível descobrir sua identidade. Tais como: profissão, endereço, gênero, ou qualquer outro dado que ajude a identificá-lo. Em outras palavras, a identificação indireta ocorre quando associamos informações, que isoladamente não conseguem identificar um indivíduo, para descobrimos a identidade de uma pessoa."
+      },
+      "lessonQuiz": {
+        "prompt": "A Horizonte guarda “pac. 441” numa aba e o nome noutra. O código ainda é dado pessoal?",
+        "correct": "Sim, porque a clínica consegue identificar a pessoa pelo cruzamento",
+        "wrong": [
+          "Não, porque o código não é o nome completo",
+          "Não, porque planilha interna nunca trata dado pessoal",
+          "Só o CNPJ da clínica seria dado pessoal"
+        ],
+        "explain": "Dado pessoal inclui informação de pessoa identificável. O cruzamento interno torna 441 identificável."
+      }
+    },
+    "lgpd-texto-dados-pessoais-dados-base-dado-sensivel": {
+      "title": "Dado pessoal sensível",
+      "sectionId": "lgpd-texto-dados-pessoais",
+      "topicId": "lgpd-texto-dados-base",
+      "summary": "Dado pessoal sensível pede cuidado maior: origem racial, convicção, saúde, vida sexual, dado genético ou biométrico, entre outros previstos na lei. Um CID no prontuário não é o mesmo que o horário da consulta. Tratar sensível como cadastro comum abre risco que a lei destaca.",
+      "learn": [
+        "Reconhecer dado de saúde como dado pessoal sensível",
+        "Separar cadastro comum de dado sensível no mesmo prontuário",
+        "Evitar usar dado sensível para finalidade de cadastro simples"
+      ],
+      "example": "O cadastro da Horizonte tem telefone e, no mesmo prontuário, o diagnóstico de diabetes. O telefone é dado pessoal. O diagnóstico é dado pessoal sensível e não pode circular como se fosse só contato.",
+      "jobBridge": "Ao exportar uma lista, tire dado de saúde se a finalidade for só contato ou cobrança.",
+      "check": "Por que o diagnóstico de diabetes não pode seguir no mesmo fluxo do telefone?",
+      "videos": [
+        {
+          "videoId": "zVnroc_45Xc",
+          "title": "Aula Gratuita de LGPD: O quê são dados pessoais, sensíveis, anonimizados e pseudonimizados.",
+          "channel": "Wellington Agápto",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=zVnroc_45Xc",
+          "why": "local · Dado pessoal sensível"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD dado pessoal sensível saúde"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+        "extract": "Relação das definições estabelecidas pela LGPD: Dado pessoal: informação relacionada a pessoa natural identificada ou identificável; Dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural; Dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento; Banco de dados: conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico; Titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; Controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; Operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; Encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); Agentes de tratamento: o controlador e o operador; Tratamento: toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração; Anonimização: utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo; Consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada; Bloqueio: suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados; Eliminação: exclusão de dado ou de conjunto de dados armazenados em banco de dados, independentemente do procedimento empregado; Transferência internacional de dados: transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro; Uso compartilhado de dados: comunicação, difusão, transferência internacional, interconexão de dados pessoais ou tratamento compartilhado de bancos de dados pessoais por órgãos e entidades públicos no cumprimento de suas competências legais, ou entre esses e entes privados, reciprocamente, com autorização específica, para uma ou mais modalidades de tratamento permitidas por esses entes públicos, ou entre entes privados; Relatório de impacto à proteção de dados pessoais: documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco; Órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e Autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+      },
+      "lessonQuiz": {
+        "prompt": "A Horizonte vai mandar uma lista de telefones para confirmar consulta. O arquivo também leva o diagnóstico. Qual é o problema?",
+        "correct": "O diagnóstico é dado pessoal sensível e a finalidade era só contato",
+        "wrong": [
+          "Telefone nunca é dado pessoal",
+          "Diagnóstico pode circular como nome da clínica",
+          "Dado sensível deixa de existir dentro do prontuário"
+        ],
+        "explain": "Saúde é dado pessoal sensível. A lista de contato não precisa desse campo."
+      }
+    },
+    "lgpd-texto-dados-pessoais-dados-base-titular": {
+      "title": "Titular",
+      "sectionId": "lgpd-texto-dados-pessoais",
+      "topicId": "lgpd-texto-dados-base",
+      "summary": "Titular é a pessoa natural a quem os dados se referem. Na Horizonte, o paciente é titular do prontuário; a clínica não vira titular só porque guarda o arquivo. Pedido de acesso, correção ou informação parte do titular ou de quem o representa. Tratar a empresa como dona do dado inverte a lei.",
+      "learn": [
+        "Nomear o titular de um cadastro",
+        "Separar titular de quem guarda o arquivo",
+        "Encaminhar pedido de acesso para o fluxo do titular"
+      ],
+      "example": "Lia pede à Horizonte a cópia do próprio prontuário. A recepção diz que o arquivo é da clínica. O titular é Lia. A clínica guarda e trata; o dado se refere a ela.",
+      "jobBridge": "Quando alguém pedir os próprios dados, registre o pedido como pedido do titular e não como favor interno.",
+      "check": "Quem é o titular do prontuário de Lia na Horizonte?",
+      "videos": [
+        {
+          "videoId": "G95FFkPaUDc",
+          "title": "AskDiana DP M1 L5 Data Subject Rights",
+          "channel": "AskDiana",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=G95FFkPaUDc",
+          "why": "local · Titular"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD titular de dados pessoais"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+        "extract": "Relação das definições estabelecidas pela LGPD: Dado pessoal: informação relacionada a pessoa natural identificada ou identificável; Dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural; Dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento; Banco de dados: conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico; Titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; Controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; Operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; Encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); Agentes de tratamento: o controlador e o operador; Tratamento: toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração; Anonimização: utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo; Consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada; Bloqueio: suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados; Eliminação: exclusão de dado ou de conjunto de dados armazenados em banco de dados, independentemente do procedimento empregado; Transferência internacional de dados: transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro; Uso compartilhado de dados: comunicação, difusão, transferência internacional, interconexão de dados pessoais ou tratamento compartilhado de bancos de dados pessoais por órgãos e entidades públicos no cumprimento de suas competências legais, ou entre esses e entes privados, reciprocamente, com autorização específica, para uma ou mais modalidades de tratamento permitidas por esses entes públicos, ou entre entes privados; Relatório de impacto à proteção de dados pessoais: documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco; Órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e Autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+      },
+      "lessonQuiz": {
+        "prompt": "Lia pede a cópia do prontuário e a recepção diz que o arquivo é da clínica. Quem é o titular?",
+        "correct": "Lia, porque o dado se refere a ela",
+        "wrong": [
+          "A clínica, porque guarda o arquivo",
+          "A recepcionista, porque atendeu o pedido",
+          "O laboratório, porque emitiu o exame"
+        ],
+        "explain": "Titular é a pessoa a quem o dado se refere. Guardar o arquivo não transfere essa posição."
+      }
+    },
+    "lgpd-texto-dados-pessoais-dados-base-tratamento": {
+      "title": "Tratamento",
+      "sectionId": "lgpd-texto-dados-pessoais",
+      "topicId": "lgpd-texto-dados-base",
+      "summary": "Tratamento é toda operação com dado pessoal: coletar, guardar, usar, compartilhar, apagar. Não é só o sistema grande. Uma planilha enviada por e-mail já é tratamento. Cada operação precisa de finalidade e de cuidado compatível com o dado.",
+      "learn": [
+        "Reconhecer coleta, uso, guarda e envio como tratamento",
+        "Nomear a operação feita com o dado",
+        "Perguntar a finalidade antes de compartilhar"
+      ],
+      "example": "A secretaria da Aurora exporta a lista de alunos e envia ao transporte escolar. Coletar a lista, guardar e enviar são tratamentos. O envio precisa de finalidade ligada ao transporte, não a uma campanha.",
+      "jobBridge": "Antes de enviar uma lista, escreva a operação e a finalidade numa linha.",
+      "check": "Por que o envio da lista da Aurora ao transporte já é tratamento?",
+      "videos": [
+        {
+          "videoId": "So9Lhgbq2sk",
+          "title": "DIREITO DIGITAL e LGPD (Resumo) - LEI GERAL DE PROTEÇÃO DE DADOS PESSOAIS | Privacidade na Internet",
+          "channel": "Me Julga - Cíntia Brunelli",
+          "duration": "~13m",
+          "url": "https://www.youtube.com/watch?v=So9Lhgbq2sk",
+          "why": "local · Tratamento"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD tratamento de dados pessoais artigo 5"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+        "extract": "Relação das definições estabelecidas pela LGPD: Dado pessoal: informação relacionada a pessoa natural identificada ou identificável; Dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural; Dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento; Banco de dados: conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico; Titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; Controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; Operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; Encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); Agentes de tratamento: o controlador e o operador; Tratamento: toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração; Anonimização: utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo; Consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada; Bloqueio: suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados; Eliminação: exclusão de dado ou de conjunto de dados armazenados em banco de dados, independentemente do procedimento empregado; Transferência internacional de dados: transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro; Uso compartilhado de dados: comunicação, difusão, transferência internacional, interconexão de dados pessoais ou tratamento compartilhado de bancos de dados pessoais por órgãos e entidades públicos no cumprimento de suas competências legais, ou entre esses e entes privados, reciprocamente, com autorização específica, para uma ou mais modalidades de tratamento permitidas por esses entes públicos, ou entre entes privados; Relatório de impacto à proteção de dados pessoais: documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco; Órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e Autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+      },
+      "lessonQuiz": {
+        "prompt": "A Aurora envia a lista de alunos ao transporte. O que essa ação é, na LGPD?",
+        "correct": "Tratamento, porque compartilhar dado pessoal é uma operação com o dado",
+        "wrong": [
+          "Nada, porque só sistema grande trata dado",
+          "Só um favor, sem finalidade",
+          "Troca de titular entre escola e transporte"
+        ],
+        "explain": "Tratamento cobre o ciclo do dado. Enviar a lista já é operação."
+      }
+    },
+    "lgpd-texto-bases-direitos-bases-base-base-legal": {
+      "title": "Base legal",
+      "sectionId": "lgpd-texto-bases-direitos",
+      "topicId": "lgpd-texto-bases-base",
+      "summary": "Base legal é o fundamento que autoriza o tratamento. Consentimento é uma base; cumprimento de obrigação legal, execução de contrato e tutela da saúde são outras. Tratar sem base é o problema, não só tratar sem pedir “aceito”. A base precisa caber na finalidade real.",
+      "learn": [
+        "Nomear a base legal de um tratamento concreto",
+        "Recusar consentimento como única base possível",
+        "Conferir se a base escolhida cabe na finalidade"
+      ],
+      "example": "A Horizonte usa o prontuário para atender Lia. A base não é um banner de cookie; é a tutela da saúde, no cuidado. Usar o mesmo prontuário para vender lista a um laboratório de marketing pede outra base, que esse caso não tem.",
+      "jobBridge": "Para cada uso do dado, escreva a finalidade e a base legal que a sustenta.",
+      "check": "Por que o atendimento de Lia na Horizonte não depende de um banner de consentimento?",
+      "videos": [
+        {
+          "videoId": "aQCKc2VAjko",
+          "title": "7º dia - Bases legais para tratar dado pessoal comum (art. 7º da LGPD)",
+          "channel": "Joanna Crippá",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=aQCKc2VAjko",
+          "why": "local · Base legal"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Bases_legais_para_o_tratamento_de_dados_pessoais",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD bases legais artigo 7"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Bases_legais_para_o_tratamento_de_dados_pessoais",
+        "extract": "É importante destacar que a LGPD limitou – taxativamente – as possibilidades de tratamento de dados, ou seja, somente poderá o controlador utilizar dados pessoais com fundamento em, pelo menos, uma das 10 bases legais que veremos adiante: Em outras palavras, o controlador é obrigado a informar qual base legal ele utiliza para cada tratamento de dados."
+      },
+      "lessonQuiz": {
+        "prompt": "A Horizonte usa o prontuário para cuidar de Lia e pensa em vender a lista a um marketing. O que muda?",
+        "correct": "O cuidado pode ter base na tutela da saúde; a venda pede outra base, que o caso não dá",
+        "wrong": [
+          "Qualquer uso do prontuário cabe no mesmo consentimento de cookie",
+          "Base legal só existe para site, não para clínica",
+          "Vender a lista é a mesma finalidade do atendimento"
+        ],
+        "explain": "A base acompanha a finalidade. Cuidado e venda de lista não compartilham o mesmo fundamento."
+      }
+    },
+    "lgpd-texto-bases-direitos-bases-base-consentimento": {
+      "title": "Consentimento",
+      "sectionId": "lgpd-texto-bases-direitos",
+      "topicId": "lgpd-texto-bases-base",
+      "summary": "Consentimento é manifestação livre, informada e inequívoca para uma finalidade determinada. Caixa pré-marcada, texto escondido ou pressão para aceitar não fecham consentimento. A pessoa precisa poder recusar sem perder o serviço que não depende daquele uso. Consentimento também pode ser revogado.",
+      "learn": [
+        "Conferir se o aceite foi livre, informado e específico",
+        "Separar serviço necessário de uso opcional",
+        "Registrar a revogação quando o titular retirar o aceite"
+      ],
+      "example": "O aplicativo da Aurora marca sozinho “aceito receber ofertas” e impede a matrícula se a família desmarcar. A matrícula não depende de oferta. Esse aceite não é consentimento livre.",
+      "jobBridge": "Se o uso for opcional, deixe a caixa desmarcada e permita seguir sem aquele aceite.",
+      "check": "Por que o aceite pré-marcado da Aurora não vale como consentimento?",
+      "videos": [
+        {
+          "videoId": "k1hoNonGsUM",
+          "title": "LGPD NA PRÁTICA: Base legal do Consentimento",
+          "channel": "Natália Coelho",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=k1hoNonGsUM",
+          "why": "local · Consentimento"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD consentimento livre informado"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+        "extract": "Relação das definições estabelecidas pela LGPD: Dado pessoal: informação relacionada a pessoa natural identificada ou identificável; Dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural; Dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento; Banco de dados: conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico; Titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; Controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; Operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; Encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); Agentes de tratamento: o controlador e o operador; Tratamento: toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração; Anonimização: utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo; Consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada; Bloqueio: suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados; Eliminação: exclusão de dado ou de conjunto de dados armazenados em banco de dados, independentemente do procedimento empregado; Transferência internacional de dados: transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro; Uso compartilhado de dados: comunicação, difusão, transferência internacional, interconexão de dados pessoais ou tratamento compartilhado de bancos de dados pessoais por órgãos e entidades públicos no cumprimento de suas competências legais, ou entre esses e entes privados, reciprocamente, com autorização específica, para uma ou mais modalidades de tratamento permitidas por esses entes públicos, ou entre entes privados; Relatório de impacto à proteção de dados pessoais: documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco; Órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e Autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+      },
+      "lessonQuiz": {
+        "prompt": "A matrícula da Aurora só avança se a família mantiver o aceite de ofertas já marcado. O que falha?",
+        "correct": "O consentimento deixa de ser livre e específico para aquela finalidade",
+        "wrong": [
+          "A família precisa aceitar oferta para qualquer matrícula",
+          "Caixa pré-marcada é a forma mais clara de consentir",
+          "Consentimento nunca pode ser recusado"
+        ],
+        "explain": "Consentimento pede liberdade e finalidade determinada. Amarrar matrícula a oferta quebra isso."
+      }
+    },
+    "lgpd-texto-bases-direitos-bases-base-direitos-titular": {
+      "title": "Direitos do titular",
+      "sectionId": "lgpd-texto-bases-direitos",
+      "topicId": "lgpd-texto-bases-base",
+      "summary": "O titular pode pedir confirmação de tratamento, acesso, correção, informação sobre compartilhamento e, em casos previstos, eliminação. O pedido não é favor. A organização precisa de um caminho para receber e responder. Negar acesso sem base deixa o titular sem o direito que a lei nomeia.",
+      "learn": [
+        "Reconhecer um pedido de acesso como direito do titular",
+        "Separar correção de eliminação",
+        "Encaminhar o pedido sem exigir justificativa extra"
+      ],
+      "example": "Lia pede à Horizonte quais dados seus foram enviados ao laboratório. Isso é pedido de informação e acesso. A recepção não pode responder “só se a senhora explicar o motivo”.",
+      "jobBridge": "Ao receber pedido do titular, registre a data, o direito pedido e o prazo interno de resposta.",
+      "check": "Por que a Horizonte não pode exigir motivo para Lia saber com quem o dado foi compartilhado?",
+      "videos": [
+        {
+          "videoId": "UnxVF6YGpHA",
+          "title": "Lei nº 13.709/2018 - LGPD - Artigos 17 e 18 - direitos específicos dos titulares",
+          "channel": "Estudo Podcast",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=UnxVF6YGpHA",
+          "why": "local · Direitos do titular"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Direito_dos_titulares_dos_dados_pessoais",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD direitos do titular acesso correção exclusão"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Direito_dos_titulares_dos_dados_pessoais",
+        "extract": "Em seu artigo 18, a LGPD traz os direitos dos titulares de dados pessoais. Os titulares poderão solicitar, a qualquer momento: Confirmação da existência de tratamento. Acesso aos seus dados. Correção de dados incompletos, inexatos ou desatualizados. Anonimização, bloqueio ou eliminação de dados tratados em desconformidade com a LGPD. Portabilidade dos dados a outro fornecedor de serviço ou produto. Eliminação dos dados pessoais tratados com o consentimento do titular Informação das entidades públicas e privadas com as quais o controlador realizou uso compartilhado de dados. Informação sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa. Revogação do consentimento. Oposição ao tratamento realizado com fundamento em uma das hipóteses de dispensa de consentimento, em caso de descumprimento ao disposto na lei. Revisão de decisões automatizadas. O direito à revisão de decisões automatizadas (art. 20) pode ser operacionalizado por meio da ISO/IEC 42001, primeira norma internacional para Sistemas de Gestão de Inteligência Artificial (SGAI), adotada no Brasil como ABNT NBR ISO/IEC 42001:2024. A norma estabelece requisitos de supervisão humana, rastreabilidade de modelos e gestão de riscos de IA que auxiliam controladores a demonstrar conformidade com as obrigações da LGPD relacionadas a decisões automatizadas."
+      },
+      "lessonQuiz": {
+        "prompt": "Lia pergunta à Horizonte quais dados seus foram ao laboratório. A recepção pede o motivo. O que a lei já garante?",
+        "correct": "O direito de saber sobre o tratamento e o compartilhamento",
+        "wrong": [
+          "O dever de Lia justificar qualquer pergunta",
+          "O direito da clínica de recusar sem registro",
+          "A troca do pedido por um novo cadastro"
+        ],
+        "explain": "Acesso e informação sobre compartilhamento são direitos do titular. O motivo do pedido não é condição."
+      }
+    },
+    "lgpd-texto-bases-direitos-bases-base-controlador-operador": {
+      "title": "Controlador e operador",
+      "sectionId": "lgpd-texto-bases-direitos",
+      "topicId": "lgpd-texto-bases-base",
+      "summary": "Controlador decide sobre o tratamento. Operador trata em nome do controlador. A clínica que define o uso do prontuário é controladora; a empresa que só hospeda o sistema, seguindo essa ordem, opera. Contrato e instrução importam: operador não escolhe finalidade nova por conta própria.",
+      "learn": [
+        "Dizer quem decide a finalidade e quem executa",
+        "Separar controlador de operador num serviço contratado",
+        "Recusar uso novo feito pelo operador sem ordem"
+      ],
+      "example": "A Horizonte contrata a nuvem Nuvem Sul para guardar prontuário. A Horizonte decide o uso. A Nuvem Sul guarda e não pode usar a lista para produto próprio.",
+      "jobBridge": "No contrato com fornecedor, escreva quem decide a finalidade e o que o fornecedor pode fazer com o dado.",
+      "check": "Por que a Nuvem Sul não pode usar a lista da Horizonte em produto próprio?",
+      "videos": [
+        {
+          "videoId": "_cziqMuntdc",
+          "title": "LGPD: Controlador e Operador de Dados",
+          "channel": "Lawbox",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=_cziqMuntdc",
+          "why": "local · Controlador e operador"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD controlador e operador"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Defini%C3%A7%C3%B5es",
+        "extract": "Relação das definições estabelecidas pela LGPD: Dado pessoal: informação relacionada a pessoa natural identificada ou identificável; Dado pessoal sensível: dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural; Dado anonimizado: dado relativo a titular que não possa ser identificado, considerando a utilização de meios técnicos razoáveis e disponíveis na ocasião de seu tratamento; Banco de dados: conjunto estruturado de dados pessoais, estabelecido em um ou em vários locais, em suporte eletrônico ou físico; Titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; Controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais; Operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador; Encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD); Agentes de tratamento: o controlador e o operador; Tratamento: toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração; Anonimização: utilização de meios técnicos razoáveis e disponíveis no momento do tratamento, por meio dos quais um dado perde a possibilidade de associação, direta ou indireta, a um indivíduo; Consentimento: manifestação livre, informada e inequívoca pela qual o titular concorda com o tratamento de seus dados pessoais para uma finalidade determinada; Bloqueio: suspensão temporária de qualquer operação de tratamento, mediante guarda do dado pessoal ou do banco de dados; Eliminação: exclusão de dado ou de conjunto de dados armazenados em banco de dados, independentemente do procedimento empregado; Transferência internacional de dados: transferência de dados pessoais para país estrangeiro ou organismo internacional do qual o país seja membro; Uso compartilhado de dados: comunicação, difusão, transferência internacional, interconexão de dados pessoais ou tratamento compartilhado de bancos de dados pessoais por órgãos e entidades públicos no cumprimento de suas competências legais, ou entre esses e entes privados, reciprocamente, com autorização específica, para uma ou mais modalidades de tratamento permitidas por esses entes públicos, ou entre entes privados; Relatório de impacto à proteção de dados pessoais: documentação do controlador que contém a descrição dos processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como medidas, salvaguardas e mecanismos de mitigação de risco; Órgão de pesquisa: órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter histórico, científico, tecnológico ou estatístico; e Autoridade nacional: órgão da administração pública responsável por zelar, implementar e fiscalizar o cumprimento desta Lei em todo o território nacional."
+      },
+      "lessonQuiz": {
+        "prompt": "A Nuvem Sul hospeda o prontuário da Horizonte e quer usar a lista num produto dela. Qual papel ela quebrou?",
+        "correct": "O de operador, que trata em nome do controlador e não escolhe finalidade nova",
+        "wrong": [
+          "O de titular, porque ela passou a ser a paciente",
+          "O de controladora da clínica, com poder de vender a lista",
+          "Nenhum, porque hospedar já autoriza qualquer uso"
+        ],
+        "explain": "Operador executa a ordem do controlador. Finalidade nova sem essa ordem sai do papel."
+      }
+    },
+    "lgpd-texto-deveres-deveres-base-anpd": {
+      "title": "ANPD",
+      "sectionId": "lgpd-texto-deveres",
+      "topicId": "lgpd-texto-deveres-base",
+      "summary": "A ANPD é a autoridade nacional de proteção de dados. Ela zela pela LGPD, orienta e pode fiscalizar. Não é o canal interno da clínica nem o suporte do sistema. Saber o papel da autoridade evita tratar reclamação do titular como chamado de TI sem registro.",
+      "learn": [
+        "Nomear a ANPD como autoridade da LGPD",
+        "Separar canal interno de fiscalização externa",
+        "Registrar pedido do titular antes de qualquer escalonamento"
+      ],
+      "example": "Lia não recebe resposta da Horizonte sobre o prontuário. O caminho interno vem primeiro. A ANPD é a autoridade que pode ser acionada depois, não o ramal da recepção.",
+      "jobBridge": "Guarde o registro do pedido do titular e o que a organização respondeu, com data.",
+      "check": "Qual é o papel da ANPD quando a Horizonte não responde a Lia?",
+      "videos": [
+        {
+          "videoId": "g1meGU3ores",
+          "title": "Você sabe o que á ANPD (Autoridade Nacional de Proteção de Dados)?",
+          "channel": "Canal Mais Direito ",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=g1meGU3ores",
+          "why": "local · ANPD"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Agência Nacional de Proteção de Dados",
+          "url": "https://pt.wikipedia.org/wiki/Ag%C3%AAncia_Nacional_de_Prote%C3%A7%C3%A3o_de_Dados",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "ANPD autoridade nacional proteção de dados Brasil"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Agência Nacional de Proteção de Dados",
+        "url": "https://pt.wikipedia.org/wiki/Ag%C3%AAncia_Nacional_de_Prote%C3%A7%C3%A3o_de_Dados",
+        "extract": "A Agência Nacional de Proteção de Dados (ANPD) é uma agência reguladora federal do Brasil, vinculada ao Ministério da Justiça e Segurança Pública, que protege os dados pessoais e fiscaliza o cumprimento da Lei Geral de Proteção de Dados Pessoais (LGPD). Seu trabalho abrange as operações com essas informações realizadas por empresas, órgãos públicos e outros agentes sujeitos à lei. A agência estabelece regras, recebe denúncias e pedidos dos titulares, as pessoas a quem os dados se referem, orienta organizações e pode aplicar sanções administrativas. Seus guias explicam o uso de dados nos serviços públicos, em pesquisas, nas relações de consumo e nas pequenas empresas. Os titulares têm o direito de saber como suas informações são usadas e de contestar esse uso nas condições previstas na legislação. Criada em 2018 com o nome Autoridade Nacional de Proteção de Dados, a instituição começou a funcionar em 2020, tornou-se autarquia em 2022 e passou a se chamar agência em 2025, nome mantido pela lei de conversão de 2026. O Estatuto Digital da Criança e do Adolescente ampliou seu trabalho para a regulação e a fiscalização da proteção de crianças e adolescentes no ambiente digital."
+      },
+      "lessonQuiz": {
+        "prompt": "A Horizonte não responde o pedido de Lia. Qual é o papel da ANPD?",
+        "correct": "Autoridade que zela pela LGPD e pode ser acionada na fiscalização",
+        "wrong": [
+          "Suporte técnico do sistema da clínica",
+          "Titular do prontuário de Lia",
+          "Operadora da nuvem que guarda o arquivo"
+        ],
+        "explain": "ANPD é autoridade. Ela não substitui o canal interno nem o papel do titular."
+      }
+    },
+    "lgpd-texto-deveres-deveres-base-incidente": {
+      "title": "Incidente de segurança",
+      "sectionId": "lgpd-texto-deveres",
+      "topicId": "lgpd-texto-deveres-base",
+      "summary": "Incidente de segurança com dado pessoal pede contenção, avaliação de risco e, quando a lei exigir, comunicação. Vazamento de planilha com nome e exame não é só falha de TI. Esconder o incidente aumenta o dano. Registrar o que vazou e quem pode ser afetado é o primeiro cuidado.",
+      "learn": [
+        "Reconhecer vazamento de dado pessoal como incidente",
+        "Registrar o que saiu e quem pode ser afetado",
+        "Separar contenção de comunicação"
+      ],
+      "example": "A planilha da Horizonte com nome e exame foi enviada ao grupo errado. A equipe apaga a mensagem e não registra. O incidente já ocorreu. Falta conter, avaliar e decidir a comunicação.",
+      "jobBridge": "Se uma lista com dado pessoal sair do fluxo, registre o arquivo, o destino e o horário antes de só apagar a mensagem.",
+      "check": "Por que apagar a mensagem da Horizonte não encerra o incidente?",
+      "videos": [
+        {
+          "videoId": "VT5hs8dnHtM",
+          "title": "LGPD: Como e quando comunicar um incidente de segurança",
+          "channel": "NDM Advogados",
+          "duration": "~11m",
+          "url": "https://www.youtube.com/watch?v=VT5hs8dnHtM",
+          "why": "local · Incidente de segurança"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Data breach",
+          "url": "https://en.wikipedia.org/wiki/Data_breach",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "LGPD incidente de segurança comunicação ANPD"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Data breach",
+        "url": "https://en.wikipedia.org/wiki/Data_breach",
+        "extract": "A data breach, also known as a data leak, is \"the unauthorized exposure, disclosure, or loss of personal information\". Attackers have a variety of motives, from financial gain to political activism, political repression, and espionage. There are several technical root causes of data breaches, including accidental or intentional disclosure of information by insiders, loss or theft of unencrypted devices, hacking into a system by exploiting software vulnerabilities, and social engineering attacks such as phishing where insiders are tricked into disclosing information. Although prevention efforts can reduce the risk of a data breach, they cannot eliminate it. A large number of data breaches are never detected. If a breach becomes known to the company holding the data, post-breach efforts commonly include containing the breach, investigating its scope and cause, and notifications to people whose records were compromised, as required by law in many jurisdictions. Law enforcement agencies may investigate breaches, although the hackers responsible are rarely caught. Criminals often sell data obtained in breaches on the dark web. Thus, people whose personal data was compromised are at elevated risk of identity theft for years afterwards and a significant number will become victims of this crime. Data breach notification laws in many jurisdictions, including all states of the United States and European Union member states, require the notification of people whose data has been breached. Lawsuits against the company that was breached are common, although few victims receive money from them. There is little empirical evidence of economic harm to firms from breaches except the direct cost, although there is some evidence suggesting a temporary, short-term decline in stock price."
+      },
+      "lessonQuiz": {
+        "prompt": "A planilha com nome e exame foi ao grupo errado e a equipe só apagou a mensagem. O que ainda falta?",
+        "correct": "Registrar o incidente, conter o dano e avaliar a comunicação",
+        "wrong": [
+          "Nada, porque apagar a mensagem desfaz o envio",
+          "Trocar o nome da planilha e seguir",
+          "Pedir ao grupo que esqueça, sem registro"
+        ],
+        "explain": "O dado já saiu. Incidente pede registro, contenção e avaliação, não só apagar o aviso."
+      }
+    },
+    "lgpd-texto-deveres-deveres-base-relatorio-impacto": {
+      "title": "Relatório de impacto",
+      "sectionId": "lgpd-texto-deveres",
+      "topicId": "lgpd-texto-deveres-base",
+      "summary": "Relatório de impacto descreve o tratamento, o risco ao titular e as medidas de proteção. Ele entra quando o tratamento pode gerar risco relevante, como dado sensível em escala. Não é ata de reunião nem política genérica. O texto precisa dizer o tratamento concreto.",
+      "learn": [
+        "Dizer qual tratamento o relatório descreve",
+        "Nomear o risco ao titular",
+        "Ligar cada risco a uma medida"
+      ],
+      "example": "A Horizonte vai abrir um aplicativo em que o paciente vê exame no celular. O relatório precisa falar desse fluxo, do risco de acesso indevido e da medida, como autenticação. Um texto genérico sobre “privacidade importante” não descreve o tratamento.",
+      "jobBridge": "Antes de um fluxo novo com dado sensível, escreva tratamento, risco e medida em três linhas.",
+      "check": "O que o relatório do aplicativo da Horizonte precisa descrever?",
+      "videos": [
+        {
+          "videoId": "xBpJhYLIFRI",
+          "title": "Relatório de Impacto à Proteção de Dados Pessoais (RIPD/ PIA) na LGPD",
+          "channel": "Maria Godoy | Privacidade e Proteção de Dados",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=xBpJhYLIFRI",
+          "why": "local · Relatório de impacto"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Privacy impact assessment",
+          "url": "https://en.wikipedia.org/wiki/Privacy_impact_assessment",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "relatório de impacto proteção de dados LGPD RIPD"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Privacy impact assessment",
+        "url": "https://en.wikipedia.org/wiki/Privacy_impact_assessment",
+        "extract": "A privacy impact assessment (PIA) is a process which assists organizations in identifying and managing the privacy risks arising from new projects, initiatives, systems, processes, strategies, policies, business relationships etc. It benefits various stakeholders, including the organization itself and the customers, in many ways. In the United States and Europe, policies have been issued to mandate and standardize privacy impact assessments."
+      },
+      "lessonQuiz": {
+        "prompt": "A Horizonte vai mostrar exame no celular. O que o relatório de impacto precisa ter?",
+        "correct": "O fluxo concreto, o risco ao titular e a medida de proteção",
+        "wrong": [
+          "Só a frase de que privacidade é importante",
+          "A ata da última reunião, sem o aplicativo",
+          "A lista de senhas dos pacientes"
+        ],
+        "explain": "O relatório descreve o tratamento real. Texto genérico não mostra risco nem medida."
+      }
+    },
+    "lgpd-texto-deveres-deveres-base-necessidade": {
+      "title": "Necessidade",
+      "sectionId": "lgpd-texto-deveres",
+      "topicId": "lgpd-texto-deveres-base",
+      "summary": "Necessidade, na LGPD, pede o mínimo de dado para a finalidade. Pedir CPF para entregar um comprovante simples pode ser excesso. Guardar campo “por precaução” sem uso definido também. Cortar o que a finalidade não usa reduz risco e cumpre o princípio.",
+      "learn": [
+        "Listar os campos que a finalidade realmente usa",
+        "Cortar campo pedido só por hábito",
+        "Revisar formulário quando a finalidade mudar"
+      ],
+      "example": "A cantina da Aurora pede CPF, endereço e foto para vender o lanche do dia. A venda precisa de nome e turma, ou nem isso se o pagamento for no caixa. CPF e foto não cabem nessa finalidade.",
+      "jobBridge": "No próximo formulário, risque cada campo que a finalidade declarada não usa.",
+      "check": "Por que CPF e foto não cabem na venda do lanche da Aurora?",
+      "videos": [
+        {
+          "videoId": "Gz2cdEfcsXM",
+          "title": "Data Minimization | Siobhan Solberg, Privacy Expert and Creator",
+          "channel": "semitechnicals",
+          "duration": "~13m",
+          "url": "https://www.youtube.com/watch?v=Gz2cdEfcsXM",
+          "why": "local · Necessidade"
+        }
+      ],
+      "reads": [
+        {
+          "title": "Wikipedia — Lei Geral de Proteção de Dados Pessoais",
+          "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Princ%C3%ADpios_da_LGPD",
+          "source": "wikipedia",
+          "type": "article"
+        },
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+          "source": "planalto",
+          "type": "article"
+        }
+      ],
+      "queries": [
+        "data minimization collect only necessary personal data"
+      ],
+      "textCurated": true,
+      "source": {
+        "kind": "wikipedia",
+        "wikiTitle": "Lei Geral de Proteção de Dados Pessoais",
+        "url": "https://pt.wikipedia.org/wiki/Lei_Geral_de_Prote%C3%A7%C3%A3o_de_Dados_Pessoais#Princ%C3%ADpios_da_LGPD",
+        "extract": "Princípios que guiam o tratamento de dados pessoais previstos na Lei Geral de Proteção de Dados Pessoais (LGPD – Lei nº 13.709/2018): Princípio da boa-fé Princípio da finalidade Princípio da adequação Princípio da necessidade Princípio do livre acesso Princípio da qualidade dos dados Princípio da transparência Princípio da segurança Princípio da prevenção Princípio da não discriminação Princípio da responsabilização e prestação de contas"
+      },
+      "lessonQuiz": {
+        "prompt": "A cantina pede CPF e foto para vender o lanche do dia. Qual princípio isso quebra?",
+        "correct": "Necessidade: o dado pedido passa do que a venda usa",
+        "wrong": [
+          "A cantina precisa de foto para qualquer pagamento",
+          "CPF é obrigatório em toda venda de alimento",
+          "Minimizar dado impede o caixa de funcionar"
+        ],
+        "explain": "Necessidade limita o dado à finalidade. Lanche do dia não pede CPF nem foto."
+      }
+    }
+  }
+}

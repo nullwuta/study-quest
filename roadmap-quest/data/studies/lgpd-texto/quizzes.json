@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "xpPerCorrect": 15,
+  "xpPerfectBonus": 40,
+  "xpTopicPass": 45,
+  "questions": {
+    "lgpd-texto-dados-pessoais-dados-base-dado-pessoal": {
+      "scenario": "A planilha da clínica Horizonte tem “pac. 441” e, noutra aba, o nome ligado a 441. O código sozinho já identifica a pessoa quando a clínica consegue cruzar as abas.",
+      "prompt": "A Horizonte guarda “pac. 441” numa aba e o nome noutra. O código ainda é dado pessoal?",
+      "options": [
+        "Não, porque o código não é o nome completo",
+        "Não, porque planilha interna nunca trata dado pessoal",
+        "Só o CNPJ da clínica seria dado pessoal",
+        "Sim, porque a clínica consegue identificar a pessoa pelo cruzamento"
+      ],
+      "answer": 3,
+      "explain": "Dado pessoal inclui informação de pessoa identificável. O cruzamento interno torna 441 identificável."
+    },
+    "lgpd-texto-dados-pessoais-dados-base-dado-sensivel": {
+      "scenario": "O cadastro da Horizonte tem telefone e, no mesmo prontuário, o diagnóstico de diabetes. O telefone é dado pessoal. O diagnóstico é dado pessoal sensível e não pode circular como se fosse só contato.",
+      "prompt": "A Horizonte vai mandar uma lista de telefones para confirmar consulta. O arquivo também leva o diagnóstico. Qual é o problema?",
+      "options": [
+        "Dado sensível deixa de existir dentro do prontuário",
+        "O diagnóstico é dado pessoal sensível e a finalidade era só contato",
+        "Telefone nunca é dado pessoal",
+        "Diagnóstico pode circular como nome da clínica"
+      ],
+      "answer": 1,
+      "explain": "Saúde é dado pessoal sensível. A lista de contato não precisa desse campo."
+    },
+    "lgpd-texto-dados-pessoais-dados-base-titular": {
+      "scenario": "Lia pede à Horizonte a cópia do próprio prontuário. A recepção diz que o arquivo é da clínica. O titular é Lia. A clínica guarda e trata; o dado se refere a ela.",
+      "prompt": "Lia pede a cópia do prontuário e a recepção diz que o arquivo é da clínica. Quem é o titular?",
+      "options": [
+        "A recepcionista, porque atendeu o pedido",
+        "O laboratório, porque emitiu o exame",
+        "Lia, porque o dado se refere a ela",
+        "A clínica, porque guarda o arquivo"
+      ],
+      "answer": 2,
+      "explain": "Titular é a pessoa a quem o dado se refere. Guardar o arquivo não transfere essa posição."
+    },
+    "lgpd-texto-dados-pessoais-dados-base-tratamento": {
+      "scenario": "A secretaria da Aurora exporta a lista de alunos e envia ao transporte escolar. Coletar a lista, guardar e enviar são tratamentos. O envio precisa de finalidade ligada ao transporte, não a uma campanha.",
+      "prompt": "A Aurora envia a lista de alunos ao transporte. O que essa ação é, na LGPD?",
+      "options": [
+        "Tratamento, porque compartilhar dado pessoal é uma operação com o dado",
+        "Nada, porque só sistema grande trata dado",
+        "Só um favor, sem finalidade",
+        "Troca de titular entre escola e transporte"
+      ],
+      "answer": 0,
+      "explain": "Tratamento cobre o ciclo do dado. Enviar a lista já é operação."
+    },
+    "lgpd-texto-bases-direitos-bases-base-base-legal": {
+      "scenario": "A Horizonte usa o prontuário para atender Lia. A base não é um banner de cookie; é a tutela da saúde, no cuidado. Usar o mesmo prontuário para vender lista a um laboratório de marketing pede outra base, que esse caso não tem.",
+      "prompt": "A Horizonte usa o prontuário para cuidar de Lia e pensa em vender a lista a um marketing. O que muda?",
+      "options": [
+        "O cuidado pode ter base na tutela da saúde; a venda pede outra base, que o caso não dá",
+        "Qualquer uso do prontuário cabe no mesmo consentimento de cookie",
+        "Base legal só existe para site, não para clínica",
+        "Vender a lista é a mesma finalidade do atendimento"
+      ],
+      "answer": 0,
+      "explain": "A base acompanha a finalidade. Cuidado e venda de lista não compartilham o mesmo fundamento."
+    },
+    "lgpd-texto-bases-direitos-bases-base-consentimento": {
+      "scenario": "O aplicativo da Aurora marca sozinho “aceito receber ofertas” e impede a matrícula se a família desmarcar. A matrícula não depende de oferta. Esse aceite não é consentimento livre.",
+      "prompt": "A matrícula da Aurora só avança se a família mantiver o aceite de ofertas já marcado. O que falha?",
+      "options": [
+        "A família precisa aceitar oferta para qualquer matrícula",
+        "Caixa pré-marcada é a forma mais clara de consentir",
+        "Consentimento nunca pode ser recusado",
+        "O consentimento deixa de ser livre e específico para aquela finalidade"
+      ],
+      "answer": 3,
+      "explain": "Consentimento pede liberdade e finalidade determinada. Amarrar matrícula a oferta quebra isso."
+    },
+    "lgpd-texto-bases-direitos-bases-base-direitos-titular": {
+      "scenario": "Lia pede à Horizonte quais dados seus foram enviados ao laboratório. Isso é pedido de informação e acesso. A recepção não pode responder “só se a senhora explicar o motivo”.",
+      "prompt": "Lia pergunta à Horizonte quais dados seus foram ao laboratório. A recepção pede o motivo. O que a lei já garante?",
+      "options": [
+        "O direito de saber sobre o tratamento e o compartilhamento",
+        "O dever de Lia justificar qualquer pergunta",
+        "O direito da clínica de recusar sem registro",
+        "A troca do pedido por um novo cadastro"
+      ],
+      "answer": 0,
+      "explain": "Acesso e informação sobre compartilhamento são direitos do titular. O motivo do pedido não é condição."
+    },
+    "lgpd-texto-bases-direitos-bases-base-controlador-operador": {
+      "scenario": "A Horizonte contrata a nuvem Nuvem Sul para guardar prontuário. A Horizonte decide o uso. A Nuvem Sul guarda e não pode usar a lista para produto próprio.",
+      "prompt": "A Nuvem Sul hospeda o prontuário da Horizonte e quer usar a lista num produto dela. Qual papel ela quebrou?",
+      "options": [
+        "Nenhum, porque hospedar já autoriza qualquer uso",
+        "O de operador, que trata em nome do controlador e não escolhe finalidade nova",
+        "O de titular, porque ela passou a ser a paciente",
+        "O de controladora da clínica, com poder de vender a lista"
+      ],
+      "answer": 1,
+      "explain": "Operador executa a ordem do controlador. Finalidade nova sem essa ordem sai do papel."
+    },
+    "lgpd-texto-deveres-deveres-base-anpd": {
+      "scenario": "Lia não recebe resposta da Horizonte sobre o prontuário. O caminho interno vem primeiro. A ANPD é a autoridade que pode ser acionada depois, não o ramal da recepção.",
+      "prompt": "A Horizonte não responde o pedido de Lia. Qual é o papel da ANPD?",
+      "options": [
+        "Titular do prontuário de Lia",
+        "Operadora da nuvem que guarda o arquivo",
+        "Autoridade que zela pela LGPD e pode ser acionada na fiscalização",
+        "Suporte técnico do sistema da clínica"
+      ],
+      "answer": 2,
+      "explain": "ANPD é autoridade. Ela não substitui o canal interno nem o papel do titular."
+    },
+    "lgpd-texto-deveres-deveres-base-incidente": {
+      "scenario": "A planilha da Horizonte com nome e exame foi enviada ao grupo errado. A equipe apaga a mensagem e não registra. O incidente já ocorreu. Falta conter, avaliar e decidir a comunicação.",
+      "prompt": "A planilha com nome e exame foi ao grupo errado e a equipe só apagou a mensagem. O que ainda falta?",
+      "options": [
+        "Trocar o nome da planilha e seguir",
+        "Pedir ao grupo que esqueça, sem registro",
+        "Registrar o incidente, conter o dano e avaliar a comunicação",
+        "Nada, porque apagar a mensagem desfaz o envio"
+      ],
+      "answer": 2,
+      "explain": "O dado já saiu. Incidente pede registro, contenção e avaliação, não só apagar o aviso."
+    },
+    "lgpd-texto-deveres-deveres-base-relatorio-impacto": {
+      "scenario": "A Horizonte vai abrir um aplicativo em que o paciente vê exame no celular. O relatório precisa falar desse fluxo, do risco de acesso indevido e da medida, como autenticação. Um texto genérico sobre “privacidade importante” não descreve o tratamento.",
+      "prompt": "A Horizonte vai mostrar exame no celular. O que o relatório de impacto precisa ter?",
+      "options": [
+        "A ata da última reunião, sem o aplicativo",
+        "A lista de senhas dos pacientes",
+        "O fluxo concreto, o risco ao titular e a medida de proteção",
+        "Só a frase de que privacidade é importante"
+      ],
+      "answer": 2,
+      "explain": "O relatório descreve o tratamento real. Texto genérico não mostra risco nem medida."
+    },
+    "lgpd-texto-deveres-deveres-base-necessidade": {
+      "scenario": "A cantina da Aurora pede CPF, endereço e foto para vender o lanche do dia. A venda precisa de nome e turma, ou nem isso se o pagamento for no caixa. CPF e foto não cabem nessa finalidade.",
+      "prompt": "A cantina pede CPF e foto para vender o lanche do dia. Qual princípio isso quebra?",
+      "options": [
+        "Minimizar dado impede o caixa de funcionar",
+        "Necessidade: o dado pedido passa do que a venda usa",
+        "A cantina precisa de foto para qualquer pagamento",
+        "CPF é obrigatório em toda venda de alimento"
+      ],
+      "answer": 1,
+      "explain": "Necessidade limita o dado à finalidade. Lanche do dia não pede CPF nem foto."
+    }
+  },
+  "topics": {
+    "lgpd-texto-dados-base": {
+      "title": "O que a lei protege",
+      "questions": [
+        {
+          "scenario": "A planilha da clínica Horizonte tem “pac. 441” e, noutra aba, o nome ligado a 441. O código sozinho já identifica a pessoa quando a clínica consegue cruzar as abas.",
+          "prompt": "A Horizonte guarda “pac. 441” numa aba e o nome noutra. O código ainda é dado pessoal?",
+          "options": [
+            "Não, porque o código não é o nome completo",
+            "Não, porque planilha interna nunca trata dado pessoal",
+            "Só o CNPJ da clínica seria dado pessoal",
+            "Sim, porque a clínica consegue identificar a pessoa pelo cruzamento"
+          ],
+          "answer": 3,
+          "explain": "Dado pessoal inclui informação de pessoa identificável. O cruzamento interno torna 441 identificável.",
+          "id": "lgpd-texto-dados-base::c0"
+        },
+        {
+          "scenario": "O cadastro da Horizonte tem telefone e, no mesmo prontuário, o diagnóstico de diabetes. O telefone é dado pessoal. O diagnóstico é dado pessoal sensível e não pode circular como se fosse só contato.",
+          "prompt": "A Horizonte vai mandar uma lista de telefones para confirmar consulta. O arquivo também leva o diagnóstico. Qual é o problema?",
+          "options": [
+            "Dado sensível deixa de existir dentro do prontuário",
+            "O diagnóstico é dado pessoal sensível e a finalidade era só contato",
+            "Telefone nunca é dado pessoal",
+            "Diagnóstico pode circular como nome da clínica"
+          ],
+          "answer": 1,
+          "explain": "Saúde é dado pessoal sensível. A lista de contato não precisa desse campo.",
+          "id": "lgpd-texto-dados-base::c1"
+        },
+        {
+          "scenario": "Lia pede à Horizonte a cópia do próprio prontuário. A recepção diz que o arquivo é da clínica. O titular é Lia. A clínica guarda e trata; o dado se refere a ela.",
+          "prompt": "Lia pede a cópia do prontuário e a recepção diz que o arquivo é da clínica. Quem é o titular?",
+          "options": [
+            "A recepcionista, porque atendeu o pedido",
+            "O laboratório, porque emitiu o exame",
+            "Lia, porque o dado se refere a ela",
+            "A clínica, porque guarda o arquivo"
+          ],
+          "answer": 2,
+          "explain": "Titular é a pessoa a quem o dado se refere. Guardar o arquivo não transfere essa posição.",
+          "id": "lgpd-texto-dados-base::c2"
+        }
+      ]
+    },
+    "lgpd-texto-bases-base": {
+      "title": "Quando o tratamento cabe",
+      "questions": [
+        {
+          "scenario": "A Horizonte usa o prontuário para atender Lia. A base não é um banner de cookie; é a tutela da saúde, no cuidado. Usar o mesmo prontuário para vender lista a um laboratório de marketing pede outra base, que esse caso não tem.",
+          "prompt": "A Horizonte usa o prontuário para cuidar de Lia e pensa em vender a lista a um marketing. O que muda?",
+          "options": [
+            "O cuidado pode ter base na tutela da saúde; a venda pede outra base, que o caso não dá",
+            "Qualquer uso do prontuário cabe no mesmo consentimento de cookie",
+            "Base legal só existe para site, não para clínica",
+            "Vender a lista é a mesma finalidade do atendimento"
+          ],
+          "answer": 0,
+          "explain": "A base acompanha a finalidade. Cuidado e venda de lista não compartilham o mesmo fundamento.",
+          "id": "lgpd-texto-bases-base::c0"
+        },
+        {
+          "scenario": "O aplicativo da Aurora marca sozinho “aceito receber ofertas” e impede a matrícula se a família desmarcar. A matrícula não depende de oferta. Esse aceite não é consentimento livre.",
+          "prompt": "A matrícula da Aurora só avança se a família mantiver o aceite de ofertas já marcado. O que falha?",
+          "options": [
+            "A família precisa aceitar oferta para qualquer matrícula",
+            "Caixa pré-marcada é a forma mais clara de consentir",
+            "Consentimento nunca pode ser recusado",
+            "O consentimento deixa de ser livre e específico para aquela finalidade"
+          ],
+          "answer": 3,
+          "explain": "Consentimento pede liberdade e finalidade determinada. Amarrar matrícula a oferta quebra isso.",
+          "id": "lgpd-texto-bases-base::c1"
+        },
+        {
+          "scenario": "Lia pede à Horizonte quais dados seus foram enviados ao laboratório. Isso é pedido de informação e acesso. A recepção não pode responder “só se a senhora explicar o motivo”.",
+          "prompt": "Lia pergunta à Horizonte quais dados seus foram ao laboratório. A recepção pede o motivo. O que a lei já garante?",
+          "options": [
+            "O direito de saber sobre o tratamento e o compartilhamento",
+            "O dever de Lia justificar qualquer pergunta",
+            "O direito da clínica de recusar sem registro",
+            "A troca do pedido por um novo cadastro"
+          ],
+          "answer": 0,
+          "explain": "Acesso e informação sobre compartilhamento são direitos do titular. O motivo do pedido não é condição.",
+          "id": "lgpd-texto-bases-base::c2"
+        }
+      ]
+    },
+    "lgpd-texto-deveres-base": {
+      "title": "Cuidado e resposta",
+      "questions": [
+        {
+          "scenario": "Lia não recebe resposta da Horizonte sobre o prontuário. O caminho interno vem primeiro. A ANPD é a autoridade que pode ser acionada depois, não o ramal da recepção.",
+          "prompt": "A Horizonte não responde o pedido de Lia. Qual é o papel da ANPD?",
+          "options": [
+            "Titular do prontuário de Lia",
+            "Operadora da nuvem que guarda o arquivo",
+            "Autoridade que zela pela LGPD e pode ser acionada na fiscalização",
+            "Suporte técnico do sistema da clínica"
+          ],
+          "answer": 2,
+          "explain": "ANPD é autoridade. Ela não substitui o canal interno nem o papel do titular.",
+          "id": "lgpd-texto-deveres-base::c0"
+        },
+        {
+          "scenario": "A planilha da Horizonte com nome e exame foi enviada ao grupo errado. A equipe apaga a mensagem e não registra. O incidente já ocorreu. Falta conter, avaliar e decidir a comunicação.",
+          "prompt": "A planilha com nome e exame foi ao grupo errado e a equipe só apagou a mensagem. O que ainda falta?",
+          "options": [
+            "Trocar o nome da planilha e seguir",
+            "Pedir ao grupo que esqueça, sem registro",
+            "Registrar o incidente, conter o dano e avaliar a comunicação",
+            "Nada, porque apagar a mensagem desfaz o envio"
+          ],
+          "answer": 2,
+          "explain": "O dado já saiu. Incidente pede registro, contenção e avaliação, não só apagar o aviso.",
+          "id": "lgpd-texto-deveres-base::c1"
+        },
+        {
+          "scenario": "A Horizonte vai abrir um aplicativo em que o paciente vê exame no celular. O relatório precisa falar desse fluxo, do risco de acesso indevido e da medida, como autenticação. Um texto genérico sobre “privacidade importante” não descreve o tratamento.",
+          "prompt": "A Horizonte vai mostrar exame no celular. O que o relatório de impacto precisa ter?",
+          "options": [
+            "A ata da última reunião, sem o aplicativo",
+            "A lista de senhas dos pacientes",
+            "O fluxo concreto, o risco ao titular e a medida de proteção",
+            "Só a frase de que privacidade é importante"
+          ],
+          "answer": 2,
+          "explain": "O relatório descreve o tratamento real. Texto genérico não mostra risco nem medida.",
+          "id": "lgpd-texto-deveres-base::c2"
+        }
+      ]
+    }
+  }
+}

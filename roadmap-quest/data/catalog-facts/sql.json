@@ -1,0 +1,1426 @@
+{
+  "version": 1,
+  "slug": "sql",
+  "source": "wikipedia-en",
+  "curateVersion": 6,
+  "byId": {
+    "R9DQNc0AyAQ2HLpP4HOk6": {
+      "ok": false,
+      "title": "What are Relational Databases?"
+    },
+    "fNTb9y3zs1HPYclAmu_Wv": {
+      "ok": false,
+      "title": "RDBMS Benefits and Limitations"
+    },
+    "nhUKKWyBH80nyKfGT8ErC": {
+      "ok": false,
+      "title": "Learn the Basics"
+    },
+    "gx4KaFqKgJX9n9_ZGMqlZ": {
+      "ok": false,
+      "title": "SQL vs NoSQL Databases"
+    },
+    "JDDG4KfhtIlw1rkNCzUli": {
+      "ok": false,
+      "title": "Basic SQL Syntax"
+    },
+    "6yoo7qC6X2jYDIjd3HIm7": {
+      "ok": false,
+      "title": "SQL Keywords"
+    },
+    "tBzMDfCMh6MIagNaxCzin": {
+      "ok": true,
+      "title": "Data Types",
+      "wikiTitle": "Data type",
+      "url": "https://en.wikipedia.org/wiki/Data_type",
+      "extract": "In computer science and computer programming, a data type (or simply type) is a collection or grouping of data values, usually specified by a set of possible values, a set of allowed operations on these values, and/or a representation of these values as machine types. A data type specification in a program constrains the possible values that an expression, such as a variable or a function call, might take. On literal data, it tells the compiler or interpreter how the programmer intends to use the data. Most programming languages support basic data types of integer numbers (of varying sizes), floating-point numbers (which approximate real numbers), characters and Booleans.",
+      "keyTerms": [
+        "types",
+        "values",
+        "numbers",
+        "type",
+        "booleans",
+        "computer",
+        "possible",
+        "programming"
+      ],
+      "ptHook": "Em SI, “Data Types” não é só rótulo no mapa — ancore no conceito: In computer science and computer programming, a data type (or simply type) is a collection or grouping of data values, usually specified by a set of…"
+    },
+    "ffwniprGJHZzJ7t3lQcXz": {
+      "ok": false,
+      "title": "Operators"
+    },
+    "rmqXH29n1oXtZ8tvmcRFn": {
+      "ok": false,
+      "title": "SELECT"
+    },
+    "mPj6BiK5FKKkIQ9WsWEo6": {
+      "ok": true,
+      "title": "INSERT",
+      "wikiTitle": "Insert (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Insert_(SQL)",
+      "extract": "An SQL INSERT statement adds one or more records to any single table in a relational database.",
+      "keyTerms": [
+        "insert",
+        "sql",
+        "adds",
+        "database",
+        "records",
+        "relational",
+        "single",
+        "statement"
+      ],
+      "ptHook": "Em SI, “INSERT” não é só rótulo no mapa — ancore no conceito: An SQL INSERT statement adds one or more records to any single table in a relational database."
+    },
+    "eu9dJFi6gBPMBdy08Y5Bb": {
+      "ok": true,
+      "title": "UPDATE",
+      "wikiTitle": "Update (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Update_(SQL)",
+      "extract": "An SQL UPDATE statement changes the data of one or more records in a table.  Either all the rows can be updated, or a subset may be chosen using a WHERE condition. If a condition is not used, then every row of the value is updated.\nThe UPDATE statement has the following form:\n\nUPDATE table_name SET column_name = value [, column_name = value ...] [WHERE condition]\nFor the UPDATE to be successful, the user must have data manipulation privileges (UPDATE privilege) on the table or column and the updated value must not conflict with all the applicable constraints (such as primary keys, unique indexes, CHECK constraints, and NOT NULL constraints).\nIn some databases, such as PostgreSQL, when a FROM clause is present, the target table is joined to the tables mentioned in the fromlist, and each output row of the join represents an update operation for the target table. When using FROM, one should ensure that the join produces at most one output row for each row to be modified. In other words, a target row shouldn't join to more than one row from the other table(s). If it does, then only one of the join rows will be used to update the target row, but which one will be used is not readily pre",
+      "keyTerms": [
+        "update",
+        "row",
+        "table",
+        "not",
+        "join",
+        "target",
+        "value",
+        "column"
+      ],
+      "ptHook": "Em SI, “UPDATE” não é só rótulo no mapa — ancore no conceito: An SQL UPDATE statement changes the data of one or more records in a table."
+    },
+    "ddtVaA4Ls6qRj-7OtTSIH": {
+      "ok": true,
+      "title": "DELETE",
+      "wikiTitle": "Delete (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Delete_(SQL)",
+      "extract": "In the database structured query language (SQL), the DELETE statement is used to remove one or more rows from a table. A subset may be defined for deletion using a condition, otherwise all records are removed. Some database management systems (DBMSs), like MySQL, allow deletion of rows from multiple tables with one DELETE statement (this is sometimes called multi-table DELETE).\nIt is not possible to delete individual values using DELETE, instead UPDATE should be used to set the value to NULL. Backups should always be created before using DELETE.",
+      "keyTerms": [
+        "delete",
+        "backups",
+        "database",
+        "dbmss",
+        "deletion",
+        "mysql",
+        "null",
+        "rows"
+      ],
+      "ptHook": "Em SI, “DELETE” não é só rótulo no mapa — ancore no conceito: In the database structured query language (SQL), the DELETE statement is used to remove one or more rows from a table."
+    },
+    "xPOeXK1EPBNG56vgfG-VV": {
+      "ok": true,
+      "title": "Data Definition Language (DDL)",
+      "wikiTitle": "Data definition language",
+      "url": "https://en.wikipedia.org/wiki/Data_definition_language",
+      "extract": "In  the context of SQL, data definition language (DDL) is a syntax for creating and modifying database objects such as tables, indices, and users. DDL statements are similar to a computer programming language for defining data structures, especially database schemas. Common examples of DDL statements include CREATE, ALTER, and DROP. If you see a .ddl file, that means the file contains a statement to create a table. Oracle SQL Developer contains the ability to export from an ERD generated with Data Modeler to either a .sql file or a .ddl file.",
+      "keyTerms": [
+        "language",
+        "definition",
+        "ddl",
+        "sql",
+        "file",
+        "create",
+        "alter",
+        "common"
+      ],
+      "ptHook": "Em SI, “Data Definition Language (DDL)” não é só rótulo no mapa — ancore no conceito: In the context of SQL, data definition language (DDL) is a syntax for creating and modifying database objects such as tables, indices, and users."
+    },
+    "K5vhqTJrdPK08Txv8zaEj": {
+      "ok": false,
+      "title": "Truncate Table"
+    },
+    "WjXlO42WL9saDS7RIGapt": {
+      "ok": true,
+      "title": "Alter Table",
+      "wikiTitle": "Albert Alter",
+      "url": "https://en.wikipedia.org/wiki/Albert_Alter",
+      "extract": "Albert \"Clem\" Alter (born 1947 or 1948) is an American clown, noted for his work as a hospital clown. He is also a mime.\nAlter was raised in Greeneville, Tennessee, and graduated from the University of Notre Dame in 1969. During the Vietnam War, he was a conscientious objector, and worked with the Catholic Relief Services in Vietnam 1971–1973. He worked as a chemical engineer until 1977, saying later that there was more to life than making money for a million-dollar corporation, and in 1981 he graduated from the Ringling Bros. and Barnum & Bailey Clown College. Since 1985, he has been teaching with Young Audiences of Oregon, an organization that promotes arts in education.\nHe toured with the Ringling Bros. and Barnum & Bailey Circus, took part in establishing a clown college in Tokyo, and has performed and taught internationally.   In 1994, Alter was the opening act together with Skeeter Reece (as \"Alter and Reece\") at a Britt Music Festival with the Smothers Brothers. Alter and Reece also worked as hospital clowns together, and Alter has performed at hospitals like the Doernbecher Children's Hospital, the Floating Hospital for Children and Randall Children's Hospital. In 1991, he ",
+      "keyTerms": [
+        "table",
+        "alter",
+        "hospital",
+        "children",
+        "reece",
+        "clown",
+        "bailey",
+        "barnum"
+      ],
+      "ptHook": "Em SI, “Alter Table” não é só rótulo no mapa — ancore no conceito: Albert \"Clem\" Alter (born 1947 or 1948) is an American clown, noted for his work as a hospital clown."
+    },
+    "epEpBxRosLhuAuKwp823r": {
+      "ok": false,
+      "title": "Create Table"
+    },
+    "YzJ6QmY2arMfRzMAPaI0T": {
+      "ok": true,
+      "title": "Drop Table",
+      "wikiTitle": "Drop table",
+      "url": "https://en.wikipedia.org/wiki/Drop_table",
+      "extract": "A drop table or wheel drop is a device used in railway engineering during maintenance jobs that require the removal of locomotive or rolling stock wheelsets. The machine is built in a drop pit allowing a locomotive or rolling stock to be rolled onto it, avoiding the need for heavy cranes or jacks to lift the vehicle off the rails.\nThe vehicle is placed over the drop table, and the connections attaching the wheelset to the vehicle are unfastened. This allows the wheel set to 'float' independently of the locomotive. The wheelset is lowered into the drop pit on a short section of rail, and a dummy rail, normally a part of the drop table machinery, is then inserted in the gap over the lowered wheelset. This enables the vehicle to be moved clear of the drop table on its remaining wheels, so that the removed wheelset can then be lifted out of the drop pit for maintenance work to be performed on it.",
+      "keyTerms": [
+        "drop",
+        "table",
+        "vehicle",
+        "wheelset",
+        "locomotive",
+        "pit",
+        "lowered",
+        "maintenance"
+      ],
+      "ptHook": "Em SI, “Drop Table” não é só rótulo no mapa — ancore no conceito: A drop table or wheel drop is a device used in railway engineering during maintenance jobs that require the removal of locomotive or rolling stock wheelsets."
+    },
+    "WMSXi-eez_hHGDM8kUdWz": {
+      "ok": false,
+      "title": "Data Manipulation Language (DML)"
+    },
+    "i8u8E_sne6XiKJo2FXDog": {
+      "ok": false,
+      "title": "Select"
+    },
+    "N1Racr3ZpU320gS545We8": {
+      "ok": true,
+      "title": "FROM",
+      "wikiTitle": "From (TV series)",
+      "url": "https://en.wikipedia.org/wiki/From_(TV_series)",
+      "extract": "From is an American science fiction horror television series created by John Griffin. The first season premiered on February 20, 2022, on Epix. From the second season onward, the series was released on the rebranded MGM+. The series stars Harold Perrineau, Catalina Sandino Moreno, Eion Bailey, David Alpay, Elizabeth Saunders, Scott McCord, Ricky He, and Chloe Van Landschoot in main roles.\nThe series has received critical acclaim for its story, directing, and the performances of the cast (particularly Perrineau), and won the Saturn Award for Best Horror Television Series at the 52nd Saturn Awards. In April 2026, the series was renewed for a fifth and final season.",
+      "keyTerms": [
+        "series",
+        "perrineau",
+        "saturn",
+        "horror",
+        "season",
+        "television",
+        "alpay",
+        "american"
+      ],
+      "ptHook": "Em SI, “FROM” não é só rótulo no mapa — ancore no conceito: From is an American science fiction horror television series created by John Griffin."
+    },
+    "WhYAy6f7Euk3E49-ot644": {
+      "ok": true,
+      "title": "WHERE",
+      "wikiTitle": "Where's Wally?",
+      "url": "https://en.wikipedia.org/wiki/Where%27s_Wally%3F",
+      "extract": "Where's Wally? (called Where's Waldo? in North America) is a series of children's puzzle books created by the English illustrator Martin Handford, first published on 25 June 1987. The books consist of a series of detailed double-page spread illustrations each depicting hundreds of people doing a variety of amusing things at a location. Readers are challenged to find a character named Wally and his friends hidden throughout the pages.\nWally is identified by his red-and-white-striped shirt, bobble hat, and glasses, but many illustrations contain red herrings involving deceptive use of red-and-white striped objects. Later entries in the long-running book series added other targets for readers to find in each illustration. The books have also inspired two television programmes (the 1991 Where's Wally? animated series and the 2019 Where's Waldo? animated series), a comic strip and a series of video games.\nAs of 2007, more than 73 million Where's Wally? books had been sold around the world since the debut of the series in 1987. The series has been translated into 26 languages and is published in over 50 countries.",
+      "keyTerms": [
+        "wally",
+        "series",
+        "books",
+        "waldo",
+        "readers",
+        "america",
+        "animated",
+        "english"
+      ],
+      "ptHook": "Em SI, “WHERE” não é só rótulo no mapa — ancore no conceito: Where's Wally?"
+    },
+    "NfCiSPrL4upMssukcw3Kh": {
+      "ok": true,
+      "title": "ORDER BY",
+      "wikiTitle": "Order by",
+      "url": "https://en.wikipedia.org/wiki/Order_by",
+      "extract": "An ORDER BY clause in SQL specifies that a SQL SELECT statement returns a result set with the rows being sorted by the values of one or more columns.  The sort criteria do not have to be included in the result set (restrictions apply for SELECT DISTINCT, GROUP BY, UNION [DISTINCT], EXCEPT [DISTINCT] and INTERSECT [DISTINCT].) The sort criteria can be expressions, including column names, user-defined functions, arithmetic operations, or CASE expressions.  The expressions are evaluated and the results are used for the sorting, i.e., the values stored in the column or the results of the function call.\nORDER BY is the only way to sort the rows in the result set.  Without this clause, the relational database system may return the rows in any order.  If an ordering is required, the ORDER BY must be provided in the SELECT statement sent by the application.  Although some database systems allow the specification of an ORDER BY clause in subqueries or view definitions, the presence there has no effect on the final result-set order, but makes sense when combined with a result offset clause or a fetch first clause.  A view is a logical relational table, and the relational model mandates that ",
+      "keyTerms": [
+        "order",
+        "distinct",
+        "select",
+        "clause",
+        "result",
+        "sql",
+        "expressions",
+        "relational"
+      ],
+      "ptHook": "Em SI, “ORDER BY” não é só rótulo no mapa — ancore no conceito: An ORDER BY clause in SQL specifies that a SQL SELECT statement returns a result set with the rows being sorted by the values of one or more columns."
+    },
+    "14TKE6KhrH1yFtHcSZSXq": {
+      "ok": true,
+      "title": "GROUP BY",
+      "wikiTitle": "Group by (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Group_by_(SQL)",
+      "extract": "A GROUP BY clause in SQL specifies that a SQL SELECT statement partitions result rows into groups, based on their values in one or several columns. Typically, grouping is used to apply some sort of aggregate function for each group.\nThe result of a query using a GROUP BY clause contains one row for each group. This implies constraints on the columns that can appear in the associated SELECT clause. As a general rule, the SELECT clause may only contain columns with a unique value per group. This includes columns that appear in the GROUP BY clause as well as aggregates resulting in one value per group.",
+      "keyTerms": [
+        "group",
+        "select",
+        "clause",
+        "columns",
+        "sql",
+        "appear",
+        "per",
+        "result"
+      ],
+      "ptHook": "Em SI, “GROUP BY” não é só rótulo no mapa — ancore no conceito: A GROUP BY clause in SQL specifies that a SQL SELECT statement partitions result rows into groups, based on their values in one or several columns."
+    },
+    "ytwCkSMTiTuemE0KVfAfy": {
+      "ok": true,
+      "title": "HAVING",
+      "wikiTitle": "Hang (computing)",
+      "url": "https://en.wikipedia.org/wiki/Hang_(computing)",
+      "extract": "In computing, a hang or freeze occurs when either a process or system ceases to respond to inputs. A typical example is when a computer's graphical user interface (such as Microsoft Windows) no longer responds to the user typing on the keyboard or moving the mouse. The term covers a wide range of behaviors in both clients and servers, and is not limited to graphical user interface issues.\nHangs have varied causes and symptoms, including software or hardware defects, such as an infinite loop or long-running uninterruptible computation, resource exhaustion (thrashing), underperforming hardware (throttling), external events such as a slow computer network, misconfiguration, and compatibility problems. The fundamental reason is typically resource exhaustion: resources necessary for some part of the system to run are not available, due to being in use by other processes or simply insufficient. Often the cause is an interaction of multiple factors, making \"hang\" a loose umbrella term rather than a technical one.\nA hang may be temporary if caused by a condition that resolves itself, such as slow hardware, or it may be permanent and require manual intervention, as in the case of a hardware",
+      "keyTerms": [
+        "having",
+        "hardware",
+        "hang",
+        "user",
+        "computer",
+        "exhaustion",
+        "graphical",
+        "hangs"
+      ],
+      "ptHook": "Em SI, “HAVING” não é só rótulo no mapa — ancore no conceito: In computing, a hang or freeze occurs when either a process or system ceases to respond to inputs."
+    },
+    "4UQQYbjzwVxZOAxBuXKQS": {
+      "ok": true,
+      "title": "JOINs",
+      "wikiTitle": "Jisc",
+      "url": "https://en.wikipedia.org/wiki/Jisc",
+      "extract": "Jisc is a United Kingdom not-for-profit organisation that provides network and IT services and digital resources in support of further and higher education and research, as well as the public sector. Its head office is based in Bristol with offices in London, Manchester, and Oxford. Its current CEO is Heidi Fraser-Krauss, who joined in September 2021 from the University of Sheffield.",
+      "keyTerms": [
+        "joins",
+        "its",
+        "bristol",
+        "ceo",
+        "fraser-krauss",
+        "heidi",
+        "jisc",
+        "kingdom"
+      ],
+      "ptHook": "Em SI, “JOINs” não é só rótulo no mapa — ancore no conceito: Jisc is a United Kingdom not-for-profit organisation that provides network and IT services and digital resources in support of further and higher education…"
+    },
+    "-Hew0y53ziZK3epQnGA0O": {
+      "ok": true,
+      "title": "INSERT",
+      "wikiTitle": "Insert (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Insert_(SQL)",
+      "extract": "An SQL INSERT statement adds one or more records to any single table in a relational database.",
+      "keyTerms": [
+        "insert",
+        "sql",
+        "adds",
+        "database",
+        "records",
+        "relational",
+        "single",
+        "statement"
+      ],
+      "ptHook": "Em SI, “INSERT” não é só rótulo no mapa — ancore no conceito: An SQL INSERT statement adds one or more records to any single table in a relational database."
+    },
+    "KJJ6PYjTnr_3yU2mNPL9v": {
+      "ok": true,
+      "title": "UPDATE",
+      "wikiTitle": "Update (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Update_(SQL)",
+      "extract": "An SQL UPDATE statement changes the data of one or more records in a table.  Either all the rows can be updated, or a subset may be chosen using a WHERE condition. If a condition is not used, then every row of the value is updated.\nThe UPDATE statement has the following form:\n\nUPDATE table_name SET column_name = value [, column_name = value ...] [WHERE condition]\nFor the UPDATE to be successful, the user must have data manipulation privileges (UPDATE privilege) on the table or column and the updated value must not conflict with all the applicable constraints (such as primary keys, unique indexes, CHECK constraints, and NOT NULL constraints).\nIn some databases, such as PostgreSQL, when a FROM clause is present, the target table is joined to the tables mentioned in the fromlist, and each output row of the join represents an update operation for the target table. When using FROM, one should ensure that the join produces at most one output row for each row to be modified. In other words, a target row shouldn't join to more than one row from the other table(s). If it does, then only one of the join rows will be used to update the target row, but which one will be used is not readily pre",
+      "keyTerms": [
+        "update",
+        "row",
+        "table",
+        "not",
+        "join",
+        "target",
+        "value",
+        "column"
+      ],
+      "ptHook": "Em SI, “UPDATE” não é só rótulo no mapa — ancore no conceito: An SQL UPDATE statement changes the data of one or more records in a table."
+    },
+    "zWnvuHJLHr03PWkrW1wZZ": {
+      "ok": true,
+      "title": "DELETE",
+      "wikiTitle": "Delete (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Delete_(SQL)",
+      "extract": "In the database structured query language (SQL), the DELETE statement is used to remove one or more rows from a table. A subset may be defined for deletion using a condition, otherwise all records are removed. Some database management systems (DBMSs), like MySQL, allow deletion of rows from multiple tables with one DELETE statement (this is sometimes called multi-table DELETE).\nIt is not possible to delete individual values using DELETE, instead UPDATE should be used to set the value to NULL. Backups should always be created before using DELETE.",
+      "keyTerms": [
+        "delete",
+        "backups",
+        "database",
+        "dbmss",
+        "deletion",
+        "mysql",
+        "null",
+        "rows"
+      ],
+      "ptHook": "Em SI, “DELETE” não é só rótulo no mapa — ancore no conceito: In the database structured query language (SQL), the DELETE statement is used to remove one or more rows from a table."
+    },
+    "LX9nzJ4uqznHN4SksoDvr": {
+      "ok": false,
+      "title": "Aggregate Queries"
+    },
+    "w4T3jFb0ilf1KNw-AvRXG": {
+      "ok": true,
+      "title": "SUM",
+      "wikiTitle": "Sum",
+      "url": "https://en.wikipedia.org/wiki/Sum",
+      "extract": "Sum most commonly means the total of two or more numbers added together; see addition.\nSum can also refer to:",
+      "keyTerms": [
+        "sum",
+        "added",
+        "addition",
+        "commonly",
+        "means",
+        "numbers",
+        "refer",
+        "see"
+      ],
+      "ptHook": "Em SI, “SUM” não é só rótulo no mapa — ancore no conceito: Sum most commonly means the total of two or more numbers added together; see addition."
+    },
+    "9aHYrOQDkA84tlxcVK5aD": {
+      "ok": true,
+      "title": "COUNT",
+      "wikiTitle": "Count",
+      "url": "https://en.wikipedia.org/wiki/Count",
+      "extract": "Count or Countess  is a title of nobility in some European countries which generally came to have a middling rank in the hierarchies of national nobilities. \nEspecially in the earliest medieval periods the term originally implied not only a certain status, but also specific responsibilities or offices. The etymologically related English term \"county\" was a word which came to refer to territories associated with some countships, but not all counts were associated with a clearly defined territory. \nThe title of count is typically not used in England or English-speaking countries, because the older English title earl instead became the normal English translation of the Latin and French terms used for counts on the continent. However, as a feminine form of earl never developed, the female equivalent countess is used for the wives of Earls.",
+      "keyTerms": [
+        "count",
+        "english",
+        "countess",
+        "not",
+        "title",
+        "associated",
+        "but",
+        "came"
+      ],
+      "ptHook": "Em SI, “COUNT” não é só rótulo no mapa — ancore no conceito: Count or Countess is a title of nobility in some European countries which generally came to have a middling rank in the hierarchies of national nobilities."
+    },
+    "Wou6YXLYUgomvcELh851L": {
+      "ok": true,
+      "title": "AVG",
+      "wikiTitle": "AP Computer Science A",
+      "url": "https://en.wikipedia.org/wiki/AP_Computer_Science_A",
+      "extract": "Advanced Placement (AP) Computer Science A (also known as AP CompSci, AP CompSci A, AP CSA, AP Computer Science Applications, or AP Java) is an AP Computer Science course and examination offered by the College Board to high school students as an opportunity to earn college credit for a college-level computer science course. AP Computer Science A is meant to be the equivalent of a first-semester course in computer science. The AP exam currently tests students on their knowledge of Java.\nAP Computer Science AB, which was equal to a full year, was discontinued following the May 2009 exam administration.",
+      "keyTerms": [
+        "avg",
+        "computer",
+        "science",
+        "compsci",
+        "java",
+        "college",
+        "course",
+        "advanced"
+      ],
+      "ptHook": "Em SI, “AVG” não é só rótulo no mapa — ancore no conceito: Advanced Placement (AP) Computer Science A (also known as AP CompSci, AP CompSci A, AP CSA, AP Computer Science Applications, or AP Java) is an AP Computer…"
+    },
+    "bFEYMlqPZtTUYtDQxqHzT": {
+      "ok": true,
+      "title": "MIN",
+      "wikiTitle": "MDL Information Systems",
+      "url": "https://en.wikipedia.org/wiki/MDL_Information_Systems",
+      "extract": "MDL Information Systems, Inc. was a provider of R&D informatics products for the life sciences and chemicals industries. The company was launched as a computer-aided drug design firm (originally named Molecular Design Limited, Inc.) in January 1978 in Hayward, California. The company was acquired by Symyx Technologies, Inc. in 2007. Subsequently Accelrys merged with Symyx. The Accelrys name was retained for the combined company. In 2014 Accelrys was acquired by Dassault Systèmes. The Accelrys business unit was renamed BIOVIA.",
+      "keyTerms": [
+        "min",
+        "accelrys",
+        "inc",
+        "symyx",
+        "company",
+        "design",
+        "acquired",
+        "biovia"
+      ],
+      "ptHook": "Em SI, “MIN” não é só rótulo no mapa — ancore no conceito: MDL Information Systems, Inc."
+    },
+    "YqDJq3fPxUZlwsdq0kJg7": {
+      "ok": true,
+      "title": "MAX",
+      "wikiTitle": "MDL Information Systems",
+      "url": "https://en.wikipedia.org/wiki/MDL_Information_Systems",
+      "extract": "MDL Information Systems, Inc. was a provider of R&D informatics products for the life sciences and chemicals industries. The company was launched as a computer-aided drug design firm (originally named Molecular Design Limited, Inc.) in January 1978 in Hayward, California. The company was acquired by Symyx Technologies, Inc. in 2007. Subsequently Accelrys merged with Symyx. The Accelrys name was retained for the combined company. In 2014 Accelrys was acquired by Dassault Systèmes. The Accelrys business unit was renamed BIOVIA.",
+      "keyTerms": [
+        "max",
+        "accelrys",
+        "inc",
+        "symyx",
+        "company",
+        "design",
+        "acquired",
+        "biovia"
+      ],
+      "ptHook": "Em SI, “MAX” não é só rótulo no mapa — ancore no conceito: MDL Information Systems, Inc."
+    },
+    "Zw8IHfCCMSxmVjx5Ho5ff": {
+      "ok": true,
+      "title": "GROUP BY",
+      "wikiTitle": "Group by (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Group_by_(SQL)",
+      "extract": "A GROUP BY clause in SQL specifies that a SQL SELECT statement partitions result rows into groups, based on their values in one or several columns. Typically, grouping is used to apply some sort of aggregate function for each group.\nThe result of a query using a GROUP BY clause contains one row for each group. This implies constraints on the columns that can appear in the associated SELECT clause. As a general rule, the SELECT clause may only contain columns with a unique value per group. This includes columns that appear in the GROUP BY clause as well as aggregates resulting in one value per group.",
+      "keyTerms": [
+        "group",
+        "select",
+        "clause",
+        "columns",
+        "sql",
+        "appear",
+        "per",
+        "result"
+      ],
+      "ptHook": "Em SI, “GROUP BY” não é só rótulo no mapa — ancore no conceito: A GROUP BY clause in SQL specifies that a SQL SELECT statement partitions result rows into groups, based on their values in one or several columns."
+    },
+    "HhICJpCK5__b-itUoEBES": {
+      "ok": true,
+      "title": "HAVING",
+      "wikiTitle": "Having (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Having_(SQL)",
+      "extract": "A HAVING clause in SQL specifies that an SQL SELECT statement must only return rows where aggregate values meet the specified conditions.",
+      "keyTerms": [
+        "having",
+        "sql",
+        "select",
+        "aggregate",
+        "clause",
+        "conditions",
+        "meet",
+        "must"
+      ],
+      "ptHook": "Em SI, “HAVING” não é só rótulo no mapa — ancore no conceito: A HAVING clause in SQL specifies that an SQL SELECT statement must only return rows where aggregate values meet the specified conditions."
+    },
+    "qBios3sZVhcJMpXmj9f7B": {
+      "ok": false,
+      "title": "Data Constraints"
+    },
+    "Jlwmyq6CUQeDAlL4dazOP": {
+      "ok": true,
+      "title": "Primary Key",
+      "wikiTitle": "Primary key",
+      "url": "https://en.wikipedia.org/wiki/Primary_key",
+      "extract": "In the relational model of databases, a primary key is a designated set of attributes (column(s)) that can reliably identify and distinguish between each individual record in a table. The database creator can choose an existing unique attribute or combination of attributes from the table (a natural key) to act as its primary key, or create a new attribute containing a unique ID that exists solely for this purpose (a surrogate key). \nExamples of natural keys that could be suitable primary keys include data that is already by definition unique to all items in the table such as a national identification number attribute for person records, or the combination of a timestamp attribute with a location attribute for event records.\nMore formally, a primary key is a specific choice of a minimal set of attributes that uniquely specify a tuple (row) in a relation (table). A primary key is a choice of a candidate key (a minimal superkey); any other candidate key is an alternate key.",
+      "keyTerms": [
+        "key",
+        "attribute",
+        "primary",
+        "table",
+        "attributes",
+        "unique",
+        "candidate",
+        "choice"
+      ],
+      "ptHook": "Em SI, “Primary Key” não é só rótulo no mapa — ancore no conceito: In the relational model of databases, a primary key is a designated set of attributes (column(s)) that can reliably identify and distinguish between each…"
+    },
+    "DHz6sRLYhFeCbAcNJS8hm": {
+      "ok": true,
+      "title": "Foreign Key",
+      "wikiTitle": "Foreign key",
+      "url": "https://en.wikipedia.org/wiki/Foreign_key",
+      "extract": "A foreign key is a set of attributes in a table that refers to the primary key of another table, linking these two tables. In the context of relational databases, a foreign key is subject to an inclusion dependency constraint that the tuples consisting of the foreign key attributes in one relation, R, must also exist in some other (not necessarily distinct) relation, S; furthermore that those attributes must also be a candidate key in S.\nIn other words, a foreign key is a set of attributes that references a candidate key. For example, a table called TEAM may have an attribute, MEMBER_NAME, which is a foreign key referencing a candidate key, PERSON_NAME, in the PERSON table. Since MEMBER_NAME is a foreign key, any value existing as the name of a member in TEAM must also exist as a person's name in the PERSON table; in other words, every member of a TEAM is also a PERSON.",
+      "keyTerms": [
+        "key",
+        "person",
+        "name",
+        "foreign",
+        "member",
+        "team",
+        "table",
+        "attributes"
+      ],
+      "ptHook": "Em SI, “Foreign Key” não é só rótulo no mapa — ancore no conceito: A foreign key is a set of attributes in a table that refers to the primary key of another table, linking these two tables."
+    },
+    "5yGo8i7eplxtXOD_qfzOs": {
+      "ok": true,
+      "title": "Unique",
+      "wikiTitle": "Unique",
+      "url": "https://en.wikipedia.org/wiki/Unique",
+      "extract": "Unique primarily refers to:\n\nUniqueness, a state or condition wherein something is unlike anything else\nIn mathematics and logic, a unique object is the only object with a certain property, see Uniqueness quantification\nUnique may also refer to:",
+      "keyTerms": [
+        "unique",
+        "uniqueness",
+        "object",
+        "anything",
+        "certain",
+        "condition",
+        "else",
+        "logic"
+      ],
+      "ptHook": "Em SI, “Unique” não é só rótulo no mapa — ancore no conceito: Unique primarily refers to: Uniqueness, a state or condition wherein something is unlike anything else In mathematics and logic, a unique object is the only…"
+    },
+    "M4M_-vjM9GNy0NmXZneDA": {
+      "ok": true,
+      "title": "NOT NULL",
+      "wikiTitle": "Not Guilty (song)",
+      "url": "https://en.wikipedia.org/wiki/Not_Guilty_(song)",
+      "extract": "\"Not Guilty\" is a song by English rock musician George Harrison from his 1979 album George Harrison. He wrote the song in 1968 following the Beatles' Transcendental Meditation course in India with Maharishi Mahesh Yogi, an activity that he had led the group into undertaking. The lyrics serve as a response to the recrimination Harrison received from his bandmates John Lennon and Paul McCartney in the aftermath to the group's public falling out with the Maharishi, and as the Beatles launched their multimedia company Apple Corps. The band recorded the song amid the tensions that characterised the sessions for their 1968 double LP The Beatles (also known as the \"White Album\"). The track was completed in August 1968 but not included on the release.\nHarrison revisited \"Not Guilty\" in early 1978, shortly after participating in the Rutles' television satire of the Beatles' history, All You Need Is Cash. In contrast to the atmosphere surrounding the song's creation, this period was one of personal contentment for Harrison, who enjoyed the opportunity to debunk the myths surrounding his former band. The musical arrangement similarly differs in mood from the 1968 version; where the latter fea",
+      "keyTerms": [
+        "null",
+        "harrison",
+        "beatles",
+        "not",
+        "george",
+        "guilty",
+        "maharishi",
+        "song"
+      ],
+      "ptHook": "Em SI, “NOT NULL” não é só rótulo no mapa — ancore no conceito: \"Not Guilty\" is a song by English rock musician George Harrison from his 1979 album George Harrison."
+    },
+    "Q0h9Wfnl_W9ThOkv7Q17A": {
+      "ok": true,
+      "title": "CHECK",
+      "wikiTitle": "Chechnya",
+      "url": "https://en.wikipedia.org/wiki/Chechnya",
+      "extract": "Chechnya ( CHETCH-nee-ə),  officially the Chechen Republic, is a republic of Russia. It is situated in the North Caucasus of Eastern Europe, between the Caspian Sea and Black Sea. The republic forms a part of the North Caucasian Federal District, and shares land borders with Georgia to its south; with the Russian republics of Dagestan, Ingushetia, and North Ossetia–Alania to its east, north, and west; and with Stavropol Krai to its northwest.\nAfter the dissolution of the Soviet Union in 1991, the Checheno-Ingush ASSR split into two parts: the Republic of Ingushetia and the Chechen Republic. The latter proclaimed the Chechen Republic of Ichkeria, which declared independence, while the former remained within Russia. Russia sought to suppress Ichkeria by force, which led to a proxy-war and then to an invasion, marking the beginning of the First Chechen War of 1994–1996, characterized by indiscriminate attacks on civilians. Following the defeat of Russia, Ichkeria preserved de facto independence while remaining unrecognized by Russia. Russian federal control was restored in the Second Chechen War of 1999–2009, marked by indiscriminate attacks on civilians as well; as a subject of Russi",
+      "keyTerms": [
+        "check",
+        "chechen",
+        "republic",
+        "russia",
+        "north",
+        "ichkeria",
+        "ingushetia",
+        "russian"
+      ],
+      "ptHook": "Em SI, “CHECK” não é só rótulo no mapa — ancore no conceito: Chechnya ( CHETCH-nee-ə), officially the Chechen Republic, is a republic of Russia."
+    },
+    "8V6yw7kLaow-VVcv_K_pL": {
+      "ok": true,
+      "title": "JOIN Queries",
+      "wikiTitle": "Basilica of the Immaculate Conception (Barcelona)",
+      "url": "https://en.wikipedia.org/wiki/Basilica_of_the_Immaculate_Conception_(Barcelona)",
+      "extract": "The Basilica of the Immaculate Conception and Assumption of Our Lady is a basilica in Barcelona, Catalonia. The church originated as the Jonqueres Monastery, that was moved stone by stone when the land of the monastery was to be demolished. In 1879, a bell tower was added from the church of San Miguel which was also going to be demolished. The rectory stands on the left side of the bell tower and is a historicist building built at the end of the 19th century. On 20 February 2009, Pope Benedict XVI granted the title of minor basilica to the church, which became the eighth basilica in the city.\nRamon Corts i Blay is the current Rector of the Basilica.",
+      "keyTerms": [
+        "queries",
+        "join",
+        "basilica",
+        "church",
+        "monastery",
+        "assumption",
+        "barcelona",
+        "bell"
+      ],
+      "ptHook": "Em SI, “JOIN Queries” não é só rótulo no mapa — ancore no conceito: The Basilica of the Immaculate Conception and Assumption of Our Lady is a basilica in Barcelona, Catalonia."
+    },
+    "aaua13CkTxLOYXr8cAgPm": {
+      "ok": true,
+      "title": "INNER JOIN",
+      "wikiTitle": "Join (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Join_(SQL)",
+      "extract": "A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation in relational algebra. Informally, a join stitches two tables and puts on the same row records with matching fields. There are several variants of JOIN: INNER, LEFT OUTER, RIGHT OUTER, FULL OUTER, CROSS, and others.",
+      "keyTerms": [
+        "outer",
+        "join",
+        "cross",
+        "full",
+        "informally",
+        "inner",
+        "language",
+        "left"
+      ],
+      "ptHook": "Em SI, “INNER JOIN” não é só rótulo no mapa — ancore no conceito: A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table."
+    },
+    "X9cJJ8zLZCF2cOoqxwFfY": {
+      "ok": true,
+      "title": "LEFT JOIN",
+      "wikiTitle": "Join (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Join_(SQL)",
+      "extract": "A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation in relational algebra. Informally, a join stitches two tables and puts on the same row records with matching fields. There are several variants of JOIN: INNER, LEFT OUTER, RIGHT OUTER, FULL OUTER, CROSS, and others.",
+      "keyTerms": [
+        "outer",
+        "join",
+        "cross",
+        "full",
+        "informally",
+        "inner",
+        "language",
+        "left"
+      ],
+      "ptHook": "Em SI, “LEFT JOIN” não é só rótulo no mapa — ancore no conceito: A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table."
+    },
+    "shpgZkh1CLqUwjOaRtAFy": {
+      "ok": false,
+      "title": "RIGHT JOIN"
+    },
+    "aS5zCyJRA779yHF0G2pje": {
+      "ok": true,
+      "title": "FULL OUTER JOIN",
+      "wikiTitle": "Join (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Join_(SQL)",
+      "extract": "A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation in relational algebra. Informally, a join stitches two tables and puts on the same row records with matching fields. There are several variants of JOIN: INNER, LEFT OUTER, RIGHT OUTER, FULL OUTER, CROSS, and others.",
+      "keyTerms": [
+        "outer",
+        "join",
+        "cross",
+        "full",
+        "informally",
+        "inner",
+        "language",
+        "left"
+      ],
+      "ptHook": "Em SI, “FULL OUTER JOIN” não é só rótulo no mapa — ancore no conceito: A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table."
+    },
+    "6qG0AVYd6Y1B8LOSDoMX9": {
+      "ok": false,
+      "title": "Self Join"
+    },
+    "7ow6tiSSCnTpv_GYQU017": {
+      "ok": true,
+      "title": "Cross Join",
+      "wikiTitle": "Join (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Join_(SQL)",
+      "extract": "A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table. The operation corresponds to a join operation in relational algebra. Informally, a join stitches two tables and puts on the same row records with matching fields. There are several variants of JOIN: INNER, LEFT OUTER, RIGHT OUTER, FULL OUTER, CROSS, and others.",
+      "keyTerms": [
+        "outer",
+        "join",
+        "cross",
+        "full",
+        "informally",
+        "inner",
+        "language",
+        "left"
+      ],
+      "ptHook": "Em SI, “Cross Join” não é só rótulo no mapa — ancore no conceito: A join clause in the Structured Query Language (SQL) combines columns from one or more tables into a new table."
+    },
+    "86iZ8s8EdhSuYwgwAM_EO": {
+      "ok": true,
+      "title": "Subqueries",
+      "wikiTitle": "Select (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Select_(SQL)",
+      "extract": "The SQL SELECT statement returns a result set of rows, from one or more tables.\nA SELECT statement retrieves zero or more rows from one or more database tables or database views. In most applications, SELECT is the most commonly used data manipulation language (DML) command. As SQL is a declarative programming language, SELECT queries specify a result set, but do not specify how to calculate it.  The database translates the query into a \"query plan\" which may vary between executions, database versions and database software.  This functionality is called the \"query optimizer\" as it is responsible for finding the best possible execution plan for the query, within applicable constraints.\nThe SELECT statement has many optional clauses:\n\nSELECT list is the list of columns or SQL expressions to be returned by the query. This is approximately the relational algebra projection operation.\nAS optionally provides an alias for each column or expression in the SELECT list. This is the relational algebra rename operation.\nFROM specifies from which table to get the data.\nWHERE specifies which rows to retrieve. This is approximately the relational algebra selection operation.\nGROUP BY groups rows ",
+      "keyTerms": [
+        "subqueries",
+        "select",
+        "sql",
+        "database",
+        "query",
+        "rows",
+        "algebra",
+        "list"
+      ],
+      "ptHook": "Em SI, “Subqueries” não é só rótulo no mapa — ancore no conceito: The SQL SELECT statement returns a result set of rows, from one or more tables."
+    },
+    "eXQ-TrTlqL5p2AdGnozkL": {
+      "ok": false,
+      "title": "Scalar"
+    },
+    "wmtt-3auWLdQWuVdwZLPd": {
+      "ok": true,
+      "title": "Column",
+      "wikiTitle": "Column",
+      "url": "https://en.wikipedia.org/wiki/Column",
+      "extract": "A column/pillar in architecture and structural engineering is a structural element that transmits, through compression, the weight of the structure above to other structural elements below. In other words, a column is a compression member. The term column applies especially to a large round support (the shaft of the column) with a capital and a base or pedestal, which is made of stone, or appearing to be so. A small wooden or metal support is typically called a post. Supports with a rectangular or other non-round section are usually called piers. Throughout architectural history, especially in Classical and Renaissance styles, the column has been central to building design.\nFor the purpose of wind or earthquake engineering, columns may be designed to resist lateral forces. Other compression members are often termed \"columns\" because of the similar stress conditions. Columns are frequently used to support beams or arches on which the upper parts of walls or ceilings rest. In architecture, \"column\" refers to such a structural element that also has certain proportional and decorative features. These columns are available in a broad selection of styles and designs in round tapered, rou",
+      "keyTerms": [
+        "column",
+        "columns",
+        "structural",
+        "compression",
+        "support",
+        "architecture",
+        "classical",
+        "element"
+      ],
+      "ptHook": "Em SI, “Column” não é só rótulo no mapa — ancore no conceito: A column/pillar in architecture and structural engineering is a structural element that transmits, through compression, the weight of the structure above to…"
+    },
+    "aLDl75i8gtLRA2Ud-fMmQ": {
+      "ok": true,
+      "title": "Row",
+      "wikiTitle": "RBK Group",
+      "url": "https://en.wikipedia.org/wiki/RBK_Group",
+      "extract": "The RBC Group, or RosBusinessConsulting, is a Russian media group headquartered in Moscow. It was established in 1993.\nThe company holds an informational agency RosBusinessConsulting, including a news web-portal, business newspaper RBK Daily, monthly business magazine RBC, and RBC TV.\nCapitalization on MOEX is $44.13 million (as of 10 March 2018).",
+      "keyTerms": [
+        "row",
+        "rbc",
+        "rosbusinessconsulting",
+        "group",
+        "business",
+        "capitalization",
+        "daily",
+        "march"
+      ],
+      "ptHook": "Em SI, “Row” não é só rótulo no mapa — ancore no conceito: The RBC Group, or RosBusinessConsulting, is a Russian media group headquartered in Moscow."
+    },
+    "R9WDMRd-3wxsKH97-sT3n": {
+      "ok": true,
+      "title": "Table",
+      "wikiTitle": "Product type",
+      "url": "https://en.wikipedia.org/wiki/Product_type",
+      "extract": "In programming languages and type theory, a product of types is another, compounded, type in a structure. The \"operands\" of the product are types, and the structure of a product type is determined by the fixed order of the operands in the product. An instance of a product type retains the fixed order, but otherwise may contain all possible instances of its primitive data types. The expression of an instance of a product type will be a tuple, and is called a \"tuple type\" of expression. A product of types is a direct product of two or more types.\nIf there are only two component types, it can be called a \"pair type\". For example, if two component types A and B are the set of all possible values of that type, the product type written A×B contains elements that are pairs (a,b), where a and b are instances of A and B respectively. The pair type is a special case of the dependent pair type, where the type B may depend on the instance picked from A.\nIn many languages, product types take the form of a record type, for which the components of a tuple can be accessed by label. In languages that have algebraic data types, as in most functional programming languages, algebraic data types with o",
+      "keyTerms": [
+        "table",
+        "type",
+        "product",
+        "types",
+        "languages",
+        "instance",
+        "pair",
+        "tuple"
+      ],
+      "ptHook": "Em SI, “Table” não é só rótulo no mapa — ancore no conceito: In programming languages and type theory, a product of types is another, compounded, type in a structure."
+    },
+    "xkPJ2MYiXmzC4yqQWyB_7": {
+      "ok": false,
+      "title": "Nested Subqueries"
+    },
+    "JZqS3Xapw6mfSPVgFW7av": {
+      "ok": false,
+      "title": "Correlated Subqueries"
+    },
+    "vTMd0bqz4eTgLnhfgY61h": {
+      "ok": false,
+      "title": "Advanced Functions"
+    },
+    "o2SH4iQn1Ap2yDZ7cVYLO": {
+      "ok": true,
+      "title": "FLOOR",
+      "wikiTitle": "Florida",
+      "url": "https://en.wikipedia.org/wiki/Florida",
+      "extract": "Florida (  FLORR-id-ə; Spanish: [floˈɾiða] ) is a state in the Southeastern and South Atlantic\nregions of the United States. It borders the Gulf of Mexico to the west, Alabama to the northwest, Georgia to the north, the Atlantic Ocean to the east, the Straits of Florida to the south, and The Bahamas to the southeast. About two-thirds of Florida occupies a peninsula between the Gulf of Mexico and the Atlantic Ocean. It has the longest coastline in the contiguous United States, spanning approximately 1,350 miles (2,170 km), not including its many barrier islands. It is the only state that borders both the Gulf of Mexico and the Atlantic Ocean. With a population of over 23 million, it is the third-most populous state in the United States and ranks seventh in population density as of 2020. Florida spans 65,758 square miles (170,310 km2), ranking 22nd in area among the states. The Miami metropolitan area, anchored by the cities of Miami, Fort Lauderdale, and West Palm Beach, is the state's largest metropolitan area, with a population of 6.138 million; the most populous city is Jacksonville. Florida's other major population centers include Tampa Bay, Orlando, Cape Coral, and the state ca",
+      "keyTerms": [
+        "floor",
+        "florida",
+        "atlantic",
+        "states",
+        "gulf",
+        "mexico",
+        "ocean",
+        "united"
+      ],
+      "ptHook": "Em SI, “FLOOR” não é só rótulo no mapa — ancore no conceito: Florida ( FLORR-id-ə; Spanish: [floˈɾiða] ) is a state in the Southeastern and South Atlantic regions of the United States."
+    },
+    "6vYFb_D1N_-tLWZftL-Az": {
+      "ok": true,
+      "title": "ABS",
+      "wikiTitle": "ABS",
+      "url": "https://en.wikipedia.org/wiki/ABS",
+      "extract": "ABS usually refers to:\n\nAcrylonitrile butadiene styrene, a common plastics polymer\nAnti-lock braking system, in vehicles\nAbs usually refers to:\n\nRectus abdominis muscle (\"abdominal muscle\" or \"abs\") of humans and some mammals\nAbdominal muscles, colloquially\nABS or Abs may also refer to:",
+      "keyTerms": [
+        "abs",
+        "abdominal",
+        "acrylonitrile",
+        "anti-lock",
+        "muscle",
+        "rectus",
+        "refers",
+        "abdominis"
+      ],
+      "ptHook": "Em SI, “ABS” não é só rótulo no mapa — ancore no conceito: ABS usually refers to: Acrylonitrile butadiene styrene, a common plastics polymer Anti-lock braking system, in vehicles Abs usually refers to: Rectus…"
+    },
+    "OUw--8zEq6lk5-6oySVHe": {
+      "ok": true,
+      "title": "MOD",
+      "wikiTitle": "MDL Information Systems",
+      "url": "https://en.wikipedia.org/wiki/MDL_Information_Systems",
+      "extract": "MDL Information Systems, Inc. was a provider of R&D informatics products for the life sciences and chemicals industries. The company was launched as a computer-aided drug design firm (originally named Molecular Design Limited, Inc.) in January 1978 in Hayward, California. The company was acquired by Symyx Technologies, Inc. in 2007. Subsequently Accelrys merged with Symyx. The Accelrys name was retained for the combined company. In 2014 Accelrys was acquired by Dassault Systèmes. The Accelrys business unit was renamed BIOVIA.",
+      "keyTerms": [
+        "mod",
+        "accelrys",
+        "inc",
+        "symyx",
+        "company",
+        "design",
+        "acquired",
+        "biovia"
+      ],
+      "ptHook": "Em SI, “MOD” não é só rótulo no mapa — ancore no conceito: MDL Information Systems, Inc."
+    },
+    "9DntFiZV1AyaRPhYP5q6u": {
+      "ok": true,
+      "title": "ROUND",
+      "wikiTitle": "Roundabout",
+      "url": "https://en.wikipedia.org/wiki/Roundabout",
+      "extract": "A roundabout, also known as a rotary and the related traffic circle, are types of circular road in which traffic is permitted to flow in one direction around a central island.The central island often has a chevron road sign, covering four sides.\nIn the United States, engineers use the term modern roundabout to refer to junctions installed after the 1960s, which incorporate design rules to increase safety of drivers and pedestrians. Compared to stop signs, traffic signals, and earlier forms of roundabouts, modern roundabouts reduce the likelihood and severity of collisions greatly by reducing traffic speeds through horizontal deflection and minimising T-bone and head-on collisions. Variations on the basic concept include integration with tram or train lines, two-way flow, higher speeds and many others. Roundabouts are considered to also be a form of traffic calming.\nFor pedestrians, traffic exiting the roundabout comes from one direction, instead of three, simplifying the pedestrian's visual environment. Traffic moves slowly enough to allow visual engagement with pedestrians, encouraging deference towards them. Other benefits include reduced driver confusion associated with perpendi",
+      "keyTerms": [
+        "round",
+        "traffic",
+        "roundabouts",
+        "pedestrians",
+        "roundabout",
+        "central",
+        "collisions",
+        "compared"
+      ],
+      "ptHook": "Em SI, “ROUND” não é só rótulo no mapa — ancore no conceito: A roundabout, also known as a rotary and the related traffic circle, are types of circular road in which traffic is permitted to flow in one direction…"
+    },
+    "BAqJQvcguhIhzyII5LRH6": {
+      "ok": false,
+      "title": "CEILING"
+    },
+    "5inpEqafeVCfqsURHzQQg": {
+      "ok": true,
+      "title": "CONCAT",
+      "wikiTitle": "Concatenation",
+      "url": "https://en.wikipedia.org/wiki/Concatenation",
+      "extract": "In formal language theory and computer programming, concatenation is the operation of joining sequential objects, such as character strings, files, lists or pieces of audio or video, end-to-end. For example, the concatenation of \"snow\" and \"ball\" is \"snowball\". In certain formalizations of concatenation theory, also called string theory, string concatenation is a primitive notion.",
+      "keyTerms": [
+        "concat",
+        "concatenation",
+        "theory",
+        "string",
+        "audio",
+        "ball",
+        "certain",
+        "character"
+      ],
+      "ptHook": "Em SI, “CONCAT” não é só rótulo no mapa — ancore no conceito: In formal language theory and computer programming, concatenation is the operation of joining sequential objects, such as character strings, files, lists or…"
+    },
+    "RH8DLiQpDUWqw3U1522q5": {
+      "ok": false,
+      "title": "LENGTH"
+    },
+    "PnG_5D6q66NAKxXVOwA6N": {
+      "ok": true,
+      "title": "SUBSTRING",
+      "wikiTitle": "Substring",
+      "url": "https://en.wikipedia.org/wiki/Substring",
+      "extract": "In formal language theory and computer science, a substring is a contiguous sequence of characters within a string. For instance, \"the best of\" is a substring of \"It was the best of times\". In contrast, \"Itwastimes\" is a subsequence of \"It was the best of times\", but not a substring.\nPrefixes and suffixes are special cases of substrings. A prefix of a string S is a substring of S that occurs at the beginning of S; likewise, a suffix of a string S is a substring that occurs at the end of S.\nThe substrings of the string \"apple\" would be:\n\"a\", \"ap\", \"app\", \"appl\", \"apple\",\n\"p\", \"pp\", \"ppl\", \"pple\",\n\"pl\", \"ple\",\n\"l\", \"le\"\n\"e\", \"\" \n(note the empty string at the end).",
+      "keyTerms": [
+        "substring",
+        "string",
+        "best",
+        "apple",
+        "end",
+        "itwastimes",
+        "occurs",
+        "prefixes"
+      ],
+      "ptHook": "Em SI, “SUBSTRING” não é só rótulo no mapa — ancore no conceito: In formal language theory and computer science, a substring is a contiguous sequence of characters within a string."
+    },
+    "VNbb3YPc0FtrROylRns8h": {
+      "ok": false,
+      "title": "REPLACE"
+    },
+    "Othfo7NvTVzfyL906PLM1": {
+      "ok": true,
+      "title": "UPPER",
+      "wikiTitle": "Upper Peninsula of Michigan",
+      "url": "https://en.wikipedia.org/wiki/Upper_Peninsula_of_Michigan",
+      "extract": "The Upper Peninsula of Michigan (also known as Upper Michigan or colloquially the U.P. or Yoop) is the northern and more elevated of the two major landmasses that comprise the U.S. state of Michigan; it is separated from the Lower Peninsula by the Straits of Mackinac. It is bounded primarily by Lake Superior to the north, separated from the Canadian province of Ontario at the east end by the St. Marys River, and flanked by Lake Huron and Lake Michigan along much of its south. Although the peninsula as a geographic feature extends into the state of Wisconsin, the state boundary follows the Montreal and Menominee rivers with a line connecting them.\nFirst inhabited by the Algonquian-speaking Anishinaabe for millennia, the peninsula was explored and occupied in the 17th century by French colonists, then annexed by British forces, before being ceded to the United States shortly after its independence. After being divided among various territorial jurisdictions, it was granted to the newly admitted state of Michigan as part of the settlement of a dispute with Ohio over the city of Toledo. The region's exploitable timber resources and the discovery of sizeable iron and copper deposits in ",
+      "keyTerms": [
+        "upper",
+        "michigan",
+        "lake",
+        "peninsula",
+        "state",
+        "after",
+        "algonquian-speaking",
+        "although"
+      ],
+      "ptHook": "Em SI, “UPPER” não é só rótulo no mapa — ancore no conceito: The Upper Peninsula of Michigan (also known as Upper Michigan or colloquially the U.P."
+    },
+    "knTG6pAq2mYP24WMa29xI": {
+      "ok": true,
+      "title": "LOWER",
+      "wikiTitle": "Lexical analysis",
+      "url": "https://en.wikipedia.org/wiki/Lexical_analysis",
+      "extract": "Lexical tokenization is conversion of a text into (semantically or syntactically) meaningful lexical tokens belonging to categories defined by a \"lexer\" program. In case of a natural language, those categories include nouns, verbs, adjectives, punctuations etc. In case of a programming language, the categories include identifiers, operators, grouping symbols, data types and language keywords.\nLexical tokenization is related to the type of tokenization used in large language models (LLMs) but with two differences. First, lexical tokenization is usually based on a lexical grammar, whereas LLM tokenizers are usually probability-based. Second, LLM tokenizers perform a second step that converts the tokens into numerical values.",
+      "keyTerms": [
+        "lower",
+        "lexical",
+        "language",
+        "llm",
+        "tokenization",
+        "categories",
+        "second",
+        "case"
+      ],
+      "ptHook": "Em SI, “LOWER” não é só rótulo no mapa — ancore no conceito: Lexical tokenization is conversion of a text into (semantically or syntactically) meaningful lexical tokens belonging to categories defined by a \"lexer\"…"
+    },
+    "W2ePJHdfEiEJ3ZKoRQKt_": {
+      "ok": true,
+      "title": "CASE",
+      "wikiTitle": "Type conversion",
+      "url": "https://en.wikipedia.org/wiki/Type_conversion",
+      "extract": "In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another. An example would be the conversion of an integer value into a floating point value or its textual representation as a string, and vice versa. Type conversions can take advantage of certain features of type hierarchies or data representations. Two important aspects of a type conversion are whether it happens implicitly (automatically) or explicitly, and whether the underlying data representation is converted from one representation into another, or a given representation is merely reinterpreted as the representation of another data type. In general, both primitive and compound data types can be converted.\nEach programming language has its own rules on how types can be converted. Languages with strong typing typically do little implicit conversion and discourage the reinterpretation of representations, while languages with weak typing perform many implicit conversions between data types.  Weakly-typed languages often allow forcing the language's compiler or interpreter to arbitrarily interpret a data item into different repre",
+      "keyTerms": [
+        "case",
+        "type",
+        "representation",
+        "conversion",
+        "languages",
+        "another",
+        "converted",
+        "types"
+      ],
+      "ptHook": "Em SI, “CASE” não é só rótulo no mapa — ancore no conceito: In computer science, type conversion, type casting, type coercion, and type juggling are different ways of changing an expression from one data type to another."
+    },
+    "KI6vngoYcHsnpIk8ErhhS": {
+      "ok": true,
+      "title": "NULLIF",
+      "wikiTitle": "Null (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Null_(SQL)",
+      "extract": "In the SQL database query language, null or NULL is a special marker used to indicate that a data  value does not exist in the database. Introduced by the creator of the relational database model, E. F. Codd, SQL null serves to fulfill the requirement that all true relational database management systems (RDBMS) support a representation of \"missing information and inapplicable information\". Codd also introduced the use of the lowercase Greek omega (ω) symbol to represent null in database theory. In SQL, NULL is a reserved word used to identify this marker.\nA null should not be confused with a value of 0. A null indicates a lack of a value, which is not the same as a zero value. For example, in the question \"How many books does Adam own?\", the answer may be \"zero\" (the number of books is known to be zero) or \"null\" (the number of books is not known). In a database table, the column reporting this answer would start with no value (marked by null), and it would not be updated with the value zero until it is ascertained that Adam owns no books.\nIn SQL, null is a marker, not a value. This usage differs from most programming languages, where a null value of a reference means it is not poi",
+      "keyTerms": [
+        "nullif",
+        "null",
+        "sql",
+        "value",
+        "not",
+        "database",
+        "adam",
+        "books"
+      ],
+      "ptHook": "Em SI, “NULLIF” não é só rótulo no mapa — ancore no conceito: In the SQL database query language, null or NULL is a special marker used to indicate that a data value does not exist in the database."
+    },
+    "k7lZe4QRt9q4InUImFmvx": {
+      "ok": true,
+      "title": "COALESCE",
+      "wikiTitle": "Null (SQL)",
+      "url": "https://en.wikipedia.org/wiki/Null_(SQL)",
+      "extract": "In the SQL database query language, null or NULL is a special marker used to indicate that a data  value does not exist in the database. Introduced by the creator of the relational database model, E. F. Codd, SQL null serves to fulfill the requirement that all true relational database management systems (RDBMS) support a representation of \"missing information and inapplicable information\". Codd also introduced the use of the lowercase Greek omega (ω) symbol to represent null in database theory. In SQL, NULL is a reserved word used to identify this marker.\nA null should not be confused with a value of 0. A null indicates a lack of a value, which is not the same as a zero value. For example, in the question \"How many books does Adam own?\", the answer may be \"zero\" (the number of books is known to be zero) or \"null\" (the number of books is not known). In a database table, the column reporting this answer would start with no value (marked by null), and it would not be updated with the value zero until it is ascertained that Adam owns no books.\nIn SQL, null is a marker, not a value. This usage differs from most programming languages, where a null value of a reference means it is not poi",
+      "keyTerms": [
+        "coalesce",
+        "null",
+        "sql",
+        "value",
+        "not",
+        "database",
+        "adam",
+        "books"
+      ],
+      "ptHook": "Em SI, “COALESCE” não é só rótulo no mapa — ancore no conceito: In the SQL database query language, null or NULL is a special marker used to indicate that a data value does not exist in the database."
+    },
+    "Ivqo2wa-_NhGU3vGd0pUI": {
+      "ok": true,
+      "title": "DATE",
+      "wikiTitle": "Date",
+      "url": "https://en.wikipedia.org/wiki/Date",
+      "extract": "Date or dates most often refers to:\n\nDate, the fruit of the date palm (Phoenix dactylifera)\nJujube, also known as red date or Chinese date, the fruit of Ziziphus jujuba\nDate or dates may also refer to:",
+      "keyTerms": [
+        "date",
+        "chinese",
+        "dates",
+        "fruit",
+        "jujube",
+        "phoenix",
+        "ziziphus",
+        "dactylifera"
+      ],
+      "ptHook": "Em SI, “DATE” não é só rótulo no mapa — ancore no conceito: Date or dates most often refers to: Date, the fruit of the date palm (Phoenix dactylifera) Jujube, also known as red date or Chinese date, the fruit of…"
+    },
+    "88KlrMqSza9_YaD7Dv61p": {
+      "ok": true,
+      "title": "TIME",
+      "wikiTitle": "Time (magazine)",
+      "url": "https://en.wikipedia.org/wiki/Time_(magazine)",
+      "extract": "Time is an American news magazine based in New York City. It was published weekly for nearly a century; starting in March 2020, it has been published every other week. It was first published in New York City on March 3, 1923, and for many years it was run by its co-founder, Henry Luce.\nA European edition, Time Europe, is published in London and also covers the Middle East, Africa, and Latin America. An Asian edition, Time Asia, is based in Hong Kong. The South Pacific edition, which covers Australia, New Zealand, and the Pacific Islands, is based in Sydney. Time France began publication in 2025.\nSince 2018, Time has been owned by Salesforce founder Marc Benioff, who acquired it from Meredith Corporation. Benioff currently publishes the magazine through the company Time USA, LLC.",
+      "keyTerms": [
+        "time",
+        "new",
+        "benioff",
+        "city",
+        "march",
+        "pacific",
+        "published",
+        "york"
+      ],
+      "ptHook": "Em SI, “TIME” não é só rótulo no mapa — ancore no conceito: Time is an American news magazine based in New York City."
+    },
+    "7hEqkoxkdAWmakGZsMJx-": {
+      "ok": false,
+      "title": "TIMESTAMP"
+    },
+    "BJ4fQvagTO0B5UtXblyx8": {
+      "ok": true,
+      "title": "DATEPART",
+      "wikiTitle": "Date palm",
+      "url": "https://en.wikipedia.org/wiki/Date_palm",
+      "extract": "Phoenix dactylifera, commonly known as the date palm, is a flowering-plant species in the palm family Arecaceae, native to the region from the Gulf States and Iraq to Pakistan and India. It is cultivated for its edible sweet fruit called dates. The species is widely cultivated across northern Africa, the Middle East, Australia, South and Southeast Asia, the coastal Mediterranean basin, and Southern California. It is naturalised in many tropical and subtropical regions worldwide. P. dactylifera is the type species of genus Phoenix, which contains 12–19 species of wild date palms.\nDate palms reach up to 30 metres (98 ft) in height, growing singly or in clumps with several stems from a single root system. Slow-growing, they can reach over 100 years of age when maintained properly. Their fruits are oval-cylindrical, 3 to 7 centimetres (1 to 3 inches) long, and about 2.5 cm (1 in) in diameter, with colour ranging from dark brown to bright red or yellow, depending on variety. Containing 63–64% sugar by mass when dried, dates are consumed as sweet snacks on their own or with confections.\nThere is archaeological evidence of date cultivation in Arabia since the 6th millennium BCE. Dates are",
+      "keyTerms": [
+        "datepart",
+        "date",
+        "dates",
+        "phoenix",
+        "species",
+        "africa",
+        "arabia",
+        "arecaceae"
+      ],
+      "ptHook": "Em SI, “DATEPART” não é só rótulo no mapa — ancore no conceito: Phoenix dactylifera, commonly known as the date palm, is a flowering-plant species in the palm family Arecaceae, native to the region from the Gulf States…"
+    },
+    "1E1WdWOyqxbbdiIbw26dZ": {
+      "ok": false,
+      "title": "DATEADD"
+    },
+    "2tyezwOIxV6O84N-Q3Awh": {
+      "ok": false,
+      "title": "Views"
+    },
+    "PcsGK4VBh0zNQIPZvNES4": {
+      "ok": false,
+      "title": "Creating Views"
+    },
+    "3eE-l-P93nOXoWfLr8PSW": {
+      "ok": false,
+      "title": "Modifying Views"
+    },
+    "MIOuWWcCjLAmgzog2DBC3": {
+      "ok": false,
+      "title": "Dropping Views"
+    },
+    "LcljR70T-OnzSrJJDqOWf": {
+      "ok": true,
+      "title": "Indexes",
+      "wikiTitle": "Database index",
+      "url": "https://en.wikipedia.org/wiki/Database_index",
+      "extract": "A database index is a data structure that improves the speed of data retrieval operations on a database table at the cost of additional writes and storage space to maintain the index data structure.  Indexes are used to quickly locate data without having to search every row in a database table every time said table is accessed.  Indexes can be created using one or more columns of a database table, providing the basis for both rapid random lookups and efficient access of ordered records.\nAn index is a copy of selected columns of data, from a table, that is designed to enable very efficient search.  An index normally includes a \"key\" or direct link to the original row of data from which it was copied, to allow the complete row to be retrieved efficiently.  Some databases extend the power of indexing by letting developers create indexes on column values that have been transformed by functions or expressions. For example, an index could be created on upper(last_name), which would only store the upper-case versions of the last_name field in the index. Another option sometimes supported is the use of partial index, where index entries are created only for those records that satisfy some ",
+      "keyTerms": [
+        "indexes",
+        "index",
+        "table",
+        "database",
+        "created",
+        "row",
+        "another",
+        "columns"
+      ],
+      "ptHook": "Em SI, “Indexes” não é só rótulo no mapa — ancore no conceito: A database index is a data structure that improves the speed of data retrieval operations on a database table at the cost of additional writes and storage…"
+    },
+    "NtxGd6Vx-REBclry7lZuE": {
+      "ok": false,
+      "title": "Managing Indexes"
+    },
+    "Ps9Yv2s-bKvEegGAbPsiA": {
+      "ok": true,
+      "title": "Query Optimization",
+      "wikiTitle": "Query optimization",
+      "url": "https://en.wikipedia.org/wiki/Query_optimization",
+      "extract": "Query optimization is a feature of many relational database management systems and other databases such as NoSQL and graph databases. The query optimizer attempts to determine the most efficient way to execute a given query by considering the possible query plans.\nGenerally, the query optimizer cannot be accessed directly by users: once queries are submitted to the database server, and parsed by the parser, they are then passed to the query optimizer where optimization occurs. However, some database engines allow guiding the query optimizer with hints.\nA query is a request for information from a database. It can be as simple as \"find the address of a person with Social Security number 123-45-6789,\" or more complex like \"find the average salary of all the employed married men in California between the ages 30 to 39 who earn less than their spouses.\" The result of a query is generated by processing the rows in a database in a way that yields the requested information. Since database structures are complex, in most cases, and especially for not-very-simple queries, the needed data for a query can be collected from a database by accessing it in different ways, through different data-st",
+      "keyTerms": [
+        "optimization",
+        "query",
+        "database",
+        "optimizer",
+        "california",
+        "complex",
+        "databases",
+        "different"
+      ],
+      "ptHook": "Em SI, “Query Optimization” não é só rótulo no mapa — ancore no conceito: Query optimization is a feature of many relational database management systems and other databases such as NoSQL and graph databases."
+    },
+    "OdaBXz2XBAVLsQ-m7xtAM": {
+      "ok": true,
+      "title": "Transactions",
+      "wikiTitle": "Database transaction",
+      "url": "https://en.wikipedia.org/wiki/Database_transaction",
+      "extract": "A database transaction symbolizes a unit of work, performed within a database management system (or similar system) against a database, that is treated in a coherent and reliable way independent of other transactions. A transaction generally represents any change in a database. Transactions in a database environment have two main purposes:\n\nTo provide reliable units of work that allow correct recovery from failures and keep a database consistent even in cases of system failure. For example: when execution prematurely and unexpectedly stops (completely or partially) in which case many operations upon a database remain uncompleted, with unclear status.\nTo provide isolation between programs accessing a database concurrently. If this isolation is not provided, the programs' outcomes are possibly erroneous.\nIn a database management system, a transaction is a single unit of logic or work, sometimes made up of multiple operations. Any logical calculation done in a consistent mode in a database is known as a transaction. One example is a transfer from one bank account to another: the complete transaction requires subtracting the amount to be transferred from one account and adding that sam",
+      "keyTerms": [
+        "transactions",
+        "database",
+        "transaction",
+        "work",
+        "account",
+        "consistent",
+        "example",
+        "isolation"
+      ],
+      "ptHook": "Em SI, “Transactions” não é só rótulo no mapa — ancore no conceito: A database transaction symbolizes a unit of work, performed within a database management system (or similar system) against a database, that is treated in a…"
+    },
+    "7sTW1vwUhCFOMXYjScVEt": {
+      "ok": false,
+      "title": "BEGIN"
+    },
+    "3cMECz5QPVDOFrk5duObs": {
+      "ok": true,
+      "title": "COMMIT",
+      "wikiTitle": "Materiel and IT Command",
+      "url": "https://en.wikipedia.org/wiki/Materiel_and_IT_Command",
+      "extract": "The Materiel and IT Command (COMMIT) (Dutch: Commando Materieel en IT, COMMIT), formerly known as the Defence Materiel Organization (DMO), is a Dutch government agency that reports to the Ministry of Defence. The agency is responsible for the supply of materiel for the Dutch armed forces. It is located in Utrecht.\nIn April 2023 the agency changed its name from Defence Materiel Organization to Materiel and IT Command.",
+      "keyTerms": [
+        "commit",
+        "materiel",
+        "defence",
+        "dutch",
+        "command",
+        "organization",
+        "agency",
+        "april"
+      ],
+      "ptHook": "Em SI, “COMMIT” não é só rótulo no mapa — ancore no conceito: The Materiel and IT Command (COMMIT) (Dutch: Commando Materieel en IT, COMMIT), formerly known as the Defence Materiel Organization (DMO), is a Dutch…"
+    },
+    "xbD67KVlt3UhHpKh8HLx8": {
+      "ok": true,
+      "title": "ROLLBACK",
+      "wikiTitle": "Rollback",
+      "url": "https://en.wikipedia.org/wiki/Rollback",
+      "extract": "In political science, rollback is the strategy of forcing a change in the major policies of a state, usually by replacing its ruling regime. It contrasts with containment, which means preventing the expansion of that state, and with détente, which means developing a working relationship with that state. Most of the discussions of rollback in the scholarly literature deal with United States foreign policy toward communist countries during the Cold War. The rollback strategy was tried and was not successful in Korea in 1950 and in Iraq in 1991. The United States discussed the use of rollback during the East German uprising of 1953 and the Hungarian Revolution of 1956, which were ultimately crushed by the Soviet Army, but decided against it to avoid the risk of a major war.\nRollback of governments hostile to the U.S. took place during World War II (against Fascist Italy in 1943, Nazi Germany in 1945, and Imperial Japan in 1945), Afghanistan (against the Taliban in 2001), and Iraq (against Saddam Hussein in 2003). When directed against an established government, rollback is sometimes called \"regime change\".",
+      "keyTerms": [
+        "rollback",
+        "against",
+        "war",
+        "iraq",
+        "states",
+        "united",
+        "during",
+        "state"
+      ],
+      "ptHook": "Em SI, “ROLLBACK” não é só rótulo no mapa — ancore no conceito: In political science, rollback is the strategy of forcing a change in the major policies of a state, usually by replacing its ruling regime."
+    },
+    "pJtYvXUo81aZfPuRjIbMq": {
+      "ok": false,
+      "title": "SAVEPOINT"
+    },
+    "igg34gLPl3HYVAmRNFGcV": {
+      "ok": true,
+      "title": "ACID",
+      "wikiTitle": "ACID",
+      "url": "https://en.wikipedia.org/wiki/ACID",
+      "extract": "In computer science, ACID (atomicity, consistency, isolation, durability) is a set of properties of database transactions intended to guarantee data validity despite errors, power failures, and other mishaps. For example, a transfer of funds from one bank account to another, involving multiple changes such as debiting one account and crediting another, is a single transaction.\nIn 1983, Andreas Reuter and Theo Härder coined the acronym ACID, building on earlier work by Jim Gray who named atomicity, consistency, and durability, but not isolation, when characterizing the transaction concept. These four properties are the major guarantees of the transaction paradigm, which has influenced many aspects of development in database systems.\nAccording to Gray and Reuter, the IBM Information Management System supported ACID transactions as early as 1973 (although the acronym was created later).\nBASE stands for basically available, soft state, and eventually consistent: the acronym highlights that BASE is opposite of ACID, like their chemical equivalents, acid and base. ACID databases prioritize consistency over availability — the whole transaction fails if an error occurs in any step within t",
+      "keyTerms": [
+        "acid",
+        "base",
+        "gray",
+        "reuter",
+        "transaction",
+        "acronym",
+        "consistency",
+        "according"
+      ],
+      "ptHook": "Em SI, “ACID” não é só rótulo no mapa — ancore no conceito: In computer science, ACID (atomicity, consistency, isolation, durability) is a set of properties of database transactions intended to guarantee data…"
+    },
+    "ujeq8EIFcrqkBjoFizsJM": {
+      "ok": true,
+      "title": "Transaction Isolation Levels",
+      "wikiTitle": "Isolation (database systems)",
+      "url": "https://en.wikipedia.org/wiki/Isolation_(database_systems)",
+      "extract": "In database systems, isolation is one of the ACID (Atomicity, Consistency, Isolation, Durability) transaction properties. It determines how transaction integrity is visible to other users and systems. A lower isolation level increases the ability of many users to access the same data at the same time, but also increases the number of concurrency effects (such as  dirty reads or lost updates) users might encounter. Conversely, a higher isolation level reduces the types of concurrency effects that users may encounter, but requires more system resources and increases the chances that one transaction will block another.",
+      "keyTerms": [
+        "levels",
+        "isolation",
+        "users",
+        "increases",
+        "transaction",
+        "acid",
+        "atomicity",
+        "but"
+      ],
+      "ptHook": "Em SI, “Transaction Isolation Levels” não é só rótulo no mapa — ancore no conceito: In database systems, isolation is one of the ACID (Atomicity, Consistency, Isolation, Durability) transaction properties."
+    },
+    "R1ktDJpXOz0PTllAcBrdu": {
+      "ok": false,
+      "title": "Data Integrity & Security"
+    },
+    "mBQ3Z8GlFcpIena3IB7D_": {
+      "ok": false,
+      "title": "Data Integrity Constraints"
+    },
+    "03qMopxzjx_-dZbYw9b7J": {
+      "ok": false,
+      "title": "GRANT and Revoke"
+    },
+    "vhBZqqmUcEon6-Vwvla4q": {
+      "ok": false,
+      "title": "DB Security Best Practices"
+    },
+    "w7FNjdwqjY7X69aJqqBy4": {
+      "ok": false,
+      "title": "Stored Procedures & Functions"
+    },
+    "4rqCPpTb0dAgpheBKshRG": {
+      "ok": true,
+      "title": "Performance Optimization",
+      "wikiTitle": "PowerPC",
+      "url": "https://en.wikipedia.org/wiki/PowerPC",
+      "extract": "PowerPC (PPC) is a reduced instruction set computer (RISC) instruction set architecture (ISA) developed by the AIM alliance, a partnership formed in 1991 by Apple, IBM and Motorola. Based on IBM's earlier POWER architecture, PowerPC was designed for a range of computing applications, including personal computers and embedded systems.\nPowerPC became widely known through its use in Apple's Macintosh computers from 1994 to 2006 and in several video game consoles, including the GameCube, Xbox 360 and PlayStation 3. It was also used in the Wii and Wii U, as well as in spacecraft and satellites. Apple transitioned its Macintosh line to Intel processors in 2006, after which PowerPC became less common in personal computers but continued to be used in embedded systems and other specialized applications.\nThe PowerPC instruction set evolved into Power ISA in 2006, although the PowerPC name continues to be used for some processors based on the architecture. Newer processors in IBM's Power series implement Power ISA.",
+      "keyTerms": [
+        "optimization",
+        "performance",
+        "powerpc",
+        "power",
+        "apple",
+        "ibm",
+        "isa",
+        "macintosh"
+      ],
+      "ptHook": "Em SI, “Performance Optimization” não é só rótulo no mapa — ancore no conceito: PowerPC (PPC) is a reduced instruction set computer (RISC) instruction set architecture (ISA) developed by the AIM alliance, a partnership formed in 1991 by…"
+    },
+    "9wOgP0i9G4HSeZGn2Gm7r": {
+      "ok": false,
+      "title": "Using Indexes"
+    },
+    "C0dhS6uLf4TUSfvcWyXhv": {
+      "ok": false,
+      "title": "Optimizing Joins"
+    },
+    "UVTgbZrqpbYl1bQvQejcF": {
+      "ok": false,
+      "title": "Reducing Subqueries"
+    },
+    "w53CSY53nAAN0ux-XeJ4c": {
+      "ok": true,
+      "title": "Selective Projection",
+      "wikiTitle": "Selective prosecution",
+      "url": "https://en.wikipedia.org/wiki/Selective_prosecution",
+      "extract": "In jurisprudence, selective prosecution is a procedural defense in which defendants argue that they should not be held criminally liable for breaking the law because the criminal justice system discriminated against them by choosing to prosecute. In claims of selective prosecution, defendants essentially argue that it is irrelevant whether they are guilty of violating a law, but that the fact of being prosecuted is based upon forbidden reasons. Such a claim might, for example, entail an argument that persons of different age, race, religion, sex, gender, or political alignment, were engaged in the same illegal acts for which the defendant is being tried yet were not prosecuted, and that the defendant is being prosecuted specifically because of a bias as to that class.",
+      "keyTerms": [
+        "projection",
+        "prosecuted",
+        "argue",
+        "defendant",
+        "defendants",
+        "law",
+        "not",
+        "prosecution"
+      ],
+      "ptHook": "Em SI, “Selective Projection” não é só rótulo no mapa — ancore no conceito: In jurisprudence, selective prosecution is a procedural defense in which defendants argue that they should not be held criminally liable for breaking the…"
+    },
+    "C6P69YiFdS-ioPXMNfX07": {
+      "ok": false,
+      "title": "Query Analysis Techniques"
+    },
+    "UDqbT1y-YzBrljfKSz_RG": {
+      "ok": true,
+      "title": "Advanced SQL",
+      "wikiTitle": "Advanced Placement",
+      "url": "https://en.wikipedia.org/wiki/Advanced_Placement",
+      "extract": "Advanced Placement (AP) is a program in the United States and Canada created by the College Board. AP offers undergraduate university-level curricula and examinations to high school students. Colleges and universities in the US and elsewhere may grant placement and course credit to students who obtain qualifying scores on the examinations.\nThe AP curriculum for each of the various subjects is created for the College Board by a panel of experts and college-level educators in that academic discipline. For a high school course to have the designation as offering an AP course, the course must be audited by the College Board to ascertain that it satisfies the AP curriculum as specified in the Board's Course and Examination Description (CED). If the course is approved, the school may use the AP designation and the course will be publicly listed on the AP Course Ledger.",
+      "keyTerms": [
+        "sql",
+        "course",
+        "board",
+        "college",
+        "placement",
+        "school",
+        "advanced",
+        "canada"
+      ],
+      "ptHook": "Em SI, “Advanced SQL” não é só rótulo no mapa — ancore no conceito: Advanced Placement (AP) is a program in the United States and Canada created by the College Board."
+    },
+    "TjgwabhEtaSoYMLNr6q9l": {
+      "ok": true,
+      "title": "Recursive Queries",
+      "wikiTitle": "Hierarchical and recursive queries in SQL",
+      "url": "https://en.wikipedia.org/wiki/Hierarchical_and_recursive_queries_in_SQL",
+      "extract": "A hierarchical query is a type of SQL query that handles hierarchical model data. These are useful for working with databases of graph-structured data, such as river networks, file system trees, or threaded comments. They are special cases of more general recursive fixed-point queries, which compute transitive closures.\nIn standard SQL:1999 hierarchical queries are implemented by way of recursive common table expressions (CTEs). Unlike Oracle's earlier connect-by clause, recursive CTEs were designed with fixed-point semantics from the beginning. Recursive CTEs from the standard were relatively close to the existing implementation in IBM DB2 version 2. Recursive CTEs are also supported by Microsoft SQL Server (since SQL Server 2008 R2), Firebird 2.1, PostgreSQL 8.4+, SQLite 3.8.3+, IBM Informix version 11.50+, CUBRID, MariaDB 10.2+ and MySQL 8.0.1+. Tableau has documentation describing how CTEs can be used. TIBCO Spotfire does not support CTEs, while Oracle 11g Release 2's implementation lacks fixed-point semantics.\nWithout common table expressions or connected-by clauses it is possible to achieve hierarchical queries with user-defined recursive functions.",
+      "keyTerms": [
+        "queries",
+        "ctes",
+        "recursive",
+        "sql",
+        "hierarchical",
+        "ibm",
+        "oracle",
+        "server"
+      ],
+      "ptHook": "Em SI, “Recursive Queries” não é só rótulo no mapa — ancore no conceito: A hierarchical query is a type of SQL query that handles hierarchical model data."
+    },
+    "nwFaz9i-1s0WVrVaFsoqb": {
+      "ok": false,
+      "title": "Pivot / Unpivot Operations"
+    },
+    "tBvXLLp5FKeSSN35Kj1X4": {
+      "ok": true,
+      "title": "Window Functions",
+      "wikiTitle": "Window function",
+      "url": "https://en.wikipedia.org/wiki/Window_function",
+      "extract": "In signal processing and statistics, a window function (also known as an apodization function or tapering function) is a mathematical function that is zero-valued outside of some chosen interval. Typically, window functions are symmetric around the middle of the interval, approach a maximum in the middle, and taper away from the middle. Mathematically, when another function or waveform/data-sequence is \"multiplied\" by a window function, the product is also zero-valued outside the interval: all that is left is the part where they overlap, the \"view through the window\".  Equivalently, and in actual practice, the segment of data within the window is first isolated, and then only that data is multiplied by the window function values.  Thus, tapering, not segmentation, is the main purpose of window functions.\nThe reasons for examining segments of a longer function include detection of transient events and time-averaging of frequency spectra.  The duration of the segments is determined in each application by requirements like time and frequency resolution.  But that method also changes the frequency content of the signal by an effect called spectral leakage.  Window functions allow us to",
+      "keyTerms": [
+        "window",
+        "function",
+        "frequency",
+        "functions",
+        "interval",
+        "middle",
+        "but",
+        "equivalently"
+      ],
+      "ptHook": "Em SI, “Window Functions” não é só rótulo no mapa — ancore no conceito: In signal processing and statistics, a window function (also known as an apodization function or tapering function) is a mathematical function that is…"
+    },
+    "tedQynR0xicVKhuR1oahw": {
+      "ok": false,
+      "title": "Common Table Expressions"
+    },
+    "z5Sf0VU14ZCQ80kL1qOqc": {
+      "ok": true,
+      "title": "Dynamic SQL",
+      "wikiTitle": "Dynamical system",
+      "url": "https://en.wikipedia.org/wiki/Dynamical_system",
+      "extract": "In mathematics, a dynamical system is a system in which a function describes the time dependence of a point in an ambient space, such as in a parametric curve. Examples include the mathematical models that describe the swinging of a clock pendulum, the flow of water in a pipe, the random motion of particles in the air, and the number of fish each springtime in a lake. The most general definition unifies several concepts in mathematics such as ordinary differential equations and ergodic theory by allowing different choices of the space and how time is measured. Time can be measured by integers, by real or complex numbers or can be a more general algebraic object, losing the memory of its physical origin, and the space may be a manifold or simply a set, without the need of a smooth space-time structure defined on it.\nAt any given time, a dynamical system has a state representing a point in an appropriate state space. This state is often given by a tuple of real numbers or by a vector in a geometrical manifold. The evolution rule of the dynamical system is a function that describes what future states follow from the current state.  Often the function is deterministic, that is, for a g",
+      "keyTerms": [
+        "sql",
+        "dynamic",
+        "time",
+        "space",
+        "state",
+        "dynamical",
+        "function",
+        "describes"
+      ],
+      "ptHook": "Em SI, “Dynamic SQL” não é só rótulo no mapa — ancore no conceito: In mathematics, a dynamical system is a system in which a function describes the time dependence of a point in an ambient space, such as in a parametric curve."
+    },
+    "zW27ZHdLwQY-85iqbBKQZ": {
+      "ok": false,
+      "title": "row_number"
+    },
+    "cucCPw3KfetAP2OMFUs0X": {
+      "ok": true,
+      "title": "rank",
+      "wikiTitle": "Rank",
+      "url": "https://en.wikipedia.org/wiki/Rank",
+      "extract": "A rank is a position in a hierarchy. It can be formally recognized—for example, cardinal, chief executive officer, general, professor—or unofficial.",
+      "keyTerms": [
+        "rank",
+        "cardinal",
+        "chief",
+        "example",
+        "executive",
+        "formally",
+        "general",
+        "hierarchy"
+      ],
+      "ptHook": "Em SI, “rank” não é só rótulo no mapa — ancore no conceito: A rank is a position in a hierarchy."
+    },
+    "QM0ltgPu8lLLYc2MsTLj-": {
+      "ok": true,
+      "title": "dense_rank",
+      "wikiTitle": "Dense granule",
+      "url": "https://en.wikipedia.org/wiki/Dense_granule",
+      "extract": "Dense granules (also known as dense bodies or delta granules) are specialized secretory organelles. Dense granules are found only in platelets and are smaller than alpha granules. The origin of these dense granules is still unknown, however, it is thought that may come from the mechanism involving the endocytotic pathway. Dense granules are a sub group of lysosome-related organelles (LRO). There are about three to eight of these in a normal human platelet.",
+      "keyTerms": [
+        "rank",
+        "dense",
+        "granules",
+        "lro",
+        "organelles",
+        "there",
+        "these",
+        "alpha"
+      ],
+      "ptHook": "Em SI, “dense_rank” não é só rótulo no mapa — ancore no conceito: Dense granules (also known as dense bodies or delta granules) are specialized secretory organelles."
+    },
+    "aJJjaGunRrwyh9MjQfJt-": {
+      "ok": true,
+      "title": "lead",
+      "wikiTitle": "Lead",
+      "url": "https://en.wikipedia.org/wiki/Lead",
+      "extract": "Lead ( ) is a chemical element with the symbol Pb (from Latin plumbum) and has the atomic number 82. It is a heavy metal, meaning it is denser than most common materials. Lead is malleable and soft, meaning it can be shaped into different shapes and has a relatively low melting point. When freshly cut or melted, it appears shiny silvery with a bluish tint, but tarnishes to dull gray on exposure to air. Lead has the highest atomic number of any stable element, and three of its isotopes are endpoints of major nuclear decay chains of heavier elements.\nLead is a relatively un-reactive post-transition metal. Its weak metallic character is shown by its amphoteric behavior: lead and lead oxides react with both acids and bases, and it tends to form covalent bonds. Lead compounds usually occur in the +2 oxidation state rather than the +4 state common in lighter members of the carbon group, with exceptions mostly limited to organolead compounds. Like the lighter members of the group, lead can bond with itself, forming chains and polyhedral structures.\nSince lead is easily extracted from its ores, prehistoric people in the Near East were aware of it. Galena is a principal ore of lead which of",
+      "keyTerms": [
+        "lead",
+        "its",
+        "has",
+        "atomic",
+        "chains",
+        "common",
+        "compounds",
+        "east"
+      ],
+      "ptHook": "Em SI, “lead” não é só rótulo no mapa — ancore no conceito: Lead ( ) is a chemical element with the symbol Pb (from Latin plumbum) and has the atomic number 82."
+    },
+    "BcXdxY6bld5c0YNFSKkh-": {
+      "ok": true,
+      "title": "lag",
+      "wikiTitle": "Land information system",
+      "url": "https://en.wikipedia.org/wiki/Land_information_system",
+      "extract": "A Land Information System (LIS) is a geographic information system for cadastral and land-use mapping, typically used by local governments.\nA LIS consists of an accurate, current and reliable land record cadastre and its associated attribute and spatial data that represent the legal boundaries of land tenure and provides a vital base layer capable of integration into other geographic systems or as a standalone solution that allows data stewards to retrieve, create, update, store, view, analyze and publish land information.",
+      "keyTerms": [
+        "lag",
+        "land",
+        "lis",
+        "geographic",
+        "accurate",
+        "allows",
+        "analyze",
+        "associated"
+      ],
+      "ptHook": "Em SI, “lag” não é só rótulo no mapa — ancore no conceito: A Land Information System (LIS) is a geographic information system for cadastral and land-use mapping, typically used by local governments."
+    },
+    "Xp6G2Us7Y6LeKoYQh_AKl": {
+      "ok": true,
+      "title": "first_value",
+      "wikiTitle": "First-sale doctrine",
+      "url": "https://en.wikipedia.org/wiki/First-sale_doctrine",
+      "extract": "The first-sale doctrine (also sometimes referred to as the \"right of first sale\" or the \"first sale rule\") is a legal concept that limits the rights of an intellectual property owner to control resale of products embodying its intellectual property. The doctrine enables the distribution chain of copyrighted products, library lending, giving, video rentals and secondary markets for copyrighted works (for example, enabling individuals to sell their legally purchased books or CDs to others). In trademark law, this same doctrine enables reselling of trademarked products after the trademark holder puts the products on the market. In the case of patented products, the doctrine allows resale of patented products without any control from the patent holder.  The first sale doctrine does not apply to patented processes, which are instead governed by the patent exhaustion doctrine.",
+      "keyTerms": [
+        "value",
+        "doctrine",
+        "products",
+        "first",
+        "patented",
+        "sale",
+        "cds",
+        "control"
+      ],
+      "ptHook": "Em SI, “first_value” não é só rótulo no mapa — ancore no conceito: The first-sale doctrine (also sometimes referred to as the \"right of first sale\" or the \"first sale rule\") is a legal concept that limits the rights of an…"
+    }
+  }
+}

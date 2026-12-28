@@ -1,0 +1,2730 @@
+{
+  "slug": "full-stack",
+  "title": "Full Stack Developer",
+  "type": "role",
+  "order": [
+    "B0kARTODvCBi0iOF8iiqI",
+    "dAJHWmGeiYdzZ1ZjrWz1S",
+    "T9PB6WQf-Fa9NXKKvVOy_",
+    "mGgx_QTEPmVKf6AijX9fi",
+    "WsdUAEaI7FX6DKKhPXUHp",
+    "2DFzoIUjKdAKGjfu_SCfa",
+    "We2APJpOPTr-VNfowG0kI",
+    "8sPXL8iClpPqje03ksses",
+    "R4aeJNOrfWyVp3ea-qF4H",
+    "CVCqdPkq_hGQfI8EEi5RC",
+    "khoUtTUxdf8udAzN9_CAb",
+    "zFGWxgLPcZoW7KIzlnSV9",
+    "7JU1cVggMDoZUV-adGsf-",
+    "_aA6Hp4KkgJeptqo8oKTg",
+    "JGu0TKwAw-ieiG92BytYI",
+    "vmHbWdmMHF53otXIrqzRV",
+    "3EtGLO6cwkLc1-o9gwFNk",
+    "vHojhJYjiN0IwruEqi1Dv",
+    "Onfd7Sl8LG2sjh2aQY7gb",
+    "SHTSvMDqI7X1_ZT7-m--n",
+    "v4NF25lJElAtkU0Rm6Fob",
+    "cUOfvOlQ_0Uu1VX3i67kJ",
+    "6oBIxYj8WPcUHidQ99tus",
+    "QtL-bLKtWIdH00K6k_PdC",
+    "5zyYpu9cyuTFwQCjTbHpS",
+    "B-cphY7Imnv6JBMujVIF7",
+    "n2Xp_ijJ2OS8xhE7xMWxk",
+    "y1SFX7uvWaCy4OYBnECLu",
+    "HGhnbMg6jh6cAmUH4DtOx",
+    "J2_IWAb1s9zZcxOY3NXm2",
+    "863KMXcFJzInvTp_-Ldmz",
+    "NQmEl27eBPYhivcXdOEz3",
+    "rFXupYpUFfp7vZO8zh614",
+    "liaY1GnlOateB_ZKBjNpY",
+    "2kKHuQZScu7hCDgQWxl5u",
+    "sO_9-l4FECbaqiaFnyeXO",
+    "YVMyHFSCVF-GgXydq-SFJ"
+  ],
+  "nodes": {
+    "B0kARTODvCBi0iOF8iiqI": {
+      "title": "HTML",
+      "kind": "topic",
+      "summary": "“HTML” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “HTML” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “HTML”",
+        "Nomear o risco se “HTML” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “HTML” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “HTML” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “HTML” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “HTML”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “HTML”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap full-stack, “HTML” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “HTML”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “HTML”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated HTML Roadmap",
+          "url": "https://roadmap.sh/html",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "HTML Fundamentals (6 projetos)",
+          "url": "https://roadmap.sh/courses/html",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "mJgBOIoGihA",
+          "title": "HTML Full Course for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/mJgBOIoGihA",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "pQN-pnXPaVg",
+          "title": "HTML Full Course - Build a Website Tutorial",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=pQN-pnXPaVg",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "dAJHWmGeiYdzZ1ZjrWz1S": {
+      "title": "CSS",
+      "kind": "topic",
+      "summary": "“CSS” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “CSS” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “CSS”",
+        "Nomear o risco se “CSS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “CSS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “CSS” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “CSS” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “CSS” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “CSS” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “CSS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “CSS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated CSS Roadmap",
+          "url": "https://roadmap.sh/css",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Web.dev by Google — Learn CSS",
+          "url": "https://web.dev/learn/css/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "CSS Fundamentals (6 projetos)",
+          "url": "https://roadmap.sh/courses/css",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "n4R2E7O-Ngo",
+          "title": "CSS Complete Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/n4R2E7O-Ngo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "D-h8L5hgW-w",
+          "title": "HTML and CSS Tutorial",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=D-h8L5hgW-w",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "T9PB6WQf-Fa9NXKKvVOy_": {
+      "title": "JavaScript",
+      "kind": "topic",
+      "summary": "“JavaScript” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “JavaScript” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “JavaScript”",
+        "Nomear o risco se “JavaScript” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “JavaScript” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “JavaScript” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “JavaScript”?",
+        "options": [
+          "Marcar Done em “JavaScript” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “JavaScript” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “JavaScript”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“JavaScript” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “JavaScript”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “JavaScript”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated JavaScript Roadmap",
+          "url": "https://roadmap.sh/javascript",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "The Modern JavaScript Tutorial",
+          "url": "https://javascript.info/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Build 30 Javascript projects in 30 days",
+          "url": "https://javascript30.com/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "JavaScript Foundations (15 projetos)",
+          "url": "https://roadmap.sh/courses/javascript-foundations",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "hdI2bqOjy3c",
+          "title": "JavaScript Crash Course for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/hdI2bqOjy3c?t=2",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mGgx_QTEPmVKf6AijX9fi": {
+      "title": "npm",
+      "kind": "topic",
+      "summary": "“npm” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “npm” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “npm”",
+        "Nomear o risco se “npm” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “npm” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “npm” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “npm”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “npm” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “npm” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “npm”"
+        ],
+        "answer": 2,
+        "explain": "“npm” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “npm”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “npm”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How to NPM",
+          "url": "https://github.com/workshopper/how-to-npm",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "Modern JavaScript for Dinosaurs",
+          "url": "https://peterxjang.com/blog/modern-javascript-explained-for-dinosaurs.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "An Absolute Beginners Guide to Using npm",
+          "url": "https://nodesource.com/blog/an-absolute-beginners-guide-to-using-npm/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "jHDhaSSKmB0",
+          "title": "NPM Crash Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=jHDhaSSKmB0",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "WsdUAEaI7FX6DKKhPXUHp": {
+      "title": "Checkpoint - Static Webpages",
+      "kind": "subtopic",
+      "summary": "“Checkpoint - Static Webpages” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint - Static Webpages” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint - Static Webpages”",
+        "Nomear o risco se “Checkpoint - Static Webpages” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint - Static Webpages” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint - Static Webpages” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Checkpoint - Static Webpages” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Checkpoint - Static Webpages” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Checkpoint - Static Webpages” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint - Static Webpages”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint - Static Webpages”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "YdCC_8PG78E",
+          "title": "Checkpoint Training - Admin Access, Custom Roles, Static Routes, DNS Configuration #networkershome",
+          "channel": "NETWORKERS HOME",
+          "duration": "~22m",
+          "url": "https://www.youtube.com/watch?v=YdCC_8PG78E",
+          "why": "yt-dlp · “Checkpoint - Static Webpages” (score 14.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2DFzoIUjKdAKGjfu_SCfa": {
+      "title": "Checkpoint - Interactivity",
+      "kind": "subtopic",
+      "summary": "“Checkpoint - Interactivity” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint - Interactivity” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint - Interactivity”",
+        "Nomear o risco se “Checkpoint - Interactivity” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint - Interactivity” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint - Interactivity” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Checkpoint - Interactivity” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Checkpoint - Interactivity” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Checkpoint - Interactivity” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint - Interactivity”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint - Interactivity”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "XHoS_WccqIo",
+          "title": "Internationalization/i18n with Angular 8 & 9 #Preview (check the description)",
+          "channel": "Aldo Caamal",
+          "duration": "~5m",
+          "url": "https://www.youtube.com/watch?v=XHoS_WccqIo",
+          "why": "bank · “Checkpoint - Interactivity” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "We2APJpOPTr-VNfowG0kI": {
+      "title": "Git",
+      "kind": "topic",
+      "summary": "“Git” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Git” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Git”",
+        "Nomear o risco se “Git” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Git” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Git” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Git” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Git”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Git”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap full-stack, “Git” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Git”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Git”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Git & GitHub Roadmap",
+          "url": "https://roadmap.sh/git-github",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Why use Git? (Interactive Lesson)",
+          "url": "https://inter-git.com/lessons/introduction",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Tutorial: Git for Absolutely Everyone",
+          "url": "https://thenewstack.io/tutorial-git-for-absolutely-everyone/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Git Fundamentals",
+          "url": "https://roadmap.sh/courses/git",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "SWYqp7iY_Tc",
+          "title": "Git & GitHub Crash Course For Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=SWYqp7iY_Tc",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "8sPXL8iClpPqje03ksses": {
+      "title": "GitHub",
+      "kind": "topic",
+      "summary": "“GitHub” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GitHub” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “GitHub”",
+        "Nomear o risco se “GitHub” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GitHub” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GitHub” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “GitHub” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “GitHub” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “GitHub” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GitHub”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GitHub”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GitHub Documentation",
+          "url": "https://docs.github.com/en/get-started/quickstart",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "How to Use Git in a Professional Dev Team",
+          "url": "https://ooloo.io/project/github-flow",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Git Fundamentals",
+          "url": "https://roadmap.sh/courses/git",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "wpISo9TNjfU",
+          "title": "Git vs. GitHub: What's the difference?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=wpISo9TNjfU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "RGOj5yH7evk",
+          "title": "Git and GitHub for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "R4aeJNOrfWyVp3ea-qF4H": {
+      "title": "Checkpoint - External Packages",
+      "kind": "subtopic",
+      "summary": "“Checkpoint - External Packages” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint - External Packages” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint - External Packages”",
+        "Nomear o risco se “Checkpoint - External Packages” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint - External Packages” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint - External Packages” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Checkpoint - External Packages” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Checkpoint - External Packages” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Checkpoint - External Packages” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint - External Packages”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint - External Packages”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "mlMNzKu01wE",
+          "title": "Checkpoint VPN External",
+          "channel": "Oliver Gillum-Webb",
+          "duration": "~2m",
+          "url": "https://www.youtube.com/watch?v=mlMNzKu01wE",
+          "why": "yt-dlp · “Checkpoint - External Packages” (score 12.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "CVCqdPkq_hGQfI8EEi5RC": {
+      "title": "Tailwind CSS",
+      "kind": "topic",
+      "summary": "“Tailwind CSS” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Tailwind CSS” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Tailwind CSS”",
+        "Nomear o risco se “Tailwind CSS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Tailwind CSS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Tailwind CSS” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Tailwind CSS” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Tailwind CSS”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Tailwind CSS”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap full-stack, “Tailwind CSS” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Tailwind CSS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Tailwind CSS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Tailwind CSS",
+          "url": "https://tailwindcss.com",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "lCxcTsOHrjo",
+          "title": "Tailwind CSS Full Course for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=lCxcTsOHrjo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "UBOj6rqRUME",
+          "title": "Tailwind CSS Crash Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=UBOj6rqRUME",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "hdGsFpZ0J2E",
+          "title": "Should You Use Tailwind CSS?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=hdGsFpZ0J2E",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 3,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "khoUtTUxdf8udAzN9_CAb": {
+      "title": "React",
+      "kind": "topic",
+      "summary": "“React” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “React” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “React”",
+        "Nomear o risco se “React” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “React” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “React” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “React” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “React”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “React”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap full-stack, “React” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “React”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “React”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated React Roadmap",
+          "url": "https://roadmap.sh/react",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Getting Started with React",
+          "url": "https://react.dev/learn/tutorial-tic-tac-toe",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "nTeuhbP7wdE",
+          "title": "React JS Course for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=nTeuhbP7wdE",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "bMknfKXIFA8",
+          "title": "React Course - Beginners Tutorial for React",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "zFGWxgLPcZoW7KIzlnSV9": {
+      "title": "Checkpoint - Collaborative Work",
+      "kind": "subtopic",
+      "summary": "“Checkpoint - Collaborative Work” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint - Collaborative Work” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint - Collaborative Work”",
+        "Nomear o risco se “Checkpoint - Collaborative Work” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint - Collaborative Work” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint - Collaborative Work” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Checkpoint - Collaborative Work” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Checkpoint - Collaborative Work” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Checkpoint - Collaborative Work” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint - Collaborative Work”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint - Collaborative Work”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "k-wntXUJGl0",
+          "title": "Checkpoint Firewall Training - Hide NAT, Policy Configuration, and Logs | Video 5 #networkershome",
+          "channel": "NETWORKERS HOME",
+          "duration": "~25m",
+          "url": "https://www.youtube.com/watch?v=k-wntXUJGl0",
+          "why": "bank · “Checkpoint - Collaborative Work” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "7JU1cVggMDoZUV-adGsf-": {
+      "title": "Checkpoint - Frontend Apps",
+      "kind": "subtopic",
+      "summary": "“Checkpoint - Frontend Apps” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint - Frontend Apps” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint - Frontend Apps”",
+        "Nomear o risco se “Checkpoint - Frontend Apps” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint - Frontend Apps” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint - Frontend Apps” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Checkpoint - Frontend Apps”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Checkpoint - Frontend Apps” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Checkpoint - Frontend Apps” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Checkpoint - Frontend Apps”"
+        ],
+        "answer": 2,
+        "explain": "“Checkpoint - Frontend Apps” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint - Frontend Apps”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint - Frontend Apps”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "sA5stNpAvqA",
+          "title": "Columbia Coffee Chat Checkpoint 2 Frontend Demo",
+          "channel": "Luke Hsu",
+          "duration": "~1m",
+          "url": "https://www.youtube.com/watch?v=sA5stNpAvqA",
+          "why": "yt-dlp · “Checkpoint - Frontend Apps” (score 12.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "_aA6Hp4KkgJeptqo8oKTg": {
+      "title": "Node.js",
+      "kind": "topic",
+      "summary": "“Node.js” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Node.js” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Node.js”",
+        "Nomear o risco se “Node.js” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Node.js” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Node.js” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Node.js” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Node.js” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Node.js” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Node.js”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Node.js”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Node.js Roadmap",
+          "url": "https://roadmap.sh/nodejs",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Node.js Website",
+          "url": "https://nodejs.org/en/about/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Learn Node.js Official Website",
+          "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "JavaScript Foundations (15 projetos)",
+          "url": "https://roadmap.sh/courses/javascript-foundations",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "CLI Apps with Node.js (9 projetos)",
+          "url": "https://roadmap.sh/courses/build-cli-apps-with-nodejs",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Oe421EPjeBE",
+          "title": "Node.js and Express.js Full Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=Oe421EPjeBE",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 5,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "JGu0TKwAw-ieiG92BytYI": {
+      "title": "Checkpoint — CLI Apps",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — CLI Apps” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — CLI Apps” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — CLI Apps”",
+        "Nomear o risco se “Checkpoint — CLI Apps” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — CLI Apps” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — CLI Apps” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Checkpoint — CLI Apps” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Checkpoint — CLI Apps” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Checkpoint — CLI Apps” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — CLI Apps”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — CLI Apps”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "dRfJgXcSFiI",
+          "title": "Checkpoint Gaia OS CLI introduction to basic commands",
+          "channel": "Vivek's Network Lab",
+          "duration": "~13m",
+          "url": "https://www.youtube.com/watch?v=dRfJgXcSFiI",
+          "why": "yt-dlp · “Checkpoint — CLI Apps” (score 14.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vmHbWdmMHF53otXIrqzRV": {
+      "title": "RESTful APIs",
+      "kind": "topic",
+      "summary": "“RESTful APIs” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “RESTful APIs” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “RESTful APIs”",
+        "Nomear o risco se “RESTful APIs” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “RESTful APIs” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “RESTful APIs” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “RESTful APIs” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “RESTful APIs” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “RESTful APIs” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “RESTful APIs”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “RESTful APIs”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated API Design Roadmap",
+          "url": "https://roadmap.sh/api-design",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "What is a REST API?",
+          "url": "https://www.redhat.com/en/topics/api/what-is-a-rest-api",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Learn REST: A RESTful Tutorial",
+          "url": "https://restapitutorial.com/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Q-BpqyOT3a8",
+          "title": "What Is A RESTful API? Explanation of REST & HTTP",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=Q-BpqyOT3a8",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "3EtGLO6cwkLc1-o9gwFNk": {
+      "title": "Checkpoint — Simple CRUD Apps",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — Simple CRUD Apps” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — Simple CRUD Apps” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — Simple CRUD Apps”",
+        "Nomear o risco se “Checkpoint — Simple CRUD Apps” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — Simple CRUD Apps” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — Simple CRUD Apps” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Checkpoint — Simple CRUD Apps”?",
+        "options": [
+          "Marcar Done em “Checkpoint — Simple CRUD Apps” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Checkpoint — Simple CRUD Apps” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Checkpoint — Simple CRUD Apps”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Checkpoint — Simple CRUD Apps” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — Simple CRUD Apps”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — Simple CRUD Apps”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "fBAr-g8SNEk",
+          "title": "Health Checks and Failover Explained Simply | System Design for Beginners",
+          "channel": "FastPrep",
+          "duration": "~3m",
+          "url": "https://www.youtube.com/watch?v=fBAr-g8SNEk",
+          "why": "bank · “Checkpoint — Simple CRUD Apps” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vHojhJYjiN0IwruEqi1Dv": {
+      "title": "JWT Auth",
+      "kind": "topic",
+      "summary": "“JWT Auth” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “JWT Auth” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “JWT Auth”",
+        "Nomear o risco se “JWT Auth” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “JWT Auth” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “JWT Auth” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “JWT Auth”?",
+        "options": [
+          "Definir critério de pronto e aplicar “JWT Auth” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “JWT Auth”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “JWT Auth” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“JWT Auth” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “JWT Auth”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “JWT Auth”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to JSON Web Tokens",
+          "url": "https://jwt.io/introduction",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "What is JWT?",
+          "url": "https://www.akana.com/blog/what-is-jwt",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "7Q17ubqLfaM",
+          "title": "What Is JWT and Why Should You Use JWT",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=7Q17ubqLfaM",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "mbsmsi7l3r4",
+          "title": "JWT Authentication Tutorial - Node.js",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=mbsmsi7l3r4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Onfd7Sl8LG2sjh2aQY7gb": {
+      "title": "Redis",
+      "kind": "topic",
+      "summary": "“Redis” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Redis” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Redis”",
+        "Nomear o risco se “Redis” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Redis” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Redis” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Redis”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Redis” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Redis”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Redis” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Redis” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Redis”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Redis”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Redis Roadmap",
+          "url": "https://roadmap.sh/redis",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Redis Documentation",
+          "url": "https://redis.io/docs/latest/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "G1rOthIU-uo",
+          "title": "Redis in 100 Seconds",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=G1rOthIU-uo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "oaJq1mQ3dFI",
+          "title": "Redis Caching in Node.js",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=oaJq1mQ3dFI",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "SHTSvMDqI7X1_ZT7-m--n": {
+      "title": "Linux Basics",
+      "kind": "topic",
+      "summary": "“Linux Basics” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Linux Basics” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Linux Basics”",
+        "Nomear o risco se “Linux Basics” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Linux Basics” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Linux Basics” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Linux Basics”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Linux Basics”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Linux Basics” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Linux Basics” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Linux Basics” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Linux Basics”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Linux Basics”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Linux Roadmap",
+          "url": "https://roadmap.sh/linux",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Coursera - Unix Courses",
+          "url": "https://www.coursera.org/courses?query=unix",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Unix / Linux Tutorial",
+          "url": "https://www.tutorialspoint.com/unix/index.htm",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Linux and the Command Line",
+          "url": "https://roadmap.sh/courses/linux-and-the-command-line",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "ROjZy1WbCIA",
+          "title": "Linux Operating System - Crash Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=ROjZy1WbCIA",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "v4NF25lJElAtkU0Rm6Fob": {
+      "title": "Checkpoint — Complete App",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — Complete App” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — Complete App” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — Complete App”",
+        "Nomear o risco se “Checkpoint — Complete App” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — Complete App” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — Complete App” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Checkpoint — Complete App”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Checkpoint — Complete App”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Checkpoint — Complete App” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Checkpoint — Complete App” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Checkpoint — Complete App” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — Complete App”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — Complete App”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "hugKOMvBziQ",
+          "title": "Qwik JS Full Stack App | GitHub Download and Checkpoint | Part 6",
+          "channel": "Code Raiders",
+          "duration": "~10m",
+          "url": "https://www.youtube.com/watch?v=hugKOMvBziQ",
+          "why": "bank · “Checkpoint — Complete App” (score 11.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "cUOfvOlQ_0Uu1VX3i67kJ": {
+      "title": "Basic AWS Services",
+      "kind": "topic",
+      "summary": "“Basic AWS Services” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Basic AWS Services” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Basic AWS Services”",
+        "Nomear o risco se “Basic AWS Services” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Basic AWS Services” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Basic AWS Services” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Basic AWS Services” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Basic AWS Services” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Basic AWS Services” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Basic AWS Services”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Basic AWS Services”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated AWS Roadmap",
+          "url": "https://roadmap.sh/aws",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "VPC Basics",
+          "url": "https://cloudcasts.io/course/vpc-basics",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "EC2 Essentials",
+          "url": "https://cloudcasts.io/course/ec2-essentials",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "oHAQ3TzUTro",
+          "title": "Deploy Node App on AWS EC2",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/oHAQ3TzUTro",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6oBIxYj8WPcUHidQ99tus": {
+      "title": "EC2",
+      "kind": "subtopic",
+      "summary": "“EC2” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “EC2” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “EC2”",
+        "Nomear o risco se “EC2” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “EC2” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “EC2” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “EC2” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “EC2” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “EC2” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “EC2”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “EC2”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Amazon AWS EC2",
+          "url": "https://aws.amazon.com/ec2/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Up and Running with AWS EC2",
+          "url": "https://cs.fyi/guide/up-and-running-with-aws-ec2",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "EC2 Essentials",
+          "url": "https://cloudcasts.io/course/ec2-essentials",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "oHAQ3TzUTro",
+          "title": "Deploy Node App on AWS EC2",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/oHAQ3TzUTro",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "QtL-bLKtWIdH00K6k_PdC": {
+      "title": "VPC",
+      "kind": "subtopic",
+      "summary": "“VPC” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “VPC” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “VPC”",
+        "Nomear o risco se “VPC” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “VPC” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “VPC” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “VPC”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “VPC”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “VPC” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “VPC” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“VPC” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “VPC”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “VPC”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Amazon AWS VPC",
+          "url": "https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Up and Running with AWS VPC",
+          "url": "https://cs.fyi/guide/up-and-running-with-aws-vpc",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "VPC Basics",
+          "url": "https://cloudcasts.io/course/vpc-basics",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "TUTqYEZZUdc",
+          "title": "AWS VPC & Subnets For Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/TUTqYEZZUdc",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5zyYpu9cyuTFwQCjTbHpS": {
+      "title": "Route53",
+      "kind": "subtopic",
+      "summary": "“Route53” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Route53” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Route53”",
+        "Nomear o risco se “Route53” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Route53” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Route53” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Route53” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Route53” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Route53” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Route53”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Route53”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Route53",
+          "url": "https://aws.amazon.com/route53/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "RGWgfhZByAI",
+          "title": "Amazon Route 53",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=RGWgfhZByAI",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "jDz4j_kkyLA",
+          "title": "AWS Route 53 Domain Name",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=jDz4j_kkyLA",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "yRIY7BJohfo",
+          "title": "DNS with AWS Route 53",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=yRIY7BJohfo&t=2s",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 3,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "B-cphY7Imnv6JBMujVIF7": {
+      "title": "SES",
+      "kind": "subtopic",
+      "summary": "“SES” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “SES” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “SES”",
+        "Nomear o risco se “SES” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “SES” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “SES” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “SES”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “SES” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “SES” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “SES”"
+        ],
+        "answer": 2,
+        "explain": "“SES” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “SES”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “SES”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Amazon AWS SES",
+          "url": "https://aws.amazon.com/ses/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "HiHflLTqiwU",
+          "title": "Contact Form Submission With AWS SES",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=HiHflLTqiwU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "n2Xp_ijJ2OS8xhE7xMWxk": {
+      "title": "S3",
+      "kind": "subtopic",
+      "summary": "“S3” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “S3” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “S3”",
+        "Nomear o risco se “S3” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “S3” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “S3” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “S3” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “S3” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “S3” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “S3”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “S3”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Amazon AWS S3",
+          "url": "https://aws.amazon.com/s3/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "NZElg91l_ms",
+          "title": "Upload Images to S3 from Node Back End",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=NZElg91l_ms",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "RoY3ekCCxKc",
+          "title": "S3 Bucket Hosting a Static Website",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=RoY3ekCCxKc&list=PL0X6fGhFFNTcU-_MCPe9dkH6sqmgfhy_M",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "y1SFX7uvWaCy4OYBnECLu": {
+      "title": "Monit",
+      "kind": "topic",
+      "summary": "“Monit” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Monit” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Monit”",
+        "Nomear o risco se “Monit” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Monit” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Monit” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Monit” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Monit” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Monit” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Monit”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Monit”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Monit Documentation",
+          "url": "https://mmonit.com/monit/documentation/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "vf5MJLoXUG0",
+          "title": "Grafana Tutorial for Beginners | What is Grafana | Prometheus and Grafana Monitoring (2026)",
+          "channel": "Tech With Diego",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=vf5MJLoXUG0",
+          "why": "yt-dlp · “Monit” (score 8.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HGhnbMg6jh6cAmUH4DtOx": {
+      "title": "PostgreSQL",
+      "kind": "topic",
+      "summary": "“PostgreSQL” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “PostgreSQL” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “PostgreSQL”",
+        "Nomear o risco se “PostgreSQL” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “PostgreSQL” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “PostgreSQL” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “PostgreSQL”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “PostgreSQL” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “PostgreSQL” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “PostgreSQL”"
+        ],
+        "answer": 2,
+        "explain": "“PostgreSQL” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “PostgreSQL”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “PostgreSQL”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated PostgreSQL DBA Roadmap",
+          "url": "https://roadmap.sh/postgresql-dba",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "PostgreSQL Website",
+          "url": "https://www.postgresql.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Learn PostgreSQL - Full Tutorial for Beginners",
+          "url": "https://www.postgresqltutorial.com/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "eMIxuk0nOkU",
+          "title": "Postgres tutorial for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=eMIxuk0nOkU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "J2_IWAb1s9zZcxOY3NXm2": {
+      "title": "Checkpoint — Deployment",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — Deployment” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — Deployment” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — Deployment”",
+        "Nomear o risco se “Checkpoint — Deployment” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — Deployment” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — Deployment” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Checkpoint — Deployment” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Checkpoint — Deployment” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Checkpoint — Deployment” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — Deployment”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — Deployment”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "oHAQ3TzUTro",
+          "title": "Deploy Node App on AWS EC2",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/oHAQ3TzUTro",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "863KMXcFJzInvTp_-Ldmz": {
+      "title": "GitHub Actions",
+      "kind": "topic",
+      "summary": "“GitHub Actions” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GitHub Actions” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “GitHub Actions”",
+        "Nomear o risco se “GitHub Actions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GitHub Actions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GitHub Actions” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “GitHub Actions” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “GitHub Actions” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “GitHub Actions” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GitHub Actions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GitHub Actions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Git & GitHub Roadmap",
+          "url": "https://roadmap.sh/git-github",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "GitHub Actions Documentation",
+          "url": "https://docs.github.com/en/actions",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Git Fundamentals",
+          "url": "https://roadmap.sh/courses/git",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "eB0nUzAI7M8",
+          "title": "5 Ways to DevOps-ify your App",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=eB0nUzAI7M8",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "scEDHsr3APg",
+          "title": "DevOps CI/CD Explained in 100 Seconds",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=scEDHsr3APg",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NQmEl27eBPYhivcXdOEz3": {
+      "title": "Checkpoint — Monitoring",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — Monitoring” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — Monitoring” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — Monitoring”",
+        "Nomear o risco se “Checkpoint — Monitoring” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — Monitoring” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — Monitoring” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Checkpoint — Monitoring”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Checkpoint — Monitoring”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Checkpoint — Monitoring” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Checkpoint — Monitoring” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Checkpoint — Monitoring” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — Monitoring”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — Monitoring”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Q8Mmzu1ivY0",
+          "title": "CheckPoint Certified Security Expert R80.1 Training | Session 7 | Logs And Monitoring",
+          "channel": "Technocraft",
+          "duration": "~35m",
+          "url": "https://www.youtube.com/watch?v=Q8Mmzu1ivY0",
+          "why": "yt-dlp · “Checkpoint — Monitoring” (score 12.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rFXupYpUFfp7vZO8zh614": {
+      "title": "Ansible",
+      "kind": "topic",
+      "summary": "“Ansible” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Ansible” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Ansible”",
+        "Nomear o risco se “Ansible” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Ansible” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Ansible” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Ansible” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Ansible”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Ansible”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap full-stack, “Ansible” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Ansible”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Ansible”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Ansible Documentation",
+          "url": "https://docs.ansible.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Ansible Getting Started Guide",
+          "url": "https://www.ansible.com/resources/get-started",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "9Ua2b06oAr4",
+          "title": "Ansible Full Course for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=9Ua2b06oAr4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "liaY1GnlOateB_ZKBjNpY": {
+      "title": "Checkpoint — CI / CD",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — CI / CD” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — CI / CD” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — CI / CD”",
+        "Nomear o risco se “Checkpoint — CI / CD” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — CI / CD” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — CI / CD” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Checkpoint — CI / CD” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Checkpoint — CI / CD”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Checkpoint — CI / CD”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap full-stack, “Checkpoint — CI / CD” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — CI / CD”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — CI / CD”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "21lcPXadHbc",
+          "title": "Mastering Checkpoints in Spark Streaming: Everything You Need to Know",
+          "channel": "Canadian Data Guy",
+          "duration": "~19m",
+          "url": "https://www.youtube.com/watch?v=21lcPXadHbc",
+          "why": "yt-dlp · “Checkpoint — CI / CD” (score 8.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "2kKHuQZScu7hCDgQWxl5u": {
+      "title": "Terraform",
+      "kind": "topic",
+      "summary": "“Terraform” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Terraform” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Terraform”",
+        "Nomear o risco se “Terraform” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Terraform” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Terraform” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Terraform”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Terraform” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Terraform” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Terraform”"
+        ],
+        "answer": 2,
+        "explain": "“Terraform” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Terraform”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Terraform”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Terraform Roadmap",
+          "url": "https://roadmap.sh/terraform",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Terraform Documentation",
+          "url": "https://www.terraform.io/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Terraform Tutorials",
+          "url": "https://learn.hashicorp.com/terraform",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "h970ZBgKINg",
+          "title": "Intro to Terraform",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=h970ZBgKINg&ab_channel=HashiCorp",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "sO_9-l4FECbaqiaFnyeXO": {
+      "title": "Checkpoint — Automation",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — Automation” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — Automation” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — Automation”",
+        "Nomear o risco se “Checkpoint — Automation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — Automation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — Automation” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Checkpoint — Automation”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Checkpoint — Automation” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Checkpoint — Automation”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Checkpoint — Automation” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Checkpoint — Automation” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — Automation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — Automation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "an1H04Pz7gE",
+          "title": "CI/CD for Check Point Firewall 🔥 | Automate Policy Push with Terraform & GitHub",
+          "channel": "Firewallgyan ",
+          "duration": "~19m",
+          "url": "https://www.youtube.com/watch?v=an1H04Pz7gE",
+          "why": "bank · “Checkpoint — Automation” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YVMyHFSCVF-GgXydq-SFJ": {
+      "title": "Checkpoint — Infrastructure",
+      "kind": "subtopic",
+      "summary": "“Checkpoint — Infrastructure” no roadmap Full Stack Developer. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Checkpoint — Infrastructure” em uma frase no contexto de Full Stack Developer",
+        "Dar um exemplo concreto do seu ciclo com “Checkpoint — Infrastructure”",
+        "Nomear o risco se “Checkpoint — Infrastructure” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Checkpoint — Infrastructure” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Checkpoint — Infrastructure” (roadmap full-stack). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Checkpoint — Infrastructure”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Checkpoint — Infrastructure” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Checkpoint — Infrastructure” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Checkpoint — Infrastructure”"
+        ],
+        "answer": 2,
+        "explain": "“Checkpoint — Infrastructure” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Checkpoint — Infrastructure”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Checkpoint — Infrastructure”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/full-stack",
+          "url": "https://roadmap.sh/full-stack"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "FOFcdVfh-nU",
+          "title": "Introducing Cloud Network Security with Check Point",
+          "channel": "Check Point Software",
+          "duration": "~15m",
+          "url": "https://www.youtube.com/watch?v=FOFcdVfh-nU",
+          "why": "yt-dlp · “Checkpoint — Infrastructure” (score 8.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "v6: oficiais + fill YT · cobertura vídeos 100% (+13 nesta rodada, yt=8)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 3,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T03:01:45.048603+00:00",
+  "videoFillAt": "2026-12-20T16:46:09.791373+00:00"
+}

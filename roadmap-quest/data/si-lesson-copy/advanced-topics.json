@@ -1,0 +1,530 @@
+{
+  "sectionId": "advanced-topics",
+  "nodes": {
+    "advanced-topics-research-and-evaluation-research-design": {
+      "summary": "Desenho de pesquisa é a estratégia completa para responder uma pergunta: o que se quer saber, quais dados, de quem, em que período e com qual critério de conclusão. Sem esse desenho, a coleta vira acumulação de opinião. A pergunta bem fechada determina se o estudo será observacional, comparado, experimental ou uma combinação.",
+      "learn": [
+        "Escrever a pergunta de pesquisa em uma frase que possa ser respondida com evidência",
+        "Escolher fonte, unidade de análise, período e critério de conclusão antes de coletar",
+        "Apontar o que o desenho não conseguirá afirmar, para não extrapolar o resultado"
+      ],
+      "example": "A biblioteca da Universidade do Vale quer saber se o chatbot reduz a fila do balcão às 18h. Ainda não definiu se vai comparar semanas, medir tempo de espera ou só perguntar se o aluno 'gostou' do robô.",
+      "jobBridge": "Escreva uma pergunta de pesquisa sobre um sistema que você usa e o dado mínimo que responderia essa pergunta.",
+      "check": "O que precisa estar decidido no desenho antes de começar a coletar dados?",
+      "quiz": {
+        "prompt": "A biblioteca quer saber se o chatbot reduz a fila das 18h. O estagiário propõe só um formulário 'você gostou do chatbot?'. Qual falha de desenho isso revela?",
+        "correct": "A pergunta sobre fila pede medida de espera ou comparação no horário, não só satisfação",
+        "wrong": [
+          "Nenhuma: qualquer formulário já constitui desenho de pesquisa",
+          "O estudo deveria começar pela escolha da ferramenta de formulário",
+          "Pergunta de pesquisa em SI não pode ter horário nem indicador operacional"
+        ],
+        "explain": "O desenho segue a pergunta. 'Gostou' não mede fila; tempo de espera ou comparação de semanas mediria o que a biblioteca quer saber."
+      }
+    },
+    "advanced-topics-research-and-evaluation-case-studies": {
+      "summary": "Estudo de caso examina em profundidade uma unidade real — uma escola, um hospital, um projeto — no seu contexto. Serve para entender como e por que algo aconteceu ali, com várias fontes: entrevista, documento, observação, sistema. Um caso bem descrito ilumina mecanismos; não autoriza, sozinho, generalizar o resultado para toda a rede.",
+      "learn": [
+        "Delimitar o caso: unidade, período e pergunta que o caso ajuda a responder",
+        "Reunir pelo menos duas fontes de evidência sobre o mesmo fato",
+        "Separar o que o caso mostra daquilo que ainda exigiria outros casos para generalizar"
+      ],
+      "example": "A Escola Municipal do Porto implantou catraca e o registro de atraso mudou no semestre. A secretaria quer entender aquele pátio, aqueles turnos e aquela secretaria, antes de copiar a catraca para as outras 40 escolas.",
+      "jobBridge": "Escolha um episódio real de um sistema e descreva o caso: unidade, período, duas fontes e o que ainda não se pode generalizar.",
+      "check": "O que um estudo de caso bem feito permite afirmar, e o que ele não permite?",
+      "quiz": {
+        "prompt": "Depois de estudar só a Escola do Porto, um gestor quer obrigar catraca nas 40 escolas da rede. Qual limite do estudo de caso ele está ignorando?",
+        "correct": "O caso explica aquela escola em contexto; generalizar para a rede exige outras evidências",
+        "wrong": [
+          "Estudo de caso só vale se usar amostra aleatória de todas as escolas",
+          "Um caso profundo já prova o efeito médio da catraca em qualquer município",
+          "Caso em SI só pode tratar de software, nunca de uma escola concreta"
+        ],
+        "explain": "Estudo de caso aprofunda um contexto. Serve para entender mecanismos locais; copiar a política para 40 escolas pede evidência além desse único caso."
+      }
+    },
+    "advanced-topics-research-and-evaluation-surveys-and-experiments": {
+      "summary": "Survey descreve opiniões ou práticas de um grupo por meio de perguntas padronizadas; experimento testa causa ao comparar condições controladas, de preferência com atribuição aleatória. Survey bem feito estima o que as pessoas relatam; experimento estima o efeito de mudar um fator. Usar um no lugar do outro produz conclusão que o método não sustenta.",
+      "learn": [
+        "Escolher survey quando a pergunta é descrever o que um grupo pensa ou faz",
+        "Escolher experimento quando a pergunta é se uma mudança causa um efeito",
+        "Apontar o viés principal: amostra e pergunta no survey; controle e atribuição no experimento"
+      ],
+      "example": "Duas turmas da Faculdade Litoral usam layouts diferentes do portal de notas. Um questionário de satisfação descreve o relato; só a comparação controlada entre layouts isola o efeito do desenho da tela.",
+      "jobBridge": "Formule uma pergunta de survey e uma pergunta de experimento sobre o mesmo sistema, e diga por que os métodos não se substituem.",
+      "check": "Quando um survey não consegue responder se a mudança causou o resultado?",
+      "quiz": {
+        "prompt": "A faculdade quer saber se o layout novo do portal causa menos erro de lançamento de nota. O time aplica só um survey de satisfação. O que o método ainda não permite afirmar?",
+        "correct": "Que o layout causou a diferença; isso pede comparação controlada entre condições",
+        "wrong": [
+          "Nada: satisfação alta já prova que o layout reduziu o erro",
+          "Que alunos existem; survey nunca descreve um grupo",
+          "Que experimento é proibido em SI, então o survey é o único método válido"
+        ],
+        "explain": "Survey relata percepção. Causa pede experimento ou comparação controlada; gostar do portal não mede erro de lançamento."
+      }
+    },
+    "advanced-topics-research-and-evaluation-system-evaluation": {
+      "summary": "Avaliação de sistema julga mérito e valor com critérios combinados: o sistema faz o que deveria, para quem, com qual qualidade e a qual custo. Pode ser formativa, durante o uso, ou somativa, ao fim de um ciclo. Opinião solta do patrocinador não substitui critério explícito e evidência do uso real.",
+      "learn": [
+        "Declarar os critérios de mérito antes de olhar o resultado, com peso se houver conflito",
+        "Coletar evidência de uso real ligada a cada critério",
+        "Emitir um juízo: atende, atende com ressalva ou não atende, com o dado que sustenta"
+      ],
+      "example": "O WMS da distribuidora Aliança está no ar há 90 dias. A avaliação combina acurácia de estoque, tempo de picking e reclamação do conferente, em vez de só perguntar se 'o sistema é bom'.",
+      "jobBridge": "Defina três critérios para avaliar um sistema que você usa e a evidência que cada critério exigiria.",
+      "check": "Por que a avaliação precisa de critérios declarados antes de olhar os números?",
+      "quiz": {
+        "prompt": "O WMS da Aliança está no ar. O diretor pergunta só se 'o pessoal gostou'. Acurácia de estoque caiu e o picking ficou mais lento. O que a avaliação de sistema exige?",
+        "correct": "Critérios de mérito combinados e evidência de estoque, tempo e uso, não só opinião",
+        "wrong": [
+          "Encerrar a avaliação se a maioria disser que gostou da tela nova",
+          "Avaliar apenas o cumprimento do prazo de implantação",
+          "Trocar os critérios depois de ver os números, para o WMS parecer adequado"
+        ],
+        "explain": "Avaliar é julgar mérito com critério. Gosto e prazo de entrega não medem acurácia nem tempo de picking."
+      }
+    },
+    "advanced-topics-research-and-evaluation-technology-adoption": {
+      "summary": "Adoção de tecnologia, no modelo de aceitação, depende da utilidade percebida e da facilidade de uso percebida, que alimentam a intenção e o uso real. Treino e licença não bastam se a pessoa não vê ganho no próprio trabalho ou acha o sistema custoso de operar. Estudar adoção é medir percepção e uso, não só implantar o acesso.",
+      "learn": [
+        "Medir utilidade percebida e facilidade de uso com perguntas ligadas à tarefa real",
+        "Comparar intenção de uso com o uso efetivo depois de algumas semanas",
+        "Tratar a barreira dominante: falta de ganho percebido ou esforço alto demais"
+      ],
+      "example": "Na rede estadual, o diário digital já tem login para todos os professores. Muitos voltam ao caderno porque não veem ganho na chamada e acham o lançamento de nota mais lento que o papel.",
+      "jobBridge": "Pergunte a dois usuários de um sistema novo se ele ajuda a tarefa e se é fácil de usar, e compare com o uso real da semana.",
+      "check": "Quais duas percepções, no modelo de aceitação, explicam a intenção de usar o sistema?",
+      "quiz": {
+        "prompt": "Todos os professores têm login no diário digital. Muitos seguem no caderno: não veem ganho e acham o lançamento lento. O que o estudo de adoção precisa explicar?",
+        "correct": "Utilidade e facilidade percebidas, que ligam o acesso à intenção e ao uso real",
+        "wrong": [
+          "Apenas o número de contas criadas, que já prova adoção",
+          "A marca do diário, porque adoção é escolha de fornecedor",
+          "A tendência de mercado, independente da tarefa do professor"
+        ],
+        "explain": "Adoção olha percepção e uso. Login disponível com volta ao caderno mostra que utilidade e facilidade ainda não sustentam a intenção."
+      }
+    },
+    "advanced-topics-research-and-evaluation-impact-assessment": {
+      "summary": "Avaliação de impacto estima efeitos prospectivos de uma decisão: econômicos, sociais, ambientais e sobre direitos, antes ou no início da implantação. Obriga a olhar quem ganha, quem perde e quais efeitos colaterais o projeto não pediu. Sem esse juízo, o benefício estreito do patrocinador esconde custo para outro grupo.",
+      "learn": [
+        "Listar efeitos esperados e efeitos colaterais sobre grupos diferentes",
+        "Estimar magnitude e incerteza de cada efeito relevante, com evidência disponível",
+        "Recomendar seguir, redesenhar ou não seguir, com as condições que mudariam o juízo"
+      ],
+      "example": "A prefeitura de Serra Alta quer câmeras com reconhecimento facial no centro. A avaliação precisa estimar efeito sobre segurança, comércio, privacidade de quem só atravessa a praça e o risco de erro sobre um grupo.",
+      "jobBridge": "Pegue uma proposta de sistema e liste um efeito positivo, um efeito colateral e o grupo que arcaria com esse efeito.",
+      "check": "Por que a avaliação de impacto precisa olhar grupos que não pediram o sistema?",
+      "quiz": {
+        "prompt": "A prefeitura justifica as câmeras só pelo ganho esperado de segurança. Comerciantes, passantes e grupos mais sujeitos a erro de identificação ficaram de fora da análise. O que a avaliação de impacto exige?",
+        "correct": "Estimar efeitos sociais, de direitos e de erro sobre quem não é o beneficiário declarado",
+        "wrong": [
+          "Seguir com a compra, porque impacto se mede só depois que o sistema falhar",
+          "Avaliar apenas o preço das câmeras, que já resume o impacto econômico",
+          "Substituir a avaliação por uma pesquisa de satisfação depois da instalação"
+        ],
+        "explain": "Impacto olha efeitos prospectivos em vários grupos. Benefício de segurança, sozinho, não cobre privacidade, erro e custo social."
+      }
+    },
+    "advanced-topics-research-and-evaluation-evidence-based-practice": {
+      "summary": "Prática baseada em evidência decide o que fazer no trabalho com o melhor conhecimento disponível: estudo, dado local, experiência crítica e contexto. Copiar a prática de outra organização sem olhar método, medida e diferença de contexto é imitação, não evidência. Evidência fraca ou ausente pede piloto e medida, não certeza emprestada.",
+      "learn": [
+        "Pedir a evidência por trás da prática: o que foi medido, em qual contexto, com qual método",
+        "Confrontar essa evidência com o dado e a restrição do próprio ambiente",
+        "Decidir adotar, adaptar ou testar, e dizer o que ainda não está comprovado"
+      ],
+      "example": "O hospital quer copiar o quadro Kanban de outra instituição 'porque lá deu certo'. Ninguém viu o estudo, o indicador usado, nem se o pronto-socorro local tem o mesmo fluxo de leitos.",
+      "jobBridge": "Pegue uma prática que o time quer copiar e escreva: evidência citada, contexto original e o dado local que faltaria.",
+      "check": "O que falta quando alguém recomenda uma prática só porque 'deu certo em outro lugar'?",
+      "quiz": {
+        "prompt": "O hospital copia o Kanban de leitos de outra instituição sem ver medida, método nem diferença de fluxo. Qual conduta é de prática baseada em evidência?",
+        "correct": "Examinar a evidência, comparar o contexto local e só então adotar, adaptar ou testar",
+        "wrong": [
+          "Implantar igual, porque o sucesso alheio já é evidência suficiente",
+          "Recusar qualquer prática externa, mesmo com estudo e dado local favoráveis",
+          "Decidir pelo entusiasmo da equipe, sem olhar medida nem contexto"
+        ],
+        "explain": "Evidência pede método, medida e contexto. 'Deu certo lá' não transfere o resultado para um pronto-socorro diferente."
+      }
+    },
+    "advanced-topics-emerging-systems-internet-of-things": {
+      "summary": "Internet das Coisas liga objetos físicos com sensor, processamento e conexão, para que o estado do mundo entre no sistema de informação. Umidade, presença, vibração ou localização deixam de ser anotação manual e viram evento acionável. O valor está no ciclo sensor-dado-decisão-atuação, com cuidado de conectividade, energia e segurança do dispositivo.",
+      "learn": [
+        "Identificar o objeto, o sensor, o dado enviado e a ação que o sistema dispara",
+        "Descrever o que acontece se a conexão cair: fila local, alerta ou perda da leitura",
+        "Apontar um risco de dispositivo mal protegido ou de leitura falsa no processo"
+      ],
+      "example": "Nos silos da cooperativa Grão Sul, sensores de umidade enviam leitura a cada 15 minutos. Quando o grão passa do limite, o sistema aciona a aeração e avisa o operador, sem esperar a ronda da manhã.",
+      "jobBridge": "Escolha um objeto físico do seu entorno e descreva sensor, dado, conexão e a decisão que essa leitura permitiria.",
+      "check": "O que transforma um sensor isolado em um sistema de informação de IoT?",
+      "quiz": {
+        "prompt": "Os silos da Grão Sul têm sensores de umidade, mas a leitura só é olhada quando alguém abre a planilha no dia seguinte. O que falta para fechar o ciclo de IoT?",
+        "correct": "Conexão contínua, regra de limite e ação: aeração e aviso ao operador a tempo",
+        "wrong": [
+          "Trocar o sensor por um formulário de papel mais detalhado",
+          "Publicar a leitura numa rede social, sem atuar no silo",
+          "Considerar IoT qualquer planilha, mesmo sem objeto conectado"
+        ],
+        "explain": "IoT leva o estado físico ao sistema e devolve ação. Sensor com planilha atrasada ainda depende da ronda e perde o evento."
+      }
+    },
+    "advanced-topics-emerging-systems-digital-twins": {
+      "summary": "Gêmeo digital é o modelo computacional sincronizado com um produto, sistema ou processo físico. Recebe dados do gêmeo real, permite simular e apoiar decisão, e se distingue de um desenho estático porque acompanha o estado atual. Sem sincronia com o físico, o modelo é só uma maquete digital.",
+      "learn": [
+        "Distinguir o gêmeo físico, o modelo e o fluxo de dados que os mantém alinhados",
+        "Descrever uma simulação ou decisão que o gêmeo digital permite antes de mexer no real",
+        "Apontar o que acontece com a confiança no modelo se a sincronia com o físico atrasar"
+      ],
+      "example": "A linha de envase da Cervejaria Serra Clara tem um modelo que recebe vazão, temperatura e parada de bico em tempo quase real. A manutenção simula a troca de um bico no gêmeo antes de parar a linha física.",
+      "jobBridge": "Escolha um equipamento ou processo e diga quais dados o gêmeo digital precisaria receber para não ser só um desenho.",
+      "check": "O que diferencia um gêmeo digital de um modelo 3D que não recebe dado do objeto real?",
+      "quiz": {
+        "prompt": "A cervejaria tem um desenho 3D da linha, atualizado uma vez por ano, sem dado de vazão nem de parada. A manutenção chama isso de gêmeo digital. Qual correção conceitual cabe?",
+        "correct": "Sem sincronia com o estado físico, o desenho é maquete; gêmeo digital acompanha o real",
+        "wrong": [
+          "Qualquer modelo 3D já é gêmeo digital, mesmo sem dado da linha",
+          "Gêmeo digital dispensa o equipamento físico depois que o modelo existe",
+          "Basta o modelo ser bonito; sincronia é detalhe de marketing"
+        ],
+        "explain": "Gêmeo digital vive da correspondência com o físico. Desenho anual sem telemetria não simula o estado atual da linha."
+      }
+    },
+    "advanced-topics-emerging-systems-blockchain-applications": {
+      "summary": "Blockchain é um livro-razão distribuído em que registros se encadeiam por hash, com tempo e transação, e a alteração posterior fica evidente. Aplicações de SI usam isso quando várias partes precisam de um rastro compartilhado sem um único dono do cadastro. Não é resposta padrão para todo banco de dados: custo, governança das partes e o que realmente precisa ser imutável entram na decisão.",
+      "learn": [
+        "Explicar o rastro compartilhado: quem escreve, quem lê e o que o hash protege",
+        "Julgar se o caso precisa de livro distribuído ou se um banco com dono claro resolve",
+        "Apontar o dado que entra na cadeia e o dado que deve ficar fora, por sigilo ou volume"
+      ],
+      "example": "A cooperativa Café da Serra quer que produtor, armazém e torrador vejam o mesmo lote, da colheita à torra, sem que um único sistema interno possa reescrever o histórico em silêncio.",
+      "jobBridge": "Pegue um fluxo com várias partes e diga se o rastro precisa ser compartilhado e imutável, ou se um cadastro único basta.",
+      "check": "Em que tipo de problema o livro distribuído ajuda mais do que um banco de dados com um dono?",
+      "quiz": {
+        "prompt": "A Café da Serra tem produtor, armazém e torrador, cada um com planilha própria, e o histórico do lote muda conforme o dono da planilha. Quando blockchain faz sentido?",
+        "correct": "Quando as partes precisam de um rastro compartilhado, encadeado, difícil de reescrever em silêncio",
+        "wrong": [
+          "Sempre que houver qualquer planilha, mesmo com um único dono confiável",
+          "Para substituir todo banco relacional da cooperativa, inclusive a folha de pagamento",
+          "Só como criptomoeda, porque blockchain não registra lote nem transação operacional"
+        ],
+        "explain": "Aplicação de blockchain em SI vale quando várias partes precisam do mesmo histórico sem um dono único. Cadastro interno com um responsável pode bastar em outros casos."
+      }
+    },
+    "advanced-topics-emerging-systems-autonomous-systems": {
+      "summary": "Sistemas autônomos percebem o ambiente, decidem e agem com pouca intervenção humana contínua: veículo, robô, operação de planta. Autonomia tem grau: a pessoa pode supervisionar, intervir na exceção ou só definir a missão. Nesta trilha o tema é essa capacidade de decidir e agir no mundo, com segurança e responsabilidade pelo que o sistema faz.",
+      "learn": [
+        "Descrever percepção, decisão e ação do sistema, e o grau de intervenção humana",
+        "Definir quando o operador assume, aborta ou revisa a decisão autônoma",
+        "Apontar o risco de uma ação errada no mundo físico e a salvaguarda correspondente"
+      ],
+      "example": "Na Fazenda Horizonte, o trator autônomo segue a linha de plantio, desvia de obstáculo e aplica o insumo. O operador remoto supervisiona e assume o controle se o animal cruzar o talhão.",
+      "jobBridge": "Descreva um sistema que decide e age com pouca intervenção e marque onde a pessoa ainda precisa supervisionar.",
+      "check": "O que caracteriza autonomia neste tema: decidir e agir no ambiente, ou outra coisa?",
+      "quiz": {
+        "prompt": "O trator da Horizonte segue o talhão e desvia de obstáculo sozinho; o operador só intervém na exceção. Qual leitura de sistema autônomo está correta?",
+        "correct": "O trator percebe, decide e age no campo com pouca intervenção; a pessoa supervisiona e assume quando precisa",
+        "wrong": [
+          "Autonomia aqui significa só o número de sistema autônomo de roteamento na internet",
+          "O trator só é autônomo se nunca houver operador, mesmo em emergência",
+          "Qualquer planilha com fórmula já é sistema autônomo, porque calcula sozinha"
+        ],
+        "explain": "Neste bloco, sistema autônomo decide e age no mundo com pouca intervenção contínua. Supervisão humana na exceção faz parte do desenho responsável."
+      }
+    },
+    "advanced-topics-emerging-systems-spatial-computing": {
+      "summary": "Computação espacial trata interação 3D percebida no entorno do corpo e do ambiente, em vez de ficar presa à tela plana. Realidade aumentada, rastreio de posição e objetos digitais ancorados no espaço entram nesse campo. O ganho aparece quando a informação certa está no lugar certo da tarefa física, como manutenção, cirurgia ou montagem.",
+      "learn": [
+        "Descrever a tarefa física e a informação digital ancorada no objeto ou no espaço",
+        "Apontar o que o rastreio de posição e orientação precisa acertar para a sobreposição ser útil",
+        "Julgar se a interação espacial reduz erro ou só acrescenta um visor à mesma tela"
+      ],
+      "example": "Na usina, o técnico de manutenção aponta o visor para a bomba P-14 e vê o torque do parafuso e o histórico de vazamento sobre o equipamento real, sem largar a ferramenta para abrir o manual.",
+      "jobBridge": "Escolha uma tarefa física e descreva qual informação, ancorada no objeto, reduziria ida e volta ao manual ou à tela.",
+      "check": "Quando a sobreposição espacial ajuda a tarefa, em vez de só replicar a tela no visor?",
+      "quiz": {
+        "prompt": "O técnico da usina ainda folheia o manual no tablet enquanto segura a chave na bomba. Qual uso de computação espacial muda a tarefa?",
+        "correct": "Ancorar torque e histórico no equipamento real, para a informação aparecer no lugar da ação",
+        "wrong": [
+          "Mostrar o mesmo PDF do manual flutuando no visor, sem relação com a bomba",
+          "Trocar o tablet por um monitor maior na sala de controle",
+          "Pedir ao técnico que memorize o manual, porque espacial é só entretenimento"
+        ],
+        "explain": "Computação espacial coloca a informação no entorno da tarefa. Visor que só replica o PDF não ancora o dado no objeto físico."
+      }
+    },
+    "advanced-topics-emerging-systems-quantum-information-systems": {
+      "summary": "Sistemas de informação quântica usam fenômenos como superposição e emaranhamento para processar, comunicar ou proteger informação. Qubit, medição e ruído impõem limites diferentes dos bits clássicos. Em SI, o tema pede juízo sóbrio: onde a propriedade quântica muda a segurança ou o cálculo, e onde o problema ainda é clássico de dado, processo e operação.",
+      "learn": [
+        "Distinguir bit clássico de qubit e o papel da medição no resultado",
+        "Explicar, em alto nível, um uso como distribuição de chave quântica entre dois pontos",
+        "Separar problema que ainda se resolve com sistema clássico de hipótese que depende de hardware quântico"
+      ],
+      "example": "O laboratório da universidade testa distribuição de chave quântica no enlace entre dois campi. A equipe precisa entender que a medição denuncia interceptação no canal, e que o restante do prontuário continua em sistemas clássicos.",
+      "jobBridge": "Escreva, em três frases, um problema de informação da sua área que continua clássico e um em que a propriedade quântica poderia mudar a proteção do canal.",
+      "check": "Por que a maior parte dos sistemas de informação de uma organização continua clássica mesmo com avanços quânticos?",
+      "quiz": {
+        "prompt": "O reitor pede para 'passar o ERP para quântico' depois de uma palestra. O laboratório só testa distribuição de chave no enlace entre campi. Qual juízo é adequado?",
+        "correct": "O ensaio quântico protege o canal; o ERP, os dados e a operação seguem como sistemas clássicos",
+        "wrong": [
+          "Todo sistema de informação já deve migrar, porque qubit substitui qualquer banco de dados",
+          "Informação quântica é só teoria e não tem uso em comunicação entre campi",
+          "Basta renomear o data center, porque o nome quântico já muda o processamento"
+        ],
+        "explain": "Sistemas quânticos exploram fenômenos específicos, como proteção de chave. ERP e operação cotidiana continuam problemas clássicos de SI."
+      }
+    },
+    "advanced-topics-emerging-systems-human-centered-ai": {
+      "summary": "IA centrada no humano desenha o sistema em torno da pessoa: a IA sugere, explica e pede supervisão; a decisão que afeta alguém permanece compreensível e contestável. O objetivo é ampliar o julgamento humano, com limite claro do que o modelo pode fazer sozinho. Automatizar a decisão e esconder o critério trata a pessoa como obstáculo, não como centro.",
+      "learn": [
+        "Definir o que a IA sugere e o que a pessoa decide, com ponto explícito de supervisão",
+        "Exigir explicação compreensível do critério usado na sugestão",
+        "Garantir caminho de discordância e registro de quem assumiu a decisão final"
+      ],
+      "example": "No pronto-socorro do Hospital São Lucas, o classificador sugere urgência e mostra os sinais que pesaram. A enfermeira pode discordar, registrar o motivo e a decisão final de triagem permanece com ela.",
+      "jobBridge": "Num sistema com sugestão automática, escreva o que a pessoa vê, como discorda e quem responde pela decisão final.",
+      "check": "O que precisa permanecer com a pessoa para a IA ser centrada no humano?",
+      "quiz": {
+        "prompt": "O classificador do pronto-socorro passa a definir a urgência sozinho e não mostra o critério. A enfermeira só confirma na tela. O que falta para a IA ser centrada no humano?",
+        "correct": "Explicação da sugestão, supervisão da enfermeira e decisão final contestável por ela",
+        "wrong": [
+          "Mais velocidade, mesmo sem explicação, porque IA centrada no humano é só desempenho",
+          "Retirar a enfermeira do fluxo, para o modelo não ser 'atrapalhado'",
+          "Mostrar só a pontuação numérica, sem dizer o que pesou nem permitir discordar"
+        ],
+        "explain": "IA centrada no humano desenha supervisão, explicação e decisão da pessoa. Modelo opaco que só pede confirmação tira o centro de quem responde pelo cuidado."
+      }
+    },
+    "advanced-topics-capstone-practice-problem-framing": {
+      "summary": "Enquadrar o problema é o primeiro passo do projeto de SI da Biblioteca Comunitária Lume: dizer o que está errado no trabalho, para quem, com qual evidência e o que ficará de fora. Problema bem enquadrado não começa pela solução. O entregável desta etapa é o enunciado do problema, com escopo, sucesso observável e restrição.",
+      "learn": [
+        "Escrever o enunciado do problema da Lume sem antecipar tela ou produto",
+        "Delimitar escopo, fora de escopo e o critério de sucesso do empréstimo e do atraso",
+        "Entregar o enunciado revisável: problema, evidência, afetados e restrição"
+      ],
+      "example": "Na Biblioteca Lume, o caderno de empréstimos atrasa a cobrança e esconde quem está com o livro. Nesta etapa o grupo entrega só o enunciado: atraso na devolução, voluntário sem visão do acervo e sucesso medido em dias de atraso, sem ainda propor o sistema.",
+      "jobBridge": "Escreva o enunciado de um problema real da sua volta em cinco linhas: situação, evidência, afetados, sucesso e fora de escopo.",
+      "check": "Qual é o entregável desta etapa do capstone, antes de qualquer proposta de solução?",
+      "quiz": {
+        "prompt": "O grupo da Lume já desenhou telas do aplicativo, mas ainda não disse qual problema de empréstimo está resolvendo nem como medirá sucesso. O que o enquadramento pede agora?",
+        "correct": "O enunciado do problema com evidência, escopo, fora de escopo e critério de sucesso",
+        "wrong": [
+          "Mais telas, porque o problema fica claro depois que o aplicativo existir",
+          "A escolha do banco de dados, que define o problema automaticamente",
+          "Um slogan para a biblioteca, no lugar do enunciado do trabalho"
+        ],
+        "explain": "Enquadrar é entregar o problema antes da solução. Tela sem enunciado deixa o projeto da Lume sem critério de sucesso."
+      }
+    },
+    "advanced-topics-capstone-practice-stakeholder-analysis": {
+      "summary": "Análise de partes interessadas, no capstone da Lume, identifica quem afeta ou é afetado pelo sistema de empréstimos e com qual interesse, poder e risco de conflito. Voluntário, leitor, coordenação, doador e vizinho de acervo não pedem a mesma coisa. O entregável é o mapa de stakeholders com interesse, influência e o que cada um precisa do projeto.",
+      "learn": [
+        "Listar partes interessadas da Lume, inclusive quem opera o balcão e quem só toma livro",
+        "Classificar interesse e influência, e o conflito provável entre dois grupos",
+        "Entregar o mapa com o que cada parte precisa saber ou decidir no projeto"
+      ],
+      "example": "No projeto da Lume, a coordenadora quer relatório de atraso, o voluntário do sábado quer busca rápida e o leitor idoso quer aviso em papel. O grupo entrega o mapa com esses interesses e o conflito entre relatório e simplicidade do balcão.",
+      "jobBridge": "Para um problema que você enquadrou, liste quatro partes interessadas e o interesse de cada uma em uma linha.",
+      "check": "O que o mapa de stakeholders entrega que a lista de nomes, sozinha, não entrega?",
+      "quiz": {
+        "prompt": "O grupo da Lume listou 'a biblioteca' como único stakeholder. Voluntário, leitor e coordenação têm pedidos diferentes. Qual entregável corrige essa etapa?",
+        "correct": "Mapa de partes interessadas com interesse, influência e conflito entre balcão, leitor e coordenação",
+        "wrong": [
+          "Um único persona genérico chamado usuário, sem distinguir papéis",
+          "A lista de servidores, porque stakeholder em SI é só quem opera TI",
+          "O protótipo das telas, que substitui a análise de quem é afetado"
+        ],
+        "explain": "Análise de stakeholders entrega o mapa de interesses. Tratar a Lume como um bloco único esconde o conflito entre balcão e relatório."
+      }
+    },
+    "advanced-topics-capstone-practice-solution-proposal": {
+      "summary": "Proposta de solução, no capstone, é o documento que oferece um caminho para o problema já enquadrado: alternativas, recomendação, escopo, risco e o que a Lume ganharia. Não é o sistema pronto; é a oferta fundamentada para quem decide patrocinar. O entregável é a proposta com pelo menos duas alternativas e a recomendação justificada.",
+      "learn": [
+        "Formular pelo menos duas alternativas viáveis para o empréstimo da Lume",
+        "Recomendar uma delas com critério de benefício, esforço e risco",
+        "Entregar a proposta: problema, alternativas, recomendação, escopo e pedido de decisão"
+      ],
+      "example": "Com o problema e o mapa prontos, o grupo da Lume compara caderno digitalizado, planilha compartilhada e um sistema simples de empréstimo. A proposta recomenda o sistema simples e pede à coordenação que autorize o protótipo.",
+      "jobBridge": "Escreva uma proposta curta com duas alternativas e uma recomendação para o problema que você enquadrou.",
+      "check": "O que a proposta precisa conter além da solução preferida do grupo?",
+      "quiz": {
+        "prompt": "O grupo da Lume apresenta só a ideia do aplicativo, sem alternativa nem pedido de decisão. O que a proposta de solução ainda precisa entregar?",
+        "correct": "Alternativas comparadas, recomendação justificada, escopo, risco e o pedido de autorização",
+        "wrong": [
+          "Apenas o nome do aplicativo, porque proposta é peça de divulgação",
+          "O código completo, porque proposta e sistema pronto são a mesma entrega",
+          "Um orçamento sem dizer qual problema a solução atende"
+        ],
+        "explain": "Proposta oferece um caminho para decisão. Sem alternativas e sem pedido claro, a coordenação da Lume não tem o que autorizar."
+      }
+    },
+    "advanced-topics-capstone-practice-prototype-development": {
+      "summary": "Protótipo, no capstone, é uma versão incompleta e proposital do sistema, feita para aprender se o fluxo da Lume funciona para o voluntário e o leitor. Pode ser papel, clique ou tela navegável; o ponto é testar a tarefa, não construir o produto final. O entregável é o protótipo do empréstimo e da devolução, com o que ainda é fingido declarado.",
+      "learn": [
+        "Escolher a tarefa crítica a prototipar: buscar título, registrar empréstimo ou avisar atraso",
+        "Construir o protótipo no nível suficiente para o voluntário executar a tarefa",
+        "Entregar o protótipo com a lista do que é real, do que é simulado e da dúvida a testar"
+      ],
+      "example": "O grupo da Lume monta um protótipo clicável: o voluntário busca 'Vidas Secas', registra o empréstimo para Dona Célia e vê a data de devolução. Cadastro de doação fica de fora e aparece como 'ainda não neste protótipo'.",
+      "jobBridge": "Prototipe em papel ou em tela uma tarefa crítica do seu problema e anote o que ficou de fora de propósito.",
+      "check": "O que o protótipo do capstone precisa permitir que o voluntário faça, mesmo incompleto?",
+      "quiz": {
+        "prompt": "O grupo da Lume entregou um slide com a visão do sistema, sem fluxo clicável de empréstimo. O voluntário não consegue simular a tarefa. O que o protótipo deveria ser?",
+        "correct": "Uma versão incompleta e navegável da tarefa de buscar, emprestar e devolver, com o simulado declarado",
+        "wrong": [
+          "O sistema final em produção, porque protótipo e entrega são a mesma coisa",
+          "Só a paleta de cores, sem a tarefa do balcão",
+          "Um texto longo descrevendo telas que ninguém consegue percorrer"
+        ],
+        "explain": "Protótipo existe para testar a tarefa. Slide de visão não deixa o voluntário da Lume executar empréstimo e devolução."
+      }
+    },
+    "advanced-topics-capstone-practice-evaluation-plan": {
+      "summary": "Plano de avaliação, no capstone, diz como o grupo vai saber se a solução da Lume funciona: perguntas, métricas, quem participa, quando coletar e o critério de aceite. Avaliar depois, sem plano, vira impressão. O entregável é o plano com indicador, amostra, prazo e a decisão que cada resultado autoriza.",
+      "learn": [
+        "Escrever as perguntas de avaliação ligadas ao critério de sucesso do enunciado",
+        "Definir métrica, quem será observado e em qual janela de uso do protótipo",
+        "Entregar o plano com critério de aceite e o que o grupo fará se o critério falhar"
+      ],
+      "example": "O grupo da Lume planeja: em duas semanas, cinco voluntários registram 30 empréstimos no protótipo; aceite se o registro levar menos de um minuto e o atraso aparecer no dia seguinte. Se falhar, o fluxo do balcão volta para revisão.",
+      "jobBridge": "Escreva um plano de avaliação de meia página: pergunta, métrica, quem, prazo e critério de aceite.",
+      "check": "O que o plano de avaliação precisa fixar antes de o grupo olhar o resultado do protótipo?",
+      "quiz": {
+        "prompt": "Depois de mostrar o protótipo, o grupo da Lume pergunta informalmente se 'ficou legal'. Não há métrica nem critério de aceite. O que o plano de avaliação deve entregar?",
+        "correct": "Perguntas, métricas, participantes, prazo e o critério que aceita ou devolve o fluxo",
+        "wrong": [
+          "A opinião do grupo, porque quem construiu já sabe se funcionou",
+          "A contagem de telas, que substitui a medida da tarefa do voluntário",
+          "A avaliação só depois da implantação definitiva, sem plano agora"
+        ],
+        "explain": "Plano de avaliação fixa como o sucesso será julgado. 'Ficou legal' não mede tempo de registro nem visibilidade do atraso."
+      }
+    },
+    "advanced-topics-capstone-practice-implementation-roadmap": {
+      "summary": "Roadmap de implementação, no capstone, sequencia o que a Lume fará depois da proposta aceita: dependências, donos, marcos e o estado alvo. Não é lista de desejos; é a ordem em que cadastro, empréstimo, aviso e treino entram, com o que precisa estar pronto antes. O entregável é o roadmap com marcos datados e responsável por cada um.",
+      "learn": [
+        "Ordenar as entregas da Lume com dependência: o que vem antes do aviso de atraso",
+        "Atribuir dono e marco a cada fatia, com data ou semana",
+        "Entregar o roadmap do estado atual ao estado alvo, incluindo treino e operação inicial"
+      ],
+      "example": "O grupo da Lume sequencia: semana 1 cadastro de acervo, semana 2 empréstimo no balcão, semana 3 aviso de atraso, semana 4 treino dos voluntários de sábado. Sem acervo conferido, o empréstimo não entra no marco.",
+      "jobBridge": "Monte um roadmap de quatro marcos para o seu projeto, com uma dependência explícita entre dois deles.",
+      "check": "O que o roadmap precisa mostrar além da lista de funcionalidades desejadas?",
+      "quiz": {
+        "prompt": "O grupo da Lume lista 'cadastro, empréstimo, aviso, relatório' sem ordem, dono nem dependência. Qual entregável o roadmap de implementação pede?",
+        "correct": "Sequência com dependências, donos e marcos até o estado alvo, incluindo o treino do balcão",
+        "wrong": [
+          "A mesma lista, porque ordem é detalhe que a equipe resolve no dia",
+          "Só a data final da apresentação, sem marcos intermediários",
+          "O protótipo de novo, que já substitui o plano de implantação"
+        ],
+        "explain": "Roadmap sequencia o caminho. Sem dependência e dono, a Lume não sabe o que precisa estar pronto antes do aviso de atraso."
+      }
+    },
+    "advanced-topics-capstone-practice-presentation-and-reflection": {
+      "summary": "Apresentação e reflexão fecham o ciclo do capstone: o grupo mostra o problema, a proposta, o que o protótipo ensinou e o que faria diferente. Reflexão é prática crítica sobre decisões, limites e evidência, não um agradecimento genérico. O entregável é a apresentação à coordenação da Lume mais o registro reflexivo do grupo.",
+      "learn": [
+        "Montar a apresentação com problema, evidência, o que foi testado e o pedido à coordenação",
+        "Registrar o que a evidência confirmou, o que derrubou e a decisão que mudaria",
+        "Entregar os dois artefatos: a fala ou o deck e a reflexão escrita do grupo"
+      ],
+      "example": "Na reunião da Lume, o grupo apresenta o tempo de registro no protótipo, admite que o aviso em papel para o leitor idoso ficou de fora e pede autorização para o marco do cadastro. Depois escreve o que o teste derrubou na hipótese inicial.",
+      "jobBridge": "Prepare uma apresentação de cinco minutos de um trabalho seu e acrescente três frases de reflexão: evidência, limite e o que mudaria.",
+      "check": "O que a reflexão precisa registrar além do sucesso da apresentação?",
+      "quiz": {
+        "prompt": "O grupo da Lume apresenta só telas bonitas e agradece a coordenação. Não mostra o teste nem o que aprendeu. O que esta etapa ainda exige?",
+        "correct": "Apresentação com evidência e pedido de decisão, mais reflexão sobre o que o teste confirmou ou derrubou",
+        "wrong": [
+          "Só o agradecimento, porque reflexão é assunto pessoal fora do projeto",
+          "Um novo protótipo, sem contar à coordenação o que já foi aprendido",
+          "A lista de ferramentas usadas, no lugar do resultado do teste"
+        ],
+        "explain": "Fechar o capstone é prestar contas com evidência e aprender com o percurso. Telas sem teste e sem reflexão não sustentam o pedido à Lume."
+      }
+    },
+    "advanced-topics-capstone-practice-business-analysis": {
+      "summary": "Análise de negócio, no capstone da Lume, identifica a necessidade do trabalho e determina a solução: pode ser processo, regra ou sistema. O analista traduz o dia do balcão em necessidades e requisitos rastreáveis. O entregável é o documento de necessidades e requisitos do empréstimo, com regra de prazo, multa simbólica e quem pode emprestar.",
+      "learn": [
+        "Separar necessidade de negócio da solução já imaginada pelo grupo",
+        "Escrever requisitos do empréstimo rastreáveis até a necessidade do balcão",
+        "Entregar necessidades, requisitos e a regra de negócio que o sistema deverá respeitar"
+      ],
+      "example": "No balcão da Lume, o voluntário precisa saber se o leitor pode levar o terceiro livro e se há reserva. A análise entrega a regra 'máximo dois títulos, salvo autorização da coordenação' e o requisito de mostrar reserva na busca.",
+      "jobBridge": "Escreva uma necessidade de negócio e dois requisitos rastreáveis para um processo que você conhece.",
+      "check": "Qual é o entregável da análise de negócio neste capstone?",
+      "quiz": {
+        "prompt": "O grupo da Lume começou pelo menu do aplicativo. Ninguém registrou a regra de quantos livros o leitor pode levar. O que a análise de negócio deve entregar?",
+        "correct": "Necessidades do balcão e requisitos rastreáveis, incluindo a regra de limite de empréstimo",
+        "wrong": [
+          "O menu final, porque requisito nasce da tela já desenhada",
+          "Só a lista de tecnologias, que define a necessidade da biblioteca",
+          "O organograma da prefeitura, sem regra do empréstimo"
+        ],
+        "explain": "Análise de negócio parte da necessidade do trabalho. Sem a regra de limite, o sistema da Lume não sabe o que o balcão precisa decidir."
+      }
+    },
+    "advanced-topics-capstone-practice-database-management": {
+      "summary": "Gestão de banco de dados, no capstone, organiza os dados da Lume para que empréstimo, leitor e exemplar não se contradigam. Inclui entidades, chaves, integridade e quem pode alterar o acervo. O entregável é o modelo de dados com regras: um exemplar não sai duas vezes, a devolução fecha o empréstimo aberto.",
+      "learn": [
+        "Modelar leitor, exemplar, empréstimo e atraso com chaves e relacionamentos",
+        "Declarar regras de integridade que o banco deve impedir de violar",
+        "Entregar o modelo e as operações críticas: abrir empréstimo, registrar devolução, listar atrasos"
+      ],
+      "example": "O caderno da Lume já mostrou o mesmo exemplar emprestado a duas pessoas na mesma semana. O grupo entrega o modelo em que o exemplar tem identificador único e o empréstimo aberto impede nova saída até a devolução.",
+      "jobBridge": "Modele três entidades de um processo que você conhece e escreva uma regra de integridade que o dado não pode violar.",
+      "check": "Qual regra de integridade o modelo da Lume precisa garantir no empréstimo?",
+      "quiz": {
+        "prompt": "No caderno da Lume, o mesmo exemplar aparece emprestado a duas pessoas. O grupo ainda não definiu chave nem regra. O que a gestão de dados deve entregar?",
+        "correct": "Modelo com exemplar único e regra que impede segundo empréstimo aberto do mesmo item",
+        "wrong": [
+          "Uma pasta de planilhas soltas, uma por voluntário, sem chave de exemplar",
+          "Só o backup do caderno, sem modelo nem integridade",
+          "O layout da tela de busca, que já impede duplicata sozinho"
+        ],
+        "explain": "Banco de dados guarda o acervo com integridade. Sem chave de exemplar e regra de empréstimo aberto, a Lume repete o erro do caderno."
+      }
+    },
+    "advanced-topics-capstone-practice-cybersecurity": {
+      "summary": "Cibersegurança no capstone protege o sistema da Lume: confidencialidade do dado do leitor, integridade do acervo e disponibilidade do balcão. A prática é higiene e objetivo de proteção: menor privilégio, senha própria, backup, atualização e cuidado com o que se expõe. O entregável é o plano de proteção com esses objetivos, os hábitos do voluntário e o caminho de recuperar o serviço.",
+      "learn": [
+        "Declarar os objetivos de proteção da Lume: o que é confidencial, o que não pode ser alterado e o que precisa estar no ar no sábado",
+        "Definir higiene concreta: conta individual, menor privilégio, backup testado e atualização",
+        "Entregar o plano de proteção e o passo de recuperar o cadastro se o arquivo corromper"
+      ],
+      "example": "Na Lume, o cadastro de leitores ficava num notebook compartilhado com a mesma senha no mural. O grupo entrega o plano: conta por voluntário, dado do leitor visível só a quem empresta, backup semanal e o passo de restaurar se o arquivo corromper.",
+      "jobBridge": "Para um sistema que você usa, escreva um objetivo de confidencialidade, um de integridade e um hábito de higiene que ainda falta.",
+      "check": "Quais objetivos de proteção e hábitos de higiene o plano da Lume precisa registrar?",
+      "quiz": {
+        "prompt": "O notebook da Lume usa uma senha única colada no mural e não há cópia do cadastro de leitores. Qual entregável de cibersegurança cabe nesta etapa?",
+        "correct": "Plano com objetivos de proteção, conta individual, menor privilégio e backup com restauração",
+        "wrong": [
+          "Deixar a senha no mural e pedir que cada um 'teste a segurança' por conta própria",
+          "Publicar a lista de leitores no mural, para transparência do acervo",
+          "Desligar o cadastro e voltar só ao papel, sem tratar senha nem cópia"
+        ],
+        "explain": "Cibersegurança no capstone define o que proteger e como manter higiene e recuperação. Conta compartilhada e ausência de backup deixam confidencialidade e disponibilidade descobertas."
+      }
+    },
+    "advanced-topics-capstone-practice-data-analytics": {
+      "summary": "Análise de dados, no capstone, inspeciona, limpa e interpreta os registros da Lume para apoiar uma decisão: o que comprar, o que cobrar, onde o atraso se concentra. Dado sujo gera conclusão falsa; pergunta clara evita gráfico sem uso. O entregável é a análise com pergunta, dado usado, achado e recomendação para a coordenação.",
+      "learn": [
+        "Formular a pergunta de decisão da Lume antes de abrir a planilha",
+        "Limpar duplicata, data inválida e empréstimo sem devolução antes de agregar",
+        "Entregar achado e recomendação: por exemplo, quais títulos concentram atraso e o que comprar ou reservar"
+      ],
+      "example": "A coordenação da Lume quer saber se o atraso está em poucos títulos. O grupo limpa o caderno digitalizado, agrupa atrasos por título e faixa etária e recomenda comprar mais dois exemplares de 'O Pequeno Príncipe', que responde por um terço das devoluções tardias.",
+      "jobBridge": "Pegue um conjunto pequeno de registros e responda uma pergunta de decisão com um achado e uma recomendação.",
+      "check": "O que a análise de dados do capstone precisa entregar além do gráfico?",
+      "quiz": {
+        "prompt": "O grupo da Lume mostrou um gráfico colorido de empréstimos, sem pergunta nem limpeza, e a coordenação não sabe o que decidir. O que a análise de dados deve entregar?",
+        "correct": "Pergunta de decisão, dado limpo, achado sobre o atraso e recomendação de acervo",
+        "wrong": [
+          "Mais gráficos, porque visualização substitui a recomendação",
+          "A planilha bruta, para a coordenação analisar sozinha",
+          "A média geral de empréstimos, mesmo com datas inválidas e duplicatas"
+        ],
+        "explain": "Análise de dados serve à decisão. Gráfico sem pergunta e sem dado limpo não diz à Lume o que comprar ou cobrar."
+      }
+    }
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "syncedAt": "2026-12-16T21:08:44.837099+00:00",
+  "mode": "offline-fallback",
+  "nodes": {
+    "foundations-core-concepts-data": {
+      "queries": [
+        "data vs information explained information systems",
+        "what is data in information systems introduction"
+      ],
+      "videos": [
+        {
+          "id": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW"
+        },
+        {
+          "id": "9i3_soqoC00",
+          "title": "Data, Information, Knowledge, Wisdom",
+          "channel": "Teaching / DIKW"
+        }
+      ]
+    },
+    "foundations-core-concepts-information": {
+      "queries": [
+        "data information knowledge DIKW explained",
+        "what is information in MIS"
+      ],
+      "videos": [
+        {
+          "id": "9i3_soqoC00",
+          "title": "Data, Information, Knowledge, Wisdom",
+          "channel": "Teaching / DIKW"
+        },
+        {
+          "id": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW"
+        }
+      ]
+    },
+    "foundations-core-concepts-knowledge": {
+      "queries": [
+        "explicit vs tacit knowledge explained",
+        "knowledge management basics information systems"
+      ],
+      "videos": [
+        {
+          "id": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW"
+        },
+        {
+          "id": "9i3_soqoC00",
+          "title": "Data, Information, Knowledge, Wisdom",
+          "channel": "Teaching / DIKW"
+        }
+      ]
+    },
+    "foundations-core-concepts-systems": {
+      "queries": [
+        "what is a system systems thinking introduction",
+        "information system definition components"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-core-concepts-processes": {
+      "queries": [
+        "business process mapping tutorial beginners",
+        "what is a business process explained"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "zucSaFSXmss",
+          "title": "Transaction Processing System in MIS with Example",
+          "channel": "MIS Lecture"
+        }
+      ]
+    },
+    "foundations-core-concepts-feedback": {
+      "queries": [
+        "feedback loop systems thinking explained",
+        "feedback in information systems"
+      ],
+      "videos": [
+        {
+          "id": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW"
+        },
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        }
+      ]
+    },
+    "foundations-core-concepts-boundaries": {
+      "queries": [
+        "system boundary information systems explained",
+        "project scope boundaries systems analysis"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-system-types-open-systems": {
+      "queries": [
+        "open systems vs closed systems explained",
+        "open system information systems"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-system-types-closed-systems": {
+      "queries": [
+        "closed system definition systems theory",
+        "open vs closed systems management"
+      ],
+      "videos": [
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        },
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        }
+      ]
+    },
+    "foundations-system-types-sociotechnical-systems": {
+      "queries": [
+        "sociotechnical systems explained",
+        "socio-technical systems information systems"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-system-types-transaction-processing-systems": {
+      "queries": [
+        "transaction processing system TPS explained",
+        "TPS MIS DSS difference"
+      ],
+      "videos": [
+        {
+          "id": "zucSaFSXmss",
+          "title": "Transaction Processing System in MIS with Example",
+          "channel": "MIS Lecture"
+        },
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        }
+      ]
+    },
+    "foundations-system-types-management-information-systems": {
+      "queries": [
+        "management information system MIS explained",
+        "MIS vs DSS vs TPS"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-system-types-decision-support-systems": {
+      "queries": [
+        "decision support system DSS explained",
+        "DSS vs MIS information systems"
+      ],
+      "videos": [
+        {
+          "id": "mHWudCh2YSs",
+          "title": "Decision Support System (DSS) Explained",
+          "channel": "DSS lecture"
+        },
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        }
+      ]
+    },
+    "foundations-system-types-enterprise-systems": {
+      "queries": [
+        "enterprise systems ERP explained beginners",
+        "what are enterprise information systems"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-information-system-components-hardware": {
+      "queries": [
+        "information system components hardware explained",
+        "five components of information systems"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-information-system-components-software": {
+      "queries": [
+        "software component of information system",
+        "information systems components explained"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-information-system-components-data": {
+      "queries": [
+        "data component information systems",
+        "data quality information systems basics"
+      ],
+      "videos": [
+        {
+          "id": "FBeJNCETs3w",
+          "title": "From Data to Wisdom: Climbing the DIKW Pyramid",
+          "channel": "Edu / DIKW"
+        },
+        {
+          "id": "sIjSY05JE9Q",
+          "title": "Data-Information-Knowledge in 3 minutes or less",
+          "channel": "Short DIKW"
+        }
+      ]
+    },
+    "foundations-information-system-components-networks": {
+      "queries": [
+        "network component of information system",
+        "telecommunications information systems components"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-information-system-components-people": {
+      "queries": [
+        "people component information systems",
+        "users in information systems explained"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    },
+    "foundations-information-system-components-procedures": {
+      "queries": [
+        "procedures component information system",
+        "standard operating procedures information systems"
+      ],
+      "videos": [
+        {
+          "id": "zucSaFSXmss",
+          "title": "Transaction Processing System in MIS with Example",
+          "channel": "MIS Lecture"
+        },
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        }
+      ]
+    },
+    "foundations-information-system-components-governance": {
+      "queries": [
+        "IT governance basics explained",
+        "information systems governance introduction"
+      ],
+      "videos": [
+        {
+          "id": "oJBHpd7N_Og",
+          "title": "Types of Information Systems | TPS, MIS, DSS and ESS Explained",
+          "channel": "The Learning Studio"
+        },
+        {
+          "id": "Z6q5EOJE1QE",
+          "title": "Breaking Down Types of Information Systems (TPS, MIS, DSS, EIS)",
+          "channel": "IS overview"
+        }
+      ]
+    }
+  }
+}

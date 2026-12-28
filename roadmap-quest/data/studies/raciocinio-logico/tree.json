@@ -1,0 +1,94 @@
+{
+  "slug": "raciocinio-logico",
+  "title": "Raciocínio Lógico",
+  "sourceKind": "local",
+  "sections": [
+    {
+      "id": "raciocinio-logico-proposicoes",
+      "title": "Proposições",
+      "unlockedByDefault": true,
+      "topics": [
+        {
+          "id": "raciocinio-logico-proposicoes-base",
+          "title": "Frase e valor",
+          "children": [
+            {
+              "id": "raciocinio-logico-proposicoes-proposicoes-base-proposicao",
+              "title": "Proposição"
+            },
+            {
+              "id": "raciocinio-logico-proposicoes-proposicoes-base-conectivos",
+              "title": "Conectivos lógicos"
+            },
+            {
+              "id": "raciocinio-logico-proposicoes-proposicoes-base-negacao",
+              "title": "Negação"
+            },
+            {
+              "id": "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade",
+              "title": "Tabela-verdade"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-logico-argumentos",
+      "title": "Argumentos",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "raciocinio-logico-argumentos-base",
+          "title": "Premissa e conclusão",
+          "children": [
+            {
+              "id": "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao",
+              "title": "Premissa e conclusão"
+            },
+            {
+              "id": "raciocinio-logico-argumentos-argumentos-base-validade",
+              "title": "Validade"
+            },
+            {
+              "id": "raciocinio-logico-argumentos-argumentos-base-falacia",
+              "title": "Falácia"
+            },
+            {
+              "id": "raciocinio-logico-argumentos-argumentos-base-condicional",
+              "title": "Condicional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raciocinio-logico-quantificadores",
+      "title": "Quantificadores",
+      "unlockedByDefault": false,
+      "topics": [
+        {
+          "id": "raciocinio-logico-quantificadores-base",
+          "title": "Todo e algum",
+          "children": [
+            {
+              "id": "raciocinio-logico-quantificadores-quantificadores-base-predicado",
+              "title": "Predicado"
+            },
+            {
+              "id": "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal",
+              "title": "Quantificador universal"
+            },
+            {
+              "id": "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial",
+              "title": "Quantificador existencial"
+            },
+            {
+              "id": "raciocinio-logico-quantificadores-quantificadores-base-inferencia",
+              "title": "Inferência"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

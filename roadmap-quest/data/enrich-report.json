@@ -1,0 +1,3326 @@
+{
+  "syncedAt": "2026-12-17T15:10:04.804440+00:00",
+  "mode": "bank-only",
+  "nodes": {
+    "foundations-core-concepts-data": {
+      "source": "bank",
+      "videoIds": [
+        "FBeJNCETs3w"
+      ],
+      "queries": [
+        "data vs information explained information systems",
+        "what is data in information systems introduction"
+      ]
+    },
+    "foundations-core-concepts-information": {
+      "source": "bank",
+      "videoIds": [
+        "sIjSY05JE9Q"
+      ],
+      "queries": [
+        "data information knowledge DIKW explained",
+        "what is information in MIS"
+      ]
+    },
+    "foundations-core-concepts-knowledge": {
+      "source": "bank",
+      "videoIds": [
+        "hxYAglR59p0"
+      ],
+      "queries": [
+        "explicit vs tacit knowledge explained",
+        "knowledge management basics information systems"
+      ]
+    },
+    "foundations-core-concepts-systems": {
+      "source": "bank",
+      "videoIds": [
+        "oJBHpd7N_Og"
+      ],
+      "queries": [
+        "what is a system systems thinking introduction",
+        "information system definition components"
+      ]
+    },
+    "foundations-core-concepts-processes": {
+      "source": "bank",
+      "videoIds": [
+        "u9DoQ9gY4z4"
+      ],
+      "queries": [
+        "business process mapping tutorial beginners",
+        "what is a business process explained"
+      ]
+    },
+    "foundations-core-concepts-feedback": {
+      "source": "bank",
+      "videoIds": [
+        "UiJFZKN0Ncs"
+      ],
+      "queries": [
+        "feedback loop systems thinking explained",
+        "feedback in information systems"
+      ]
+    },
+    "foundations-core-concepts-boundaries": {
+      "source": "bank",
+      "videoIds": [
+        "NXw0bvvYWYo"
+      ],
+      "queries": [
+        "system boundary information systems explained",
+        "project scope boundaries systems analysis"
+      ]
+    },
+    "foundations-system-types-open-systems": {
+      "source": "bank",
+      "videoIds": [
+        "TFP6SvWPOQc"
+      ],
+      "queries": [
+        "open systems vs closed systems explained",
+        "open system information systems"
+      ]
+    },
+    "foundations-system-types-closed-systems": {
+      "source": "bank",
+      "videoIds": [
+        "rS_EIv3SeoY"
+      ],
+      "queries": [
+        "closed system definition systems theory",
+        "open vs closed systems management"
+      ]
+    },
+    "foundations-system-types-sociotechnical-systems": {
+      "source": "bank",
+      "videoIds": [
+        "0yiokickRgY"
+      ],
+      "queries": [
+        "sociotechnical systems explained",
+        "socio-technical systems information systems"
+      ]
+    },
+    "foundations-system-types-transaction-processing-systems": {
+      "source": "bank",
+      "videoIds": [
+        "ROBkMqJQLr4"
+      ],
+      "queries": [
+        "transaction processing system TPS explained",
+        "TPS MIS DSS difference"
+      ]
+    },
+    "foundations-system-types-management-information-systems": {
+      "source": "bank",
+      "videoIds": [
+        "kmtwuUjTC8A"
+      ],
+      "queries": [
+        "management information system MIS explained",
+        "MIS vs DSS vs TPS"
+      ]
+    },
+    "foundations-system-types-decision-support-systems": {
+      "source": "bank",
+      "videoIds": [
+        "chikVeNS3-c"
+      ],
+      "queries": [
+        "decision support system DSS explained",
+        "DSS vs MIS information systems"
+      ]
+    },
+    "foundations-system-types-enterprise-systems": {
+      "source": "bank",
+      "videoIds": [
+        "4J5Qr0J79g8"
+      ],
+      "queries": [
+        "enterprise systems ERP explained beginners",
+        "what are enterprise information systems"
+      ]
+    },
+    "foundations-information-system-components-hardware": {
+      "source": "bank",
+      "videoIds": [
+        "cPLR9cKM73U"
+      ],
+      "queries": [
+        "information system components hardware explained",
+        "five components of information systems"
+      ]
+    },
+    "foundations-information-system-components-software": {
+      "source": "bank",
+      "videoIds": [
+        "6m24B6jbHRc"
+      ],
+      "queries": [
+        "software component of information system",
+        "information systems components explained"
+      ]
+    },
+    "foundations-information-system-components-data": {
+      "source": "bank",
+      "videoIds": [
+        "uYCsUivJoJU"
+      ],
+      "queries": [
+        "data component information systems",
+        "data quality information systems basics"
+      ]
+    },
+    "foundations-information-system-components-networks": {
+      "source": "bank",
+      "videoIds": [
+        "YbARkFqcAWw"
+      ],
+      "queries": [
+        "network component of information system",
+        "telecommunications information systems components"
+      ]
+    },
+    "foundations-information-system-components-people": {
+      "source": "bank",
+      "videoIds": [
+        "XlcolUHMnh0"
+      ],
+      "queries": [
+        "people component information systems",
+        "users in information systems explained"
+      ]
+    },
+    "foundations-information-system-components-procedures": {
+      "source": "bank",
+      "videoIds": [
+        "5ztE2Tohnew"
+      ],
+      "queries": [
+        "procedures component information system",
+        "standard operating procedures information systems"
+      ]
+    },
+    "foundations-information-system-components-governance": {
+      "source": "bank",
+      "videoIds": [
+        "AhpKhr3RaK0"
+      ],
+      "queries": [
+        "IT governance basics explained",
+        "information systems governance introduction"
+      ]
+    },
+    "organizational-context-business-fundamentals-organizational-structures": {
+      "source": "bank",
+      "videoIds": [
+        "zGB9SScvoQU"
+      ],
+      "queries": [
+        "Organizational Structures explained information systems",
+        "Organizational Structures contexto organizacional e processos de negócio tutorial beginners",
+        "what is Organizational Structures in MIS information systems"
+      ]
+    },
+    "organizational-context-business-fundamentals-business-functions": {
+      "source": "bank",
+      "videoIds": [
+        "6Juh83sxKkQ"
+      ],
+      "queries": [
+        "Business Functions explained information systems",
+        "Business Functions contexto organizacional e processos de negócio tutorial beginners",
+        "what is Business Functions in MIS information systems"
+      ]
+    },
+    "organizational-context-business-fundamentals-business-processes": {
+      "source": "bank",
+      "videoIds": [
+        "7Xh6g1sW2KY"
+      ],
+      "queries": [
+        "Business Processes explained information systems",
+        "Business Processes contexto organizacional e processos de negócio tutorial beginners",
+        "what is Business Processes in MIS information systems"
+      ]
+    },
+    "organizational-context-business-fundamentals-value-chains": {
+      "source": "bank",
+      "videoIds": [
+        "9UVURYCaKWk"
+      ],
+      "queries": [
+        "Value Chains explained information systems",
+        "Value Chains contexto organizacional e processos de negócio tutorial beginners",
+        "what is Value Chains in MIS information systems"
+      ]
+    },
+    "organizational-context-business-fundamentals-stakeholders": {
+      "source": "bank",
+      "videoIds": [
+        "Y7g8vWv11Vk"
+      ],
+      "queries": [
+        "Stakeholders explained information systems",
+        "Stakeholders contexto organizacional e processos de negócio tutorial beginners",
+        "what is Stakeholders in MIS information systems"
+      ]
+    },
+    "organizational-context-business-fundamentals-organizational-culture": {
+      "source": "bank",
+      "videoIds": [
+        "sUdhXn1w75Y"
+      ],
+      "queries": [
+        "Organizational Culture explained information systems",
+        "Organizational Culture contexto organizacional e processos de negócio tutorial beginners",
+        "what is Organizational Culture in MIS information systems"
+      ]
+    },
+    "organizational-context-business-fundamentals-competitive-strategy": {
+      "source": "bank",
+      "videoIds": [
+        "tT60_TofYf4"
+      ],
+      "queries": [
+        "Competitive Strategy explained information systems",
+        "Competitive Strategy contexto organizacional e processos de negócio tutorial beginners",
+        "what is Competitive Strategy in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-process-mapping": {
+      "source": "bank",
+      "videoIds": [
+        "9i3_soqoC00"
+      ],
+      "queries": [
+        "Process Mapping explained information systems",
+        "Process Mapping contexto organizacional e processos de negócio tutorial beginners",
+        "what is Process Mapping in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-workflow-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "rK0xSNQeHnU"
+      ],
+      "queries": [
+        "Workflow Analysis explained information systems",
+        "Workflow Analysis contexto organizacional e processos de negócio tutorial beginners",
+        "what is Workflow Analysis in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-process-modeling": {
+      "source": "bank",
+      "videoIds": [
+        "xsg9BDiwiJE"
+      ],
+      "queries": [
+        "Process Modeling explained information systems",
+        "Process Modeling contexto organizacional e processos de negócio tutorial beginners",
+        "what is Process Modeling in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-bottleneck-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "aATkcZK9A8o"
+      ],
+      "queries": [
+        "Bottleneck Analysis explained information systems",
+        "Bottleneck Analysis contexto organizacional e processos de negócio tutorial beginners",
+        "what is Bottleneck Analysis in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-performance-measures": {
+      "source": "bank",
+      "videoIds": [
+        "Z6q5EOJE1QE"
+      ],
+      "queries": [
+        "Performance Measures explained information systems",
+        "Performance Measures contexto organizacional e processos de negócio tutorial beginners",
+        "what is Performance Measures in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-process-improvement": {
+      "source": "bank",
+      "videoIds": [
+        "zucSaFSXmss"
+      ],
+      "queries": [
+        "Process Improvement explained information systems",
+        "Process Improvement contexto organizacional e processos de negócio tutorial beginners",
+        "what is Process Improvement in MIS information systems"
+      ]
+    },
+    "organizational-context-process-analysis-business-process-management": {
+      "source": "bank",
+      "videoIds": [
+        "AChfIfQ4gjw"
+      ],
+      "queries": [
+        "Business Process Management explained information systems",
+        "Business Process Management contexto organizacional e processos de negócio tutorial beginners",
+        "what is Business Process Management in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-stakeholder-interviews": {
+      "source": "bank",
+      "videoIds": [
+        "mHWudCh2YSs"
+      ],
+      "queries": [
+        "Stakeholder Interviews explained information systems",
+        "Stakeholder Interviews contexto organizacional e processos de negócio tutorial beginners",
+        "what is Stakeholder Interviews in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-workshops": {
+      "source": "bank",
+      "videoIds": [
+        "HXV3zeQKqGY"
+      ],
+      "queries": [
+        "Workshops explained information systems",
+        "Workshops contexto organizacional e processos de negócio tutorial beginners",
+        "what is Workshops in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-surveys": {
+      "source": "bank",
+      "videoIds": [
+        "ztHopE5Wnpc"
+      ],
+      "queries": [
+        "Surveys explained information systems",
+        "Surveys contexto organizacional e processos de negócio tutorial beginners",
+        "what is Surveys in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-observation": {
+      "source": "bank",
+      "videoIds": [
+        "rfscVS0vtbw"
+      ],
+      "queries": [
+        "Observation explained information systems",
+        "Observation contexto organizacional e processos de negócio tutorial beginners",
+        "what is Observation in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-document-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "SE2KF-vxvS0"
+      ],
+      "queries": [
+        "Document Analysis explained information systems",
+        "Document Analysis contexto organizacional e processos de negócio tutorial beginners",
+        "what is Document Analysis in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-user-stories": {
+      "source": "bank",
+      "videoIds": [
+        "RGOj5yH7evk"
+      ],
+      "queries": [
+        "User Stories explained information systems",
+        "User Stories contexto organizacional e processos de negócio tutorial beginners",
+        "what is User Stories in MIS information systems"
+      ]
+    },
+    "organizational-context-requirements-discovery-requirements-traceability": {
+      "source": "bank",
+      "videoIds": [
+        "F2FmTdLtb_4"
+      ],
+      "queries": [
+        "Requirements Traceability explained information systems",
+        "Requirements Traceability contexto organizacional e processos de negócio tutorial beginners",
+        "what is Requirements Traceability in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-data-types": {
+      "source": "bank",
+      "videoIds": [
+        "f_BYsthkFZo"
+      ],
+      "queries": [
+        "Data Types explained information systems",
+        "Data Types dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Types in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-data-models": {
+      "source": "bank",
+      "videoIds": [
+        "mzidkRNC50M"
+      ],
+      "queries": [
+        "Data Models explained information systems",
+        "Data Models dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Models in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-metadata": {
+      "source": "bank",
+      "videoIds": [
+        "0tN8jOHqef8"
+      ],
+      "queries": [
+        "Metadata explained information systems",
+        "Metadata dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Metadata in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-data-quality": {
+      "source": "bank",
+      "videoIds": [
+        "KEFoXv3viCw"
+      ],
+      "queries": [
+        "Data Quality explained information systems",
+        "Data Quality dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Quality in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-data-lifecycle": {
+      "source": "bank",
+      "videoIds": [
+        "B7jqb6BqOWA"
+      ],
+      "queries": [
+        "Data Lifecycle explained information systems",
+        "Data Lifecycle dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Lifecycle in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-data-ownership": {
+      "source": "bank",
+      "videoIds": [
+        "wR0jg0eQsZA"
+      ],
+      "queries": [
+        "Data Ownership explained information systems",
+        "Data Ownership dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Ownership in MIS information systems"
+      ]
+    },
+    "data-management-data-fundamentals-master-data": {
+      "source": "bank",
+      "videoIds": [
+        "l83bkKJh1wM"
+      ],
+      "queries": [
+        "Master Data explained information systems",
+        "Master Data dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Master Data in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-relational-databases": {
+      "source": "bank",
+      "videoIds": [
+        "zsjvFFKOm3c"
+      ],
+      "queries": [
+        "Relational Databases explained information systems",
+        "Relational Databases dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Relational Databases in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-tables-and-relationships": {
+      "source": "bank",
+      "videoIds": [
+        "4Z9KEBexzcM"
+      ],
+      "queries": [
+        "Tables and Relationships explained information systems",
+        "Tables and Relationships dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Tables and Relationships in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-keys-and-constraints": {
+      "source": "bank",
+      "videoIds": [
+        "VMzesyf-p4E"
+      ],
+      "queries": [
+        "Keys and Constraints explained information systems",
+        "Keys and Constraints dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Keys and Constraints in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-normalization": {
+      "source": "bank",
+      "videoIds": [
+        "GFQaEYEc8_8"
+      ],
+      "queries": [
+        "Normalization explained information systems",
+        "Normalization dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Normalization in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-transactions": {
+      "source": "bank",
+      "videoIds": [
+        "zDNAOM6Mx4E"
+      ],
+      "queries": [
+        "Transactions explained information systems",
+        "Transactions dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Transactions in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-indexes": {
+      "source": "bank",
+      "videoIds": [
+        "kbKty5ZVKMY"
+      ],
+      "queries": [
+        "Indexes explained information systems",
+        "Indexes dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Indexes in MIS information systems"
+      ]
+    },
+    "data-management-database-concepts-query-languages": {
+      "source": "bank",
+      "videoIds": [
+        "LowjDtiNlk4"
+      ],
+      "queries": [
+        "Query Languages explained information systems",
+        "Query Languages dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Query Languages in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-operational-databases": {
+      "source": "bank",
+      "videoIds": [
+        "wMgirP7z4k8"
+      ],
+      "queries": [
+        "Operational Databases explained information systems",
+        "Operational Databases dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Operational Databases in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-data-warehouses": {
+      "source": "bank",
+      "videoIds": [
+        "Nf05hpc-7eM"
+      ],
+      "queries": [
+        "Data Warehouses explained information systems",
+        "Data Warehouses dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Warehouses in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-data-lakes": {
+      "source": "bank",
+      "videoIds": [
+        "hktyW5Lp0Vo"
+      ],
+      "queries": [
+        "Data Lakes explained information systems",
+        "Data Lakes dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Lakes in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-data-integration": {
+      "source": "bank",
+      "videoIds": [
+        "kGT4PcTEPP8"
+      ],
+      "queries": [
+        "Data Integration explained information systems",
+        "Data Integration dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Integration in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-data-pipelines": {
+      "source": "bank",
+      "videoIds": [
+        "JYZPdU5F2iM"
+      ],
+      "queries": [
+        "Data Pipelines explained information systems",
+        "Data Pipelines dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Pipelines in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-data-governance": {
+      "source": "bank",
+      "videoIds": [
+        "5HcDJ8e9NwY"
+      ],
+      "queries": [
+        "Data Governance explained information systems",
+        "Data Governance dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Governance in MIS information systems"
+      ]
+    },
+    "data-management-data-architecture-data-catalogs": {
+      "source": "bank",
+      "videoIds": [
+        "OW5OgsLpDCQ"
+      ],
+      "queries": [
+        "Data Catalogs explained information systems",
+        "Data Catalogs dados, modelagem e qualidade da informação tutorial beginners",
+        "what is Data Catalogs in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-scope-definition": {
+      "source": "bank",
+      "videoIds": [
+        "i53Gi_K3o7I"
+      ],
+      "queries": [
+        "Scope Definition explained information systems",
+        "Scope Definition análise de sistemas e requisitos tutorial beginners",
+        "what is Scope Definition in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-feasibility-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "BTjxUS_PylA"
+      ],
+      "queries": [
+        "Feasibility Analysis explained information systems",
+        "Feasibility Analysis análise de sistemas e requisitos tutorial beginners",
+        "what is Feasibility Analysis in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-root-cause-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "kCJFBmAAvV4"
+      ],
+      "queries": [
+        "Root Cause Analysis explained information systems",
+        "Root Cause Analysis análise de sistemas e requisitos tutorial beginners",
+        "what is Root Cause Analysis in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-context-diagrams": {
+      "source": "bank",
+      "videoIds": [
+        "8EBWxW5Cn1g"
+      ],
+      "queries": [
+        "Context Diagrams explained information systems",
+        "Context Diagrams análise de sistemas e requisitos tutorial beginners",
+        "what is Context Diagrams in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-data-flow-diagrams": {
+      "source": "bank",
+      "videoIds": [
+        "6VGTvgaJllM"
+      ],
+      "queries": [
+        "Data Flow Diagrams explained information systems",
+        "Data Flow Diagrams análise de sistemas e requisitos tutorial beginners",
+        "what is Data Flow Diagrams in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-use-case-modeling": {
+      "source": "bank",
+      "videoIds": [
+        "eTcTl_LrQGY"
+      ],
+      "queries": [
+        "Use Case Modeling explained information systems",
+        "Use Case Modeling análise de sistemas e requisitos tutorial beginners",
+        "what is Use Case Modeling in MIS information systems"
+      ]
+    },
+    "systems-analysis-analysis-techniques-gap-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "pSQRetBoaRE"
+      ],
+      "queries": [
+        "Gap Analysis explained information systems",
+        "Gap Analysis análise de sistemas e requisitos tutorial beginners",
+        "what is Gap Analysis in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-functional-requirements": {
+      "source": "bank",
+      "videoIds": [
+        "PmCGiTWJ9Gg"
+      ],
+      "queries": [
+        "Functional Requirements explained information systems",
+        "Functional Requirements análise de sistemas e requisitos tutorial beginners",
+        "what is Functional Requirements in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-nonfunctional-requirements": {
+      "source": "bank",
+      "videoIds": [
+        "1UEzc2E71Hk"
+      ],
+      "queries": [
+        "Nonfunctional Requirements explained information systems",
+        "Nonfunctional Requirements análise de sistemas e requisitos tutorial beginners",
+        "what is Nonfunctional Requirements in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-constraints": {
+      "source": "bank",
+      "videoIds": [
+        "4emxjxonNRI"
+      ],
+      "queries": [
+        "Constraints explained information systems",
+        "Constraints análise de sistemas e requisitos tutorial beginners",
+        "what is Constraints in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-acceptance-criteria": {
+      "source": "bank",
+      "videoIds": [
+        "ab6eDdwS3rA"
+      ],
+      "queries": [
+        "Acceptance Criteria explained information systems",
+        "Acceptance Criteria análise de sistemas e requisitos tutorial beginners",
+        "what is Acceptance Criteria in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-prioritization": {
+      "source": "bank",
+      "videoIds": [
+        "uNtoyXJ1VDc"
+      ],
+      "queries": [
+        "Prioritization explained information systems",
+        "Prioritization análise de sistemas e requisitos tutorial beginners",
+        "what is Prioritization in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-validation": {
+      "source": "bank",
+      "videoIds": [
+        "WnMQ8HlmeXc"
+      ],
+      "queries": [
+        "Validation explained information systems",
+        "Validation análise de sistemas e requisitos tutorial beginners",
+        "what is Validation in MIS information systems"
+      ]
+    },
+    "systems-analysis-requirements-engineering-change-management": {
+      "source": "bank",
+      "videoIds": [
+        "Omp4RbHbB0s"
+      ],
+      "queries": [
+        "Change Management explained information systems",
+        "Change Management análise de sistemas e requisitos tutorial beginners",
+        "what is Change Management in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-entity-relationship-diagrams": {
+      "source": "bank",
+      "videoIds": [
+        "1WHjaG_LHsQ"
+      ],
+      "queries": [
+        "Entity Relationship Diagrams explained information systems",
+        "Entity Relationship Diagrams análise de sistemas e requisitos tutorial beginners",
+        "what is Entity Relationship Diagrams in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-process-models": {
+      "source": "bank",
+      "videoIds": [
+        "P5tayiDr24A"
+      ],
+      "queries": [
+        "Process Models explained information systems",
+        "Process Models análise de sistemas e requisitos tutorial beginners",
+        "what is Process Models in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-state-diagrams": {
+      "source": "bank",
+      "videoIds": [
+        "bL00UAW_ygE"
+      ],
+      "queries": [
+        "State Diagrams explained information systems",
+        "State Diagrams análise de sistemas e requisitos tutorial beginners",
+        "what is State Diagrams in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-sequence-diagrams": {
+      "source": "bank",
+      "videoIds": [
+        "ab1DZ6o7QBs"
+      ],
+      "queries": [
+        "Sequence Diagrams explained information systems",
+        "Sequence Diagrams análise de sistemas e requisitos tutorial beginners",
+        "what is Sequence Diagrams in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-system-context-models": {
+      "source": "bank",
+      "videoIds": [
+        "p72mCYQBM8o"
+      ],
+      "queries": [
+        "System Context Models explained information systems",
+        "System Context Models análise de sistemas e requisitos tutorial beginners",
+        "what is System Context Models in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-interface-models": {
+      "source": "bank",
+      "videoIds": [
+        "OOPBmkcdJKo"
+      ],
+      "queries": [
+        "Interface Models explained information systems",
+        "Interface Models análise de sistemas e requisitos tutorial beginners",
+        "what is Interface Models in MIS information systems"
+      ]
+    },
+    "systems-analysis-systems-modeling-architecture-views": {
+      "source": "bank",
+      "videoIds": [
+        "C842vFY5kRo"
+      ],
+      "queries": [
+        "Architecture Views explained information systems",
+        "Architecture Views análise de sistemas e requisitos tutorial beginners",
+        "what is Architecture Views in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-modularity": {
+      "source": "bank",
+      "videoIds": [
+        "m8Icp_Cid5o"
+      ],
+      "queries": [
+        "Modularity explained information systems",
+        "Modularity design e arquitetura de soluções tutorial beginners",
+        "what is Modularity in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-abstraction": {
+      "source": "bank",
+      "videoIds": [
+        "f6zXyq4VPP8"
+      ],
+      "queries": [
+        "Abstraction explained information systems",
+        "Abstraction design e arquitetura de soluções tutorial beginners",
+        "what is Abstraction in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-cohesion": {
+      "source": "bank",
+      "videoIds": [
+        "ZTVAs9cNo30"
+      ],
+      "queries": [
+        "Cohesion explained information systems",
+        "Cohesion design e arquitetura de soluções tutorial beginners",
+        "what is Cohesion in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-coupling": {
+      "source": "bank",
+      "videoIds": [
+        "2malNzTrMN0"
+      ],
+      "queries": [
+        "Coupling explained information systems",
+        "Coupling design e arquitetura de soluções tutorial beginners",
+        "what is Coupling in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-scalability": {
+      "source": "bank",
+      "videoIds": [
+        "126ALse1rWA"
+      ],
+      "queries": [
+        "Scalability explained information systems",
+        "Scalability design e arquitetura de soluções tutorial beginners",
+        "what is Scalability in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-reliability": {
+      "source": "bank",
+      "videoIds": [
+        "tv-_1er1mWI"
+      ],
+      "queries": [
+        "Reliability explained information systems",
+        "Reliability design e arquitetura de soluções tutorial beginners",
+        "what is Reliability in MIS information systems"
+      ]
+    },
+    "system-design-design-principles-maintainability": {
+      "source": "bank",
+      "videoIds": [
+        "pOlA4nkkbbI"
+      ],
+      "queries": [
+        "Maintainability explained information systems",
+        "Maintainability design e arquitetura de soluções tutorial beginners",
+        "what is Maintainability in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-client-server": {
+      "source": "bank",
+      "videoIds": [
+        "_gQaygjm_hg"
+      ],
+      "queries": [
+        "Client Server explained information systems",
+        "Client Server design e arquitetura de soluções tutorial beginners",
+        "what is Client Server in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-layered-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "7nm1pYuKAhY"
+      ],
+      "queries": [
+        "Layered Architecture explained information systems",
+        "Layered Architecture design e arquitetura de soluções tutorial beginners",
+        "what is Layered Architecture in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-service-oriented-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "7iHl71nt49o"
+      ],
+      "queries": [
+        "Service-Oriented Architecture explained information systems",
+        "Service-Oriented Architecture design e arquitetura de soluções tutorial beginners",
+        "what is Service-Oriented Architecture in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-microservices": {
+      "source": "bank",
+      "videoIds": [
+        "36--CQc19u4"
+      ],
+      "queries": [
+        "Microservices explained information systems",
+        "Microservices design e arquitetura de soluções tutorial beginners",
+        "what is Microservices in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-event-driven-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "pJ83mmqcvoQ"
+      ],
+      "queries": [
+        "Event-Driven Architecture explained information systems",
+        "Event-Driven Architecture design e arquitetura de soluções tutorial beginners",
+        "what is Event-Driven Architecture in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-cloud-native-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "SjUQLryotAk"
+      ],
+      "queries": [
+        "Cloud-Native Architecture explained information systems",
+        "Cloud-Native Architecture design e arquitetura de soluções tutorial beginners",
+        "what is Cloud-Native Architecture in MIS information systems"
+      ]
+    },
+    "system-design-architecture-patterns-hybrid-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "ODpB9-MCa5s"
+      ],
+      "queries": [
+        "Hybrid Architecture explained information systems",
+        "Hybrid Architecture design e arquitetura de soluções tutorial beginners",
+        "what is Hybrid Architecture in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-user-research": {
+      "source": "bank",
+      "videoIds": [
+        "NTmh8l-Xl4c"
+      ],
+      "queries": [
+        "User Research explained information systems",
+        "User Research design e arquitetura de soluções tutorial beginners",
+        "what is User Research in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-personas": {
+      "source": "bank",
+      "videoIds": [
+        "wIuVvCuiJhU"
+      ],
+      "queries": [
+        "Personas explained information systems",
+        "Personas design e arquitetura de soluções tutorial beginners",
+        "what is Personas in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-information-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "uwNClNmekGU"
+      ],
+      "queries": [
+        "Information Architecture explained information systems",
+        "Information Architecture design e arquitetura de soluções tutorial beginners",
+        "what is Information Architecture in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-interaction-design": {
+      "source": "bank",
+      "videoIds": [
+        "fYs2Mdyasuc"
+      ],
+      "queries": [
+        "Interaction Design explained information systems",
+        "Interaction Design design e arquitetura de soluções tutorial beginners",
+        "what is Interaction Design in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-accessibility": {
+      "source": "bank",
+      "videoIds": [
+        "EcbgbKtOELY"
+      ],
+      "queries": [
+        "Accessibility explained information systems",
+        "Accessibility design e arquitetura de soluções tutorial beginners",
+        "what is Accessibility in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-prototyping": {
+      "source": "bank",
+      "videoIds": [
+        "ulwrtoiuqDs"
+      ],
+      "queries": [
+        "Prototyping explained information systems",
+        "Prototyping design e arquitetura de soluções tutorial beginners",
+        "what is Prototyping in MIS information systems"
+      ]
+    },
+    "system-design-user-experience-usability-testing": {
+      "source": "bank",
+      "videoIds": [
+        "3kzHmaeozDI"
+      ],
+      "queries": [
+        "Usability Testing explained information systems",
+        "Usability Testing design e arquitetura de soluções tutorial beginners",
+        "what is Usability Testing in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-planning": {
+      "source": "bank",
+      "videoIds": [
+        "8aGhZQkoFbQ"
+      ],
+      "queries": [
+        "Planning explained information systems",
+        "Planning construção e qualidade de software tutorial beginners",
+        "what is Planning in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "tRZGeaHPoaw"
+      ],
+      "queries": [
+        "Analysis explained information systems",
+        "Analysis construção e qualidade de software tutorial beginners",
+        "what is Analysis in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-design": {
+      "source": "bank",
+      "videoIds": [
+        "y-an0v208A0"
+      ],
+      "queries": [
+        "Design explained information systems",
+        "Design construção e qualidade de software tutorial beginners",
+        "what is Design in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-implementation": {
+      "source": "bank",
+      "videoIds": [
+        "mAFoROnOfHs"
+      ],
+      "queries": [
+        "Implementation explained information systems",
+        "Implementation construção e qualidade de software tutorial beginners",
+        "what is Implementation in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-testing": {
+      "source": "bank",
+      "videoIds": [
+        "3OmfTIf-SOU"
+      ],
+      "queries": [
+        "Testing explained information systems",
+        "Testing construção e qualidade de software tutorial beginners",
+        "what is Testing in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-deployment": {
+      "source": "bank",
+      "videoIds": [
+        "h2a3Kw-I_Ec"
+      ],
+      "queries": [
+        "Deployment explained information systems",
+        "Deployment construção e qualidade de software tutorial beginners",
+        "what is Deployment in MIS information systems"
+      ]
+    },
+    "software-development-development-lifecycle-maintenance": {
+      "source": "bank",
+      "videoIds": [
+        "8944biinHgE"
+      ],
+      "queries": [
+        "Maintenance explained information systems",
+        "Maintenance construção e qualidade de software tutorial beginners",
+        "what is Maintenance in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-version-control": {
+      "source": "bank",
+      "videoIds": [
+        "ddDJxFnv-qs"
+      ],
+      "queries": [
+        "Version Control explained information systems",
+        "Version Control construção e qualidade de software tutorial beginners",
+        "what is Version Control in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-code-reviews": {
+      "source": "bank",
+      "videoIds": [
+        "scEDHsr3APg"
+      ],
+      "queries": [
+        "Code Reviews explained information systems",
+        "Code Reviews construção e qualidade de software tutorial beginners",
+        "what is Code Reviews in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-continuous-integration": {
+      "source": "bank",
+      "videoIds": [
+        "rnmoT0P6Oyg"
+      ],
+      "queries": [
+        "Continuous Integration explained information systems",
+        "Continuous Integration construção e qualidade de software tutorial beginners",
+        "what is Continuous Integration in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-continuous-delivery": {
+      "source": "bank",
+      "videoIds": [
+        "AknbizcLq4w"
+      ],
+      "queries": [
+        "Continuous Delivery explained information systems",
+        "Continuous Delivery construção e qualidade de software tutorial beginners",
+        "what is Continuous Delivery in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-agile-methods": {
+      "source": "bank",
+      "videoIds": [
+        "U28U5QXs4jk"
+      ],
+      "queries": [
+        "Agile Methods explained information systems",
+        "Agile Methods construção e qualidade de software tutorial beginners",
+        "what is Agile Methods in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-devops-practices": {
+      "source": "bank",
+      "videoIds": [
+        "ngnjdhTqAxc"
+      ],
+      "queries": [
+        "DevOps Practices explained information systems",
+        "DevOps Practices construção e qualidade de software tutorial beginners",
+        "what is DevOps Practices in MIS information systems"
+      ]
+    },
+    "software-development-development-practices-documentation": {
+      "source": "bank",
+      "videoIds": [
+        "M4CXOocovZ4"
+      ],
+      "queries": [
+        "Documentation explained information systems",
+        "Documentation construção e qualidade de software tutorial beginners",
+        "what is Documentation in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-application-programming-interfaces": {
+      "source": "bank",
+      "videoIds": [
+        "B7GM6F3BP6A"
+      ],
+      "queries": [
+        "Application Programming Interfaces explained information systems",
+        "Application Programming Interfaces construção e qualidade de software tutorial beginners",
+        "what is Application Programming Interfaces in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-message-queues": {
+      "source": "bank",
+      "videoIds": [
+        "vZm0lHciFsQ"
+      ],
+      "queries": [
+        "Message Queues explained information systems",
+        "Message Queues construção e qualidade de software tutorial beginners",
+        "what is Message Queues in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-event-streams": {
+      "source": "bank",
+      "videoIds": [
+        "u6QfIXgjwGQ"
+      ],
+      "queries": [
+        "Event Streams explained information systems",
+        "Event Streams construção e qualidade de software tutorial beginners",
+        "what is Event Streams in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-data-exchange-formats": {
+      "source": "bank",
+      "videoIds": [
+        "MwoAM3sznS0"
+      ],
+      "queries": [
+        "Data Exchange Formats explained information systems",
+        "Data Exchange Formats construção e qualidade de software tutorial beginners",
+        "what is Data Exchange Formats in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-identity-integration": {
+      "source": "bank",
+      "videoIds": [
+        "Vht4hoRHEek"
+      ],
+      "queries": [
+        "Identity Integration explained information systems",
+        "Identity Integration construção e qualidade de software tutorial beginners",
+        "what is Identity Integration in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-service-contracts": {
+      "source": "bank",
+      "videoIds": [
+        "zuKbR4Q428o"
+      ],
+      "queries": [
+        "Service Contracts explained information systems",
+        "Service Contracts construção e qualidade de software tutorial beginners",
+        "what is Service Contracts in MIS information systems"
+      ]
+    },
+    "software-development-application-integration-integration-testing": {
+      "source": "bank",
+      "videoIds": [
+        "_Nk0v9qUWk4"
+      ],
+      "queries": [
+        "Integration Testing explained information systems",
+        "Integration Testing construção e qualidade de software tutorial beginners",
+        "what is Integration Testing in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-operating-systems": {
+      "source": "bank",
+      "videoIds": [
+        "X48VuDVv0Do"
+      ],
+      "queries": [
+        "Operating Systems explained information systems",
+        "Operating Systems infraestrutura, redes e cloud tutorial beginners",
+        "what is Operating Systems in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-servers": {
+      "source": "bank",
+      "videoIds": [
+        "36zducUX16w"
+      ],
+      "queries": [
+        "Servers explained information systems",
+        "Servers infraestrutura, redes e cloud tutorial beginners",
+        "what is Servers in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-virtual-machines": {
+      "source": "bank",
+      "videoIds": [
+        "lex-DYi1UpU"
+      ],
+      "queries": [
+        "Virtual Machines explained information systems",
+        "Virtual Machines infraestrutura, redes e cloud tutorial beginners",
+        "what is Virtual Machines in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-containers": {
+      "source": "bank",
+      "videoIds": [
+        "DQdB7wFEygo"
+      ],
+      "queries": [
+        "Containers explained information systems",
+        "Containers infraestrutura, redes e cloud tutorial beginners",
+        "what is Containers in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-storage-systems": {
+      "source": "bank",
+      "videoIds": [
+        "9CVBohl6w0Q"
+      ],
+      "queries": [
+        "Storage Systems explained information systems",
+        "Storage Systems infraestrutura, redes e cloud tutorial beginners",
+        "what is Storage Systems in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-cloud-platforms": {
+      "source": "bank",
+      "videoIds": [
+        "5czsMlRc7Wk"
+      ],
+      "queries": [
+        "Cloud Platforms explained information systems",
+        "Cloud Platforms infraestrutura, redes e cloud tutorial beginners",
+        "what is Cloud Platforms in MIS information systems"
+      ]
+    },
+    "infrastructure-computing-platforms-edge-computing": {
+      "source": "bank",
+      "videoIds": [
+        "JoCFfTOtq4w"
+      ],
+      "queries": [
+        "Edge Computing explained information systems",
+        "Edge Computing infraestrutura, redes e cloud tutorial beginners",
+        "what is Edge Computing in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-network-models": {
+      "source": "bank",
+      "videoIds": [
+        "boY2i6qhPr8"
+      ],
+      "queries": [
+        "Network Models explained information systems",
+        "Network Models infraestrutura, redes e cloud tutorial beginners",
+        "what is Network Models in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-routing": {
+      "source": "bank",
+      "videoIds": [
+        "Ud7Npgi6x8E"
+      ],
+      "queries": [
+        "Routing explained information systems",
+        "Routing infraestrutura, redes e cloud tutorial beginners",
+        "what is Routing in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-switching": {
+      "source": "bank",
+      "videoIds": [
+        "pg19Z8LL06w"
+      ],
+      "queries": [
+        "Switching explained information systems",
+        "Switching infraestrutura, redes e cloud tutorial beginners",
+        "what is Switching in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-wireless-networks": {
+      "source": "bank",
+      "videoIds": [
+        "keeqnciDVOo"
+      ],
+      "queries": [
+        "Wireless Networks explained information systems",
+        "Wireless Networks infraestrutura, redes e cloud tutorial beginners",
+        "what is Wireless Networks in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-network-services": {
+      "source": "bank",
+      "videoIds": [
+        "ntbpIfS44Gw"
+      ],
+      "queries": [
+        "Network Services explained information systems",
+        "Network Services infraestrutura, redes e cloud tutorial beginners",
+        "what is Network Services in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-network-monitoring": {
+      "source": "bank",
+      "videoIds": [
+        "0qotVMX-J5s"
+      ],
+      "queries": [
+        "Network Monitoring explained information systems",
+        "Network Monitoring infraestrutura, redes e cloud tutorial beginners",
+        "what is Network Monitoring in MIS information systems"
+      ]
+    },
+    "infrastructure-networks-connectivity-planning": {
+      "source": "bank",
+      "videoIds": [
+        "Gjnup-PuquQ"
+      ],
+      "queries": [
+        "Connectivity Planning explained information systems",
+        "Connectivity Planning infraestrutura, redes e cloud tutorial beginners",
+        "what is Connectivity Planning in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-infrastructure-services": {
+      "source": "bank",
+      "videoIds": [
+        "1zVZ9cWFnCc"
+      ],
+      "queries": [
+        "Infrastructure Services explained information systems",
+        "Infrastructure Services infraestrutura, redes e cloud tutorial beginners",
+        "what is Infrastructure Services in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-platform-services": {
+      "source": "bank",
+      "videoIds": [
+        "bdeV_TjNfFA"
+      ],
+      "queries": [
+        "Platform Services explained information systems",
+        "Platform Services infraestrutura, redes e cloud tutorial beginners",
+        "what is Platform Services in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-software-services": {
+      "source": "bank",
+      "videoIds": [
+        "nt0xqeHmWBY"
+      ],
+      "queries": [
+        "Software Services explained information systems",
+        "Software Services infraestrutura, redes e cloud tutorial beginners",
+        "what is Software Services in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-cloud-deployment-models": {
+      "source": "bank",
+      "videoIds": [
+        "xj_GjnD4uyI"
+      ],
+      "queries": [
+        "Cloud Deployment Models explained information systems",
+        "Cloud Deployment Models infraestrutura, redes e cloud tutorial beginners",
+        "what is Cloud Deployment Models in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-resource-provisioning": {
+      "source": "bank",
+      "videoIds": [
+        "ejzVUectnc4"
+      ],
+      "queries": [
+        "Resource Provisioning explained information systems",
+        "Resource Provisioning infraestrutura, redes e cloud tutorial beginners",
+        "what is Resource Provisioning in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-cost-management": {
+      "source": "bank",
+      "videoIds": [
+        "UVR9lhUGAyU"
+      ],
+      "queries": [
+        "Cost Management explained information systems",
+        "Cost Management infraestrutura, redes e cloud tutorial beginners",
+        "what is Cost Management in MIS information systems"
+      ]
+    },
+    "infrastructure-cloud-services-service-level-agreements": {
+      "source": "bank",
+      "videoIds": [
+        "mpQZVYPuDGU"
+      ],
+      "queries": [
+        "Service-Level Agreements explained information systems",
+        "Service-Level Agreements infraestrutura, redes e cloud tutorial beginners",
+        "what is Service-Level Agreements in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-confidentiality": {
+      "source": "bank",
+      "videoIds": [
+        "EqNe55IzjAw"
+      ],
+      "queries": [
+        "Confidentiality explained information systems",
+        "Confidentiality segurança e privacidade tutorial beginners",
+        "what is Confidentiality in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-integrity": {
+      "source": "bank",
+      "videoIds": [
+        "kPPFNrlN3zo"
+      ],
+      "queries": [
+        "Integrity explained information systems",
+        "Integrity segurança e privacidade tutorial beginners",
+        "what is Integrity in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-availability": {
+      "source": "bank",
+      "videoIds": [
+        "SBcDGb9l6yo"
+      ],
+      "queries": [
+        "Availability explained information systems",
+        "Availability segurança e privacidade tutorial beginners",
+        "what is Availability in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-identity-management": {
+      "source": "bank",
+      "videoIds": [
+        "AgZx0XUC2Yo"
+      ],
+      "queries": [
+        "Identity Management explained information systems",
+        "Identity Management segurança e privacidade tutorial beginners",
+        "what is Identity Management in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-access-control": {
+      "source": "bank",
+      "videoIds": [
+        "gx0vlRpdFnc"
+      ],
+      "queries": [
+        "Access Control explained information systems",
+        "Access Control segurança e privacidade tutorial beginners",
+        "what is Access Control in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-encryption": {
+      "source": "bank",
+      "videoIds": [
+        "wMVbG4akts4"
+      ],
+      "queries": [
+        "Encryption explained information systems",
+        "Encryption segurança e privacidade tutorial beginners",
+        "what is Encryption in MIS information systems"
+      ]
+    },
+    "security-and-privacy-security-fundamentals-security-awareness": {
+      "source": "bank",
+      "videoIds": [
+        "6-JjHa-qLPk"
+      ],
+      "queries": [
+        "Security Awareness explained information systems",
+        "Security Awareness segurança e privacidade tutorial beginners",
+        "what is Security Awareness in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-threat-identification": {
+      "source": "bank",
+      "videoIds": [
+        "TImdsUglGv4"
+      ],
+      "queries": [
+        "Threat Identification explained information systems",
+        "Threat Identification segurança e privacidade tutorial beginners",
+        "what is Threat Identification in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-vulnerability-assessment": {
+      "source": "bank",
+      "videoIds": [
+        "AQDCe585Lnc"
+      ],
+      "queries": [
+        "Vulnerability Assessment explained information systems",
+        "Vulnerability Assessment segurança e privacidade tutorial beginners",
+        "what is Vulnerability Assessment in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-risk-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "9chKCUQ8_VQ"
+      ],
+      "queries": [
+        "Risk Analysis explained information systems",
+        "Risk Analysis segurança e privacidade tutorial beginners",
+        "what is Risk Analysis in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-risk-treatment": {
+      "source": "bank",
+      "videoIds": [
+        "ndyI5wRWIuI"
+      ],
+      "queries": [
+        "Risk Treatment explained information systems",
+        "Risk Treatment segurança e privacidade tutorial beginners",
+        "what is Risk Treatment in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-security-controls": {
+      "source": "bank",
+      "videoIds": [
+        "o_g-M7UBqI8"
+      ],
+      "queries": [
+        "Security Controls explained information systems",
+        "Security Controls segurança e privacidade tutorial beginners",
+        "what is Security Controls in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-incident-response": {
+      "source": "bank",
+      "videoIds": [
+        "Jzr0Jdnq_EI"
+      ],
+      "queries": [
+        "Incident Response explained information systems",
+        "Incident Response segurança e privacidade tutorial beginners",
+        "what is Incident Response in MIS information systems"
+      ]
+    },
+    "security-and-privacy-risk-management-business-continuity": {
+      "source": "bank",
+      "videoIds": [
+        "k9o7AbjLDTs"
+      ],
+      "queries": [
+        "Business Continuity explained information systems",
+        "Business Continuity segurança e privacidade tutorial beginners",
+        "what is Business Continuity in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-privacy-principles": {
+      "source": "bank",
+      "videoIds": [
+        "U_tsCjOrcK4"
+      ],
+      "queries": [
+        "Privacy Principles explained information systems",
+        "Privacy Principles segurança e privacidade tutorial beginners",
+        "what is Privacy Principles in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-data-protection": {
+      "source": "bank",
+      "videoIds": [
+        "cYuesqIKf9A"
+      ],
+      "queries": [
+        "Data Protection explained information systems",
+        "Data Protection segurança e privacidade tutorial beginners",
+        "what is Data Protection in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-consent-management": {
+      "source": "bank",
+      "videoIds": [
+        "f_rq9YMfxBE"
+      ],
+      "queries": [
+        "Consent Management explained information systems",
+        "Consent Management segurança e privacidade tutorial beginners",
+        "what is Consent Management in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-records-retention": {
+      "source": "bank",
+      "videoIds": [
+        "YYe0FdfdgDU"
+      ],
+      "queries": [
+        "Records Retention explained information systems",
+        "Records Retention segurança e privacidade tutorial beginners",
+        "what is Records Retention in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-regulatory-requirements": {
+      "source": "bank",
+      "videoIds": [
+        "acijNEErf-c"
+      ],
+      "queries": [
+        "Regulatory Requirements explained information systems",
+        "Regulatory Requirements segurança e privacidade tutorial beginners",
+        "what is Regulatory Requirements in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-audit-readiness": {
+      "source": "bank",
+      "videoIds": [
+        "NcHSD3fWJiQ"
+      ],
+      "queries": [
+        "Audit Readiness explained information systems",
+        "Audit Readiness segurança e privacidade tutorial beginners",
+        "what is Audit Readiness in MIS information systems"
+      ]
+    },
+    "security-and-privacy-privacy-and-compliance-ethical-data-use": {
+      "source": "bank",
+      "videoIds": [
+        "j6wwBqfSk-o"
+      ],
+      "queries": [
+        "Ethical Data Use explained information systems",
+        "Ethical Data Use segurança e privacidade tutorial beginners",
+        "what is Ethical Data Use in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-enterprise-resource-planning": {
+      "source": "bank",
+      "videoIds": [
+        "ppfBvofxCM0"
+      ],
+      "queries": [
+        "Enterprise Resource Planning explained information systems",
+        "Enterprise Resource Planning sistemas empresariais integrados tutorial beginners",
+        "what is Enterprise Resource Planning in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-customer-relationship-management": {
+      "source": "bank",
+      "videoIds": [
+        "Da1hUqzoiAo"
+      ],
+      "queries": [
+        "Customer Relationship Management explained information systems",
+        "Customer Relationship Management sistemas empresariais integrados tutorial beginners",
+        "what is Customer Relationship Management in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-supply-chain-management": {
+      "source": "bank",
+      "videoIds": [
+        "gBXJ_PhlADQ"
+      ],
+      "queries": [
+        "Supply Chain Management explained information systems",
+        "Supply Chain Management sistemas empresariais integrados tutorial beginners",
+        "what is Supply Chain Management in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-human-resource-systems": {
+      "source": "bank",
+      "videoIds": [
+        "FZbG0EF0rW8"
+      ],
+      "queries": [
+        "Human Resource Systems explained information systems",
+        "Human Resource Systems sistemas empresariais integrados tutorial beginners",
+        "what is Human Resource Systems in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-content-management-systems": {
+      "source": "bank",
+      "videoIds": [
+        "bObZ5LbW1S4"
+      ],
+      "queries": [
+        "Content Management Systems explained information systems",
+        "Content Management Systems sistemas empresariais integrados tutorial beginners",
+        "what is Content Management Systems in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-collaboration-platforms": {
+      "source": "bank",
+      "videoIds": [
+        "Bb4jVGiQKKA"
+      ],
+      "queries": [
+        "Collaboration Platforms explained information systems",
+        "Collaboration Platforms sistemas empresariais integrados tutorial beginners",
+        "what is Collaboration Platforms in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-applications-service-management-systems": {
+      "source": "bank",
+      "videoIds": [
+        "10JeksrGVjI"
+      ],
+      "queries": [
+        "Service Management Systems explained information systems",
+        "Service Management Systems sistemas empresariais integrados tutorial beginners",
+        "what is Service Management Systems in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-business-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "jKOIwgf8uIM"
+      ],
+      "queries": [
+        "Business Architecture explained information systems",
+        "Business Architecture sistemas empresariais integrados tutorial beginners",
+        "what is Business Architecture in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-data-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "K4FPyxfIcTk"
+      ],
+      "queries": [
+        "Data Architecture explained information systems",
+        "Data Architecture sistemas empresariais integrados tutorial beginners",
+        "what is Data Architecture in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-application-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "sQD7kaZ5h0s"
+      ],
+      "queries": [
+        "Application Architecture explained information systems",
+        "Application Architecture sistemas empresariais integrados tutorial beginners",
+        "what is Application Architecture in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-technology-architecture": {
+      "source": "bank",
+      "videoIds": [
+        "SlhESAKF1Tk"
+      ],
+      "queries": [
+        "Technology Architecture explained information systems",
+        "Technology Architecture sistemas empresariais integrados tutorial beginners",
+        "what is Technology Architecture in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-architecture-principles": {
+      "source": "bank",
+      "videoIds": [
+        "JGwtVbOz528"
+      ],
+      "queries": [
+        "Architecture Principles explained information systems",
+        "Architecture Principles sistemas empresariais integrados tutorial beginners",
+        "what is Architecture Principles in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-capability-mapping": {
+      "source": "bank",
+      "videoIds": [
+        "SEIp-Gfgf1g"
+      ],
+      "queries": [
+        "Capability Mapping explained information systems",
+        "Capability Mapping sistemas empresariais integrados tutorial beginners",
+        "what is Capability Mapping in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-architecture-architecture-governance": {
+      "source": "bank",
+      "videoIds": [
+        "f7bAohSl_fo"
+      ],
+      "queries": [
+        "Architecture Governance explained information systems",
+        "Architecture Governance sistemas empresariais integrados tutorial beginners",
+        "what is Architecture Governance in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-system-interoperability": {
+      "source": "bank",
+      "videoIds": [
+        "H6htt_I2Ddk"
+      ],
+      "queries": [
+        "System Interoperability explained information systems",
+        "System Interoperability sistemas empresariais integrados tutorial beginners",
+        "what is System Interoperability in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-shared-data-services": {
+      "source": "bank",
+      "videoIds": [
+        "bUiQDZgYvcc"
+      ],
+      "queries": [
+        "Shared Data Services explained information systems",
+        "Shared Data Services sistemas empresariais integrados tutorial beginners",
+        "what is Shared Data Services in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-enterprise-service-bus": {
+      "source": "bank",
+      "videoIds": [
+        "c3QfSmKo4QA"
+      ],
+      "queries": [
+        "Enterprise Service Bus explained information systems",
+        "Enterprise Service Bus sistemas empresariais integrados tutorial beginners",
+        "what is Enterprise Service Bus in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-api-management": {
+      "source": "bank",
+      "videoIds": [
+        "ThDdHETxA-g"
+      ],
+      "queries": [
+        "API Management explained information systems",
+        "API Management sistemas empresariais integrados tutorial beginners",
+        "what is API Management in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-identity-federation": {
+      "source": "bank",
+      "videoIds": [
+        "-XPbfsl3WGo"
+      ],
+      "queries": [
+        "Identity Federation explained information systems",
+        "Identity Federation sistemas empresariais integrados tutorial beginners",
+        "what is Identity Federation in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-legacy-integration": {
+      "source": "bank",
+      "videoIds": [
+        "KIv2Na2-u24"
+      ],
+      "queries": [
+        "Legacy Integration explained information systems",
+        "Legacy Integration sistemas empresariais integrados tutorial beginners",
+        "what is Legacy Integration in MIS information systems"
+      ]
+    },
+    "enterprise-systems-enterprise-integration-integration-governance": {
+      "source": "bank",
+      "videoIds": [
+        "ZSxGjGCXefA"
+      ],
+      "queries": [
+        "Integration Governance explained information systems",
+        "Integration Governance sistemas empresariais integrados tutorial beginners",
+        "what is Integration Governance in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-reporting": {
+      "source": "bank",
+      "videoIds": [
+        "qR70UrKRa4M"
+      ],
+      "queries": [
+        "Reporting explained information systems",
+        "Reporting analytics e apoio à decisão tutorial beginners",
+        "what is Reporting in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-dashboards": {
+      "source": "bank",
+      "videoIds": [
+        "9vpFtEtxdlE"
+      ],
+      "queries": [
+        "Dashboards explained information systems",
+        "Dashboards analytics e apoio à decisão tutorial beginners",
+        "what is Dashboards in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-key-performance-indicators": {
+      "source": "bank",
+      "videoIds": [
+        "Kn8PKbVgrYc"
+      ],
+      "queries": [
+        "Key Performance Indicators explained information systems",
+        "Key Performance Indicators analytics e apoio à decisão tutorial beginners",
+        "what is Key Performance Indicators in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-data-visualization": {
+      "source": "bank",
+      "videoIds": [
+        "k31CSoO7wC4"
+      ],
+      "queries": [
+        "Data Visualization explained information systems",
+        "Data Visualization analytics e apoio à decisão tutorial beginners",
+        "what is Data Visualization in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-olap": {
+      "source": "bank",
+      "videoIds": [
+        "114DipNd1n8"
+      ],
+      "queries": [
+        "OLAP explained information systems",
+        "OLAP analytics e apoio à decisão tutorial beginners",
+        "what is OLAP in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-self-service-analytics": {
+      "source": "bank",
+      "videoIds": [
+        "hDJdkcdG1iA"
+      ],
+      "queries": [
+        "Self-Service Analytics explained information systems",
+        "Self-Service Analytics analytics e apoio à decisão tutorial beginners",
+        "what is Self-Service Analytics in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-business-intelligence-performance-monitoring": {
+      "source": "bank",
+      "videoIds": [
+        "ljD4wFCCv-g"
+      ],
+      "queries": [
+        "Performance Monitoring explained information systems",
+        "Performance Monitoring analytics e apoio à decisão tutorial beginners",
+        "what is Performance Monitoring in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-decision-models": {
+      "source": "bank",
+      "videoIds": [
+        "-I23qGB6JdY"
+      ],
+      "queries": [
+        "Decision Models explained information systems",
+        "Decision Models analytics e apoio à decisão tutorial beginners",
+        "what is Decision Models in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-scenario-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "l98-BcB3UIE"
+      ],
+      "queries": [
+        "Scenario Analysis explained information systems",
+        "Scenario Analysis analytics e apoio à decisão tutorial beginners",
+        "what is Scenario Analysis in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-forecasting": {
+      "source": "bank",
+      "videoIds": [
+        "Vfr_Wu514Qo"
+      ],
+      "queries": [
+        "Forecasting explained information systems",
+        "Forecasting analytics e apoio à decisão tutorial beginners",
+        "what is Forecasting in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-optimization": {
+      "source": "bank",
+      "videoIds": [
+        "NlnCPVizGrY"
+      ],
+      "queries": [
+        "Optimization explained information systems",
+        "Optimization analytics e apoio à decisão tutorial beginners",
+        "what is Optimization in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-decision-trees": {
+      "source": "bank",
+      "videoIds": [
+        "AHR_7jFCMeY"
+      ],
+      "queries": [
+        "Decision Trees explained information systems",
+        "Decision Trees analytics e apoio à decisão tutorial beginners",
+        "what is Decision Trees in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-expert-systems": {
+      "source": "bank",
+      "videoIds": [
+        "k4tK2ttdSDg"
+      ],
+      "queries": [
+        "Expert Systems explained information systems",
+        "Expert Systems analytics e apoio à decisão tutorial beginners",
+        "what is Expert Systems in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-decision-support-decision-governance": {
+      "source": "bank",
+      "videoIds": [
+        "1nJy0A3EwI4"
+      ],
+      "queries": [
+        "Decision Governance explained information systems",
+        "Decision Governance analytics e apoio à decisão tutorial beginners",
+        "what is Decision Governance in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-machine-learning": {
+      "source": "bank",
+      "videoIds": [
+        "J326LIUrZM8"
+      ],
+      "queries": [
+        "Machine Learning explained information systems",
+        "Machine Learning analytics e apoio à decisão tutorial beginners",
+        "what is Machine Learning in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-natural-language-processing": {
+      "source": "bank",
+      "videoIds": [
+        "V07Pk4de-5M"
+      ],
+      "queries": [
+        "Natural Language Processing explained information systems",
+        "Natural Language Processing analytics e apoio à decisão tutorial beginners",
+        "what is Natural Language Processing in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-generative-ai": {
+      "source": "bank",
+      "videoIds": [
+        "RPKsAmJg0z8"
+      ],
+      "queries": [
+        "Generative AI explained information systems",
+        "Generative AI analytics e apoio à decisão tutorial beginners",
+        "what is Generative AI in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-predictive-analytics": {
+      "source": "bank",
+      "videoIds": [
+        "-bSkREem8dM"
+      ],
+      "queries": [
+        "Predictive Analytics explained information systems",
+        "Predictive Analytics analytics e apoio à decisão tutorial beginners",
+        "what is Predictive Analytics in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-model-evaluation": {
+      "source": "bank",
+      "videoIds": [
+        "HKcEyHF1U00"
+      ],
+      "queries": [
+        "Model Evaluation explained information systems",
+        "Model Evaluation analytics e apoio à decisão tutorial beginners",
+        "what is Model Evaluation in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-responsible-ai": {
+      "source": "bank",
+      "videoIds": [
+        "reUZRyXxUs4"
+      ],
+      "queries": [
+        "Responsible AI explained information systems",
+        "Responsible AI analytics e apoio à decisão tutorial beginners",
+        "what is Responsible AI in MIS information systems"
+      ]
+    },
+    "analytics-and-decision-support-artificial-intelligence-ai-governance": {
+      "source": "bank",
+      "videoIds": [
+        "aT9-OOEKe2g"
+      ],
+      "queries": [
+        "AI Governance explained information systems",
+        "AI Governance analytics e apoio à decisão tutorial beginners",
+        "what is AI Governance in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-project-scope": {
+      "source": "bank",
+      "videoIds": [
+        "bw-NvGvLHtM"
+      ],
+      "queries": [
+        "Project Scope explained information systems",
+        "Project Scope projetos e gestão de serviços de TI tutorial beginners",
+        "what is Project Scope in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-work-breakdown-structures": {
+      "source": "bank",
+      "videoIds": [
+        "ZKOL-rZ79gs"
+      ],
+      "queries": [
+        "Work Breakdown Structures explained information systems",
+        "Work Breakdown Structures projetos e gestão de serviços de TI tutorial beginners",
+        "what is Work Breakdown Structures in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-scheduling": {
+      "source": "bank",
+      "videoIds": [
+        "LcZvGRTJnLo"
+      ],
+      "queries": [
+        "Scheduling explained information systems",
+        "Scheduling projetos e gestão de serviços de TI tutorial beginners",
+        "what is Scheduling in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-budgeting": {
+      "source": "bank",
+      "videoIds": [
+        "cLXkOYaZ_K0"
+      ],
+      "queries": [
+        "Budgeting explained information systems",
+        "Budgeting projetos e gestão de serviços de TI tutorial beginners",
+        "what is Budgeting in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-risk-management": {
+      "source": "bank",
+      "videoIds": [
+        "IJH17vkF2wg"
+      ],
+      "queries": [
+        "Risk Management explained information systems",
+        "Risk Management projetos e gestão de serviços de TI tutorial beginners",
+        "what is Risk Management in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-stakeholder-management": {
+      "source": "bank",
+      "videoIds": [
+        "3KgjfqiN2fE"
+      ],
+      "queries": [
+        "Stakeholder Management explained information systems",
+        "Stakeholder Management projetos e gestão de serviços de TI tutorial beginners",
+        "what is Stakeholder Management in MIS information systems"
+      ]
+    },
+    "project-and-service-management-project-management-project-evaluation": {
+      "source": "bank",
+      "videoIds": [
+        "qf0Yzrzr_i4"
+      ],
+      "queries": [
+        "Project Evaluation explained information systems",
+        "Project Evaluation projetos e gestão de serviços de TI tutorial beginners",
+        "what is Project Evaluation in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-scrum": {
+      "source": "bank",
+      "videoIds": [
+        "VFQtSqChlsk"
+      ],
+      "queries": [
+        "Scrum explained information systems",
+        "Scrum projetos e gestão de serviços de TI tutorial beginners",
+        "what is Scrum in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-kanban": {
+      "source": "bank",
+      "videoIds": [
+        "x2LE3FKGEkA"
+      ],
+      "queries": [
+        "Kanban explained information systems",
+        "Kanban projetos e gestão de serviços de TI tutorial beginners",
+        "what is Kanban in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-iteration-planning": {
+      "source": "bank",
+      "videoIds": [
+        "bLZ9MNwV2vE"
+      ],
+      "queries": [
+        "Iteration Planning explained information systems",
+        "Iteration Planning projetos e gestão de serviços de TI tutorial beginners",
+        "what is Iteration Planning in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-backlog-management": {
+      "source": "bank",
+      "videoIds": [
+        "5RocT_OdQcA"
+      ],
+      "queries": [
+        "Backlog Management explained information systems",
+        "Backlog Management projetos e gestão de serviços de TI tutorial beginners",
+        "what is Backlog Management in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-retrospectives": {
+      "source": "bank",
+      "videoIds": [
+        "ItZlTixh6Bs"
+      ],
+      "queries": [
+        "Retrospectives explained information systems",
+        "Retrospectives projetos e gestão de serviços de TI tutorial beginners",
+        "what is Retrospectives in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-product-ownership": {
+      "source": "bank",
+      "videoIds": [
+        "9BwpcO-0LuI"
+      ],
+      "queries": [
+        "Product Ownership explained information systems",
+        "Product Ownership projetos e gestão de serviços de TI tutorial beginners",
+        "what is Product Ownership in MIS information systems"
+      ]
+    },
+    "project-and-service-management-agile-delivery-delivery-metrics": {
+      "source": "bank",
+      "videoIds": [
+        "aG-BhqcW9Xs"
+      ],
+      "queries": [
+        "Delivery Metrics explained information systems",
+        "Delivery Metrics projetos e gestão de serviços de TI tutorial beginners",
+        "what is Delivery Metrics in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-strategy": {
+      "source": "bank",
+      "videoIds": [
+        "g8p2H7EvoGM"
+      ],
+      "queries": [
+        "Service Strategy explained information systems",
+        "Service Strategy projetos e gestão de serviços de TI tutorial beginners",
+        "what is Service Strategy in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-design": {
+      "source": "bank",
+      "videoIds": [
+        "lLKyuUqtwuA"
+      ],
+      "queries": [
+        "Service Design explained information systems",
+        "Service Design projetos e gestão de serviços de TI tutorial beginners",
+        "what is Service Design in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-transition": {
+      "source": "bank",
+      "videoIds": [
+        "iN_jeOAzoso"
+      ],
+      "queries": [
+        "Service Transition explained information systems",
+        "Service Transition projetos e gestão de serviços de TI tutorial beginners",
+        "what is Service Transition in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-service-operation": {
+      "source": "bank",
+      "videoIds": [
+        "dPJbytlqlsI"
+      ],
+      "queries": [
+        "Service Operation explained information systems",
+        "Service Operation projetos e gestão de serviços de TI tutorial beginners",
+        "what is Service Operation in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-incident-management": {
+      "source": "bank",
+      "videoIds": [
+        "SE4qt2EgudM"
+      ],
+      "queries": [
+        "Incident Management explained information systems",
+        "Incident Management projetos e gestão de serviços de TI tutorial beginners",
+        "what is Incident Management in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-problem-management": {
+      "source": "bank",
+      "videoIds": [
+        "wgnpfMK8vDk"
+      ],
+      "queries": [
+        "Problem Management explained information systems",
+        "Problem Management projetos e gestão de serviços de TI tutorial beginners",
+        "what is Problem Management in MIS information systems"
+      ]
+    },
+    "project-and-service-management-it-service-management-change-enablement": {
+      "source": "bank",
+      "videoIds": [
+        "CuwrRjnkbnY"
+      ],
+      "queries": [
+        "Change Enablement explained information systems",
+        "Change Enablement projetos e gestão de serviços de TI tutorial beginners",
+        "what is Change Enablement in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-solution-configuration": {
+      "source": "bank",
+      "videoIds": [
+        "6FM9dbl8F_U"
+      ],
+      "queries": [
+        "Solution Configuration explained information systems",
+        "Solution Configuration implantação e operação tutorial beginners",
+        "what is Solution Configuration in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-data-migration": {
+      "source": "bank",
+      "videoIds": [
+        "Xrgk023l4lI"
+      ],
+      "queries": [
+        "Data Migration explained information systems",
+        "Data Migration implantação e operação tutorial beginners",
+        "what is Data Migration in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-user-acceptance-testing": {
+      "source": "bank",
+      "videoIds": [
+        "zG1cM9VSINg"
+      ],
+      "queries": [
+        "User Acceptance Testing explained information systems",
+        "User Acceptance Testing implantação e operação tutorial beginners",
+        "what is User Acceptance Testing in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-deployment-planning": {
+      "source": "bank",
+      "videoIds": [
+        "tiiwTvZYGAQ"
+      ],
+      "queries": [
+        "Deployment Planning explained information systems",
+        "Deployment Planning implantação e operação tutorial beginners",
+        "what is Deployment Planning in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-cutover-strategies": {
+      "source": "bank",
+      "videoIds": [
+        "9hNDCvhTODI"
+      ],
+      "queries": [
+        "Cutover Strategies explained information systems",
+        "Cutover Strategies implantação e operação tutorial beginners",
+        "what is Cutover Strategies in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-user-training": {
+      "source": "bank",
+      "videoIds": [
+        "VySUutlo91E"
+      ],
+      "queries": [
+        "User Training explained information systems",
+        "User Training implantação e operação tutorial beginners",
+        "what is User Training in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-implementation-adoption-support": {
+      "source": "bank",
+      "videoIds": [
+        "kYpy2sBfsBU"
+      ],
+      "queries": [
+        "Adoption Support explained information systems",
+        "Adoption Support implantação e operação tutorial beginners",
+        "what is Adoption Support in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-monitoring": {
+      "source": "bank",
+      "videoIds": [
+        "ytx6jr2TyxI"
+      ],
+      "queries": [
+        "Monitoring explained information systems",
+        "Monitoring implantação e operação tutorial beginners",
+        "what is Monitoring in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-capacity-planning": {
+      "source": "bank",
+      "videoIds": [
+        "HS3a-alzDgU"
+      ],
+      "queries": [
+        "Capacity Planning explained information systems",
+        "Capacity Planning implantação e operação tutorial beginners",
+        "what is Capacity Planning in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-backup-and-recovery": {
+      "source": "bank",
+      "videoIds": [
+        "07EHsPuKXc0"
+      ],
+      "queries": [
+        "Backup and Recovery explained information systems",
+        "Backup and Recovery implantação e operação tutorial beginners",
+        "what is Backup and Recovery in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-patch-management": {
+      "source": "bank",
+      "videoIds": [
+        "BTdsP4WOgVE"
+      ],
+      "queries": [
+        "Patch Management explained information systems",
+        "Patch Management implantação e operação tutorial beginners",
+        "what is Patch Management in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-configuration-management": {
+      "source": "bank",
+      "videoIds": [
+        "pHajYtu6N3c"
+      ],
+      "queries": [
+        "Configuration Management explained information systems",
+        "Configuration Management implantação e operação tutorial beginners",
+        "what is Configuration Management in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-service-desk": {
+      "source": "bank",
+      "videoIds": [
+        "mhVhN6ZBCdY"
+      ],
+      "queries": [
+        "Service Desk explained information systems",
+        "Service Desk implantação e operação tutorial beginners",
+        "what is Service Desk in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-system-operations-operational-documentation": {
+      "source": "bank",
+      "videoIds": [
+        "62zNOHf8t8E"
+      ],
+      "queries": [
+        "Operational Documentation explained information systems",
+        "Operational Documentation implantação e operação tutorial beginners",
+        "what is Operational Documentation in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-availability-objectives": {
+      "source": "bank",
+      "videoIds": [
+        "PlKsAZrwcD8"
+      ],
+      "queries": [
+        "Availability Objectives explained information systems",
+        "Availability Objectives implantação e operação tutorial beginners",
+        "what is Availability Objectives in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-resilience": {
+      "source": "bank",
+      "videoIds": [
+        "M_I6aY9Virk"
+      ],
+      "queries": [
+        "Resilience explained information systems",
+        "Resilience implantação e operação tutorial beginners",
+        "what is Resilience in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-fault-tolerance": {
+      "source": "bank",
+      "videoIds": [
+        "2SQKIPlDH_g"
+      ],
+      "queries": [
+        "Fault Tolerance explained information systems",
+        "Fault Tolerance implantação e operação tutorial beginners",
+        "what is Fault Tolerance in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-disaster-recovery": {
+      "source": "bank",
+      "videoIds": [
+        "V-ypx6Rmu_k"
+      ],
+      "queries": [
+        "Disaster Recovery explained information systems",
+        "Disaster Recovery implantação e operação tutorial beginners",
+        "what is Disaster Recovery in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-observability": {
+      "source": "bank",
+      "videoIds": [
+        "CAQ_a2-9UOI"
+      ],
+      "queries": [
+        "Observability explained information systems",
+        "Observability implantação e operação tutorial beginners",
+        "what is Observability in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-service-level-objectives": {
+      "source": "bank",
+      "videoIds": [
+        "iSCWolgYm_Y"
+      ],
+      "queries": [
+        "Service-Level Objectives explained information systems",
+        "Service-Level Objectives implantação e operação tutorial beginners",
+        "what is Service-Level Objectives in MIS information systems"
+      ]
+    },
+    "implementation-and-operations-reliability-engineering-post-incident-reviews": {
+      "source": "bank",
+      "videoIds": [
+        "5dN8bQi-XpM"
+      ],
+      "queries": [
+        "Post-Incident Reviews explained information systems",
+        "Post-Incident Reviews implantação e operação tutorial beginners",
+        "what is Post-Incident Reviews in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-decision-rights": {
+      "source": "bank",
+      "videoIds": [
+        "Vs4l66846yE"
+      ],
+      "queries": [
+        "Decision Rights explained information systems",
+        "Decision Rights governança e estratégia de TI tutorial beginners",
+        "what is Decision Rights in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-policy-management": {
+      "source": "bank",
+      "videoIds": [
+        "v1Q-Zxf8rHQ"
+      ],
+      "queries": [
+        "Policy Management explained information systems",
+        "Policy Management governança e estratégia de TI tutorial beginners",
+        "what is Policy Management in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-control-frameworks": {
+      "source": "bank",
+      "videoIds": [
+        "1oxX1HEj6SY"
+      ],
+      "queries": [
+        "Control Frameworks explained information systems",
+        "Control Frameworks governança e estratégia de TI tutorial beginners",
+        "what is Control Frameworks in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-performance-oversight": {
+      "source": "bank",
+      "videoIds": [
+        "FOTX77uZwfY"
+      ],
+      "queries": [
+        "Performance Oversight explained information systems",
+        "Performance Oversight governança e estratégia de TI tutorial beginners",
+        "what is Performance Oversight in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-portfolio-management": {
+      "source": "bank",
+      "videoIds": [
+        "kVDx4Awt0bA"
+      ],
+      "queries": [
+        "Portfolio Management explained information systems",
+        "Portfolio Management governança e estratégia de TI tutorial beginners",
+        "what is Portfolio Management in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-vendor-management": {
+      "source": "bank",
+      "videoIds": [
+        "wdTmBP2Lti8"
+      ],
+      "queries": [
+        "Vendor Management explained information systems",
+        "Vendor Management governança e estratégia de TI tutorial beginners",
+        "what is Vendor Management in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-it-governance-assurance": {
+      "source": "bank",
+      "videoIds": [
+        "FnUgmqT8C1A"
+      ],
+      "queries": [
+        "Assurance explained information systems",
+        "Assurance governança e estratégia de TI tutorial beginners",
+        "what is Assurance in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-strategic-alignment": {
+      "source": "bank",
+      "videoIds": [
+        "23umK1pBZy8"
+      ],
+      "queries": [
+        "Strategic Alignment explained information systems",
+        "Strategic Alignment governança e estratégia de TI tutorial beginners",
+        "what is Strategic Alignment in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-digital-transformation": {
+      "source": "bank",
+      "videoIds": [
+        "GjdGqf_3oSs"
+      ],
+      "queries": [
+        "Digital Transformation explained information systems",
+        "Digital Transformation governança e estratégia de TI tutorial beginners",
+        "what is Digital Transformation in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-technology-roadmaps": {
+      "source": "bank",
+      "videoIds": [
+        "OelQs6yKy2U"
+      ],
+      "queries": [
+        "Technology Roadmaps explained information systems",
+        "Technology Roadmaps governança e estratégia de TI tutorial beginners",
+        "what is Technology Roadmaps in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-innovation-management": {
+      "source": "bank",
+      "videoIds": [
+        "RZBYxCt9eKk"
+      ],
+      "queries": [
+        "Innovation Management explained information systems",
+        "Innovation Management governança e estratégia de TI tutorial beginners",
+        "what is Innovation Management in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-investment-planning": {
+      "source": "bank",
+      "videoIds": [
+        "zhZX-pF95iM"
+      ],
+      "queries": [
+        "Investment Planning explained information systems",
+        "Investment Planning governança e estratégia de TI tutorial beginners",
+        "what is Investment Planning in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-benefits-realization": {
+      "source": "bank",
+      "videoIds": [
+        "5b8oSR_Q5Rs"
+      ],
+      "queries": [
+        "Benefits Realization explained information systems",
+        "Benefits Realization governança e estratégia de TI tutorial beginners",
+        "what is Benefits Realization in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-digital-strategy-change-leadership": {
+      "source": "bank",
+      "videoIds": [
+        "SI5lYaZaUlg"
+      ],
+      "queries": [
+        "Change Leadership explained information systems",
+        "Change Leadership governança e estratégia de TI tutorial beginners",
+        "what is Change Leadership in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-responsible-technology": {
+      "source": "bank",
+      "videoIds": [
+        "fO4hzG4u3-Q"
+      ],
+      "queries": [
+        "Responsible Technology explained information systems",
+        "Responsible Technology governança e estratégia de TI tutorial beginners",
+        "what is Responsible Technology in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-algorithmic-fairness": {
+      "source": "bank",
+      "videoIds": [
+        "4jOq9JHbgeE"
+      ],
+      "queries": [
+        "Algorithmic Fairness explained information systems",
+        "Algorithmic Fairness governança e estratégia de TI tutorial beginners",
+        "what is Algorithmic Fairness in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-digital-accessibility": {
+      "source": "bank",
+      "videoIds": [
+        "r0L0e4POfpM"
+      ],
+      "queries": [
+        "Digital Accessibility explained information systems",
+        "Digital Accessibility governança e estratégia de TI tutorial beginners",
+        "what is Digital Accessibility in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-environmental-impact": {
+      "source": "bank",
+      "videoIds": [
+        "a9LWp9y2fMw"
+      ],
+      "queries": [
+        "Environmental Impact explained information systems",
+        "Environmental Impact governança e estratégia de TI tutorial beginners",
+        "what is Environmental Impact in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-sustainable-procurement": {
+      "source": "bank",
+      "videoIds": [
+        "aCRghyE6eXk"
+      ],
+      "queries": [
+        "Sustainable Procurement explained information systems",
+        "Sustainable Procurement governança e estratégia de TI tutorial beginners",
+        "what is Sustainable Procurement in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-workforce-impacts": {
+      "source": "bank",
+      "videoIds": [
+        "1yxDm986Dgg"
+      ],
+      "queries": [
+        "Workforce Impacts explained information systems",
+        "Workforce Impacts governança e estratégia de TI tutorial beginners",
+        "what is Workforce Impacts in MIS information systems"
+      ]
+    },
+    "governance-and-strategy-ethics-and-sustainability-professional-conduct": {
+      "source": "bank",
+      "videoIds": [
+        "x7A9idByPA4"
+      ],
+      "queries": [
+        "Professional Conduct explained information systems",
+        "Professional Conduct governança e estratégia de TI tutorial beginners",
+        "what is Professional Conduct in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-research-design": {
+      "source": "bank",
+      "videoIds": [
+        "juLBT6UvLag"
+      ],
+      "queries": [
+        "Research Design explained information systems",
+        "Research Design temas avançados e tendências em SI tutorial beginners",
+        "what is Research Design in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-case-studies": {
+      "source": "bank",
+      "videoIds": [
+        "swp1QJZQzEw"
+      ],
+      "queries": [
+        "Case Studies explained information systems",
+        "Case Studies temas avançados e tendências em SI tutorial beginners",
+        "what is Case Studies in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-surveys-and-experiments": {
+      "source": "bank",
+      "videoIds": [
+        "DgzDb9rZ6rs"
+      ],
+      "queries": [
+        "Surveys and Experiments explained information systems",
+        "Surveys and Experiments temas avançados e tendências em SI tutorial beginners",
+        "what is Surveys and Experiments in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-system-evaluation": {
+      "source": "bank",
+      "videoIds": [
+        "NlKhj0R33yI"
+      ],
+      "queries": [
+        "System Evaluation explained information systems",
+        "System Evaluation temas avançados e tendências em SI tutorial beginners",
+        "what is System Evaluation in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-technology-adoption": {
+      "source": "bank",
+      "videoIds": [
+        "MR3sW6vTm5Y"
+      ],
+      "queries": [
+        "Technology Adoption explained information systems",
+        "Technology Adoption temas avançados e tendências em SI tutorial beginners",
+        "what is Technology Adoption in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-impact-assessment": {
+      "source": "bank",
+      "videoIds": [
+        "HmbUJEShA-8"
+      ],
+      "queries": [
+        "Impact Assessment explained information systems",
+        "Impact Assessment temas avançados e tendências em SI tutorial beginners",
+        "what is Impact Assessment in MIS information systems"
+      ]
+    },
+    "advanced-topics-research-and-evaluation-evidence-based-practice": {
+      "source": "bank",
+      "videoIds": [
+        "9MgnhictWRg"
+      ],
+      "queries": [
+        "Evidence-Based Practice explained information systems",
+        "Evidence-Based Practice temas avançados e tendências em SI tutorial beginners",
+        "what is Evidence-Based Practice in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-internet-of-things": {
+      "source": "bank",
+      "videoIds": [
+        "6mBO2vqLv38"
+      ],
+      "queries": [
+        "Internet of Things explained information systems",
+        "Internet of Things temas avançados e tendências em SI tutorial beginners",
+        "what is Internet of Things in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-digital-twins": {
+      "source": "bank",
+      "videoIds": [
+        "0QoCF0J0CFQ"
+      ],
+      "queries": [
+        "Digital Twins explained information systems",
+        "Digital Twins temas avançados e tendências em SI tutorial beginners",
+        "what is Digital Twins in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-blockchain-applications": {
+      "source": "bank",
+      "videoIds": [
+        "SSo_EIwHSd4"
+      ],
+      "queries": [
+        "Blockchain Applications explained information systems",
+        "Blockchain Applications temas avançados e tendências em SI tutorial beginners",
+        "what is Blockchain Applications in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-autonomous-systems": {
+      "source": "bank",
+      "videoIds": [
+        "yzwsawjWZLo"
+      ],
+      "queries": [
+        "Autonomous Systems explained information systems",
+        "Autonomous Systems temas avançados e tendências em SI tutorial beginners",
+        "what is Autonomous Systems in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-spatial-computing": {
+      "source": "bank",
+      "videoIds": [
+        "yubzJw0uiE4"
+      ],
+      "queries": [
+        "Spatial Computing explained information systems",
+        "Spatial Computing temas avançados e tendências em SI tutorial beginners",
+        "what is Spatial Computing in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-quantum-information-systems": {
+      "source": "bank",
+      "videoIds": [
+        "w_Q9Ska_DLw"
+      ],
+      "queries": [
+        "Quantum Information Systems explained information systems",
+        "Quantum Information Systems temas avançados e tendências em SI tutorial beginners",
+        "what is Quantum Information Systems in MIS information systems"
+      ]
+    },
+    "advanced-topics-emerging-systems-human-centered-ai": {
+      "source": "bank",
+      "videoIds": [
+        "kHybf1aC-jE"
+      ],
+      "queries": [
+        "Human-Centered AI explained information systems",
+        "Human-Centered AI temas avançados e tendências em SI tutorial beginners",
+        "what is Human-Centered AI in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-problem-framing": {
+      "source": "bank",
+      "videoIds": [
+        "bBC-nXj3Ng4"
+      ],
+      "queries": [
+        "Problem Framing explained information systems",
+        "Problem Framing temas avançados e tendências em SI tutorial beginners",
+        "what is Problem Framing in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-stakeholder-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "0B3sccDYwuI"
+      ],
+      "queries": [
+        "Stakeholder Analysis explained information systems",
+        "Stakeholder Analysis temas avançados e tendências em SI tutorial beginners",
+        "what is Stakeholder Analysis in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-solution-proposal": {
+      "source": "bank",
+      "videoIds": [
+        "crDsAQcjjG0"
+      ],
+      "queries": [
+        "Solution Proposal explained information systems",
+        "Solution Proposal temas avançados e tendências em SI tutorial beginners",
+        "what is Solution Proposal in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-prototype-development": {
+      "source": "bank",
+      "videoIds": [
+        "BYjYXj7NLVc"
+      ],
+      "queries": [
+        "Prototype Development explained information systems",
+        "Prototype Development temas avançados e tendências em SI tutorial beginners",
+        "what is Prototype Development in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-evaluation-plan": {
+      "source": "bank",
+      "videoIds": [
+        "Qpxeqgoyg1g"
+      ],
+      "queries": [
+        "Evaluation Plan explained information systems",
+        "Evaluation Plan temas avançados e tendências em SI tutorial beginners",
+        "what is Evaluation Plan in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-implementation-roadmap": {
+      "source": "bank",
+      "videoIds": [
+        "23EghFNQdj4"
+      ],
+      "queries": [
+        "Implementation Roadmap explained information systems",
+        "Implementation Roadmap temas avançados e tendências em SI tutorial beginners",
+        "what is Implementation Roadmap in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-presentation-and-reflection": {
+      "source": "bank",
+      "videoIds": [
+        "dKBZv1pkFTk"
+      ],
+      "queries": [
+        "Presentation and Reflection explained information systems",
+        "Presentation and Reflection temas avançados e tendências em SI tutorial beginners",
+        "what is Presentation and Reflection in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-business-analysis": {
+      "source": "bank",
+      "videoIds": [
+        "TrK1FH3MQ6g"
+      ],
+      "queries": [
+        "Business Analysis explained information systems",
+        "Business Analysis temas avançados e tendências em SI tutorial beginners",
+        "what is Business Analysis in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-database-management": {
+      "source": "bank",
+      "videoIds": [
+        "27VeGN1h0Pw"
+      ],
+      "queries": [
+        "Database Management explained information systems",
+        "Database Management temas avançados e tendências em SI tutorial beginners",
+        "what is Database Management in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-cybersecurity": {
+      "source": "bank",
+      "videoIds": [
+        "qP7EZojC440"
+      ],
+      "queries": [
+        "Cybersecurity explained information systems",
+        "Cybersecurity temas avançados e tendências em SI tutorial beginners",
+        "what is Cybersecurity in MIS information systems"
+      ]
+    },
+    "advanced-topics-capstone-practice-data-analytics": {
+      "source": "bank",
+      "videoIds": [
+        "iw-5kFzIdgY"
+      ],
+      "queries": [
+        "Data Analytics explained information systems",
+        "Data Analytics temas avançados e tendências em SI tutorial beginners",
+        "what is Data Analytics in MIS information systems"
+      ]
+    },
+    "grok-bridge/introduction": {
+      "source": "bank",
+      "videoIds": [
+        "--XpNP6NsqE"
+      ],
+      "queries": [
+        "AI coding assistant workflow explained",
+        "prompt engineering for software developers",
+        "how to use coding agents effectively"
+      ]
+    },
+    "grok-bridge/setting-up": {
+      "source": "bank",
+      "videoIds": [
+        "2BpCk4d2Cc0"
+      ],
+      "queries": [
+        "AI coding assistant workflow explained",
+        "prompt engineering for software developers",
+        "how to use coding agents effectively"
+      ]
+    },
+    "grok-bridge/first-task": {
+      "source": "bank",
+      "videoIds": [
+        "lZnCO0CuOhc"
+      ],
+      "queries": [
+        "AI coding assistant workflow explained",
+        "prompt engineering for software developers",
+        "how to use coding agents effectively"
+      ]
+    },
+    "grok-bridge/requirements-prompt": {
+      "source": "bank",
+      "videoIds": [
+        "uwA3MMYBfAQ"
+      ],
+      "queries": [
+        "AI coding assistant workflow explained",
+        "prompt engineering for software developers",
+        "how to use coding agents effectively"
+      ]
+    },
+    "grok-bridge/feedback-loop": {
+      "source": "bank",
+      "videoIds": [
+        "I0DBxnTlaMw"
+      ],
+      "queries": [
+        "AI coding assistant workflow explained",
+        "prompt engineering for software developers",
+        "how to use coding agents effectively"
+      ]
+    }
+  },
+  "stats": {
+    "nodes": 303,
+    "videoSlots": 303,
+    "uniqueVideos": 303,
+    "duplicateVideoAssignments": 0,
+    "missingVideos": [],
+    "missingText": []
+  }
+}

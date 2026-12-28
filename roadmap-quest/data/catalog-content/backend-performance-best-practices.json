@@ -1,0 +1,2658 @@
+{
+  "slug": "backend-performance-best-practices",
+  "title": "Backend Performance",
+  "type": "best-practice",
+  "order": [
+    "im1nMFkPRX-1kmsIpe40L",
+    "v6NU0oVHDXAHmMsyuarQe",
+    "esHYpt1jW2UksqGi3MmyU",
+    "tTZjy_KznzXUqCJNBKJYh",
+    "5B1NCOBg170dU9q3it7hB",
+    "o_yM-il5MO7n_k9j-mKWx",
+    "u5nkMzhx9wRSj3IQgU0AL",
+    "9TsTb9mwwd9rsMsYXzFr4",
+    "RtYqrZ4rsAoI_jJA35oOx",
+    "93-4NKYCb3yr_xPRP_1zC",
+    "-O_XHp98vnGG2wx6l2C2_",
+    "i0rK8QiLTR6p9qS69SvPt",
+    "tmAJ28B9bUO9E8nRqxDZ_",
+    "IU_YDe8sYyMdqbAdFapEz",
+    "7BoKMZiArN9lIYpDCZBu_",
+    "DMxySmdTq9TJalEIqMZf1",
+    "5yWiMxl7cq-K1W-hdL2_K",
+    "kBIgN3xFiynb3nQ0PnS9N",
+    "uSQyKsu-Vj5Ycdq4k-Nna",
+    "yqA9FsmYMmkb5qSyDasv-",
+    "hN6qL8GY7ShptLoc0xi0p",
+    "QAHiyjLYP_DD3GtlZ7zfX",
+    "VoPDfoxc5qgbVzG81tC64",
+    "cdJ0cHIWcVzvG-hxdBFTH",
+    "wJrT9PHgVurLUjgFUrZDg",
+    "Y3FWqBSKTcOKpD3bMrM1d",
+    "HvgCoSpAO9Jqc4c9CSz-r",
+    "SZnEr0xNgGj6Kg4yHUW01",
+    "bUVBdgXDSwFdtYOZ8VCpR",
+    "QTgJLewn79WOuEqR0Jk1-",
+    "8k1bqLu-aJXfYfEXK1-Ef",
+    "uhEobuJbm1Y0XIwjQyxqz",
+    "V14-uK8RBOcPYfQPENRZz",
+    "I1NlQf6FpwLfZoMgwrhSn",
+    "bbctWQmEVPSeZ_WJ9dy5r",
+    "jS9z85EPYBk9acZcibw03",
+    "unpUVm6N-YofbGg577MIy",
+    "bUEhIxYBXd0PStE0K6Aui",
+    "vQNWF8NFAvpj4qzmnbC2i",
+    "TBzuwA6bHubh0cTdP9RYS",
+    "vdVRO0pJRDdwh4kiRRxC-",
+    "Tui1_AzUeZiLCD4cCHO8L",
+    "YBTvZiA3mDF7Xcq-M5xp6",
+    "L-_M_pfpjNqChlawdQyFw",
+    "uGB4sxzblsgc-uP6pvoW0",
+    "74GQ3bCwJzxOzMjgcpKMZ",
+    "xUkd2puPLlrjz4IKVUDSS",
+    "_ceo4yRUXi1RdrXpLXT_H",
+    "kvL7deLtqoqycqU10S0xV",
+    "f_PG0zOizhzjnf0LxwhRk",
+    "l77liqzk0p-HQ6Q8O051j",
+    "ijhZfnwa8dP-XI7Tz-AF7",
+    "PT-WM1d2TpTvjxe97R0uA",
+    "T1utpBUbbzsaIliJn5OYg",
+    "PscZM6j7pTT4a1ruJ-zrw"
+  ],
+  "nodes": {
+    "im1nMFkPRX-1kmsIpe40L": {
+      "title": "Caching",
+      "kind": "checklist-group",
+      "summary": "“Caching” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Caching” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Caching”",
+        "Nomear o risco se “Caching” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Caching” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Caching” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Caching”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Caching” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Caching”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Caching” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Caching” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Caching”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Caching”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "v6NU0oVHDXAHmMsyuarQe": {
+      "title": "Utilize caching mechanisms (HTTP, Server/Client, CDN)",
+      "kind": "checklist",
+      "summary": "“Utilize caching mechanisms (HTTP, Server/Client, CDN)” (grupo: Caching) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Utilize caching mechanisms (HTTP, Server/Client, CDN)” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Utilize caching mechanisms (HTTP, Server/Client, CDN)”",
+        "Nomear o risco se “Utilize caching mechanisms (HTTP, Server/Client, CDN)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Utilize caching mechanisms (HTTP, Server/Client, CDN)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Utilize caching mechanisms (HTTP, Server/Client, CDN)” no grupo “Caching” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Utilize caching mechanisms (HTTP, Server/Client, CDN)” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Utilize caching mechanisms (HTTP, Server/Client, CDN)”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Utilize caching mechanisms (HTTP, Server/Client, CDN)”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Utilize caching mechanisms (HTTP, Server/Client, CDN)” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Utilize caching mechanisms (HTTP, Server/Client, CDN)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Utilize caching mechanisms (HTTP, Server/Client, CDN)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "esHYpt1jW2UksqGi3MmyU": {
+      "title": "Use cache-aside, write-through, or read-through caching patterns based on your application requirements",
+      "kind": "checklist",
+      "summary": "“Use cache-aside, write-through, or read-through caching patterns based on your application requirements” (grupo: Caching) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use cache-aside, write-through, or read-through caching patterns based on your application requirements”",
+        "Nomear o risco se “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” no grupo “Caching” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Use cache-aside, write-through, or read-through caching patterns based on your application requirements” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use cache-aside, write-through, or read-through caching patterns based on your application requirements”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use cache-aside, write-through, or read-through caching patterns based on your application requirements”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "tTZjy_KznzXUqCJNBKJYh": {
+      "title": "Use proper cache-invalidation strategies to ensure data consistency and prevent stale content",
+      "kind": "checklist",
+      "summary": "“Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” (grupo: Caching) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content”",
+        "Nomear o risco se “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” no grupo “Caching” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use proper cache-invalidation strategies to ensure data consistency and prevent stale content”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5B1NCOBg170dU9q3it7hB": {
+      "title": "Databases",
+      "kind": "checklist-group",
+      "summary": "“Databases” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Databases” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Databases”",
+        "Nomear o risco se “Databases” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Databases” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Databases” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Databases”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Databases”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Databases” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Databases”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Databases”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "o_yM-il5MO7n_k9j-mKWx": {
+      "title": "Use connection pooling to reduce connection overhead",
+      "kind": "checklist",
+      "summary": "“Use connection pooling to reduce connection overhead” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use connection pooling to reduce connection overhead” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use connection pooling to reduce connection overhead”",
+        "Nomear o risco se “Use connection pooling to reduce connection overhead” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use connection pooling to reduce connection overhead” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use connection pooling to reduce connection overhead” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use connection pooling to reduce connection overhead” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use connection pooling to reduce connection overhead” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Use connection pooling to reduce connection overhead” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use connection pooling to reduce connection overhead”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use connection pooling to reduce connection overhead”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "u5nkMzhx9wRSj3IQgU0AL": {
+      "title": "Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion",
+      "kind": "checklist",
+      "summary": "“Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion”",
+        "Nomear o risco se “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion”?",
+        "options": [
+          "Marcar Done em “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Fine-tune connection pool settings (e.g., max connections, idle timeout, connection reuse params) to optimize resource utilization and prevent connection exhaustion”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9TsTb9mwwd9rsMsYXzFr4": {
+      "title": "Create efficient database indexes",
+      "kind": "checklist",
+      "summary": "“Create efficient database indexes” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Create efficient database indexes” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Create efficient database indexes”",
+        "Nomear o risco se “Create efficient database indexes” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Create efficient database indexes” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Create efficient database indexes” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Create efficient database indexes” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Create efficient database indexes”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Create efficient database indexes”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Create efficient database indexes” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Create efficient database indexes”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Create efficient database indexes”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "RtYqrZ4rsAoI_jJA35oOx": {
+      "title": "Keep an eye on and fine-tune ORM queries",
+      "kind": "checklist",
+      "summary": "“Keep an eye on and fine-tune ORM queries” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep an eye on and fine-tune ORM queries” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep an eye on and fine-tune ORM queries”",
+        "Nomear o risco se “Keep an eye on and fine-tune ORM queries” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep an eye on and fine-tune ORM queries” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep an eye on and fine-tune ORM queries” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Keep an eye on and fine-tune ORM queries” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Keep an eye on and fine-tune ORM queries” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Keep an eye on and fine-tune ORM queries” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep an eye on and fine-tune ORM queries”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep an eye on and fine-tune ORM queries”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "93-4NKYCb3yr_xPRP_1zC": {
+      "title": "Utilize lazy loading, eager loading, and batch processing to optimize data retrieval",
+      "kind": "checklist",
+      "summary": "“Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval”",
+        "Nomear o risco se “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap backend-performance-best-practices, “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Utilize lazy loading, eager loading, and batch processing to optimize data retrieval”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-O_XHp98vnGG2wx6l2C2_": {
+      "title": "Implement efficient pagination for large datasets",
+      "kind": "checklist",
+      "summary": "“Implement efficient pagination for large datasets” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implement efficient pagination for large datasets” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Implement efficient pagination for large datasets”",
+        "Nomear o risco se “Implement efficient pagination for large datasets” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implement efficient pagination for large datasets” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implement efficient pagination for large datasets” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Implement efficient pagination for large datasets” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Implement efficient pagination for large datasets” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Implement efficient pagination for large datasets” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implement efficient pagination for large datasets”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implement efficient pagination for large datasets”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "i0rK8QiLTR6p9qS69SvPt": {
+      "title": "Avoid SELECT * queries and fetch only required columns",
+      "kind": "checklist",
+      "summary": "“Avoid SELECT * queries and fetch only required columns” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Avoid SELECT * queries and fetch only required columns” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Avoid SELECT * queries and fetch only required columns”",
+        "Nomear o risco se “Avoid SELECT * queries and fetch only required columns” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Avoid SELECT * queries and fetch only required columns” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Avoid SELECT * queries and fetch only required columns” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Avoid SELECT * queries and fetch only required columns” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Avoid SELECT * queries and fetch only required columns” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Avoid SELECT * queries and fetch only required columns” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Avoid SELECT * queries and fetch only required columns”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Avoid SELECT * queries and fetch only required columns”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "tmAJ28B9bUO9E8nRqxDZ_": {
+      "title": "Consider denormalizing schema for read-heavy workloads and reducing JOIN operations",
+      "kind": "checklist",
+      "summary": "“Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations”",
+        "Nomear o risco se “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Consider denormalizing schema for read-heavy workloads and reducing JOIN operations”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "IU_YDe8sYyMdqbAdFapEz": {
+      "title": "Optimize JOIN operations and avoid unnecessary joins",
+      "kind": "checklist",
+      "summary": "“Optimize JOIN operations and avoid unnecessary joins” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Optimize JOIN operations and avoid unnecessary joins” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Optimize JOIN operations and avoid unnecessary joins”",
+        "Nomear o risco se “Optimize JOIN operations and avoid unnecessary joins” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Optimize JOIN operations and avoid unnecessary joins” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Optimize JOIN operations and avoid unnecessary joins” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Optimize JOIN operations and avoid unnecessary joins” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Optimize JOIN operations and avoid unnecessary joins” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Optimize JOIN operations and avoid unnecessary joins” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Optimize JOIN operations and avoid unnecessary joins”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Optimize JOIN operations and avoid unnecessary joins”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "7BoKMZiArN9lIYpDCZBu_": {
+      "title": "Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries",
+      "kind": "checklist",
+      "summary": "“Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries”",
+        "Nomear o risco se “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Regularly clean up unused data and perform maintenance tasks like vacuuming, indexing, and optimizing queries”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "DMxySmdTq9TJalEIqMZf1": {
+      "title": "Enable slow-query logging and monitor it",
+      "kind": "checklist",
+      "summary": "“Enable slow-query logging and monitor it” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Enable slow-query logging and monitor it” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Enable slow-query logging and monitor it”",
+        "Nomear o risco se “Enable slow-query logging and monitor it” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Enable slow-query logging and monitor it” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Enable slow-query logging and monitor it” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Enable slow-query logging and monitor it” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Enable slow-query logging and monitor it”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Enable slow-query logging and monitor it”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap backend-performance-best-practices, “Enable slow-query logging and monitor it” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Enable slow-query logging and monitor it”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Enable slow-query logging and monitor it”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5yWiMxl7cq-K1W-hdL2_K": {
+      "title": "Set up database replication for redundancy and improved read performance",
+      "kind": "checklist",
+      "summary": "“Set up database replication for redundancy and improved read performance” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set up database replication for redundancy and improved read performance” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Set up database replication for redundancy and improved read performance”",
+        "Nomear o risco se “Set up database replication for redundancy and improved read performance” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set up database replication for redundancy and improved read performance” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set up database replication for redundancy and improved read performance” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Set up database replication for redundancy and improved read performance” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Set up database replication for redundancy and improved read performance”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Set up database replication for redundancy and improved read performance”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Set up database replication for redundancy and improved read performance” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set up database replication for redundancy and improved read performance”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set up database replication for redundancy and improved read performance”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kBIgN3xFiynb3nQ0PnS9N": {
+      "title": "Use DB sharding for data distribution if required",
+      "kind": "checklist",
+      "summary": "“Use DB sharding for data distribution if required” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use DB sharding for data distribution if required” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use DB sharding for data distribution if required”",
+        "Nomear o risco se “Use DB sharding for data distribution if required” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use DB sharding for data distribution if required” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use DB sharding for data distribution if required” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Use DB sharding for data distribution if required”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Use DB sharding for data distribution if required” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Use DB sharding for data distribution if required”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Use DB sharding for data distribution if required” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Use DB sharding for data distribution if required” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use DB sharding for data distribution if required”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use DB sharding for data distribution if required”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uSQyKsu-Vj5Ycdq4k-Nna": {
+      "title": "Use profiling tools offered by your database",
+      "kind": "checklist",
+      "summary": "“Use profiling tools offered by your database” (grupo: Databases) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use profiling tools offered by your database” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use profiling tools offered by your database”",
+        "Nomear o risco se “Use profiling tools offered by your database” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use profiling tools offered by your database” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use profiling tools offered by your database” no grupo “Databases” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use profiling tools offered by your database” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Use profiling tools offered by your database”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use profiling tools offered by your database”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Use profiling tools offered by your database” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use profiling tools offered by your database”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use profiling tools offered by your database”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "yqA9FsmYMmkb5qSyDasv-": {
+      "title": "Security",
+      "kind": "checklist-group",
+      "summary": "“Security” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Security” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Security”",
+        "Nomear o risco se “Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Security” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Security” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Security”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Security”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Security” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hN6qL8GY7ShptLoc0xi0p": {
+      "title": "Keep your dependencies up to date",
+      "kind": "checklist",
+      "summary": "“Keep your dependencies up to date” (grupo: Security) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Keep your dependencies up to date” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Keep your dependencies up to date”",
+        "Nomear o risco se “Keep your dependencies up to date” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Keep your dependencies up to date” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Keep your dependencies up to date” no grupo “Security” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Keep your dependencies up to date”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Keep your dependencies up to date” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Keep your dependencies up to date” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Keep your dependencies up to date”"
+        ],
+        "answer": 2,
+        "explain": "“Keep your dependencies up to date” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Keep your dependencies up to date”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Keep your dependencies up to date”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "QAHiyjLYP_DD3GtlZ7zfX": {
+      "title": "Implement proper authentication and authorization to prevent unauthorized access",
+      "kind": "checklist",
+      "summary": "“Implement proper authentication and authorization to prevent unauthorized access” (grupo: Security) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implement proper authentication and authorization to prevent unauthorized access” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Implement proper authentication and authorization to prevent unauthorized access”",
+        "Nomear o risco se “Implement proper authentication and authorization to prevent unauthorized access” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implement proper authentication and authorization to prevent unauthorized access” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implement proper authentication and authorization to prevent unauthorized access” no grupo “Security” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Implement proper authentication and authorization to prevent unauthorized access” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Implement proper authentication and authorization to prevent unauthorized access”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Implement proper authentication and authorization to prevent unauthorized access”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Implement proper authentication and authorization to prevent unauthorized access” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implement proper authentication and authorization to prevent unauthorized access”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implement proper authentication and authorization to prevent unauthorized access”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "VoPDfoxc5qgbVzG81tC64": {
+      "title": "Implement request throttling and rate limiting",
+      "kind": "checklist",
+      "summary": "“Implement request throttling and rate limiting” (grupo: Security) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implement request throttling and rate limiting” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Implement request throttling and rate limiting”",
+        "Nomear o risco se “Implement request throttling and rate limiting” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implement request throttling and rate limiting” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implement request throttling and rate limiting” no grupo “Security” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Implement request throttling and rate limiting” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Implement request throttling and rate limiting”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Implement request throttling and rate limiting”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Implement request throttling and rate limiting” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implement request throttling and rate limiting”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implement request throttling and rate limiting”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "cdJ0cHIWcVzvG-hxdBFTH": {
+      "title": "Regularly audit and update security measures",
+      "kind": "checklist",
+      "summary": "“Regularly audit and update security measures” (grupo: Security) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Regularly audit and update security measures” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Regularly audit and update security measures”",
+        "Nomear o risco se “Regularly audit and update security measures” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Regularly audit and update security measures” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Regularly audit and update security measures” no grupo “Security” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Regularly audit and update security measures”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Regularly audit and update security measures”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Regularly audit and update security measures” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Regularly audit and update security measures” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Regularly audit and update security measures” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Regularly audit and update security measures”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Regularly audit and update security measures”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "wJrT9PHgVurLUjgFUrZDg": {
+      "title": "Network",
+      "kind": "checklist-group",
+      "summary": "“Network” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Network” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Network”",
+        "Nomear o risco se “Network” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Network” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Network” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Network”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Network” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Network”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Network” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Network” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Network”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Network”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Y3FWqBSKTcOKpD3bMrM1d": {
+      "title": "Minimize network latency by hosting your backend close to your users",
+      "kind": "checklist",
+      "summary": "“Minimize network latency by hosting your backend close to your users” (grupo: Network) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minimize network latency by hosting your backend close to your users” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minimize network latency by hosting your backend close to your users”",
+        "Nomear o risco se “Minimize network latency by hosting your backend close to your users” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minimize network latency by hosting your backend close to your users” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minimize network latency by hosting your backend close to your users” no grupo “Network” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Minimize network latency by hosting your backend close to your users” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Minimize network latency by hosting your backend close to your users” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Minimize network latency by hosting your backend close to your users” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minimize network latency by hosting your backend close to your users”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minimize network latency by hosting your backend close to your users”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HvgCoSpAO9Jqc4c9CSz-r": {
+      "title": "Utilize HTTP keep-alive to reduce connection overhead",
+      "kind": "checklist",
+      "summary": "“Utilize HTTP keep-alive to reduce connection overhead” (grupo: Network) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Utilize HTTP keep-alive to reduce connection overhead” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Utilize HTTP keep-alive to reduce connection overhead”",
+        "Nomear o risco se “Utilize HTTP keep-alive to reduce connection overhead” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Utilize HTTP keep-alive to reduce connection overhead” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Utilize HTTP keep-alive to reduce connection overhead” no grupo “Network” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Utilize HTTP keep-alive to reduce connection overhead” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Utilize HTTP keep-alive to reduce connection overhead” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Utilize HTTP keep-alive to reduce connection overhead” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Utilize HTTP keep-alive to reduce connection overhead”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Utilize HTTP keep-alive to reduce connection overhead”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "SZnEr0xNgGj6Kg4yHUW01": {
+      "title": "Use CDNs for static and frequently accessed assets",
+      "kind": "checklist",
+      "summary": "“Use CDNs for static and frequently accessed assets” (grupo: Network) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use CDNs for static and frequently accessed assets” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use CDNs for static and frequently accessed assets”",
+        "Nomear o risco se “Use CDNs for static and frequently accessed assets” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use CDNs for static and frequently accessed assets” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use CDNs for static and frequently accessed assets” no grupo “Network” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use CDNs for static and frequently accessed assets” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use CDNs for static and frequently accessed assets” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Use CDNs for static and frequently accessed assets” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use CDNs for static and frequently accessed assets”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use CDNs for static and frequently accessed assets”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "bUVBdgXDSwFdtYOZ8VCpR": {
+      "title": "Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency",
+      "kind": "checklist",
+      "summary": "“Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” (grupo: Network) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency”",
+        "Nomear o risco se “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” no grupo “Network” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Prefetch or preload resources, data, or dependencies needed for subsequent requests to minimize latency”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "QTgJLewn79WOuEqR0Jk1-": {
+      "title": "Optimize API Response",
+      "kind": "checklist-group",
+      "summary": "“Optimize API Response” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Optimize API Response” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Optimize API Response”",
+        "Nomear o risco se “Optimize API Response” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Optimize API Response” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Optimize API Response” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Optimize API Response” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Optimize API Response”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Optimize API Response”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Optimize API Response” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Optimize API Response”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Optimize API Response”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "8k1bqLu-aJXfYfEXK1-Ef": {
+      "title": "Enforce reasonable payload size limits",
+      "kind": "checklist",
+      "summary": "“Enforce reasonable payload size limits” (grupo: Optimize API Response) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Enforce reasonable payload size limits” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Enforce reasonable payload size limits”",
+        "Nomear o risco se “Enforce reasonable payload size limits” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Enforce reasonable payload size limits” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Enforce reasonable payload size limits” no grupo “Optimize API Response” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Enforce reasonable payload size limits”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Enforce reasonable payload size limits” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Enforce reasonable payload size limits” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Enforce reasonable payload size limits”"
+        ],
+        "answer": 2,
+        "explain": "“Enforce reasonable payload size limits” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Enforce reasonable payload size limits”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Enforce reasonable payload size limits”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uhEobuJbm1Y0XIwjQyxqz": {
+      "title": "Enable compression for responses",
+      "kind": "checklist",
+      "summary": "“Enable compression for responses” (grupo: Optimize API Response) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Enable compression for responses” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Enable compression for responses”",
+        "Nomear o risco se “Enable compression for responses” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Enable compression for responses” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Enable compression for responses” no grupo “Optimize API Response” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Enable compression for responses” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Enable compression for responses” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Enable compression for responses” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Enable compression for responses”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Enable compression for responses”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "V14-uK8RBOcPYfQPENRZz": {
+      "title": "Implement efficient pagination for large datasets",
+      "kind": "checklist",
+      "summary": "“Implement efficient pagination for large datasets” (grupo: Optimize API Response) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implement efficient pagination for large datasets” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Implement efficient pagination for large datasets”",
+        "Nomear o risco se “Implement efficient pagination for large datasets” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implement efficient pagination for large datasets” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implement efficient pagination for large datasets” no grupo “Optimize API Response” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Implement efficient pagination for large datasets” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Implement efficient pagination for large datasets”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Implement efficient pagination for large datasets”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Implement efficient pagination for large datasets” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implement efficient pagination for large datasets”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implement efficient pagination for large datasets”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "I1NlQf6FpwLfZoMgwrhSn": {
+      "title": "Minimise unnecessary processing or expensive computation on the server.",
+      "kind": "checklist",
+      "summary": "“Minimise unnecessary processing or expensive computation on the server.” (grupo: Optimize API Response) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Minimise unnecessary processing or expensive computation on the server.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Minimise unnecessary processing or expensive computation on the server.”",
+        "Nomear o risco se “Minimise unnecessary processing or expensive computation on the server.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Minimise unnecessary processing or expensive computation on the server.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Minimise unnecessary processing or expensive computation on the server.” no grupo “Optimize API Response” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Minimise unnecessary processing or expensive computation on the server.”?",
+        "options": [
+          "Marcar Done em “Minimise unnecessary processing or expensive computation on the server.” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Minimise unnecessary processing or expensive computation on the server.” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Minimise unnecessary processing or expensive computation on the server.”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Minimise unnecessary processing or expensive computation on the server.” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Minimise unnecessary processing or expensive computation on the server.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Minimise unnecessary processing or expensive computation on the server.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "bbctWQmEVPSeZ_WJ9dy5r": {
+      "title": "Asynchronism",
+      "kind": "checklist-group",
+      "summary": "“Asynchronism” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Asynchronism” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Asynchronism”",
+        "Nomear o risco se “Asynchronism” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Asynchronism” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Asynchronism” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Asynchronism” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Asynchronism”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Asynchronism”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Asynchronism” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Asynchronism”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Asynchronism”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jS9z85EPYBk9acZcibw03": {
+      "title": "Offload heavy tasks to background jobs or queues",
+      "kind": "checklist",
+      "summary": "“Offload heavy tasks to background jobs or queues” (grupo: Asynchronism) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Offload heavy tasks to background jobs or queues” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Offload heavy tasks to background jobs or queues”",
+        "Nomear o risco se “Offload heavy tasks to background jobs or queues” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Offload heavy tasks to background jobs or queues” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Offload heavy tasks to background jobs or queues” no grupo “Asynchronism” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Offload heavy tasks to background jobs or queues” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Offload heavy tasks to background jobs or queues”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Offload heavy tasks to background jobs or queues”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Offload heavy tasks to background jobs or queues” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Offload heavy tasks to background jobs or queues”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Offload heavy tasks to background jobs or queues”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "unpUVm6N-YofbGg577MIy": {
+      "title": "Utilize message brokers for asynchrnous communication between services.",
+      "kind": "checklist",
+      "summary": "“Utilize message brokers for asynchrnous communication between services.” (grupo: Asynchronism) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Utilize message brokers for asynchrnous communication between services.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Utilize message brokers for asynchrnous communication between services.”",
+        "Nomear o risco se “Utilize message brokers for asynchrnous communication between services.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Utilize message brokers for asynchrnous communication between services.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Utilize message brokers for asynchrnous communication between services.” no grupo “Asynchronism” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Utilize message brokers for asynchrnous communication between services.” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Utilize message brokers for asynchrnous communication between services.” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Utilize message brokers for asynchrnous communication between services.” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Utilize message brokers for asynchrnous communication between services.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Utilize message brokers for asynchrnous communication between services.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "bUEhIxYBXd0PStE0K6Aui": {
+      "title": "Load Balancing & Scaling",
+      "kind": "checklist-group",
+      "summary": "“Load Balancing & Scaling” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Load Balancing & Scaling” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Load Balancing & Scaling”",
+        "Nomear o risco se “Load Balancing & Scaling” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Load Balancing & Scaling” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Load Balancing & Scaling” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Load Balancing & Scaling”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Load Balancing & Scaling” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Load Balancing & Scaling”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Load Balancing & Scaling” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Load Balancing & Scaling” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Load Balancing & Scaling”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Load Balancing & Scaling”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vQNWF8NFAvpj4qzmnbC2i": {
+      "title": "Use Horizontal or Vertical scaling whatever appropriate",
+      "kind": "checklist",
+      "summary": "“Use Horizontal or Vertical scaling whatever appropriate” (grupo: Load Balancing & Scaling) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use Horizontal or Vertical scaling whatever appropriate” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use Horizontal or Vertical scaling whatever appropriate”",
+        "Nomear o risco se “Use Horizontal or Vertical scaling whatever appropriate” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use Horizontal or Vertical scaling whatever appropriate” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use Horizontal or Vertical scaling whatever appropriate” no grupo “Load Balancing & Scaling” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use Horizontal or Vertical scaling whatever appropriate” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Use Horizontal or Vertical scaling whatever appropriate”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use Horizontal or Vertical scaling whatever appropriate”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Use Horizontal or Vertical scaling whatever appropriate” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use Horizontal or Vertical scaling whatever appropriate”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use Horizontal or Vertical scaling whatever appropriate”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "TBzuwA6bHubh0cTdP9RYS": {
+      "title": "Use load balancing to distribute traffic across servers",
+      "kind": "checklist",
+      "summary": "“Use load balancing to distribute traffic across servers” (grupo: Load Balancing & Scaling) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use load balancing to distribute traffic across servers” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use load balancing to distribute traffic across servers”",
+        "Nomear o risco se “Use load balancing to distribute traffic across servers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use load balancing to distribute traffic across servers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use load balancing to distribute traffic across servers” no grupo “Load Balancing & Scaling” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use load balancing to distribute traffic across servers” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use load balancing to distribute traffic across servers”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Use load balancing to distribute traffic across servers”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Use load balancing to distribute traffic across servers” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use load balancing to distribute traffic across servers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use load balancing to distribute traffic across servers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vdVRO0pJRDdwh4kiRRxC-": {
+      "title": "Code Optimization",
+      "kind": "checklist-group",
+      "summary": "“Code Optimization” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Code Optimization” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Code Optimization”",
+        "Nomear o risco se “Code Optimization” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Code Optimization” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Code Optimization” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Code Optimization”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Code Optimization”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap backend-performance-best-practices, “Code Optimization” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Code Optimization”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Code Optimization”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Tui1_AzUeZiLCD4cCHO8L": {
+      "title": "Implement streaming of large requests/responses",
+      "kind": "checklist",
+      "summary": "“Implement streaming of large requests/responses” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implement streaming of large requests/responses” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Implement streaming of large requests/responses”",
+        "Nomear o risco se “Implement streaming of large requests/responses” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implement streaming of large requests/responses” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implement streaming of large requests/responses” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Implement streaming of large requests/responses” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Implement streaming of large requests/responses”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Implement streaming of large requests/responses”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Implement streaming of large requests/responses” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implement streaming of large requests/responses”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implement streaming of large requests/responses”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YBTvZiA3mDF7Xcq-M5xp6": {
+      "title": "Profile your code to identify performance bottlenecks",
+      "kind": "checklist",
+      "summary": "“Profile your code to identify performance bottlenecks” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Profile your code to identify performance bottlenecks” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Profile your code to identify performance bottlenecks”",
+        "Nomear o risco se “Profile your code to identify performance bottlenecks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Profile your code to identify performance bottlenecks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Profile your code to identify performance bottlenecks” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Profile your code to identify performance bottlenecks”?",
+        "options": [
+          "Marcar Done em “Profile your code to identify performance bottlenecks” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Profile your code to identify performance bottlenecks” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Profile your code to identify performance bottlenecks”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Profile your code to identify performance bottlenecks” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Profile your code to identify performance bottlenecks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Profile your code to identify performance bottlenecks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "L-_M_pfpjNqChlawdQyFw": {
+      "title": "Optimize algorithms and data structures used",
+      "kind": "checklist",
+      "summary": "“Optimize algorithms and data structures used” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Optimize algorithms and data structures used” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Optimize algorithms and data structures used”",
+        "Nomear o risco se “Optimize algorithms and data structures used” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Optimize algorithms and data structures used” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Optimize algorithms and data structures used” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Optimize algorithms and data structures used” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Optimize algorithms and data structures used”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Optimize algorithms and data structures used”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Optimize algorithms and data structures used” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Optimize algorithms and data structures used”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Optimize algorithms and data structures used”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uGB4sxzblsgc-uP6pvoW0": {
+      "title": "Identify and optimize critical paths or frequently accessed endpoints for overall system health.",
+      "kind": "checklist",
+      "summary": "“Identify and optimize critical paths or frequently accessed endpoints for overall system health.” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Identify and optimize critical paths or frequently accessed endpoints for overall system health.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Identify and optimize critical paths or frequently accessed endpoints for overall system health.”",
+        "Nomear o risco se “Identify and optimize critical paths or frequently accessed endpoints for overall system health.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Identify and optimize critical paths or frequently accessed endpoints for overall system health.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Identify and optimize critical paths or frequently accessed endpoints for overall system health.” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Identify and optimize critical paths or frequently accessed endpoints for overall system health.” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Identify and optimize critical paths or frequently accessed endpoints for overall system health.”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Identify and optimize critical paths or frequently accessed endpoints for overall system health.”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Identify and optimize critical paths or frequently accessed endpoints for overall system health.” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Identify and optimize critical paths or frequently accessed endpoints for overall system health.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Identify and optimize critical paths or frequently accessed endpoints for overall system health.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "74GQ3bCwJzxOzMjgcpKMZ": {
+      "title": "Consider using compiled languages like Go or Rust for performance-critical parts of your backend.",
+      "kind": "checklist",
+      "summary": "“Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.”",
+        "Nomear o risco se “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap backend-performance-best-practices, “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Consider using compiled languages like Go or Rust for performance-critical parts of your backend.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "xUkd2puPLlrjz4IKVUDSS": {
+      "title": "Look into different architectural styles (SOA, Micro services) and decompose services if required.",
+      "kind": "checklist",
+      "summary": "“Look into different architectural styles (SOA, Micro services) and decompose services if required.” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Look into different architectural styles (SOA, Micro services) and decompose services if required.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Look into different architectural styles (SOA, Micro services) and decompose services if required.”",
+        "Nomear o risco se “Look into different architectural styles (SOA, Micro services) and decompose services if required.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Look into different architectural styles (SOA, Micro services) and decompose services if required.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Look into different architectural styles (SOA, Micro services) and decompose services if required.” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Look into different architectural styles (SOA, Micro services) and decompose services if required.”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Look into different architectural styles (SOA, Micro services) and decompose services if required.” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Look into different architectural styles (SOA, Micro services) and decompose services if required.” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Look into different architectural styles (SOA, Micro services) and decompose services if required.”"
+        ],
+        "answer": 2,
+        "explain": "“Look into different architectural styles (SOA, Micro services) and decompose services if required.” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Look into different architectural styles (SOA, Micro services) and decompose services if required.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Look into different architectural styles (SOA, Micro services) and decompose services if required.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "_ceo4yRUXi1RdrXpLXT_H": {
+      "title": "Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues",
+      "kind": "checklist",
+      "summary": "“Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues”",
+        "Nomear o risco se “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues”?",
+        "options": [
+          "Marcar Done em “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Set appropriate connection timeouts and implement efficient retry mechanism to handle network issues”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kvL7deLtqoqycqU10S0xV": {
+      "title": "Batch similar requests together to minimize overhead and reduce the number of round trips.",
+      "kind": "checklist",
+      "summary": "“Batch similar requests together to minimize overhead and reduce the number of round trips.” (grupo: Code Optimization) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Batch similar requests together to minimize overhead and reduce the number of round trips.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Batch similar requests together to minimize overhead and reduce the number of round trips.”",
+        "Nomear o risco se “Batch similar requests together to minimize overhead and reduce the number of round trips.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Batch similar requests together to minimize overhead and reduce the number of round trips.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Batch similar requests together to minimize overhead and reduce the number of round trips.” no grupo “Code Optimization” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Batch similar requests together to minimize overhead and reduce the number of round trips.”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Batch similar requests together to minimize overhead and reduce the number of round trips.” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Batch similar requests together to minimize overhead and reduce the number of round trips.” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Batch similar requests together to minimize overhead and reduce the number of round trips.”"
+        ],
+        "answer": 2,
+        "explain": "“Batch similar requests together to minimize overhead and reduce the number of round trips.” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Batch similar requests together to minimize overhead and reduce the number of round trips.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Batch similar requests together to minimize overhead and reduce the number of round trips.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "f_PG0zOizhzjnf0LxwhRk": {
+      "title": "Monitoring and Logging",
+      "kind": "checklist-group",
+      "summary": "“Monitoring and Logging” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Monitoring and Logging” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Monitoring and Logging”",
+        "Nomear o risco se “Monitoring and Logging” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Monitoring and Logging” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Monitoring and Logging” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Monitoring and Logging” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Monitoring and Logging”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Monitoring and Logging”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap backend-performance-best-practices, “Monitoring and Logging” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Monitoring and Logging”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Monitoring and Logging”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "l77liqzk0p-HQ6Q8O051j": {
+      "title": "Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues",
+      "kind": "checklist",
+      "summary": "“Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” (grupo: Monitoring and Logging) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues”",
+        "Nomear o risco se “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” no grupo “Monitoring and Logging” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Implement comprehensive monitoring and logging to track performance metrics and troubleshoot issues”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ijhZfnwa8dP-XI7Tz-AF7": {
+      "title": "Use tools like Prometheus, Grafana, ELK stack.",
+      "kind": "checklist",
+      "summary": "“Use tools like Prometheus, Grafana, ELK stack.” (grupo: Monitoring and Logging) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use tools like Prometheus, Grafana, ELK stack.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use tools like Prometheus, Grafana, ELK stack.”",
+        "Nomear o risco se “Use tools like Prometheus, Grafana, ELK stack.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use tools like Prometheus, Grafana, ELK stack.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use tools like Prometheus, Grafana, ELK stack.” no grupo “Monitoring and Logging” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Use tools like Prometheus, Grafana, ELK stack.” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Use tools like Prometheus, Grafana, ELK stack.” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Use tools like Prometheus, Grafana, ELK stack.” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use tools like Prometheus, Grafana, ELK stack.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use tools like Prometheus, Grafana, ELK stack.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PT-WM1d2TpTvjxe97R0uA": {
+      "title": "Use asynchronous logging mechanisms to minimise the logging overhead.",
+      "kind": "checklist",
+      "summary": "“Use asynchronous logging mechanisms to minimise the logging overhead.” (grupo: Monitoring and Logging) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Use asynchronous logging mechanisms to minimise the logging overhead.” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Use asynchronous logging mechanisms to minimise the logging overhead.”",
+        "Nomear o risco se “Use asynchronous logging mechanisms to minimise the logging overhead.” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Use asynchronous logging mechanisms to minimise the logging overhead.” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Use asynchronous logging mechanisms to minimise the logging overhead.” no grupo “Monitoring and Logging” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Use asynchronous logging mechanisms to minimise the logging overhead.” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Use asynchronous logging mechanisms to minimise the logging overhead.”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Use asynchronous logging mechanisms to minimise the logging overhead.”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap backend-performance-best-practices, “Use asynchronous logging mechanisms to minimise the logging overhead.” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Use asynchronous logging mechanisms to minimise the logging overhead.”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Use asynchronous logging mechanisms to minimise the logging overhead.”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "T1utpBUbbzsaIliJn5OYg": {
+      "title": "Performance Testing",
+      "kind": "checklist-group",
+      "summary": "“Performance Testing” no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Performance Testing” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Performance Testing”",
+        "Nomear o risco se “Performance Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Performance Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Performance Testing” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Performance Testing”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Performance Testing”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Performance Testing” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Performance Testing” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Performance Testing” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Performance Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Performance Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PscZM6j7pTT4a1ruJ-zrw": {
+      "title": "Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time",
+      "kind": "checklist",
+      "summary": "“Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” (grupo: Performance Testing) no roadmap Backend Performance. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” em uma frase no contexto de Backend Performance",
+        "Dar um exemplo concreto do seu ciclo com “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time”",
+        "Nomear o risco se “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” no grupo “Performance Testing” (roadmap backend-performance-best-practices). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap backend-performance-best-practices, “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Conduct regular performance testing and benchmarking to identify performance regressions, track improvements, and fine-tune optimization efforts over time”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/backend-performance-best-practices",
+          "url": "https://roadmap.sh/backend-performance-best-practices"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=0%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T04:12:27.701398+00:00"
+}

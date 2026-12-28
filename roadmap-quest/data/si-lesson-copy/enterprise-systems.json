@@ -1,0 +1,446 @@
+{
+  "sectionId": "enterprise-systems",
+  "nodes": {
+    "enterprise-systems-enterprise-applications-enterprise-resource-planning": {
+      "summary": "ERP integra os processos principais da empresa em um sistema, muitas vezes em tempo quase real: compras, estoque, produção, financeiro e faturamento compartilham o mesmo lançamento. O valor está no processo único e no dado operacional comum, não em uma tela isolada de um departamento. Implantar ERP muda regra de negócio, cadastro e papel das áreas. Sem disciplina de processo, o pacote só digitaliza o retrabalho.",
+      "learn": [
+        "Seguir um pedido do lançamento comercial até estoque, custo e contas a receber no mesmo fluxo",
+        "Apontar qual módulo do ERP é dono de cada etapa do processo integrado",
+        "Detectar um cadastro paralelo que fura a integração do ERP"
+      ],
+      "example": "Na fábrica de móveis Cedro, o pedido 4481 da loja baixou três tampos no estoque, gerou a ordem de montagem e lançou o título a receber no financeiro no mesmo ato. No mês anterior, o comercial ainda fechava pedido em planilha e o almoxarifado descobria a falta de tampo só na expedição.",
+      "jobBridge": "Pegue um pedido real e acompanhe se estoque, produção e financeiro leem o mesmo lançamento ou se cada área redigita o número.",
+      "check": "O que o pedido 4481 da Cedro disparou no estoque e no financeiro sem um segundo lançamento?",
+      "quiz": {
+        "prompt": "Na Cedro, o pedido 4481 baixou estoque, gerou montagem e abriu o título a receber no mesmo ato. Qual sistema está no centro desse fluxo?",
+        "correct": "ERP: integra processos operacionais e financeiros em um lançamento comum",
+        "wrong": [
+          "CRM: registra a conversa com o cliente, sem baixar tampo nem abrir título",
+          "CMS: publica a foto do móvel no site, sem mover estoque nem financeiro",
+          "HRMS: atualiza o cargo do montador, sem tratar pedido nem recebível"
+        ],
+        "explain": "ERP amarra processo interno de ponta a ponta. CRM cuida do relacionamento comercial. CMS publica conteúdo. HR cuida do ciclo da pessoa. Cada um tem fronteira própria."
+      }
+    },
+    "enterprise-systems-enterprise-applications-customer-relationship-management": {
+      "summary": "CRM organiza o relacionamento com o cliente: contato, oportunidade, histórico de atendimento e pós-venda. O objetivo é melhorar a interação ao longo do tempo, com visão única da conta. CRM não substitui o ERP no estoque e no financeiro. Ele alimenta a conversa comercial com contexto que o pedido sozinho não conta.",
+      "learn": [
+        "Reconstruir o histórico de um cliente antes de uma nova oferta",
+        "Separar o que o CRM registra (interação e oportunidade) do que o ERP executa (pedido e fatura)",
+        "Apontar um atendimento que falhou por falta de contexto da conta"
+      ],
+      "example": "A vendedora da clínica de estética Lume abriu a ficha da cliente Ana antes de oferecer o pacote anual. O CRM mostrou três reclamações de atraso no retorno de mensagem e um orçamento parado há 40 dias. Ela ligou para resolver o atraso e só depois falou de pacote. No mês anterior, outra vendedora tinha oferecido upgrade no mesmo dia em que Ana reclamou na recepção.",
+      "jobBridge": "Antes do próximo contato comercial, leia no CRM as últimas interações e uma pendência aberta daquela conta.",
+      "check": "O que a ficha da Ana no CRM mudou na ordem da conversa da vendedora?",
+      "quiz": {
+        "prompt": "A vendedora da Lume viu reclamações e orçamento parado de Ana antes de oferecer o pacote. Qual sistema sustentou essa decisão?",
+        "correct": "CRM: histórico de interação e oportunidade para conduzir o relacionamento",
+        "wrong": [
+          "ERP: baixa de estoque de creme e lançamento do título a receber",
+          "SCM: rastreio do lote do fornecedor até o consultório",
+          "CMS: fluxo de aprovação do texto da página de preços"
+        ],
+        "explain": "CRM guarda a relação com o cliente. Estoque e título pertencem ao ERP. Lote ao SCM. Publicação de página ao CMS."
+      }
+    },
+    "enterprise-systems-enterprise-applications-supply-chain-management": {
+      "summary": "SCM coordena o fluxo de materiais, informação e entrega entre fornecedor, operação e cliente, cobrindo suprimento, produção, estoque em trânsito e distribuição. O ERP registra o saldo interno, enquanto o SCM olha a cadeia além da porta da fábrica: prazo do fornecedor, ruptura e nível de serviço logístico. Sem visibilidade da cadeia, o pedido interno nasce já atrasado.",
+      "learn": [
+        "Rastrear um item do pedido ao fornecedor até a chegada na operação",
+        "Identificar o elo da cadeia que atrasou o pedido do cliente",
+        "Distinguir saldo interno no ERP de visibilidade de prazo e trânsito no SCM"
+      ],
+      "example": "A montadora de bicicletas Giro viu o fornecedor de câmbio atrasar 12 dias. O SCM recalculou o plano da semana, segurou a montagem dos modelos que dependiam da peça e avisou as lojas com nova data. O estoque interno ainda mostrava quadro e roda. O que faltava estava no caminho, fora do almoxarifado.",
+      "jobBridge": "Para um item crítico, pergunte onde ele está na cadeia hoje: fornecedor, trânsito, estoque ou cliente.",
+      "check": "Por que o saldo de quadro e roda da Giro não bastou para manter a data prometida às lojas?",
+      "quiz": {
+        "prompt": "O câmbio da Giro atrasou 12 dias no fornecedor e o plano da semana foi refeito. Qual sistema trata esse elo fora da fábrica?",
+        "correct": "SCM: visibilidade e coordenação de suprimento, trânsito e nível de serviço da cadeia",
+        "wrong": [
+          "CRM: histórico de reclamação da loja, sem data do fornecedor",
+          "CMS: publicação do catálogo de cores no site",
+          "HRMS: escala de férias do comprador"
+        ],
+        "explain": "SCM cuida do fluxo entre elos da cadeia. CRM, CMS e HR resolvem relação comercial, conteúdo e pessoas, não o atraso do fornecedor."
+      }
+    },
+    "enterprise-systems-enterprise-applications-human-resource-systems": {
+      "summary": "Sistema de RH (HRMS, HRIS ou HCM) concentra o ciclo da pessoa na organização: admissão, cargo, remuneração, ponto, benefício e desligamento. O cadastro do colaborador alimenta folha, acesso e organograma. Dado de RH é sensível e precisa de recorte por papel. Planilha paralela de salário ou de férias quebra o registro oficial e o rastro.",
+      "learn": [
+        "Seguir uma mudança de cargo até salário, benefício e acesso",
+        "Apontar o cadastro oficial da pessoa e recusar lista paralela de folha",
+        "Distinguir dado de colaborador no HRMS de dado de cliente no CRM"
+      ],
+      "example": "Na rede de farmácias Ipê, a promoção da farmacêutica Lia mudou o cargo, a faixa salarial e o direito ao adicional noturno no mesmo fluxo do HRMS. O ponto passou a aceitar o novo turno na segunda. No trimestre anterior, a promoção tinha ficado só no e-mail do gerente, e a folha pagou a faixa antiga por dois meses.",
+      "jobBridge": "Na próxima admissão, promoção ou saída, confirme se cargo, folha e acesso leem o mesmo evento no sistema de RH.",
+      "check": "O que o fluxo de promoção da Lia atualizou além do nome do cargo?",
+      "quiz": {
+        "prompt": "A promoção da Lia no Ipê atualizou cargo, faixa e adicional no mesmo fluxo, e o ponto aceitou o novo turno. Qual sistema é o dono desse ciclo?",
+        "correct": "Sistema de RH: cadastro e eventos da vida funcional do colaborador",
+        "wrong": [
+          "CRM: ficha da cliente que comprou o genérico naquela farmácia",
+          "CMS: aprovação do comunicado interno no portal",
+          "SCM: pedido de reposição de dipirona ao distribuidor"
+        ],
+        "explain": "HRMS trata a pessoa como colaboradora. Cliente, conteúdo e reposição de estoque pertencem a outros sistemas empresariais."
+      }
+    },
+    "enterprise-systems-enterprise-applications-content-management-systems": {
+      "summary": "CMS cria, revisa, publica e retira conteúdo digital com fluxo e versão. No ambiente corporativo, cobre página, política, comunicado e ativo de mídia. O valor está no ciclo editorial: quem rascunha, quem aprova, o que está no ar e o que foi retirado. CMS não é o sistema de pedido nem o cadastro de cliente.",
+      "learn": [
+        "Descrever o fluxo de rascunho, aprovação e publicação de uma página",
+        "Localizar a versão vigente de um conteúdo e a data em que entrou no ar",
+        "Recusar publicação direta por arquivo solto quando o CMS já tem o fluxo"
+      ],
+      "example": "O marketing da universidade Horizonte rascunhou a página do edital de bolsas no CMS. O jurídico pediu ajuste na cláusula de renda. Só depois da aprovação a página foi ao ar, com versão 3 e data visível. No edital anterior, um PDF antigo continuou no site porque alguém subiu o arquivo direto no servidor, fora do fluxo.",
+      "jobBridge": "Antes de publicar um texto oficial, confira se ele passou pelo fluxo do CMS e se a versão anterior saiu do ar.",
+      "check": "Por que o edital anterior da Horizonte ainda mostrava o PDF velho, mesmo com texto novo pronto?",
+      "quiz": {
+        "prompt": "A página do edital da Horizonte só foi ao ar depois do ajuste jurídico e da aprovação no CMS. Qual papel o CMS cumpriu?",
+        "correct": "Gerir o ciclo do conteúdo: rascunho, revisão, versão e publicação",
+        "wrong": [
+          "Baixar a mensalidade do aluno no financeiro",
+          "Registrar a oportunidade de matrícula no funil comercial",
+          "Calcular a rota do ônibus fretado até o campus"
+        ],
+        "explain": "CMS cuida de conteúdo publicado e do fluxo editorial. Mensalidade, funil e rota pertencem a outros sistemas."
+      }
+    },
+    "enterprise-systems-enterprise-applications-collaboration-platforms": {
+      "summary": "Plataforma de colaboração reúne pessoas em torno de uma tarefa comum: conversa, documento compartilhado, reunião e quadro de trabalho. O ganho aparece quando a versão vigente fica no espaço do time, com comentário e dono. Anexo por e-mail espalha cópias e perde decisão. Colaboração não substitui o sistema transacional que registra o pedido ou a folha.",
+      "learn": [
+        "Localizar a versão vigente de um documento de trabalho no espaço do time",
+        "Registrar uma decisão no mesmo lugar em que o grupo discute a tarefa",
+        "Distinguir espaço de colaboração de sistema que grava a transação oficial"
+      ],
+      "example": "A implantação do WMS na distribuidora Norte usava um espaço único para a ata, o quadro de pendências e o arquivo do layout da doca. O consultor comentou a mudança da rampa no próprio documento, e o time da operação viu a decisão no mesmo dia. Na implantação anterior, três versões da ata circulavam por e-mail e a rampa foi montada no desenho velho.",
+      "jobBridge": "Leve a próxima decisão de projeto para o espaço compartilhado do time e feche o hábito de decidir só no anexo do e-mail.",
+      "check": "O que o espaço único da Norte evitou na montagem da rampa?",
+      "quiz": {
+        "prompt": "O time da Norte comentou a mudança da rampa no documento compartilhado e abandonou as atas por e-mail. Qual tipo de sistema sustentou isso?",
+        "correct": "Plataforma de colaboração: trabalho conjunto sobre a mesma versão e a mesma decisão",
+        "wrong": [
+          "ERP: lançamento da nota de compra da rampa no estoque",
+          "HRMS: registro da promoção do encarregado da doca",
+          "CMS: publicação do edital de licitação no site da distribuidora"
+        ],
+        "explain": "Colaboração organiza o trabalho conjunto e a versão vigente. Compra, promoção e edital público pertencem a outros sistemas."
+      }
+    },
+    "enterprise-systems-enterprise-applications-service-management-systems": {
+      "summary": "Sistema de gestão de serviços de TI (ITSM) desenha, entrega, opera e controla os serviços oferecidos a usuários. Cobre chamado, incidente, requisição, mudança e nível de serviço. O foco é o serviço combinado, não só o equipamento. Sem catálogo e SLA, cada pedido vira favor pessoal e a prioridade some.",
+      "learn": [
+        "Classificar um pedido como incidente, requisição ou mudança",
+        "Ler o SLA e o dono do serviço no catálogo",
+        "Exigir registro da mudança antes de alterar um serviço em produção"
+      ],
+      "example": "Na rede de laboratórios Prisma, a impressora de etiquetas da coleta parou às 7h. O chamado abriu incidente com SLA de 2 horas e fila da unidade. No mesmo dia, a troca da regra de firewall do portal de resultados entrou como mudança, com janela aprovada e plano de volta. Sem o ITSM, as duas demandas teriam ido para o mesmo grupo de mensagens, sem prazo nem dono.",
+      "jobBridge": "No próximo pedido a TI, classifique se é incidente, requisição ou mudança e anote o serviço e o prazo esperados.",
+      "check": "Por que a Prisma tratou a impressora e o firewall em fluxos diferentes do ITSM?",
+      "quiz": {
+        "prompt": "A Prisma abriu incidente com SLA para a impressora e mudança com janela para o firewall. Qual sistema organiza esses fluxos?",
+        "correct": "ITSM: catálogo, incidente, mudança e nível de serviço de TI",
+        "wrong": [
+          "CRM: histórico de satisfação do paciente no pós-exame",
+          "SCM: reposição de tubo de coleta junto ao fornecedor",
+          "CMS: publicação da tabela de preços no site do laboratório"
+        ],
+        "explain": "ITSM opera o serviço de TI com tipo de demanda, prazo e controle de mudança. Paciente, fornecedor e página de preço são outros domínios."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-business-architecture": {
+      "summary": "Arquitetura de negócio descreve a organização de ponta a ponta: capacidades, entrega de valor, informação e estrutura, e como isso se relaciona. Ela responde o que a empresa faz e como o valor atravessa as áreas, antes de falar de servidor ou de tela. Sem essa vista, cada projeto otimiza um departamento e quebra o fluxo do cliente.",
+      "learn": [
+        "Desenhar um fluxo de valor ponta a ponta com as áreas que participam",
+        "Nomear as capacidades de negócio envolvidas, sem começar pelo software",
+        "Mostrar onde a estrutura organizacional corta um fluxo que o cliente vê como único"
+      ],
+      "example": "A seguradora Porto Claro mapeou o fluxo abrir sinistro. O cliente via um único pedido. Por dentro, o aviso passava por central, regulação, oficina credenciada e pagamento. A arquitetura de negócio mostrou que a capacidade autorizar reparo estava partida entre duas diretorias, e o prazo estourava na troca de mãos. Ainda não se discutia qual sistema comprar.",
+      "jobBridge": "Desenhe em uma página o fluxo de valor de um pedido do cliente e marque as áreas e capacidades que ele atravessa.",
+      "check": "O que a vista de negócio da Porto Claro revelou sobre o prazo do sinistro?",
+      "quiz": {
+        "prompt": "A Porto Claro mapeou o sinistro como um fluxo de valor entre central, regulação, oficina e pagamento, antes de escolher software. Qual domínio de arquitetura é esse?",
+        "correct": "Arquitetura de negócio: capacidades, valor ponta a ponta e estrutura organizacional",
+        "wrong": [
+          "Arquitetura de tecnologia: escolha de cluster, rede e região de hospedagem",
+          "Arquitetura de aplicação: catálogo de telas e donos de cada sistema",
+          "Arquitetura de dados: modelo canônico de apólice e sinistro"
+        ],
+        "explain": "Arquitetura de negócio descreve o que a organização faz e como entrega valor. Tecnologia, aplicação e dados vêm em outras vistas."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-data-architecture": {
+      "summary": "Arquitetura de dados define modelos, políticas, regras e padrões sobre o que se coleta e como o dado é armazenado, integrado e usado. Ela nomeia entidades canônicas, donos e qualidade esperada. Sem essa vista, cada sistema inventa o próprio cliente, produto ou endereço. O foco é o dado como ativo da organização, não o servidor que o hospeda.",
+      "learn": [
+        "Nomear a entidade canônica e o identificador oficial de um cadastro",
+        "Apontar onde um sistema guarda uma cópia divergente do mesmo dado",
+        "Definir dono e regra de qualidade para um atributo crítico"
+      ],
+      "example": "No varejo Bandeira, cliente existia com três códigos: um no e-commerce, outro no crediário e outro no programa de pontos. A arquitetura de dados definiu um identificador único, o significado de cliente ativo e a regra de CPF válido. Os sistemas continuaram separados. O modelo é que passou a ser comum.",
+      "jobBridge": "Escolha um cadastro crítico e escreva o identificador oficial, o dono e um sistema que ainda usa código paralelo.",
+      "check": "O que a Bandeira padronizou no dado de cliente, mesmo com sistemas ainda separados?",
+      "quiz": {
+        "prompt": "A Bandeira definiu identificador único, significado de cliente ativo e regra de CPF, com loja, crediário e pontos ainda em sistemas distintos. Qual domínio é esse?",
+        "correct": "Arquitetura de dados: modelo, regra e padrão de como o dado é definido e usado",
+        "wrong": [
+          "Arquitetura de tecnologia: marca do storage e topologia da rede",
+          "Arquitetura de negócio: organograma da diretoria comercial",
+          "Arquitetura de aplicação: lista de telas do e-commerce"
+        ],
+        "explain": "Arquitetura de dados trata modelo, política e qualidade do dado. Infraestrutura, organograma e telas pertencem a outras vistas."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-application-architecture": {
+      "summary": "Arquitetura de aplicação descreve o conjunto de sistemas, as responsabilidades de cada um e as relações entre eles. O catálogo diz quem é dono do portal, do ERP, do app de campo e o que cada aplicação pode fazer. Sem essa vista, nasce sistema sombra para tapar buraco. A pergunta é quais aplicações existem e como se encaixam, não em qual máquina rodam.",
+      "learn": [
+        "Listar as aplicações que sustentam um processo e a responsabilidade de cada uma",
+        "Apontar sobreposição em que duas aplicações gravam o mesmo fato de negócio",
+        "Nomear o dono de uma aplicação e a fronteira com a vizinha"
+      ],
+      "example": "A cooperativa de crédito União catalogou as aplicações do crédito. O app de campo captura a proposta. O motor de crédito calcula o score. O core lança o contrato. Uma planilha da agência ainda gravava aprovação informal. A arquitetura de aplicação marcou a planilha como sistema sombra e devolveu a aprovação ao motor e ao core.",
+      "jobBridge": "Monte o catálogo mínimo de um processo: aplicação, dono, o que ela registra e com quem ela troca informação.",
+      "check": "Por que a planilha da agência da União foi tratada como problema de arquitetura de aplicação?",
+      "quiz": {
+        "prompt": "A União mapeou app de campo, motor de crédito e core, e classificou a planilha de aprovação como sombra. Qual domínio de arquitetura está em uso?",
+        "correct": "Arquitetura de aplicação: responsabilidades, fronteiras e encaixe dos sistemas",
+        "wrong": [
+          "Arquitetura de tecnologia: versão do sistema operacional do servidor",
+          "Arquitetura de dados: dicionário do atributo renda",
+          "Arquitetura de negócio: capacidade conceder crédito no mapa de valor"
+        ],
+        "explain": "Arquitetura de aplicação olha o portfólio de sistemas e o que cada um faz. Servidor, dicionário de dado e capacidade de negócio são outras vistas."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-technology-architecture": {
+      "summary": "Arquitetura de tecnologia descreve a infraestrutura que sustenta aplicações e dados: processamento, rede, armazenamento, ambiente e padrões de plataforma. Ela define o que é permitido implantar, em qual região e com qual requisito de disponibilidade técnica. Não descreve o fluxo de valor do cliente nem o modelo canônico do cadastro. Sem padrão de plataforma, cada projeto traz uma pilha nova e o custo de operação explode.",
+      "learn": [
+        "Nomear o padrão de plataforma exigido para uma aplicação nova",
+        "Distinguir decisão de infraestrutura de decisão de processo ou de modelo de dado",
+        "Apontar uma pilha fora do padrão e o custo operacional que ela gera"
+      ],
+      "example": "A indústria Atlas recusou um servidor isolado no chão de fábrica para o novo MES. A arquitetura de tecnologia já exigia carga em container no cluster corporativo, rede segmentada da operação e réplica na região secundária. O fornecedor queria uma máquina Windows sem dono na sala do supervisor. O padrão de plataforma manteve o MES no ambiente operado pela TI.",
+      "jobBridge": "Antes de aceitar um software novo, confira se ele cabe no padrão de hospedagem, rede e região já definido pela TI.",
+      "check": "Qual decisão da Atlas foi de tecnologia, e não de processo de negócio nem de modelo de dado?",
+      "quiz": {
+        "prompt": "A Atlas exigiu container no cluster corporativo, rede segmentada e réplica na região secundária para o MES. Qual domínio decidiu isso?",
+        "correct": "Arquitetura de tecnologia: plataforma, infraestrutura e padrão de hospedagem",
+        "wrong": [
+          "Arquitetura de negócio: capacidade planejar produção no fluxo de valor",
+          "Arquitetura de dados: modelo canônico de ordem de produção",
+          "Arquitetura de aplicação: fronteira entre MES e ERP"
+        ],
+        "explain": "Tecnologia define onde e como a carga roda. Capacidade, modelo de dado e fronteira de aplicação respondem outras perguntas."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-architecture-principles": {
+      "summary": "Princípio de arquitetura é uma regra estável que orienta decisão: comprar antes de construir, dado tem dono, reusar serviço oficial, interface antes de integração ponto a ponto. Princípio não é slogan de parede. Ele precisa de implicação prática e de um caso em que uma solução foi recusada. Sem princípio escrito, cada projeto negocia a exceção do zero.",
+      "learn": [
+        "Escrever um princípio com a implicação no dia a dia do projeto",
+        "Usar o princípio para aceitar ou recusar uma proposta de solução",
+        "Distinguir princípio de padrão técnico pontual ou de preferência de fornecedor"
+      ],
+      "example": "A holding Serra Azul adotou o princípio reusar o serviço oficial de identidade. A área de facilities quis um login próprio no app de reserva de sala, com senha local. O comitê recusou a senha paralela e exigiu a identidade corporativa. O princípio venceu a pressa do piloto, porque a implicação já estava escrita: nenhum sistema novo cria base de senha própria.",
+      "jobBridge": "Pegue um princípio da empresa e teste uma demanda recente: a solução respeita a implicação ou pede exceção?",
+      "check": "Qual implicação do princípio de identidade fez a Serra Azul recusar o login próprio das salas?",
+      "quiz": {
+        "prompt": "A Serra Azul recusou senha local no app de salas porque o princípio manda reusar a identidade oficial. O que um princípio de arquitetura precisa ter?",
+        "correct": "Regra estável com implicação prática, capaz de aceitar ou recusar uma solução",
+        "wrong": [
+          "Uma lista de marcas de servidor aprovadas naquele trimestre",
+          "O organograma atualizado da diretoria de facilities",
+          "O dicionário de dados da entidade sala"
+        ],
+        "explain": "Princípio orienta decisão com regra duradoura. Padrão de marca, organograma e dicionário são artefatos de outras vistas e mudam em outro ritmo."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-capability-mapping": {
+      "summary": "Mapa de capacidades descreve o que a organização precisa saber fazer para entregar valor, de forma estável, independente de organograma e de sistema. Capacidade de negócio não é cargo nem software. O mapa permite ver lacuna, sobreposição e maturidade: o que está fraco, o que está duplicado e o que um projeto deveria fortalecer. Nesta trilha, o recorte é capacidade empresarial, não gestão de capacidade de defesa.",
+      "learn": [
+        "Nomear capacidades de negócio em verbo mais objeto, sem citar sistema",
+        "Marcar no mapa uma capacidade fraca e o processo que ela afeta",
+        "Separar capacidade de departamento, cargo e aplicação"
+      ],
+      "example": "A rede de clínicas Vida Plena montou o mapa com capacidades como agendar consulta, faturar convênio e rastrear lote de medicamento. Rastrear lote apareceu em vermelho: ninguém era dono de ponta a ponta e o recall dependia de ligação para a farmácia. O mapa não listou o nome do ERP. Listou o que a clínica precisa conseguir fazer.",
+      "jobBridge": "Escreva cinco capacidades do seu processo em verbo mais objeto e marque a mais fraca hoje.",
+      "check": "Por que rastrear lote na Vida Plena é capacidade de negócio, e não o nome de um sistema?",
+      "quiz": {
+        "prompt": "A Vida Plena marcou rastrear lote em vermelho no mapa, sem citar o ERP. O que o mapa de capacidades registra?",
+        "correct": "O que a organização precisa saber fazer para entregar valor, com lacuna e maturidade",
+        "wrong": [
+          "A lista de servidores e versões de banco da clínica",
+          "O ranking de vulnerabilidades do portal do paciente",
+          "O plano de capacidade de defesa de uma força militar"
+        ],
+        "explain": "Capability mapping nesta trilha é mapa de capacidades de negócio. Infraestrutura, vulnerabilidade e capacidade militar são outros assuntos."
+      }
+    },
+    "enterprise-systems-enterprise-architecture-architecture-governance": {
+      "summary": "Governança de arquitetura define princípios, padrões, papéis e um fórum que revisa soluções antes que o desvio vire paisagem. O comitê não desenha cada tela. Ele impede proliferação de sistema sombra, pilha fora do padrão e exceção sem prazo. Sem governança, cada projeto otimiza o próprio prazo e a empresa paga a integração depois.",
+      "learn": [
+        "Descrever o que o fórum de arquitetura revisa e o que ele não faz",
+        "Registrar uma exceção com prazo, dono e condição de saída",
+        "Recusar uma solução que fura princípio ou padrão sem passar pelo fórum"
+      ],
+      "example": "A área comercial da indústria Leme quis um aplicativo paralelo de pedidos, com cadastro próprio de cliente, para a feira do mês. O comitê de arquitetura recusou o cadastro sombra, liberou só uma tela temporária sobre o cadastro oficial e marcou revisão em 60 dias. Sem o fórum, a feira teria deixado um segundo cliente permanente na empresa.",
+      "jobBridge": "Antes de iniciar um atalho de sistema, verifique se a demanda precisa passar pelo fórum de arquitetura e quem registra a exceção.",
+      "check": "O que o comitê da Leme impediu ao recusar o cadastro paralelo da feira?",
+      "quiz": {
+        "prompt": "O comercial da Leme pediu app de feira com cadastro próprio de cliente. O comitê recusou o cadastro sombra e deu prazo à exceção. Qual prática é essa?",
+        "correct": "Governança de arquitetura: fórum, padrão e controle de exceção para evitar proliferação",
+        "wrong": [
+          "Gestão de consentimento: pedir opt-in de marketing na feira",
+          "Retenção de registros: definir prazo de guarda do pedido",
+          "Mapa de capacidades: listar o que a indústria sabe fazer"
+        ],
+        "explain": "Governança de arquitetura revisa aderência a princípio e padrão. Consentimento, retenção e mapa de capacidade não substituem o fórum que barra sistema sombra."
+      }
+    },
+    "enterprise-systems-enterprise-integration-system-interoperability": {
+      "summary": "Interoperabilidade é a capacidade de sistemas distintos trocarem informação e usarem o que foi trocado, com significado preservado. Não basta o arquivo chegar. O receptor precisa interpretar código, unidade e identificador do mesmo jeito. Padrão de mensagem e contrato semântico evitam retrabalho humano depois da integração técnica.",
+      "learn": [
+        "Verificar se o receptor interpreta o mesmo significado que o emissor enviou",
+        "Apontar um código, unidade ou identificador que impede o uso automático do dado",
+        "Distinguir conexão técnica de interoperabilidade semântica"
+      ],
+      "example": "O laboratório Diagnos enviava o resultado de glicemia ao hospital Santa Luzia em arquivo. O número chegava. O hospital lia a unidade em mg/dL e o laboratório exportava mmol/L. A interoperabilidade só existiu quando os dois lados adotaram o mesmo código de exame, a mesma unidade e o identificador do paciente. Antes disso, a enfermagem redigitava e convertia na calculadora.",
+      "jobBridge": "Em uma troca entre sistemas, confira unidade, código e identificador, não só se o arquivo chegou.",
+      "check": "Por que o arquivo de glicemia da Diagnos ainda não era interoperável quando o número já chegava ao hospital?",
+      "quiz": {
+        "prompt": "O resultado da Diagnos chegava ao Santa Luzia, mas a unidade e o código do exame divergiam e a enfermagem convertia na mão. O que faltava?",
+        "correct": "Interoperabilidade: o receptor precisa usar o dado com o mesmo significado do emissor",
+        "wrong": [
+          "Apenas mais banda de rede, porque conexão física basta",
+          "Um CMS novo no hospital para publicar o laudo no site",
+          "Um CRM para registrar a reclamação do paciente sobre a glicemia"
+        ],
+        "explain": "Interoperabilidade inclui sintaxe e semântica. Arquivo entregue com unidade diferente ainda exige tradução humana. CMS e CRM não resolvem o significado do exame."
+      }
+    },
+    "enterprise-systems-enterprise-integration-shared-data-services": {
+      "summary": "Serviço compartilhado de dados oferece um ponto corporativo para consultar e manter dado mestre: cliente, produto, endereço, colaborador. Os sistemas consumidores leem o serviço em vez de guardar cópia dona. O objetivo é um registro oficial reutilizável, com regra de qualidade e dono. Não se trata de marketing genérico de dado como serviço na nuvem.",
+      "learn": [
+        "Identificar o dado mestre que vários sistemas precisam ler da mesma fonte",
+        "Descrever o contrato do serviço: o que devolve, quem pode alterar e qual regra valida",
+        "Recusar cadastro local que passa a competir com o serviço oficial"
+      ],
+      "example": "A transportadora Eixo criou o serviço corporativo de endereço. CRM, faturamento e roteirizador passaram a consultar o mesmo CEP validado e o mesmo código de município. Antes, cada sistema tinha uma grafia de bairro e a nota fiscal saía com endereço que o caminhão não achava. O time de cadastro alterava o endereço uma vez, no serviço, e os três consumidores liam a versão nova.",
+      "jobBridge": "Escolha um dado mestre usado por mais de um sistema e pergunte qual serviço oficial deveria ser a fonte da consulta.",
+      "check": "O que o serviço de endereço da Eixo passou a garantir para CRM, faturamento e roteirizador?",
+      "quiz": {
+        "prompt": "CRM, faturamento e roteirizador da Eixo passaram a ler o mesmo endereço validado em um serviço corporativo. O que isso caracteriza?",
+        "correct": "Serviço compartilhado de dado mestre: uma fonte oficial reutilizada pelos consumidores",
+        "wrong": [
+          "Campanha de DaaS genérico, sem dono nem regra de cadastro",
+          "Publicação do catálogo de rotas no CMS institucional",
+          "Abertura de chamado no ITSM para corrigir o CEP na nota"
+        ],
+        "explain": "Serviço compartilhado de dados mantém o mestre corporativo. Marketing de DaaS, CMS e chamado pontual não criam a fonte oficial reutilizável."
+      }
+    },
+    "enterprise-systems-enterprise-integration-enterprise-service-bus": {
+      "summary": "Barramento de serviços empresariais (ESB) faz a mediação entre aplicações em uma arquitetura orientada a serviços. Em vez de cada sistema falar com todos os outros, a mensagem entra no barramento, que roteia, transforma e entrega. O ESB reduz o emaranhado ponto a ponto. Ele não é o dono do dado mestre nem o portal de APIs para parceiro externo.",
+      "learn": [
+        "Desenhar um fluxo em que a mensagem passa pelo barramento em vez de ligação direta",
+        "Apontar transformação ou roteamento que o ESB faz entre formatos diferentes",
+        "Distinguir mediação interna no ESB de API publicada para consumidor externo"
+      ],
+      "example": "Na indústria de laticínios Campo Belo, o pedido do representante entra no ESB. O barramento converte o formato do coletor, consulta o crédito no core e entrega a ordem ao sistema da fábrica. Quando a fábrica trocou o layout da ordem, só o adaptador do ESB mudou. Os coletores dos representantes continuaram iguais.",
+      "jobBridge": "Desenhe três sistemas que hoje se ligam aos pares e marque onde um barramento poderia mediar a mensagem.",
+      "check": "O que mudou na Campo Belo quando a fábrica trocou o layout da ordem?",
+      "quiz": {
+        "prompt": "O pedido da Campo Belo entra no barramento, é convertido e segue ao core e à fábrica. Qual papel o ESB cumpre?",
+        "correct": "Mediar, transformar e rotear mensagens entre aplicações internas",
+        "wrong": [
+          "Ser o cadastro mestre oficial de cliente e produto",
+          "Publicar API com cota e chave para o supermercado parceiro",
+          "Substituir o ERP no lançamento financeiro do pedido"
+        ],
+        "explain": "ESB media a conversa entre sistemas. Dado mestre, API de parceiro e lançamento financeiro têm outros donos."
+      }
+    },
+    "enterprise-systems-enterprise-integration-api-management": {
+      "summary": "Gestão de API cobre criar, publicar, proteger e acompanhar interfaces de programação, com portal, chave, cota, contrato, versão e métrica de uso. API sem gestão vira porta aberta ou integração esquecida. O consumidor precisa saber o contrato e o limite, e o provedor precisa saber quem chama e com qual volume.",
+      "learn": [
+        "Ler o contrato de uma API: recurso, versão, autenticação e cota",
+        "Apontar um consumidor sem chave ou acima do limite combinado",
+        "Tratar mudança de versão como evento com prazo para o assinante"
+      ],
+      "example": "O marketplace da Livraria Norte publicou a API de estoque para três sebos parceiros. Cada um recebeu chave, cota de 1.000 consultas por hora e o contrato da versão 2. Quando um sebo passou a disparar 8.000 chamadas, o gateway recusou o excesso e o portal mostrou o pico. A versão 1 ficou com data de desligamento avisada com 90 dias.",
+      "jobBridge": "Para uma API em uso, confirme chave, cota, versão vigente e o dono que avisa mudança de contrato.",
+      "check": "O que a gestão de API da Livraria Norte fez quando o sebo estourou a cota?",
+      "quiz": {
+        "prompt": "A Livraria Norte deu chave, cota e contrato da versão 2 aos sebos, e o gateway recusou o excesso de chamadas. Qual disciplina é essa?",
+        "correct": "Gestão de API: publicar, controlar acesso, limitar uso e acompanhar o consumidor",
+        "wrong": [
+          "Mapa de capacidades: descrever o que a livraria sabe fazer",
+          "Retenção de registros: definir prazo de guarda da nota fiscal",
+          "Continuidade de negócio: operar a loja física se o shopping fechar"
+        ],
+        "explain": "Gestão de API governa a interface publicada. Capacidade, retenção e continuidade respondem outras perguntas de gestão."
+      }
+    },
+    "enterprise-systems-enterprise-integration-identity-federation": {
+      "summary": "Federação de identidade liga a identidade de uma pessoa entre sistemas de gestão distintos, em geral entre organizações ou entre a empresa e um SaaS. O usuário autentica no provedor de origem e o serviço confia nessa prova, sem criar outra senha. Federação reduz conta local e facilita o desligamento. Ela depende de confiança, atributo combinado e protocolo de asserção.",
+      "learn": [
+        "Explicar quem autentica e quem confia na asserção em um acesso federado",
+        "Listar os atributos mínimos que o serviço destino precisa receber",
+        "Mostrar o ganho no desligamento quando não existe senha local no SaaS"
+      ],
+      "example": "A consultoria Vértice contratou o SaaS de viagens. O colaborador entra com a identidade corporativa. O SaaS recebe nome, e-mail e centro de custo e dispensa senha própria. Quando a analista Paula saiu, o desligamento no diretório cortou o acesso às viagens no mesmo dia. No fornecedor anterior, a conta local da Paula ficou ativa por três semanas.",
+      "jobBridge": "Em um SaaS novo, pergunte se o login será federado na identidade corporativa ou se nascerá outra senha local.",
+      "check": "Por que o desligamento da Paula cortou o SaaS de viagens no mesmo dia?",
+      "quiz": {
+        "prompt": "Paula entra no SaaS de viagens com a identidade da Vértice, e o desligamento no diretório encerra o acesso. Qual mecanismo é esse?",
+        "correct": "Federação de identidade: o serviço confia na autenticação do provedor de origem",
+        "wrong": [
+          "Serviço compartilhado de endereço mestre entre CRM e faturamento",
+          "Barramento que converte o layout do pedido interno",
+          "CMS que publica a política de viagens no portal"
+        ],
+        "explain": "Federação liga identidades entre domínios de gestão. Dado mestre, ESB e CMS resolvem outros problemas de integração e conteúdo."
+      }
+    },
+    "enterprise-systems-enterprise-integration-legacy-integration": {
+      "summary": "Sistema legado continua em uso apesar de tecnologia ou desenho antigos. Muitas vezes ele ainda calcula regra crítica e não pode ser desligado no curto prazo. Integração com legado expõe o resultado por adaptador, arquivo controlado ou serviço, sem reescrever o núcleo de imediato. O risco está em copiar a regra para fora e criar duas verdades.",
+      "learn": [
+        "Identificar a regra que ainda só o legado calcula",
+        "Propor uma integração que leia o resultado oficial sem duplicar o cálculo",
+        "Registrar a restrição do legado: interface pobre, lote noturno ou formato antigo"
+      ],
+      "example": "A folha da prefeitura de Vale Fundo ainda roda em COBOL no mainframe e fecha o líquido no dia 20. O portal do servidor precisa mostrar o contracheque no dia 21. A integração lê o arquivo oficial gerado pela folha e publica no portal. Ninguém recalculou INSS no portal. O legado continua dono do cálculo. O portal só apresenta.",
+      "jobBridge": "Diante de um sistema antigo ainda crítico, escreva o que ele ainda é dono de calcular e como o sistema novo só consome o resultado.",
+      "check": "Por que o portal de Vale Fundo não recalcula o líquido da folha?",
+      "quiz": {
+        "prompt": "A folha em COBOL de Vale Fundo fecha o líquido e o portal só publica o arquivo oficial no dia seguinte. Qual cuidado a integração com legado exige?",
+        "correct": "Manter o legado como dono do cálculo e expor o resultado, sem criar uma segunda regra",
+        "wrong": [
+          "Reescrever o INSS no portal e desligar o mainframe no mesmo fim de semana",
+          "Deixar cada secretaria redigitar o líquido em planilha própria",
+          "Publicar o contracheque no CMS como se fosse notícia institucional"
+        ],
+        "explain": "Integração com legado preserva a regra onde ela ainda é confiável e controla a exposição. Recalcular fora, redigitar ou tratar o contracheque como conteúdo editorial cria divergência."
+      }
+    },
+    "enterprise-systems-enterprise-integration-integration-governance": {
+      "summary": "Governança de integração define quem pode integrar, com qual contrato, versão, dono, SLA e regra de mudança, e controla o nascimento e a vida das interfaces entre sistemas. Governança de dados cuida de qualidade, significado e dono do dado; governança de integração cuida do acordo da troca: interface, responsabilidade e operação. Sem essa regra, cada projeto abre um cano novo e ninguém sabe quem conserta quando quebra.",
+      "learn": [
+        "Exigir dono, contrato e versão antes de uma integração entrar em produção",
+        "Separar a regra da interface da regra de qualidade do dado",
+        "Definir quem é acionado quando a troca falha e qual SLA vale"
+      ],
+      "example": "A área de logística da rede Farol quis puxar o cadastro de loja direto do banco do ERP, sem contrato nem dono. A governança de integração recusou o acesso direto, exigiu a API oficial, versão, limite de chamada e o nome do time que atende falha em 4 horas. A qualidade do endereço continuou com o dono do dado mestre. A interface ganhou dono próprio.",
+      "jobBridge": "Antes de ligar um sistema novo a outro, escreva dono da interface, contrato, versão e quem atende a falha.",
+      "check": "O que a governança de integração da Farol exigiu além da qualidade do endereço?",
+      "quiz": {
+        "prompt": "A logística da Farol quis ler o banco do ERP sem contrato. A governança exigiu API oficial, versão, limite e dono da falha. O que essa regra governa?",
+        "correct": "A integração: quem pode ligar sistemas, sob qual contrato e com qual operação",
+        "wrong": [
+          "Somente a qualidade do CEP no cadastro mestre, sem regra de interface",
+          "Somente o visual da tela de pedidos no CMS",
+          "Somente o organograma da diretoria de logística"
+        ],
+        "explain": "Governança de integração regula interfaces, donos e contratos de troca. Qualidade do dado é governança de dados, vizinha e distinta. Tela e organograma não autorizam um cano novo."
+      }
+    }
+  }
+}

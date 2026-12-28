@@ -1,0 +1,3555 @@
+{
+  "slug": "ai-product-builder",
+  "title": "AI Product Builder",
+  "type": "skill",
+  "order": [
+    "4dxljr8BtYkJDXbLeE0gW",
+    "ZGqeasMGuEiZvrdyjSNuM",
+    "tN2X9NW0PhcP21OptheoD",
+    "mQzAgHoM3DS_zn2zr2FXg",
+    "kxDCkO0aZLY4_hd4_ykH6",
+    "5qljkbrUWUAn-5Ng2AiaJ",
+    "ZQ-kWlp5v9fimgHmG5hlR",
+    "COeXWV8fCTHXPZnErXcGZ",
+    "t03SkyX28SacfP_DpmHUf",
+    "rcR8DMzELUnmJ7I_pwWpI",
+    "S9fE9eG1YWSfVRi8h13U1",
+    "-MWVEd4dEfGcwBTxKh9WM",
+    "UoZoN-nN8eTnI-J5ma-oq",
+    "6hl4_ft8onzq80v_nD8Q4",
+    "wUg8ypt4aWXgMYGiaIdgy",
+    "Q6PzFpT_4kElowvvB2u_v",
+    "Cem2u4lHoA8KW-0GqVzcw",
+    "BEw1Iowb0KMiChtDGvKep",
+    "xCoG801UzwsRaK0xmI9_B",
+    "aHQ8f3ulEeUxTYCifzcPq",
+    "iRey4hwJCIraoNsIZELZv",
+    "Fa06GTSwYb9x0QuGsp8et",
+    "6HLxaflojoF0-cuIuPDeG",
+    "ncU03bZztHwt9VrQbEZ15",
+    "OBGQ-1bjYBdYi-_oFpmj8",
+    "Sv7QfwPKaTsviScn2axhk",
+    "ZxLukZLdGXGvV4MRHmoGh",
+    "gwHXA4WBrZN0VeAx5NKz7",
+    "kfl0oJKi1OusryrSqO2jn",
+    "p4Ku5RT5uOVYPuduqz80M",
+    "DCcj2_9a7aYi6qCnI4TMV",
+    "vGtnZaa5vH02cTgkVG6A-",
+    "S7uHXLcxvtegkI1kirVS9",
+    "G86QePmTB5LX4_dMkVgoK",
+    "YZi89ogkfzKIivbdFmcP_",
+    "T-NUiQvT8dKmg6UDGVSt_",
+    "Gf1egAjfyQyAJ4I-aT_Ip",
+    "8ePFxmPv_Vm7SKoleM1tT",
+    "ydzaN2EHBVAavHS3iPQ40",
+    "HZHzCLbK-oQh7gSokxHWq",
+    "d_2Uq2_Befe1tqM8_Y8lq",
+    "xKBoLYQgpLDmOtDweVHei",
+    "OFscURhjqJfh8qA3SKSfh",
+    "f_d4JlYSbP9BHuCR0kBpP",
+    "AlE1rcdp-5RVihRMpshnh",
+    "DAEMRai6FpPrmRkmKTOhV",
+    "aRA5S0Mmmhx9F0nhD3Wcp",
+    "VxqhYHA9YpWx70GIhKghY",
+    "MXPA6I8K1_aKKQpgk2EcW",
+    "MB_6yVmgPZugbjxGzoq09",
+    "NCO0PyktX4UzVCsyqZpAO",
+    "reDbUpyWUUD_gGo4MKrKN"
+  ],
+  "nodes": {
+    "4dxljr8BtYkJDXbLeE0gW": {
+      "title": "Definition & Scope",
+      "kind": "topic",
+      "summary": "“Definition & Scope” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Definition & Scope” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Definition & Scope”",
+        "Nomear o risco se “Definition & Scope” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Definition & Scope” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Definition & Scope” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Definition & Scope” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Definition & Scope” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Definition & Scope” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Definition & Scope”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Definition & Scope”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How to scope your AI product",
+          "url": "https://uxdesign.cc/how-to-scope-your-ai-product-5b9885ef3851",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ZGqeasMGuEiZvrdyjSNuM": {
+      "title": "1. Prototyping",
+      "kind": "topic",
+      "summary": "“1. Prototyping” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “1. Prototyping” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “1. Prototyping”",
+        "Nomear o risco se “1. Prototyping” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “1. Prototyping” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “1. Prototyping” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “1. Prototyping” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “1. Prototyping”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “1. Prototyping”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap ai-product-builder, “1. Prototyping” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “1. Prototyping”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “1. Prototyping”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Software prototyping: What it is, its process, and the best tools to use",
+          "url": "https://www.hostinger.com/tutorials/software-prototyping#h-can-i-create-prototypes-with-ai",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "tN2X9NW0PhcP21OptheoD": {
+      "title": "Tech Stack & Constraints",
+      "kind": "subtopic",
+      "summary": "“Tech Stack & Constraints” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Tech Stack & Constraints” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Tech Stack & Constraints”",
+        "Nomear o risco se “Tech Stack & Constraints” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Tech Stack & Constraints” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Tech Stack & Constraints” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Tech Stack & Constraints”?",
+        "options": [
+          "Marcar Done em “Tech Stack & Constraints” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Tech Stack & Constraints” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Tech Stack & Constraints”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Tech Stack & Constraints” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Tech Stack & Constraints”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Tech Stack & Constraints”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Vibe Coding Roadmap",
+          "url": "https://roadmap.sh/vibe-coding",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "The Best Tech Stack in the Age of AI",
+          "url": "https://thebootstrappedfounder.com/the-best-tech-stack-in-the-age-of-ai/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mQzAgHoM3DS_zn2zr2FXg": {
+      "title": "Choose a Prototype Tool",
+      "kind": "subtopic",
+      "summary": "“Choose a Prototype Tool” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Choose a Prototype Tool” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Choose a Prototype Tool”",
+        "Nomear o risco se “Choose a Prototype Tool” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Choose a Prototype Tool” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Choose a Prototype Tool” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Choose a Prototype Tool”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Choose a Prototype Tool” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Choose a Prototype Tool” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Choose a Prototype Tool”"
+        ],
+        "answer": 2,
+        "explain": "“Choose a Prototype Tool” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Choose a Prototype Tool”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Choose a Prototype Tool”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Best AI Prototyping Tools in 2026: Ranked by Use Case",
+          "url": "https://www.banani.co/blog/best-ai-prototyping-tools",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Prototyping Tools: A Comprehensive Guide Intro",
+          "url": "https://www.coursera.org/articles/prototyping-tools",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kxDCkO0aZLY4_hd4_ykH6": {
+      "title": "Problem Definition",
+      "kind": "subtopic",
+      "summary": "“Problem Definition” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Problem Definition” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Problem Definition”",
+        "Nomear o risco se “Problem Definition” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Problem Definition” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Problem Definition” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Problem Definition”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Problem Definition” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Problem Definition”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Problem Definition” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Problem Definition” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Problem Definition”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Problem Definition”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5qljkbrUWUAn-5Ng2AiaJ": {
+      "title": "Feature Scoping",
+      "kind": "subtopic",
+      "summary": "“Feature Scoping” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Feature Scoping” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Feature Scoping”",
+        "Nomear o risco se “Feature Scoping” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Feature Scoping” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Feature Scoping” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Feature Scoping” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Feature Scoping” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Feature Scoping” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Feature Scoping”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Feature Scoping”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How to effectively scope your software projects",
+          "url": "https://www.freecodecamp.org/news/how-to-effectively-scope-your-software-projects-from-planning-to-execution-e96cbcac54b9/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ZQ-kWlp5v9fimgHmG5hlR": {
+      "title": "Feedback & Validation",
+      "kind": "subtopic",
+      "summary": "“Feedback & Validation” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Feedback & Validation” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Feedback & Validation”",
+        "Nomear o risco se “Feedback & Validation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Feedback & Validation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Feedback & Validation” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Feedback & Validation” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Feedback & Validation” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Feedback & Validation” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Feedback & Validation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Feedback & Validation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "COeXWV8fCTHXPZnErXcGZ": {
+      "title": "AI Product Creation Cycle",
+      "kind": "topic",
+      "summary": "“AI Product Creation Cycle” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “AI Product Creation Cycle” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “AI Product Creation Cycle”",
+        "Nomear o risco se “AI Product Creation Cycle” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “AI Product Creation Cycle” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “AI Product Creation Cycle” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “AI Product Creation Cycle”?",
+        "options": [
+          "Definir critério de pronto e aplicar “AI Product Creation Cycle” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “AI Product Creation Cycle”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “AI Product Creation Cycle” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“AI Product Creation Cycle” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “AI Product Creation Cycle”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “AI Product Creation Cycle”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Will AI make us all product builders?",
+          "url": "https://www.fundament.design/p/will-ai-make-us-all-product-builders?hide_intro_popup=true",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Building AI Products: From Concept to Launch",
+          "url": "https://www.digitalocean.com/resources/articles/building-ai-products#understanding-the-ai-product-lifecycle",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "t03SkyX28SacfP_DpmHUf": {
+      "title": "5. Deployment",
+      "kind": "topic",
+      "summary": "“5. Deployment” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “5. Deployment” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “5. Deployment”",
+        "Nomear o risco se “5. Deployment” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “5. Deployment” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “5. Deployment” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “5. Deployment”?",
+        "options": [
+          "Definir critério de pronto e aplicar “5. Deployment” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “5. Deployment”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “5. Deployment” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“5. Deployment” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “5. Deployment”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “5. Deployment”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What is software deployment?",
+          "url": "https://www.atlassian.com/agile/software-development/software-deployment",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rcR8DMzELUnmJ7I_pwWpI": {
+      "title": "4. Collaboration",
+      "kind": "topic",
+      "summary": "“4. Collaboration” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “4. Collaboration” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “4. Collaboration”",
+        "Nomear o risco se “4. Collaboration” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “4. Collaboration” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “4. Collaboration” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “4. Collaboration” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “4. Collaboration” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “4. Collaboration” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “4. Collaboration”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “4. Collaboration”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "S9fE9eG1YWSfVRi8h13U1": {
+      "title": "3. Refinement",
+      "kind": "topic",
+      "summary": "“3. Refinement” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “3. Refinement” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “3. Refinement”",
+        "Nomear o risco se “3. Refinement” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “3. Refinement” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “3. Refinement” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “3. Refinement”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “3. Refinement”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “3. Refinement” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “3. Refinement” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“3. Refinement” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “3. Refinement”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “3. Refinement”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-MWVEd4dEfGcwBTxKh9WM": {
+      "title": "AWS",
+      "kind": "subtopic",
+      "summary": "“AWS” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “AWS” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “AWS”",
+        "Nomear o risco se “AWS” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “AWS” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “AWS” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “AWS”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “AWS” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “AWS” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “AWS”"
+        ],
+        "answer": 2,
+        "explain": "“AWS” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “AWS”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “AWS”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated AWS Roadmap",
+          "url": "https://roadmap.sh/aws",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "AWS Cloud Essentials",
+          "url": "https://aws.amazon.com/getting-started/cloud-essentials/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Overview of Amazon Web Services",
+          "url": "https://docs.aws.amazon.com/whitepapers/latest/aws-overview/introduction.html",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "UoZoN-nN8eTnI-J5ma-oq": {
+      "title": "Azure",
+      "kind": "subtopic",
+      "summary": "“Azure” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Azure” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Azure”",
+        "Nomear o risco se “Azure” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Azure” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Azure” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Azure”?",
+        "options": [
+          "Marcar Done em “Azure” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Azure” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Azure”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Azure” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Azure”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Azure”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Azure Website",
+          "url": "https://azure.microsoft.com/en-us/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Microsoft Azure Guide",
+          "url": "https://github.com/mikeroyal/Azure-Guide",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "5abffC-K40c",
+          "title": "icrosoft Azure Fundamentals Certification Course (AZ-900)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=5abffC-K40c",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6hl4_ft8onzq80v_nD8Q4": {
+      "title": "GCP",
+      "kind": "subtopic",
+      "summary": "“GCP” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GCP” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “GCP”",
+        "Nomear o risco se “GCP” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GCP” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GCP” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GCP”?",
+        "options": [
+          "Marcar Done em “GCP” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “GCP” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GCP”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“GCP” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GCP”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GCP”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Google Cloud Platform",
+          "url": "https://cloud.google.com",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Cloud Computing, Hosting Services, and APIs",
+          "url": "https://cloud.google.com/gcp",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "fZOz13joN0o",
+          "title": "Google Cloud Platform Video Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=fZOz13joN0o",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "wUg8ypt4aWXgMYGiaIdgy": {
+      "title": "Vercel",
+      "kind": "subtopic",
+      "summary": "“Vercel” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Vercel” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Vercel”",
+        "Nomear o risco se “Vercel” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Vercel” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Vercel” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Vercel” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Vercel” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Vercel” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Vercel”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Vercel”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Vercel Documentation",
+          "url": "https://vercel.com/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Vercel Quick Start",
+          "url": "https://vercel.com/docs/getting-started-with-vercel",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Vx5nPGdsFaU",
+          "title": "Vercel Tutorial - Host a Website for Free",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=Vx5nPGdsFaU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Q6PzFpT_4kElowvvB2u_v": {
+      "title": "Cloudflare",
+      "kind": "subtopic",
+      "summary": "“Cloudflare” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Cloudflare” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Cloudflare”",
+        "Nomear o risco se “Cloudflare” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Cloudflare” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Cloudflare” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Cloudflare” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Cloudflare”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Cloudflare”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap ai-product-builder, “Cloudflare” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Cloudflare”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Cloudflare”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Cloudflare Roadmap",
+          "url": "https://roadmap.sh/cloudflare",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Getting started with Cloudflare",
+          "url": "https://developers.cloudflare.com/pages/get-started/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "XHvmX3FhTwU",
+          "title": "What is Cloudflare?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=XHvmX3FhTwU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "24cml1rKGBs",
+          "title": "IntroLearn Cloudflare Workers 101 - Full Course for Beginnersduction to Cloudflare",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=24cml1rKGBs",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Cem2u4lHoA8KW-0GqVzcw": {
+      "title": "HTML / CSS / JavaScript",
+      "kind": "subtopic",
+      "summary": "“HTML / CSS / JavaScript” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “HTML / CSS / JavaScript” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “HTML / CSS / JavaScript”",
+        "Nomear o risco se “HTML / CSS / JavaScript” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “HTML / CSS / JavaScript” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “HTML / CSS / JavaScript” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “HTML / CSS / JavaScript”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “HTML / CSS / JavaScript”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “HTML / CSS / JavaScript” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “HTML / CSS / JavaScript” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“HTML / CSS / JavaScript” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “HTML / CSS / JavaScript”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “HTML / CSS / JavaScript”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Frontend Roadmap",
+          "url": "https://roadmap.sh/frontend",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Visit the Dedicated HTML Roadmap",
+          "url": "https://roadmap.sh/html",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Visit the Dedicated CSS Roadmap",
+          "url": "https://roadmap.sh/css",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Visit the Dedicated JavaScript Roadmap",
+          "url": "https://roadmap.sh/javascript",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "JavaScript Foundations (15 projetos)",
+          "url": "https://roadmap.sh/courses/javascript-foundations",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 5,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "BEw1Iowb0KMiChtDGvKep": {
+      "title": "Grok Build",
+      "kind": "subtopic",
+      "summary": "“Grok Build” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Grok Build” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Grok Build”",
+        "Nomear o risco se “Grok Build” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Grok Build” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Grok Build” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Grok Build” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Grok Build”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Grok Build”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap ai-product-builder, “Grok Build” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Grok Build”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Grok Build”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://docs.grok.com/build/agents-window/get-started/quickstart",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Terminal UI overview",
+          "url": "https://docs.grok.com/build/overview",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "3289vhOUdKA",
+          "title": "Cursor AI Tutorial for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=3289vhOUdKA",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "ocMOZpuAMw4",
+          "title": "Cursor Tutorial for Beginners (AI Code Editor)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=ocMOZpuAMw4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "xCoG801UzwsRaK0xmI9_B": {
+      "title": "Codex",
+      "kind": "subtopic",
+      "summary": "“Codex” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Codex” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Codex”",
+        "Nomear o risco se “Codex” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Codex” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Codex” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Codex”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Codex”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Codex” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Codex” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Codex” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Codex”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Codex”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to OpenAI Codex",
+          "url": "https://www.coursera.org/learn/introduction-to-openai-codex",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Codex Docs",
+          "url": "https://developers.openai.com/codex",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "px7XlbYgk7I",
+          "title": "Getting started with Codex",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=px7XlbYgk7I",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "aHQ8f3ulEeUxTYCifzcPq": {
+      "title": "React",
+      "kind": "subtopic",
+      "summary": "“React” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “React” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “React”",
+        "Nomear o risco se “React” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “React” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “React” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “React”?",
+        "options": [
+          "Definir critério de pronto e aplicar “React” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “React”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “React” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“React” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “React”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “React”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated React Roadmap",
+          "url": "https://roadmap.sh/react",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "React Docs",
+          "url": "https://react.dev/reference/react",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Bvwq_S0n2pk",
+          "title": "Full Stack React Developer Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=Bvwq_S0n2pk",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "iRey4hwJCIraoNsIZELZv": {
+      "title": "Browsers / DevTools",
+      "kind": "subtopic",
+      "summary": "“Browsers / DevTools” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Browsers / DevTools” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Browsers / DevTools”",
+        "Nomear o risco se “Browsers / DevTools” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Browsers / DevTools” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Browsers / DevTools” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Browsers / DevTools”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Browsers / DevTools”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Browsers / DevTools” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Browsers / DevTools” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Browsers / DevTools” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Browsers / DevTools”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Browsers / DevTools”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How Browsers Work",
+          "url": "https://www.ramotion.com/blog/what-is-web-browser/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "What are browser developer tools?",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "5rLFYtXHo9s",
+          "title": "How Do Web Browsers Work?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=5rLFYtXHo9s",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "2CC0fugc_2o",
+          "title": "nderstand Browser Dev Tools Network Tab (and avoid these mistakes...)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=2CC0fugc_2o",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Fa06GTSwYb9x0QuGsp8et": {
+      "title": "Claude Code",
+      "kind": "subtopic",
+      "summary": "“Claude Code” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Claude Code” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Claude Code”",
+        "Nomear o risco se “Claude Code” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Claude Code” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Claude Code” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Claude Code” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Claude Code” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Claude Code” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Claude Code”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Claude Code”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Claude Code Roadmap",
+          "url": "https://roadmap.sh/claude-code",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Claude Code Overview",
+          "url": "https://code.claude.com/docs/en/overview",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Claude Code: From Zero to Hero",
+          "url": "https://medium.com/@dan.avila7/claude-code-from-zero-to-hero-bebe2436ac32",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "eMZmDH3T2bY",
+          "title": "laude Code Tutorial for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=eMZmDH3T2bY",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6HLxaflojoF0-cuIuPDeG": {
+      "title": "Copilot",
+      "kind": "subtopic",
+      "summary": "“Copilot” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Copilot” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Copilot”",
+        "Nomear o risco se “Copilot” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Copilot” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Copilot” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Copilot” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Copilot” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Copilot” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Copilot”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Copilot”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "GitHub Copilot Docs",
+          "url": "https://docs.github.com/en/copilot",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Copilot Tutorials",
+          "url": "https://github.com/features/copilot/tutorials",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "z1ycDvspv8U",
+          "title": "Intro to GitHob Copilot in Visual Studio",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=z1ycDvspv8U",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ncU03bZztHwt9VrQbEZ15": {
+      "title": "App Anatomy",
+      "kind": "subtopic",
+      "summary": "“App Anatomy” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “App Anatomy” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “App Anatomy”",
+        "Nomear o risco se “App Anatomy” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “App Anatomy” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “App Anatomy” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “App Anatomy” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “App Anatomy”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “App Anatomy”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap ai-product-builder, “App Anatomy” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “App Anatomy”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “App Anatomy”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Frontend Roadmap",
+          "url": "https://roadmap.sh/frontend/",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Visit the Dedicated Fr Backend",
+          "url": "https://roadmap.sh/backend",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Visit the Dedicated API Design Roadmap",
+          "url": "https://roadmap.sh/api-design",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Web Application Architecture: Front-end, Middleware and Back-end",
+          "url": "https://dev.to/techelopment/web-application-architecture-front-end-middleware-and-back-end-2ld7",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "OBGQ-1bjYBdYi-_oFpmj8": {
+      "title": "Render",
+      "kind": "subtopic",
+      "summary": "“Render” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Render” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Render”",
+        "Nomear o risco se “Render” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Render” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Render” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Render” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Render”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Render”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap ai-product-builder, “Render” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Render”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Render”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Render Docs + Quickstarts",
+          "url": "https://render.com/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Render: Cloud Deployment with Less Engineering",
+          "url": "https://thenewstack.io/render-cloud-deployment-with-less-engineering/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "yWxBUcG_C7g",
+          "title": "Deploy any application with one click using Render | Cloud Application Platform",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=yWxBUcG_C7g",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Sv7QfwPKaTsviScn2axhk": {
+      "title": "Railway",
+      "kind": "subtopic",
+      "summary": "“Railway” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Railway” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Railway”",
+        "Nomear o risco se “Railway” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Railway” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Railway” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Railway” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Railway” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Railway” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Railway”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Railway”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Railway",
+          "url": "https://railway.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Quick Start Tutorial",
+          "url": "https://docs.railway.com/quick-start",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "JQIKobOcQ9k",
+          "title": "Fastest Way to Deploy a Full Stack Web App (Railway)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=JQIKobOcQ9k",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ZxLukZLdGXGvV4MRHmoGh": {
+      "title": "DigitalOcean",
+      "kind": "subtopic",
+      "summary": "“DigitalOcean” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “DigitalOcean” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “DigitalOcean”",
+        "Nomear o risco se “DigitalOcean” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “DigitalOcean” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “DigitalOcean” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “DigitalOcean” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “DigitalOcean” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “DigitalOcean” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “DigitalOcean”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “DigitalOcean”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "DigitalOcean",
+          "url": "https://www.digitalocean.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "DigitalOcean Tutorials",
+          "url": "https://www.digitalocean.com/community/tutorials",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "cJKdo-glRD0",
+          "title": "Getting Started With Kubernetes on DigitalOcean",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=cJKdo-glRD0",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "gwHXA4WBrZN0VeAx5NKz7": {
+      "title": "MongoDB / Atlas",
+      "kind": "subtopic",
+      "summary": "“MongoDB / Atlas” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “MongoDB / Atlas” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “MongoDB / Atlas”",
+        "Nomear o risco se “MongoDB / Atlas” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “MongoDB / Atlas” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “MongoDB / Atlas” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “MongoDB / Atlas”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “MongoDB / Atlas”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “MongoDB / Atlas” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “MongoDB / Atlas” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“MongoDB / Atlas” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “MongoDB / Atlas”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “MongoDB / Atlas”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated MongoDB Roadmap",
+          "url": "https://roadmap.sh/mongodb",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "MongoDB Website",
+          "url": "https://www.mongodb.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Learning Path for MongoDB Developers",
+          "url": "https://learn.mongodb.com/catalog",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Vector Search in MongoDB Atlas",
+          "url": "https://www.mongodb.com/products/platform/atlas-vector-search",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kfl0oJKi1OusryrSqO2jn": {
+      "title": "PostgreSQL / MySQL",
+      "kind": "subtopic",
+      "summary": "“PostgreSQL / MySQL” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “PostgreSQL / MySQL” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “PostgreSQL / MySQL”",
+        "Nomear o risco se “PostgreSQL / MySQL” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “PostgreSQL / MySQL” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “PostgreSQL / MySQL” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “PostgreSQL / MySQL”?",
+        "options": [
+          "Definir critério de pronto e aplicar “PostgreSQL / MySQL” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “PostgreSQL / MySQL”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “PostgreSQL / MySQL” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“PostgreSQL / MySQL” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “PostgreSQL / MySQL”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “PostgreSQL / MySQL”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated PostgreSQL DBA Roadmap",
+          "url": "https://roadmap.sh/postgresql-dba",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "PostgreSQL Docs",
+          "url": "https://www.postgresql.org/docs/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "MySQL Docs",
+          "url": "https://dev.mysql.com/doc/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Learn PostgreSQL - Full Tutorial for Beginners",
+          "url": "https://www.postgresqltutorial.com/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "MySQL Tutorial",
+          "url": "https://www.mysqltutorial.org/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 5,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "p4Ku5RT5uOVYPuduqz80M": {
+      "title": "Supabase",
+      "kind": "subtopic",
+      "summary": "“Supabase” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Supabase” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Supabase”",
+        "Nomear o risco se “Supabase” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Supabase” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Supabase” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Supabase” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Supabase”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Supabase”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap ai-product-builder, “Supabase” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Supabase”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Supabase”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Supabase Docs",
+          "url": "https://supabase.com/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "kyphLGnSz6Q",
+          "title": "Supabase Full Course 2025 | Become a Supabase Pro in 1.5 Hours",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=kyphLGnSz6Q",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "DCcj2_9a7aYi6qCnI4TMV": {
+      "title": "2. Generation",
+      "kind": "topic",
+      "summary": "“2. Generation” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “2. Generation” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “2. Generation”",
+        "Nomear o risco se “2. Generation” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “2. Generation” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “2. Generation” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “2. Generation”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “2. Generation”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “2. Generation” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “2. Generation” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“2. Generation” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “2. Generation”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “2. Generation”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vGtnZaa5vH02cTgkVG6A-": {
+      "title": "Gemini",
+      "kind": "subtopic",
+      "summary": "“Gemini” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Gemini” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Gemini”",
+        "Nomear o risco se “Gemini” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Gemini” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Gemini” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Gemini” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Gemini”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Gemini”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap ai-product-builder, “Gemini” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Gemini”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Gemini”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Hands-on with Gemini CLI",
+          "url": "https://codelabs.developers.google.com/gemini-cli-hands-on#0",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Gemini CLI Docs",
+          "url": "https://geminicli.com/docs/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "C5Cjvpfzc_0",
+          "title": "Gemini CLI: The AI agent that lives in your terminal",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=C5Cjvpfzc_0",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "S7uHXLcxvtegkI1kirVS9": {
+      "title": "Codex",
+      "kind": "subtopic",
+      "summary": "“Codex” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Codex” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Codex”",
+        "Nomear o risco se “Codex” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Codex” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Codex” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Codex”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Codex”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Codex” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Codex” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Codex” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Codex”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Codex”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to OpenAI Codex",
+          "url": "https://www.coursera.org/learn/introduction-to-openai-codex",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Codex Docs",
+          "url": "https://developers.openai.com/codex",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "px7XlbYgk7I",
+          "title": "Getting started with Codex",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=px7XlbYgk7I",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "G86QePmTB5LX4_dMkVgoK": {
+      "title": "Claude Code",
+      "kind": "subtopic",
+      "summary": "“Claude Code” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Claude Code” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Claude Code”",
+        "Nomear o risco se “Claude Code” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Claude Code” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Claude Code” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Claude Code”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Claude Code”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Claude Code” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Claude Code” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Claude Code” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Claude Code”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Claude Code”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Claude Code Roadmap",
+          "url": "https://roadmap.sh/claude-code",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Claude Code Overview",
+          "url": "https://code.claude.com/docs/en/overview",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Claude Code: From Zero to Hero",
+          "url": "https://medium.com/@dan.avila7/claude-code-from-zero-to-hero-bebe2436ac32",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "eMZmDH3T2bY",
+          "title": "Claude Code Tutorial for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=eMZmDH3T2bY",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YZi89ogkfzKIivbdFmcP_": {
+      "title": "Bolt",
+      "kind": "subtopic",
+      "summary": "“Bolt” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Bolt” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Bolt”",
+        "Nomear o risco se “Bolt” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Bolt” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Bolt” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Bolt” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Bolt”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Bolt”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap ai-product-builder, “Bolt” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Bolt”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Bolt”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Getting Started with Bolt",
+          "url": "https://bolt.new/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Bolt.new Review 2025: The Good, Bad, and Surprising Findings for Developers",
+          "url": "https://trickle.so/blog/bolt-new-review",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "5zfOitaKfmM",
+          "title": "Bolt.New AI Tutorial for Beginners: Create an App in Under 20 Minutes!",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=5zfOitaKfmM",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "T-NUiQvT8dKmg6UDGVSt_": {
+      "title": "Lovable",
+      "kind": "subtopic",
+      "summary": "“Lovable” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Lovable” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Lovable”",
+        "Nomear o risco se “Lovable” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Lovable” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Lovable” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Lovable” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Lovable”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Lovable”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap ai-product-builder, “Lovable” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Lovable”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Lovable”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Lovable Docs",
+          "url": "https://docs.lovable.dev/introduction/welcome",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "What is Lovable AI? A Deep Dive into the Builder | UI Bakery Blog",
+          "url": "https://uibakery.io/blog/what-is-lovable-ai",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "rqvtLxwMklo",
+          "title": "Master Lovable In 24 Minutes",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=rqvtLxwMklo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Gf1egAjfyQyAJ4I-aT_Ip": {
+      "title": "Replit",
+      "kind": "subtopic",
+      "summary": "“Replit” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Replit” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Replit”",
+        "Nomear o risco se “Replit” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Replit” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Replit” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Replit” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Replit” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Replit” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Replit”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Replit”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Replit Docs",
+          "url": "https://docs.replit.com/getting-started/intro-replit",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "What is Replit? An honest look at the AI app builder in 2025",
+          "url": "https://www.eesel.ai/blog/replit",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "St95nPOwsa8",
+          "title": "Getting Started with Replit",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=St95nPOwsa8&list=PLto9KpJAqHMTzEMDAFT4r5LlI4NByngyT",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "8ePFxmPv_Vm7SKoleM1tT": {
+      "title": "Hope",
+      "kind": "subtopic",
+      "summary": "“Hope” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Hope” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Hope”",
+        "Nomear o risco se “Hope” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Hope” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Hope” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Hope” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Hope”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Hope”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap ai-product-builder, “Hope” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Hope”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Hope”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Hope: Ships to Production",
+          "url": "https://bit.cloud/products/hope-ai?c=ai-roadmap",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Get started with Hope",
+          "url": "https://bit.cloud/docsc=rsh-a?c=rsh-a",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ydzaN2EHBVAavHS3iPQ40": {
+      "title": "Targeted Change",
+      "kind": "subtopic",
+      "summary": "“Targeted Change” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Targeted Change” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Targeted Change”",
+        "Nomear o risco se “Targeted Change” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Targeted Change” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Targeted Change” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Targeted Change”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Targeted Change”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Targeted Change” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Targeted Change” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Targeted Change” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Targeted Change”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Targeted Change”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "HZHzCLbK-oQh7gSokxHWq": {
+      "title": "New Feature / Structural Change",
+      "kind": "subtopic",
+      "summary": "“New Feature / Structural Change” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “New Feature / Structural Change” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “New Feature / Structural Change”",
+        "Nomear o risco se “New Feature / Structural Change” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “New Feature / Structural Change” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “New Feature / Structural Change” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “New Feature / Structural Change” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “New Feature / Structural Change” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “New Feature / Structural Change” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “New Feature / Structural Change”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “New Feature / Structural Change”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "d_2Uq2_Befe1tqM8_Y8lq": {
+      "title": "Node.js",
+      "kind": "subtopic",
+      "summary": "“Node.js” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Node.js” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Node.js”",
+        "Nomear o risco se “Node.js” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Node.js” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Node.js” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Node.js”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Node.js” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Node.js” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Node.js”"
+        ],
+        "answer": 2,
+        "explain": "“Node.js” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Node.js”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Node.js”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Node.js Roadmap",
+          "url": "https://roadmap.sh/nodejs",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Node.jsLearn Node.js Official WebsiteDocs",
+          "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "CLI Apps with Node.js (9 projetos)",
+          "url": "https://roadmap.sh/courses/build-cli-apps-with-nodejs",
+          "type": "project",
+          "source": "roadmap-official",
+          "resourceType": "project"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Oe421EPjeBE",
+          "title": "Node.js and Express.js Full Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=Oe421EPjeBE",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "xKBoLYQgpLDmOtDweVHei": {
+      "title": "v0",
+      "kind": "subtopic",
+      "summary": "“v0” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “v0” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “v0”",
+        "Nomear o risco se “v0” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “v0” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “v0” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “v0” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “v0” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “v0” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “v0”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “v0”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "v0 Docs",
+          "url": "https://v0.app/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Transforming how you work with v0 - Vercel",
+          "url": "https://vercel.com/blog/transforming-how-you-work-with-v0",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "41SR07p243Q",
+          "title": "How To Use v0 by Vercel For Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=41SR07p243Q",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "OFscURhjqJfh8qA3SKSfh": {
+      "title": "GitHub",
+      "kind": "subtopic",
+      "summary": "“GitHub” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GitHub” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “GitHub”",
+        "Nomear o risco se “GitHub” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GitHub” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GitHub” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “GitHub” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “GitHub”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “GitHub”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap ai-product-builder, “GitHub” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GitHub”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GitHub”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit Dedicated Git & GitHub Roadmap",
+          "url": "https://roadmap.sh/git-github",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "GitHub Docs",
+          "url": "https://docs.github.com/en/get-started/quickstart",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Git Fundamentals",
+          "url": "https://roadmap.sh/courses/git",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "w3jLJU7DT5E",
+          "title": "What is GitHub?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=w3jLJU7DT5E",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "f_d4JlYSbP9BHuCR0kBpP": {
+      "title": "GitLab",
+      "kind": "subtopic",
+      "summary": "“GitLab” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “GitLab” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “GitLab”",
+        "Nomear o risco se “GitLab” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “GitLab” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “GitLab” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “GitLab”?",
+        "options": [
+          "Marcar Done em “GitLab” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “GitLab” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “GitLab”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“GitLab” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “GitLab”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “GitLab”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "https://about.gitlab.com/get-started/ Documentation",
+          "url": "https://docs.gitlab.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Get Started with Gitlab",
+          "url": "https://about.gitlab.com/get-started/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Git Fundamentals",
+          "url": "https://roadmap.sh/courses/git",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "bnF7f1zGpo4",
+          "title": "GitLab Explained: What is GitLab and Why Use It?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=bnF7f1zGpo4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "AlE1rcdp-5RVihRMpshnh": {
+      "title": "Bit Cloud",
+      "kind": "subtopic",
+      "summary": "“Bit Cloud” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Bit Cloud” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Bit Cloud”",
+        "Nomear o risco se “Bit Cloud” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Bit Cloud” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Bit Cloud” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Bit Cloud” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Bit Cloud”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Bit Cloud”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap ai-product-builder, “Bit Cloud” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Bit Cloud”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Bit Cloud”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Bit Cloud",
+          "url": "https://bit.cloud/?c=img-bit-rnd&utm_source=roadmap&utm_medium=display&utm_campaign=img-bit-rnd",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Get started with Hope",
+          "url": "https://bit.cloud/docs?c=rsh-a",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Get started with your agent",
+          "url": "https://bit.cloud/docs/install-bit/?c=rsh-a",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "DAEMRai6FpPrmRkmKTOhV": {
+      "title": "Azure DevOps",
+      "kind": "subtopic",
+      "summary": "“Azure DevOps” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Azure DevOps” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Azure DevOps”",
+        "Nomear o risco se “Azure DevOps” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Azure DevOps” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Azure DevOps” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Azure DevOps” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Azure DevOps” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Azure DevOps” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Azure DevOps”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Azure DevOps”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Azure DevOps",
+          "url": "https://azure.microsoft.com/en-us/products/devops",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "4BibQ69MD8c",
+          "title": "Azure DevOps Tutorial for Beginners | CI/CD with Azure Pipelines",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=4BibQ69MD8c",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "aRA5S0Mmmhx9F0nhD3Wcp": {
+      "title": "User Testing",
+      "kind": "subtopic",
+      "summary": "“User Testing” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “User Testing” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “User Testing”",
+        "Nomear o risco se “User Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “User Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “User Testing” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “User Testing” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “User Testing” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “User Testing” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “User Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “User Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What is User Testing? Definition, Types & Methods",
+          "url": "https://trymata.com/blog/what-is-user-testing/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "VxqhYHA9YpWx70GIhKghY": {
+      "title": "Unit Testing",
+      "kind": "subtopic",
+      "summary": "“Unit Testing” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Unit Testing” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Unit Testing”",
+        "Nomear o risco se “Unit Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Unit Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Unit Testing” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Unit Testing”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Unit Testing” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Unit Testing”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Unit Testing” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Unit Testing” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Unit Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Unit Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What is Unit Testing?",
+          "url": "https://www.guru99.com/unit-testing-guide.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "x95ez7_V7rA",
+          "title": "What is Unit Testing?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://youtu.be/x95ez7_V7rA?si=JhCVhcEN7zZOkxdp",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "MXPA6I8K1_aKKQpgk2EcW": {
+      "title": "Integration Testing",
+      "kind": "subtopic",
+      "summary": "“Integration Testing” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Integration Testing” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Integration Testing”",
+        "Nomear o risco se “Integration Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Integration Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Integration Testing” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Integration Testing” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Integration Testing”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Integration Testing”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap ai-product-builder, “Integration Testing” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Integration Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Integration Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Integration Testing",
+          "url": "https://www.guru99.com/integration-testing.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Unit Test vs Integration Test: What's the Difference?",
+          "url": "https://www.testim.io/blog/unit-test-vs-integration-test/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "kRD6PA6uxiY",
+          "title": "What is Integration Testing?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=kRD6PA6uxiY",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "MB_6yVmgPZugbjxGzoq09": {
+      "title": "E2E Testing",
+      "kind": "subtopic",
+      "summary": "“E2E Testing” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “E2E Testing” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “E2E Testing”",
+        "Nomear o risco se “E2E Testing” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “E2E Testing” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “E2E Testing” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “E2E Testing”?",
+        "options": [
+          "Marcar Done em “E2E Testing” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “E2E Testing” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “E2E Testing”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“E2E Testing” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “E2E Testing”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “E2E Testing”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "End to End Testing",
+          "url": "https://microsoft.github.io/code-with-engineering-playbook/automated-testing/e2e-testing/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "End to End Testing: Importance, Process, Best Practices & Frameworks",
+          "url": "https://testgrid.io/blog/end-to-end-testing-a-detailed-guide/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NCO0PyktX4UzVCsyqZpAO": {
+      "title": "Bit Cloud",
+      "kind": "subtopic",
+      "summary": "“Bit Cloud” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Bit Cloud” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Bit Cloud”",
+        "Nomear o risco se “Bit Cloud” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Bit Cloud” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Bit Cloud” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Bit Cloud” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Bit Cloud” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Bit Cloud” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Bit Cloud”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Bit Cloud”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Bit Cloud",
+          "url": "https://bit.cloud/?c=img-bit-rnd&utm_source=roadmap&utm_medium=display&utm_campaign=img-bit-rnd",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Get started",
+          "url": "https://bit.cloud/docs?c=rsh-a",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Deployment docs",
+          "url": "https://bit.cloud/docs/deployments/deploy-apps?c=rsh-a",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "reDbUpyWUUD_gGo4MKrKN": {
+      "title": "Grok Build",
+      "kind": "subtopic",
+      "summary": "“Grok Build” no roadmap AI Product Builder. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Grok Build” em uma frase no contexto de AI Product Builder",
+        "Dar um exemplo concreto do seu ciclo com “Grok Build”",
+        "Nomear o risco se “Grok Build” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Grok Build” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Grok Build” (roadmap ai-product-builder). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Grok Build”?",
+        "options": [
+          "Marcar Done em “Grok Build” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Grok Build” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Grok Build”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Grok Build” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Grok Build”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Grok Build”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Visit the Dedicated Grok Build Roadmap",
+          "url": "https://roadmap.sh/grok-build",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Cursor is now Grok Build",
+          "url": "https://grok.com/news/cursor-is-now-grok-build",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Quickstart",
+          "url": "https://docs.grok.com/build/agents-window/get-started/quickstart",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/ai-product-builder",
+          "url": "https://roadmap.sh/ai-product-builder"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "Stamp v6: Free Resources oficiais + leituras/vídeos existentes (sem yt-dlp neste passo). | aguarda fill YT (cov=52%)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 2,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T04:00:36.713419+00:00"
+}

@@ -1,0 +1,847 @@
+{
+  "slug": "grok-build",
+  "title": "Grok Build",
+  "syncedAt": "2026-12-16T20:56:31.193148+00:00",
+  "nodes": [
+    {
+      "id": "LGxnQkrbwVu9z1PFB12P3",
+      "type": "subtopic",
+      "label": "What is a Coding Agent?",
+      "y": -45.17954772477157
+    },
+    {
+      "id": "oNWzylHvsYZg6nLEwPT4F",
+      "type": "topic",
+      "label": "Introduction",
+      "y": -45.17954772477157
+    },
+    {
+      "id": "_Un0jTJaFs5Pdn1DFGl61",
+      "type": "subtopic",
+      "label": "Grok Build vs Claude vs Codex",
+      "y": 7.820452275228433
+    },
+    {
+      "id": "Xy8CobRxG6hkTTOJkg89j",
+      "type": "label",
+      "label": "Surfaces",
+      "y": 81.6978179981117
+    },
+    {
+      "id": "XApGUujmnvp2VYUyEj1Kc",
+      "type": "topic",
+      "label": "Setting Up",
+      "y": 110.82944653912
+    },
+    {
+      "id": "0f_azZ5FwkesRWKZHRnl5",
+      "type": "subtopic",
+      "label": "From Cursor to Grok Build",
+      "y": 111.05072521683621
+    },
+    {
+      "id": "3r-vFlVAEirxD1gaFOO4H",
+      "type": "subtopic",
+      "label": "TUI",
+      "y": 119.97501356389841
+    },
+    {
+      "id": "rIG8F-Rc-fMeXZ5n0UTwi",
+      "type": "subtopic",
+      "label": "Desktop",
+      "y": 119.97501356389841
+    },
+    {
+      "id": "idFtDyzoR12BWbwCN814o",
+      "type": "subtopic",
+      "label": "Subscription Plans",
+      "y": 164.0507252168362
+    },
+    {
+      "id": "452y_kqKIOYe_KIN_jZb_",
+      "type": "subtopic",
+      "label": "Web & Mobile",
+      "y": 172.97501356389841
+    },
+    {
+      "id": "Do-UvvBAUOKKJhNzurt9J",
+      "type": "topic",
+      "label": "Ways to use Grok Build",
+      "y": 207.70742290054852
+    },
+    {
+      "id": "HtD_UxR4XqzaDQcIoJSuQ",
+      "type": "subtopic",
+      "label": "Agent Window",
+      "y": 225.97501356389841
+    },
+    {
+      "id": "QGRSySgyC8AERo0Vgq76X",
+      "type": "label",
+      "label": "Command Cheatsheet",
+      "y": 251.7428659228135
+    },
+    {
+      "id": "BI1iTFODQYYW7naErq5xB",
+      "type": "subtopic",
+      "label": "Cloud Agents",
+      "y": 278.9750135638984
+    },
+    {
+      "id": "1gQcbBEUoNO8U6bE-wEZP",
+      "type": "label",
+      "label": "Shortcuts",
+      "y": 291.0082976705829
+    },
+    {
+      "id": "z6dav11-V_0FKHk5HJMJ7",
+      "type": "label",
+      "label": "Understand the Basics",
+      "y": 323.30234670240384
+    },
+    {
+      "id": "8xqKBvdDfTLeZXeGeqQZr",
+      "type": "subtopic",
+      "label": "Cmd+Enter",
+      "y": 329.4504959360246
+    },
+    {
+      "id": "La3uarrUxC5oTszf4oaWr",
+      "type": "subtopic",
+      "label": "@",
+      "y": 330.4504959360246
+    },
+    {
+      "id": "TxOjn8WsTZ-GGrtZ1TTOH",
+      "type": "subtopic",
+      "label": "Integrations",
+      "y": 331.9750135638984
+    },
+    {
+      "id": "IdkRZbc0OnehSkH9ZFs7w",
+      "type": "subtopic",
+      "label": "Cmd+/",
+      "y": 382.4504959360246
+    },
+    {
+      "id": "zmUkm3TN5d7wZf8Z0F0v5",
+      "type": "subtopic",
+      "label": "Cmd+I",
+      "y": 383.4504959360246
+    },
+    {
+      "id": "2_rddPLWqKbFucyXvOY1p",
+      "type": "subtopic",
+      "label": "Cmd+N",
+      "y": 383.4504959360246
+    },
+    {
+      "id": "ONhEanq8I2RE-Jc_YY3Wa",
+      "type": "subtopic",
+      "label": "Agent SDK",
+      "y": 384.9750135638984
+    },
+    {
+      "id": "R7YJyNd0taUVJvXDPHBn5",
+      "type": "subtopic",
+      "label": "Cmd+Shift+P",
+      "y": 435.4504959360246
+    },
+    {
+      "id": "dD0TlpfC4GzYWINplekKw",
+      "type": "subtopic",
+      "label": "Cmd+Shift+L",
+      "y": 436.4504959360246
+    },
+    {
+      "id": "YcaUyGhh6uE6kEf1Xmz1w",
+      "type": "subtopic",
+      "label": "Your First Task",
+      "y": 462.8389031421317
+    },
+    {
+      "id": "WtrqSoDV4D335r47l0TmB",
+      "type": "topic",
+      "label": "Using Grok Build",
+      "y": 462.89670487669
+    },
+    {
+      "id": "JeotqE91kV1n-YRoXN9gX",
+      "type": "subtopic",
+      "label": "Cmd+Shift+Backspace",
+      "y": 488.4504959360246
+    },
+    {
+      "id": "TWN08Vx7aBK-mvOSQuFfu",
+      "type": "subtopic",
+      "label": "Grok",
+      "y": 537.062638508338
+    },
+    {
+      "id": "nDodLa7_UEeOmx6iM0Xp5",
+      "type": "subtopic",
+      "label": "Composer",
+      "y": 537.062638508338
+    },
+    {
+      "id": "PYjuzInrTOWebl-OyYfMa",
+      "type": "subtopic",
+      "label": "Shift+Tab",
+      "y": 541.4504959360246
+    },
+    {
+      "id": "2pu6b0Z5BQAz44Hx69Pzk",
+      "type": "subtopic",
+      "label": "TAB",
+      "y": 542.4504959360246
+    },
+    {
+      "id": "29xiIXYlB0bjXKA794qap",
+      "type": "topic",
+      "label": "Grok Build Models",
+      "y": 568.7320903220316
+    },
+    {
+      "id": "iNgoXCEQPoRYDA_HcLBVo",
+      "type": "subtopic",
+      "label": "Third-Party Models",
+      "y": 590.062638508338
+    },
+    {
+      "id": "egjBTPFbDwBTE1_twG8zM",
+      "type": "label",
+      "label": "Grok Build Commands & Flags ",
+      "y": 600.4201499835705
+    },
+    {
+      "id": "61oJ00O91Lz79sov0Dydd",
+      "type": "label",
+      "label": "(All start with 'grok')",
+      "y": 626.7022954022935
+    },
+    {
+      "id": "rGtz0Nw4BgOrdm3WUmjwZ",
+      "type": "subtopic",
+      "label": "Explore Codebases",
+      "y": 652.8389031421317
+    },
+    {
+      "id": "lcnfnGocMZIWDQqrmdCWL",
+      "type": "subtopic",
+      "label": "grok",
+      "y": 668.2049754611138
+    },
+    {
+      "id": "EHgA2WP2dKQHpNF8C85NR",
+      "type": "subtopic",
+      "label": "update",
+      "y": 668.2049754611138
+    },
+    {
+      "id": "ANv2juV2gOUnYrmhrBzYn",
+      "type": "subtopic",
+      "label": "about",
+      "y": 668.2049754611138
+    },
+    {
+      "id": "Dutj1C19nrbonQ7OpqBnv",
+      "type": "subtopic",
+      "label": "Write Effective Prompts",
+      "y": 705.8389031421317
+    },
+    {
+      "id": "PALbSosSVvTTgH4qnkiSH",
+      "type": "subtopic",
+      "label": "login",
+      "y": 721.2049754611138
+    },
+    {
+      "id": "zSpldCAVxYoRpHDIR2oVa",
+      "type": "subtopic",
+      "label": "logout",
+      "y": 721.2049754611138
+    },
+    {
+      "id": "BIboclV6gKS1iL66guevx",
+      "type": "topic",
+      "label": "Everyday Workflows",
+      "y": 758.8389031421317
+    },
+    {
+      "id": "PN71zvKZuIyqo7n1IetCD",
+      "type": "subtopic",
+      "label": "Plan, Edit & Test",
+      "y": 758.8389031421317
+    },
+    {
+      "id": "FgQXBQ6oJ5sfW_ar0u6ez",
+      "type": "subtopic",
+      "label": "ls",
+      "y": 774.2049754611138
+    },
+    {
+      "id": "mAfzxgsuZggkmU63PWdrG",
+      "type": "subtopic",
+      "label": "resume",
+      "y": 774.2049754611138
+    },
+    {
+      "id": "0HKJlqhoSCMNKf1lRIEy1",
+      "type": "subtopic",
+      "label": "Fix Bugs & Refactoring",
+      "y": 811.8389031421317
+    },
+    {
+      "id": "_iAIq8mwW0cIGbvrfmSJ5",
+      "type": "topic",
+      "label": "Tab",
+      "y": 811.8389031421317
+    },
+    {
+      "id": "2PKH3Ru9XgCz1MO75pDVr",
+      "type": "subtopic",
+      "label": "whoami",
+      "y": 827.2049754611138
+    },
+    {
+      "id": "sn8hkOYh1hBK4gYePjuPl",
+      "type": "subtopic",
+      "label": "version",
+      "y": 827.2049754611138
+    },
+    {
+      "id": "cW0a112UVj2M3wBDA8UDj",
+      "type": "subtopic",
+      "label": "Review Diffs",
+      "y": 864.8389031421317
+    },
+    {
+      "id": "XlCA3rx2C7wx_EcTYtr9_",
+      "type": "subtopic",
+      "label": "models",
+      "y": 880.2049754611138
+    },
+    {
+      "id": "ISaTcYPBpdO8RUXkLnM0c",
+      "type": "subtopic",
+      "label": "inspect",
+      "y": 880.2049754611138
+    },
+    {
+      "id": "fA6rXVf432m325N0PTFmg",
+      "type": "subtopic",
+      "label": "--help",
+      "y": 933.2049754611138
+    },
+    {
+      "id": "HYV4SQ0J8hPVHET39KZV-",
+      "type": "subtopic",
+      "label": "--resume",
+      "y": 933.2049754611138
+    },
+    {
+      "id": "r_Rb213pT4Aj7Ndi8vVUa",
+      "type": "subtopic",
+      "label": "Resuming",
+      "y": 934.9423133386479
+    },
+    {
+      "id": "1fx1o1b112yxr65YsI3j8",
+      "type": "subtopic",
+      "label": "Forking",
+      "y": 934.9423133386479
+    },
+    {
+      "id": "ZwuClXX-dxjT1uI8SaAhy",
+      "type": "subtopic",
+      "label": "--model",
+      "y": 986.2049754611138
+    },
+    {
+      "id": "WwpH2N9KSc8-32cE3zXta",
+      "type": "subtopic",
+      "label": "--continue",
+      "y": 986.2049754611138
+    },
+    {
+      "id": "IykAsfqpOXLp6sPtcd2Ak",
+      "type": "subtopic",
+      "label": "Queued Messages",
+      "y": 987.9423133386479
+    },
+    {
+      "id": "ujbVq6YyNmtAbco3seUMT",
+      "type": "topic",
+      "label": "Sessions",
+      "y": 988.7320903220316
+    },
+    {
+      "id": "k1pI6FsYDPBu_z6-BYNR6",
+      "type": "subtopic",
+      "label": "-p/--single",
+      "y": 1039.204975461114
+    },
+    {
+      "id": "PimMsRMmXV23BKNAl7xYG",
+      "type": "subtopic",
+      "label": "--plan",
+      "y": 1039.204975461114
+    },
+    {
+      "id": "pZf2KSqIiczMVYpoz0DYh",
+      "type": "subtopic",
+      "label": "Agent",
+      "y": 1075.0326019294034
+    },
+    {
+      "id": "Qy6KNKOhUXhX9OkwJS35k",
+      "type": "subtopic",
+      "label": "Plan",
+      "y": 1075.0326019294034
+    },
+    {
+      "id": "XP9isQUiz6OHy-gPpmbHI",
+      "type": "subtopic",
+      "label": "Ask",
+      "y": 1075.0326019294034
+    },
+    {
+      "id": "ffV1IzF1ck-Lu937sfYHH",
+      "type": "subtopic",
+      "label": "--sandbox",
+      "y": 1092.2049754611137
+    },
+    {
+      "id": "eQozL_3Nx9pKoPzNOS4NB",
+      "type": "subtopic",
+      "label": "--effort",
+      "y": 1092.2049754611137
+    },
+    {
+      "id": "TCWd5vobMAhP7I97Q1rTq",
+      "type": "topic",
+      "label": "Agent Modes",
+      "y": 1102.0933826672208
+    },
+    {
+      "id": "PoDbyVp5UcbuSKVnzojYk",
+      "type": "subtopic",
+      "label": "Debug",
+      "y": 1128.0326019294034
+    },
+    {
+      "id": "wD30WROI4_0QR0e7hM2AY",
+      "type": "subtopic",
+      "label": "Design",
+      "y": 1128.0326019294034
+    },
+    {
+      "id": "MwXDE5E0yqBBZ6TEOaB-R",
+      "type": "subtopic",
+      "label": "--worktree",
+      "y": 1145.2049754611137
+    },
+    {
+      "id": "Jfs8wgtsjdP-No32ET8be",
+      "type": "subtopic",
+      "label": "--workspace",
+      "y": 1145.2049754611137
+    },
+    {
+      "id": "EO9eT2XlROlIaLFCmF3JB",
+      "type": "subtopic",
+      "label": "--always-approve",
+      "y": 1198.2049754611137
+    },
+    {
+      "id": "6WsAQV_e_2XJKl2KlN2dl",
+      "type": "subtopic",
+      "label": "Choosing Models",
+      "y": 1200.9743419841207
+    },
+    {
+      "id": "FLyF0ifiuAZoRk3Ka_M_P",
+      "type": "subtopic",
+      "label": "--output-format",
+      "y": 1251.2049754611137
+    },
+    {
+      "id": "5uIBv9rk7Wzc_bXny0B27",
+      "type": "subtopic",
+      "label": "Reasoning Efforts",
+      "y": 1253.9743419841207
+    },
+    {
+      "id": "MvktUk9F-ClKmZHqkDnPS",
+      "type": "topic",
+      "label": "Models & Usage",
+      "y": 1281.3328057612066
+    },
+    {
+      "id": "uC2PkMsCK-vaBo5Ygha2P",
+      "type": "subtopic",
+      "label": "Grok Build Router",
+      "y": 1306.9743419841207
+    },
+    {
+      "id": "dXT7DZQW3DyA4VQjiEemb",
+      "type": "label",
+      "label": "Session Commands",
+      "y": 1309.4743419841207
+    },
+    {
+      "id": "N4YM2lqDcic5AiYgv0eRZ",
+      "type": "subtopic",
+      "label": "/plan",
+      "y": 1356.9743419841207
+    },
+    {
+      "id": "XaOdK5Bh1IdNUVcWnxVxK",
+      "type": "subtopic",
+      "label": "/help",
+      "y": 1356.9743419841207
+    },
+    {
+      "id": "m1m1pCgmwiTqh4xQ0O6e5",
+      "type": "subtopic",
+      "label": "/usage",
+      "y": 1356.9743419841207
+    },
+    {
+      "id": "nq8aLrgh7qNQnwZbS7d9Z",
+      "type": "subtopic",
+      "label": "Usage Limits",
+      "y": 1359.9743419841207
+    },
+    {
+      "id": "I4i_fKzuBy5pTC0JXyEl-",
+      "type": "subtopic",
+      "label": "/model",
+      "y": 1409.9743419841207
+    },
+    {
+      "id": "PS0GH8e9sW9N4s3UeHhjH",
+      "type": "subtopic",
+      "label": "/settings",
+      "y": 1409.9743419841207
+    },
+    {
+      "id": "zxRQbK7el5wrz-Ioft8BU",
+      "type": "subtopic",
+      "label": "Rules",
+      "y": 1435.2932507996138
+    },
+    {
+      "id": "0UvDDR74xVSjMgh-UthzR",
+      "type": "topic",
+      "label": "Project Instructions",
+      "y": 1435.2932507996138
+    },
+    {
+      "id": "mHx0JyoDw71f2yHYfYbPY",
+      "type": "subtopic",
+      "label": "AGENTS.md",
+      "y": 1435.2932507996138
+    },
+    {
+      "id": "dSleng3RbFanwqhObv1KB",
+      "type": "label",
+      "label": "Context",
+      "y": 1463.9743419841207
+    },
+    {
+      "id": "6UHAXR4praMqGiEUgWAt8",
+      "type": "subtopic",
+      "label": "/new",
+      "y": 1504.7459062847197
+    },
+    {
+      "id": "-jEdNZmjLhup8OL_RI5Gi",
+      "type": "subtopic",
+      "label": "/context",
+      "y": 1504.7459062847197
+    },
+    {
+      "id": "G4JXRuQbMbzV9W5UIIG3g",
+      "type": "subtopic",
+      "label": "Mentions",
+      "y": 1513.902676460182
+    },
+    {
+      "id": "l7ECu0Q5bW9_OgVH7Ih4S",
+      "type": "subtopic",
+      "label": "/fork",
+      "y": 1557.7459062847197
+    },
+    {
+      "id": "oucDNnTIc8gv3dlEibDB2",
+      "type": "subtopic",
+      "label": "/compact",
+      "y": 1557.7459062847197
+    },
+    {
+      "id": "O_ZtKzrahmbBXahSMpF6b",
+      "type": "subtopic",
+      "label": "Ignore Files",
+      "y": 1566.902676460182
+    },
+    {
+      "id": "cE9lNSiJ0IfGyH-ySIyhE",
+      "type": "topic",
+      "label": "Manage Context",
+      "y": 1566.902676460182
+    },
+    {
+      "id": "YPVnFPBHkMBZLzlgEOSpr",
+      "type": "subtopic",
+      "label": "/resume",
+      "y": 1610.7459062847197
+    },
+    {
+      "id": "aAMmb_rnsmqLKis_aT1md",
+      "type": "subtopic",
+      "label": "/rewind",
+      "y": 1610.7459062847197
+    },
+    {
+      "id": "KlktdQCouUMWC6cpu9YCI",
+      "type": "subtopic",
+      "label": "Side Chats",
+      "y": 1619.902676460182
+    },
+    {
+      "id": "65s0P7d39fFR2yhy4JKEZ",
+      "type": "subtopic",
+      "label": "/rename",
+      "y": 1663.7459062847197
+    },
+    {
+      "id": "1ii14B6OHQmAv8TGFfZyj",
+      "type": "subtopic",
+      "label": "/remember",
+      "y": 1663.7459062847197
+    },
+    {
+      "id": "2NMtT_TtKU732tp-VizgU",
+      "type": "subtopic",
+      "label": "Agent Security",
+      "y": 1694.3312207525557
+    },
+    {
+      "id": "sPYM2rmPbwenu4jKgo8Di",
+      "type": "subtopic",
+      "label": "/export",
+      "y": 1716.7459062847197
+    },
+    {
+      "id": "G_xSOjWWoHIT7VHB2YGRb",
+      "type": "subtopic",
+      "label": "/share",
+      "y": 1716.7459062847197
+    },
+    {
+      "id": "OJIfG7DRO4jgQEcberkNx",
+      "type": "topic",
+      "label": "Permissions & Safety",
+      "y": 1747.3312207525557
+    },
+    {
+      "id": "mlCxZiIvMdlfpDmry8uDJ",
+      "type": "subtopic",
+      "label": "Terminal Sandbox",
+      "y": 1747.3312207525557
+    },
+    {
+      "id": "uyqx658gq2SbyvCeiA6jk",
+      "type": "label",
+      "label": "Extending & Scaling",
+      "y": 1770.2925823905425
+    },
+    {
+      "id": "i3YT7lQapUd_WC7COpQtC",
+      "type": "subtopic",
+      "label": "Run Modes",
+      "y": 1800.3312207525557
+    },
+    {
+      "id": "zVZ64vfQxVg34vMqWll1T",
+      "type": "subtopic",
+      "label": "TUI Modes",
+      "y": 1800.3312207525557
+    },
+    {
+      "id": "8rKpgtmO92EUFAKlWVuO5",
+      "type": "subtopic",
+      "label": "/plugins",
+      "y": 1808.2925823905425
+    },
+    {
+      "id": "NMBBRdBWwCphjwQuFAp9W",
+      "type": "subtopic",
+      "label": "/goal",
+      "y": 1808.2925823905425
+    },
+    {
+      "id": "sUXSm_p6Ut1ZA7Y1BRUTQ",
+      "type": "subtopic",
+      "label": "/loop",
+      "y": 1861.2925823905425
+    },
+    {
+      "id": "8vQUygj72HrYdyMpU7qqC",
+      "type": "subtopic",
+      "label": "/workflow",
+      "y": 1861.2925823905425
+    },
+    {
+      "id": "ARkPILrRHP1AAw7tHyQrX",
+      "type": "subtopic",
+      "label": "Skills",
+      "y": 1887.4439931766506
+    },
+    {
+      "id": "fLZCG9O2hmfW5I3FJH1Ug",
+      "type": "subtopic",
+      "label": "MCP",
+      "y": 1887.4439931766506
+    },
+    {
+      "id": "dIQngxshX3Isq6eC-JpE1",
+      "type": "topic",
+      "label": "Customization",
+      "y": 1887.4439931766506
+    },
+    {
+      "id": "UOSXh1o8bRY8Wcm6uYIgR",
+      "type": "subtopic",
+      "label": "/mcps",
+      "y": 1914.2925823905425
+    },
+    {
+      "id": "8gihQOctJdcxiXoZvs_z5",
+      "type": "subtopic",
+      "label": "/tasks",
+      "y": 1914.2925823905425
+    },
+    {
+      "id": "7Vzq8wmRUgjPHnUi0x7rN",
+      "type": "subtopic",
+      "label": "/remote",
+      "y": 1914.2925823905425
+    },
+    {
+      "id": "EeiWNgiUJ_DkbeSCe6ruK",
+      "type": "subtopic",
+      "label": "Hooks",
+      "y": 1940.4439931766506
+    },
+    {
+      "id": "cx4_RBbx9HsG2pQwjGsZl",
+      "type": "subtopic",
+      "label": "Plugins",
+      "y": 1940.4439931766506
+    },
+    {
+      "id": "_NcZhE2ZuKl1Lrtvr6X2G",
+      "type": "label",
+      "label": "Work Smarter",
+      "y": 1984.1343134908268
+    },
+    {
+      "id": "wxkAkdKFTwbNJEfwA9tGl",
+      "type": "subtopic",
+      "label": "Git Worktrees",
+      "y": 2017.6947134662564
+    },
+    {
+      "id": "9XI_0YH-DMG7xw5QvjvBv",
+      "type": "subtopic",
+      "label": "Workflows",
+      "y": 2017.6947134662564
+    },
+    {
+      "id": "5sLdXHz8hbTgt0cWEp2Np",
+      "type": "subtopic",
+      "label": "Headless Mode",
+      "y": 2056.4927210164
+    },
+    {
+      "id": "rGtk4lQl3BYjQ2rAJX864",
+      "type": "subtopic",
+      "label": "Parallel Cloud Agents",
+      "y": 2070.6947134662564
+    },
+    {
+      "id": "x79CmQw0a6kDrRulXC32O",
+      "type": "topic",
+      "label": "Scaling Grok Build",
+      "y": 2070.6947134662564
+    },
+    {
+      "id": "Sluy9P5GntdP5hbvLnd9S",
+      "type": "subtopic",
+      "label": "GitHub Actions",
+      "y": 2109.4927210164
+    },
+    {
+      "id": "EsbasCHDQOBZcBfHIrTbE",
+      "type": "subtopic",
+      "label": " Subagents",
+      "y": 2123.6947134662564
+    },
+    {
+      "id": "eLJe1y0nikY1hAhOzPuTw",
+      "type": "subtopic",
+      "label": "Projects",
+      "y": 2123.6947134662564
+    },
+    {
+      "id": "rHIeYnfBfooLzgkkHfpwW",
+      "type": "subtopic",
+      "label": "Bugbot",
+      "y": 2162.4927210164
+    },
+    {
+      "id": "HXmxh7DeJIsL7tfFbNTw9",
+      "type": "topic",
+      "label": "Automation",
+      "y": 2215.4927210164
+    },
+    {
+      "id": "sKBS6hCbrc6H8_KVbCBwc",
+      "type": "subtopic",
+      "label": "Security Review",
+      "y": 2215.4927210164
+    },
+    {
+      "id": "M3BQlyPYaYGVqKhGnjAZE",
+      "type": "subtopic",
+      "label": "Browser Tool",
+      "y": 2235.6762314039665
+    },
+    {
+      "id": "EH7_clypayjALWCJgkLKE",
+      "type": "subtopic",
+      "label": "Vulnerability Remediation",
+      "y": 2268.4927210164
+    },
+    {
+      "id": "rHrbN33kM4X2JnwJ2pH4I",
+      "type": "topic",
+      "label": "Advanced Features",
+      "y": 2288.6762314039665
+    },
+    {
+      "id": "Gy01EI5NP19ErleuE-Hvq",
+      "type": "subtopic",
+      "label": "Canvas",
+      "y": 2288.6762314039665
+    },
+    {
+      "id": "qeOqcDxOCPcEDI66T0ye3",
+      "type": "subtopic",
+      "label": "Voice Chat",
+      "y": 2341.6762314039665
+    }
+  ]
+}

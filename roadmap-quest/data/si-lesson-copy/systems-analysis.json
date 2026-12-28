@@ -1,0 +1,446 @@
+{
+  "sectionId": "systems-analysis",
+  "nodes": {
+    "systems-analysis-analysis-techniques-scope-definition": {
+      "summary": "A definição de escopo declara o que o projeto ou o sistema vai entregar e, com igual clareza, o que fica de fora. Sem essa fronteira escrita, cada conversa acrescenta tela, integração ou relatório e o prazo deixa de ter um fim verificável. O documento de escopo serve de referência quando alguém pede um acréscimo: ou o pedido cabe no que foi acordado, ou vira mudança formal.",
+      "learn": [
+        "Redigir três entregas incluídas e duas exclusões explícitas de um pedido de sistema",
+        "Separar um desejo do patrocinador que está fora do escopo acordado de uma entrega já combinada",
+        "Apontar o risco de prazo se uma exclusão não for registrada por escrito"
+      ],
+      "example": "A secretaria da Faculdade Horizonte pede um “sistema de matrícula”. Na reunião, o coordenador quer boletim online, o financeiro quer boleto e a biblioteca quer multa automática. O analista escreve que a primeira entrega cobre inscrição, confirmação de vaga e lista de turma, e deixa boletim, boleto e biblioteca para fases posteriores, com assinatura da coordenação.",
+      "jobBridge": "No próximo pedido de sistema, publique uma frase do que entra nesta entrega e uma lista curta do que não entra, e peça confirmação do patrocinador antes de estimar prazo.",
+      "check": "O que esta entrega inclui e o que fica explicitamente de fora?",
+      "quiz": {
+        "prompt": "A Faculdade Horizonte combinou que a primeira entrega da matrícula cobre inscrição, confirmação de vaga e lista de turma. No meio do cronograma, a biblioteca pede multa automática no mesmo pacote. Qual decisão respeita a definição de escopo?",
+        "correct": "Registrar o pedido da biblioteca como mudança fora do escopo desta entrega e seguir com inscrição, vaga e turma",
+        "wrong": [
+          "Incluir a multa automática imediatamente, porque qualquer pedido do campus faz parte do mesmo sistema",
+          "Cancelar a inscrição e a lista de turma para liberar tempo só para a biblioteca",
+          "Tratar a multa como detalhe de tela e implementá-la sem atualizar o acordo de entregas"
+        ],
+        "explain": "Escopo é o acordo do que será e do que não será entregue. A multa da biblioteca não estava na fronteira combinada; incluí-la sem renegociar prazo e esforço explode o trabalho. O pedido pode entrar numa fase seguinte, depois de decisão formal."
+      }
+    },
+    "systems-analysis-analysis-techniques-feasibility-analysis": {
+      "summary": "A análise de viabilidade avalia se um projeto ou sistema é praticável antes de comprometer orçamento e equipe. Ela olha dimensões distintas: técnica (há tecnologia, dados e integração possíveis), econômica (benefício versus custo), operacional (a organização consegue usar e sustentar a solução) e, quando couber, legal e de prazo. O resultado não é um sim entusiasmado; é um parecer com forças, fraquezas e condições para seguir.",
+      "learn": [
+        "Classificar uma proposta em viabilidade técnica, econômica, operacional e legal",
+        "Listar um impedimento concreto em cada dimensão que tornaria o projeto impraticável",
+        "Redigir um parecer curto com recomendação de seguir, ajustar ou adiar"
+      ],
+      "example": "A Cooperativa Vale do Café quer um aplicativo para o associado pedir crédito rural pelo celular. O core bancário só exporta arquivo noturno, o orçamento cobre o app mas não a integração em tempo real, e as agências do interior têm internet instável. O parecer recomenda um piloto com envio offline e sincronização noturna, porque o crédito em tempo real não é viável neste ciclo.",
+      "jobBridge": "Antes de aceitar um projeto novo, preencha quatro linhas — técnica, econômica, operacional e legal — com um fato que apoia e um fato que impede, e leve esse quadro à decisão de seguir.",
+      "check": "Quais dimensões tornam esta proposta viável ou inviável neste ciclo?",
+      "quiz": {
+        "prompt": "A Cooperativa Vale do Café tem orçamento para o aplicativo de crédito, mas o core bancário só gera arquivo à noite e as agências têm internet instável. O que a análise de viabilidade deve concluir?",
+        "correct": "O app pode ser viável se o desenho aceitar operação offline e sincronização noturna; crédito em tempo real não é viável neste ciclo",
+        "wrong": [
+          "O projeto é inviável em todas as dimensões porque existe qualquer limitação técnica",
+          "Basta o orçamento cobrir as telas; integração e operação das agências não entram no parecer",
+          "A viabilidade econômica dispensa olhar tecnologia e rotina das agências"
+        ],
+        "explain": "Viabilidade é um juízo de praticabilidade. Orçamento sozinho não basta: a restrição do core e a internet das agências mudam o que pode ser entregue. Um parecer honesto ajusta o desenho ou recomenda adiar o tempo real."
+      }
+    },
+    "systems-analysis-analysis-techniques-root-cause-analysis": {
+      "summary": "A análise de causa raiz busca o motivo fundamental de uma falha, e não apenas o sintoma que apareceu na operação. Em TI, manufatura e serviços, o método pergunta por que o problema ocorreu em cadeia até chegar a uma causa que, se corrigida, impede a repetição. Trocar a peça quebrada ou reiniciar o servidor alivia o efeito; a causa raiz está no processo, na regra ou na condição que permitiu o defeito.",
+      "learn": [
+        "Separar o sintoma relatado da causa que, se removida, impede a repetição",
+        "Encadear pelo menos três porquês a partir de um incidente real de sistema",
+        "Propor uma correção na causa e outra paliativa, deixando claro o que cada uma resolve"
+      ],
+      "example": "Toda sexta o relatório de estoque da rede Mercado Bom Preço estoura o tempo e a loja fecha o caixa no papel. O plantão reinicia o servidor e o relatório volta até a sexta seguinte. Investigando a cadeia, o analista encontra uma consulta sem índice, um índice perdido na migração de terça e a ausência de revisão do script de publicação.",
+      "jobBridge": "No próximo incidente, escreva o sintoma numa linha e pergunte por que ele ocorreu até chegar a um processo, regra ou condição que a equipe consiga mudar, sem parar no primeiro reinício que funcionou.",
+      "check": "Qual causa, se corrigida, impede este problema de voltar — e qual ação só alivia o sintoma?",
+      "quiz": {
+        "prompt": "O relatório de estoque do Mercado Bom Preço falha toda sexta. O plantão reinicia o servidor e o relatório volta até a sexta seguinte. Qual ação trata a causa raiz?",
+        "correct": "Rastrear por que a consulta estoura, achar o índice perdido na migração e incluir revisão do script de publicação",
+        "wrong": [
+          "Deixar o reinício documentado como solução permanente, já que o relatório volta a funcionar",
+          "Aumentar a memória do servidor sem investigar a consulta nem a migração",
+          "Pedir às lojas que fechem o caixa no papel toda sexta para conviver com a falha"
+        ],
+        "explain": "Causa raiz é o motivo que, removido, impede a repetição. Reiniciar e conviver com o papel tratam o sintoma. A cadeia aponta para a migração sem revisão: essa é a correção que quebra o ciclo."
+      }
+    },
+    "systems-analysis-analysis-techniques-context-diagrams": {
+      "summary": "O diagrama de contexto, no sentido clássico da análise estruturada, é o DFD de nível 0: um único processo que representa o sistema inteiro, entidades externas e fluxos de dados nomeados que cruzam a fronteira. Ele não abre subprocessos nem depósitos internos; serve para acordar quem troca informação com o sistema e o que entra e sai. É a técnica de desenho da análise, distinta do modelo de contexto usado depois na modelagem, que trata o sistema como caixa-preta com atores e contratos de fronteira.",
+      "learn": [
+        "Desenhar um processo único, as entidades externas e os fluxos de dados nomeados que cruzam a fronteira",
+        "Recusar processos internos, tabelas e telas no diagrama de contexto de nível 0",
+        "Diferenciar este DFD de nível 0 de um modelo de contexto em caixa-preta usado na modelagem"
+      ],
+      "example": "Na Escola Estadual Rio Claro, o analista desenha um círculo central chamado Matrícula. Fora dele ficam Responsável, Secretaria e Censo Escolar. Setas nomeadas mostram ficha do aluno, comprovante de vaga, lista consolidada e arquivo do censo. A secretaria pergunta onde fica “validar CPF”; o analista deixa essa caixa de fora deste primeiro desenho.",
+      "jobBridge": "No próximo sistema que você analisar, desenhe um único processo, liste as entidades externas e nomeie cada fluxo que cruza a fronteira, deixando o interior para o DFD de nível 1.",
+      "check": "Quais entidades externas trocam quais dados com o sistema neste diagrama de nível 0?",
+      "quiz": {
+        "prompt": "O analista da Escola Rio Claro precisa do primeiro desenho da matrícula para combinar fronteira e dados com a secretaria. Qual artefato é o diagrama de contexto desta aula?",
+        "correct": "Um DFD de nível 0 com o processo Matrícula, as entidades Responsável, Secretaria e Censo, e fluxos nomeados de dados",
+        "wrong": [
+          "Um DFD de nível 1 com os subprocessos validar CPF, alocar turma e gravar ficha",
+          "Um modelo de caixa-preta só com atores e contratos, sem fluxos de dados nomeados do DFD",
+          "Um diagrama de classes com as tabelas Aluno, Turma e Matrícula"
+        ],
+        "explain": "O diagrama de contexto da análise estruturada é o DFD nível 0: sistema como um processo, entidades externas e fluxos de dados. Abrir subprocessos já é detalhamento. O modelo de contexto da modelagem é outro artefato, centrado em caixa-preta e atores, não nesta notação de DFD."
+      }
+    },
+    "systems-analysis-analysis-techniques-data-flow-diagrams": {
+      "summary": "O diagrama de fluxo de dados mostra como a informação se move por processos, depósitos e entidades externas de um sistema de informação. Cada processo transforma entradas em saídas; os fluxos nomeiam o dado que circula; os depósitos guardam o que precisa persistir entre passos. O DFD de nível 1 abre o processo único do contexto e revela o trabalho interno sem ainda descrever telas ou código.",
+      "learn": [
+        "Identificar processos, fluxos, depósitos e entidades externas num DFD de nível 1",
+        "Nomear cada fluxo com o dado que circula, sem misturar controle de tela",
+        "Conferir se todo processo tem entrada e saída coerentes com o contexto"
+      ],
+      "example": "No reembolso do plano Saúde União, o DFD de nível 1 mostra três processos: receber pedido, conferir cobertura e liberar pagamento. O pedido entra do Beneficiário, a cobertura é lida no depósito Apólices, e o pagamento sai para o Banco. A conferência grava o resultado no depósito Pedidos, de onde o pagamento busca o valor aprovado.",
+      "jobBridge": "Pegue um fluxo operacional que você conhece e desenhe o DFD de nível 1 com processos, depósitos e entidades externas, nomeando o dado em cada seta.",
+      "check": "Quais processos transformam quais dados, e em quais depósitos a informação fica guardada?",
+      "quiz": {
+        "prompt": "No reembolso da Saúde União, a cobertura é consultada numa base de apólices e o resultado da conferência precisa ficar disponível para o pagamento. O que o DFD de nível 1 deve mostrar?",
+        "correct": "Processos de receber, conferir e pagar; depósitos de apólices e pedidos; fluxos nomeados entre eles e as entidades externas",
+        "wrong": [
+          "Somente o círculo único do diagrama de contexto, sem abrir processos internos",
+          "A sequência de mensagens entre objetos ao longo do tempo, no estilo de diagrama de sequência",
+          "Os estados do pedido, como rascunho, em análise e pago, sem depósitos nem fluxos"
+        ],
+        "explain": "O DFD detalha transformação e movimento de dados. Depósitos explicam persistência entre passos. Contexto, sequência e estados respondem outras perguntas e não substituem processos, fluxos e depósitos."
+      }
+    },
+    "systems-analysis-analysis-techniques-use-case-modeling": {
+      "summary": "Um caso de uso descreve o comportamento do sistema em resposta a um ator externo que busca um objetivo concreto. O modelo reúne o ator, o objetivo, o fluxo principal e os fluxos alternativos ou de exceção, sempre do ponto de vista de quem usa o sistema. Ele não é um mapa de processos internos nem um diagrama de dados: é a conversa estruturada entre ator e sistema até o objetivo ser atingido ou recusado.",
+      "learn": [
+        "Nomear o ator, o objetivo e o fluxo principal de um caso de uso",
+        "Escrever um fluxo alternativo ou de exceção que o ator realmente encontra",
+        "Separar caso de uso de processo interno, DFD e história solta sem objetivo"
+      ],
+      "example": "No portal da Prefeitura de Lagoa Serena, o ator Cidadão quer emitir a segunda via do IPTU. O fluxo principal pede inscrição, valida débito e gera o PDF. Se a inscrição não existir, o sistema informa o erro e encerra; se houver parcelamento em atraso, oferece as guias em aberto. O atendimento termina com o PDF na tela ou com a recusa justificada na fila do balcão.",
+      "jobBridge": "Escolha um objetivo de usuário no sistema em que você trabalha e redija ator, fluxo principal e um fluxo de exceção, sem descrever banco nem layout de tela.",
+      "check": "Qual ator busca qual objetivo, e o que o sistema faz no fluxo principal e numa exceção?",
+      "quiz": {
+        "prompt": "A Prefeitura de Lagoa Serena precisa documentar como o cidadão obtém a segunda via do IPTU, inclusive quando a inscrição não existe. Qual modelo responde a isso?",
+        "correct": "Um caso de uso com ator Cidadão, objetivo emitir segunda via, fluxo principal e fluxo de inscrição inexistente",
+        "wrong": [
+          "Um DFD de nível 0 apenas com entidades externas e o processo Prefeitura",
+          "Um diagrama entidade-relacionamento com as tabelas Imóvel, Proprietário e Guia",
+          "Uma lista de telas do portal, sem ator, objetivo nem fluxo de exceção"
+        ],
+        "explain": "Caso de uso captura o comportamento do sistema diante de um ator com objetivo, incluindo alternativas. DFD, modelo de dados e inventário de telas descrevem outras vistas e não substituem o diálogo ator-sistema."
+      }
+    },
+    "systems-analysis-analysis-techniques-gap-analysis": {
+      "summary": "A análise de lacunas compara o desempenho ou a capacidade atual com o estado desejado ou potencial. Em sistemas de informação, ela mostra o que a operação já faz, o que o negócio precisa alcançar e a diferença que um projeto deve fechar. Sem essa comparação, a equipe discute ferramentas sem saber qual buraco entre o hoje e o alvo justifica o investimento.",
+      "learn": [
+        "Descrever o estado atual e o estado desejado de um processo com fatos observáveis",
+        "Nomear a lacuna concreta entre os dois estados, sem pular direto para uma ferramenta",
+        "Indicar qual capacidade o sistema precisaria cobrir para fechar essa lacuna"
+      ],
+      "example": "A Biblioteca da Universidade do Cerrado hoje reserva livro por e-mail: a bibliotecária confere a prateleira no dia seguinte e responde se há exemplar. O alvo combinado com a reitoria é reserva online com fila e aviso no mesmo dia. Entre o e-mail de hoje e a fila automática de amanhã, a disponibilidade em tempo real ainda não existe.",
+      "jobBridge": "Num pedido de melhoria, escreva em duas colunas o hoje e o desejado com um indicador observável, e formule a lacuna numa frase antes de discutir solução.",
+      "check": "Qual é a diferença concreta entre o estado atual e o estado desejado neste processo?",
+      "quiz": {
+        "prompt": "A Biblioteca da Universidade do Cerrado reserva livros por e-mail com resposta no dia seguinte. A reitoria quer reserva online com fila e aviso no mesmo dia. O que a análise de lacunas deve registrar?",
+        "correct": "O hoje com e-mail e conferência manual, o alvo com fila e aviso no mesmo dia, e a lacuna de disponibilidade em tempo real",
+        "wrong": [
+          "Apenas a compra de um software de biblioteca, sem descrever o estado atual nem o alvo",
+          "A causa raiz do atraso do e-mail, sem comparar desempenho atual e desejado",
+          "O diagrama de classes do acervo, no lugar da comparação entre hoje e desejado"
+        ],
+        "explain": "Lacuna é a distância entre o desempenho atual e o desejado. Sem os dois estados, não há o que fechar. Causa raiz e modelo de dados podem vir depois; a análise desta aula é a comparação."
+      }
+    },
+    "systems-analysis-requirements-engineering-functional-requirements": {
+      "summary": "Um requisito funcional define uma função do sistema: o comportamento entre entradas, processamento e saídas que o software ou o serviço deve realizar. Ele diz o que o sistema faz quando ocorre um evento ou quando alguém solicita uma operação. Qualidade da operação, prazo de projeto e lei aplicável são outras categorias; o funcional descreve a capacidade observável de executar a função.",
+      "learn": [
+        "Redigir um requisito funcional como comportamento observável com entrada e saída",
+        "Separar uma função do sistema de um atributo de qualidade e de um critério de aceite",
+        "Detectar um enunciado vago que não permite saber se a função existe"
+      ],
+      "example": "No relógio de ponto da Metalúrgica Serra Azul, o RH pede: ao aproximar o crachá, o sistema registra matrícula, data, hora e tipo de marcação (entrada, intervalo ou saída) e devolve confirmação na tela. Na mesma reunião alguém diz só que “o ponto deve ser rápido”, sem dizer o que o relógio precisa gravar.",
+      "jobBridge": "Pegue um pedido vago da próxima reunião e reescreva-o como função: gatilho, dado de entrada, processamento e resultado que o usuário consegue ver.",
+      "check": "Qual comportamento o sistema deve executar, com qual entrada e qual saída observável?",
+      "quiz": {
+        "prompt": "A Metalúrgica Serra Azul precisa especificar o relógio de ponto. Qual enunciado é requisito funcional?",
+        "correct": "Ao aproximar o crachá, o sistema registra matrícula, data, hora e tipo de marcação e confirma na tela",
+        "wrong": [
+          "A marcação deve aparecer no espelho em até dois segundos no pico das 8h",
+          "O projeto deve entrar em produção até o dia 1º de março, dentro do orçamento aprovado",
+          "A marcação só é aceita se o espelho mostrar matrícula, horário e tipo em até dois segundos"
+        ],
+        "explain": "Funcional descreve a função: o que o sistema faz. Tempo de resposta é requisito não funcional. Prazo de projeto é restrição. O enunciado com “só é aceita se” é critério de aceite, a prova de que a entrega pode ser recebida."
+      }
+    },
+    "systems-analysis-requirements-engineering-nonfunctional-requirements": {
+      "summary": "Um requisito não funcional especifica critérios para julgar a operação do sistema, e não uma função em si. Entram aqui desempenho, disponibilidade, segurança, usabilidade, capacidade e outros atributos de qualidade. “Registrar a marcação” é função; “registrar em até dois segundos no pico” julga como essa função deve operar. Sem número ou condição observável, o não funcional vira slogan e não pode ser testado.",
+      "learn": [
+        "Redigir um requisito não funcional com atributo, condição e medida observável",
+        "Separar qualidade da operação de uma função do sistema e de um critério de aceite de história",
+        "Apontar um NFR vago e reescrevê-lo com métrica e contexto de carga ou uso"
+      ],
+      "example": "No call center da operadora Vento Sul, a busca de fatura já existe. No pico das 18h, 95% das consultas precisam devolver o PDF em até três segundos, o portal precisa ficar no ar 99,5% do mês e o tráfego segue cifrado. O supervisor cronometra o pico de ontem: a fatura saiu, mas depois de onze segundos, e a fila do 0800 inchou.",
+      "jobBridge": "Na próxima especificação, pegue um adjetivo como rápido, seguro ou estável e reescreva-o com atributo, cenário de pico ou uso e medida que alguém consiga cronometrar ou auditar.",
+      "check": "Qual atributo de qualidade esta operação precisa cumprir, com qual medida e em qual condição?",
+      "quiz": {
+        "prompt": "O portal da Vento Sul já devolve a fatura. No pico das 18h a consulta levou onze segundos e a fila do 0800 inchou. Qual enunciado é requisito não funcional?",
+        "correct": "95% das consultas de fatura no pico das 18h devolvem o PDF em até três segundos",
+        "wrong": [
+          "O portal localiza a fatura pelo CPF e disponibiliza o PDF para download",
+          "O fornecedor entrega o portal em até 90 dias, dentro do orçamento aprovado",
+          "A história de consultar fatura está pronta quando o PDF abre e o protocolo fica gravado"
+        ],
+        "explain": "Não funcional julga a operação: aqui, tempo de resposta sob carga. Localizar e baixar a fatura é função. Prazo e orçamento do fornecedor são restrições do projeto. A prova de pronto da história é critério de aceite."
+      }
+    },
+    "systems-analysis-requirements-engineering-constraints": {
+      "summary": "Restrições são limites do projeto ou do sistema que a solução precisa obedecer: prazo de entrega, lei, orçamento, tecnologia obrigatória, legado que não pode ser substituído ou política da organização. Elas recortam o espaço de desenho mesmo quando a função e a qualidade desejadas seriam outras. Não se trata de restrição matemática de otimização; trata-se de condição de negócio, legal ou técnica que a entrega não pode violar.",
+      "learn": [
+        "Listar restrições de prazo, lei, orçamento e tecnologia obrigatória de um projeto",
+        "Separar restrição de projeto de requisito funcional e de requisito não funcional",
+        "Mostrar como uma restrição elimina uma alternativa de desenho que seria tecnicamente atraente"
+      ],
+      "example": "A licitação da merenda escolar de Porto das Pedras exige go-live em 1º de fevereiro, teto de R$ 180 mil, hospedagem no datacenter da prefeitura, tratamento de dados pessoais segundo a LGPD e integração com o SIGA já contratado. Um fornecedor propôs nuvem pública mais barata e um ERP novo. A comissão recusou as duas propostas na abertura dos envelopes.",
+      "jobBridge": "No próximo projeto, registre quatro limites explícitos — prazo, lei, orçamento e tecnologia ou legado obrigatório — e descarte qualquer alternativa que viole um deles.",
+      "check": "Quais limites de prazo, lei, orçamento ou tecnologia esta solução não pode violar?",
+      "quiz": {
+        "prompt": "A licitação da merenda de Porto das Pedras fixa go-live em 1º de fevereiro, teto de R$ 180 mil, datacenter da prefeitura, LGPD e integração com o SIGA. O que esses itens são?",
+        "correct": "Restrições do projeto e do sistema: limites de prazo, orçamento, lei, hospedagem e tecnologia obrigatória",
+        "wrong": [
+          "Restrições matemáticas de um problema de otimização linear",
+          "Requisitos funcionais, porque descrevem o que o sistema de merenda deve calcular",
+          "Critérios de aceite da história de cadastrar cardápio, porque qualquer condição de pronto é aceite"
+        ],
+        "explain": "Nesta trilha, restrição é limite do projeto ou do sistema: prazo, lei, orçamento, tecnologia ou legado obrigatório. Não é inequação de pesquisa operacional. Função diz o que o sistema faz; critério de aceite prova uma história. Hospedar no datacenter da prefeitura recorta o desenho, não descreve o cálculo do cardápio."
+      }
+    },
+    "systems-analysis-requirements-engineering-acceptance-criteria": {
+      "summary": "Critérios de aceite são as condições verificáveis que determinam se uma entrega, história ou incremento pode ser recebido. Eles traduzem o requisito em prova: dado um contexto, quando ocorre a ação, então o resultado observável precisa aparecer. O requisito funcional diz a função; o não funcional diz a qualidade; o critério de aceite diz como o cliente ou o time vai conferir que aquela fatia está pronta.",
+      "learn": [
+        "Escrever um critério de aceite no formato dado, quando e então, com resultado observável",
+        "Separar critério de aceite de requisito funcional, requisito não funcional e restrição de projeto",
+        "Rejeitar um critério vago que ninguém consegue executar numa demonstração"
+      ],
+      "example": "No restaurante Mesa do Porto, o dono só recebe a história “reservar mesa” quando, com quatro mesas livres às 20h, o cliente escolhe esse horário para duas pessoas, a reserva confirma, a mesa some da lista livre e o e-mail de confirmação sai em até três segundos. Na demonstração, a reserva gravou, mas a mesa continuou aparecendo livre no salão.",
+      "jobBridge": "Na próxima história, escreva pelo menos um critério dado-quando-então que um colega consiga executar na demonstração sem adivinhar o que significa “pronto”.",
+      "check": "Qual prova observável decide se esta entrega pode ser aceita?",
+      "quiz": {
+        "prompt": "O Mesa do Porto precisa decidir se a história de reservar mesa está pronta para o cliente. Qual texto funciona como critério de aceite?",
+        "correct": "Dado salão com quatro mesas livres às 20h, quando o cliente reserva para duas pessoas, então a mesa some da lista livre e o e-mail de confirmação sai",
+        "wrong": [
+          "O sistema deve permitir reserva de mesas pelo cliente",
+          "O tempo de resposta da reserva deve ficar abaixo de três segundos em 95% dos pedidos",
+          "O projeto usa o banco já licenciado pelo restaurante e entra no ar em abril"
+        ],
+        "explain": "Critério de aceite é a prova de recebimento daquela fatia. A função “permitir reserva” é requisito funcional. O tempo de 95% é não funcional. Banco licenciado e data de abril são restrições do projeto."
+      }
+    },
+    "systems-analysis-requirements-engineering-prioritization": {
+      "summary": "Priorização de requisitos ordena funções e qualidades do sistema segundo importância para o negócio, risco e dependência, e não organiza a lista pessoal de tarefas do analista. Técnicas como MoSCoW, valor versus esforço ou ranking com o patrocinador tornam explícito o que entra nesta entrega e o que espera. Sem prioridade de requisitos, tudo parece obrigatório e o escopo estoura.",
+      "learn": [
+        "Classificar requisitos de um backlog com uma escala de prioridade de produto",
+        "Separar prioridade de requisito de urgência da agenda pessoal do analista",
+        "Justificar por que um requisito fica fora desta entrega mesmo sendo desejável"
+      ],
+      "example": "O prontuário da Clínica Aurora tem dezenas de pedidos. Com o diretor clínico, o analista marca como obrigatórios nesta versão o registro de alergias e a lista de medicamentos; desejável, a agenda de retornos; possível se sobrar capacidade, o gráfico de peso; e fora desta versão, a teleconsulta. A teleconsulta continua no quadro da diretoria para o ciclo seguinte.",
+      "jobBridge": "No próximo backlog, peça ao patrocinador para marcar o que é obrigatório nesta entrega e o que fica para depois, e recuse tratar a sua lista de tarefas pessoais como prioridade de requisitos.",
+      "check": "Quais requisitos entram nesta entrega e quais ficam depois, segundo o valor para o produto?",
+      "quiz": {
+        "prompt": "A Clínica Aurora quer alergias, medicamentos, agenda de retornos, gráfico de peso e teleconsulta. O prazo cobre só o núcleo clínico. O que é priorização nesta aula?",
+        "correct": "Ordenar os requisitos do prontuário, por exemplo com obrigatório nesta versão versus fora desta versão, com o patrocinador",
+        "wrong": [
+          "Montar a lista pessoal do analista: e-mail, reunião e café, na ordem da manhã",
+          "Tratar todos os pedidos como igualmente obrigatórios para não desagradar ninguém",
+          "Escolher a ordem só pelo gosto técnico da equipe, sem valor clínico nem prazo"
+        ],
+        "explain": "Aqui priorização é de requisitos: o que o produto entrega primeiro. Não é o to-do pessoal. Empilhar tudo como obrigatório ou decidir só pelo gosto técnico ignora valor, risco e capacidade da entrega."
+      }
+    },
+    "systems-analysis-requirements-engineering-validation": {
+      "summary": "Validação confere se o produto certo foi construído para a necessidade dos interessados: o sistema resolve o problema real de quem vai usar e de quem patrocina. Verificação, em contraste, confere se o produto foi construído corretamente em relação à especificação. Um sistema pode passar em todos os testes da spec e ainda assim falhar na validação, se a spec não capturou a necessidade.",
+      "learn": [
+        "Explicar validação como construir o produto certo para a necessidade do interessado",
+        "Contrastar validação com verificação contra a especificação, sem misturar os dois juízos",
+        "Descrever uma evidência de uso real que mostre se a necessidade foi atendida"
+      ],
+      "example": "O totem de prova de vida do atendimento previdenciário de Serra Clara passou nos testes da especificação: cada tela segue o wireframe, cada campo grava no formato combinado. Na agência, aposentados não encontram a opção e desistem na fila. A equipe de testes assinou o termo de conformidade na sexta; na segunda, a fila da manhã voltou ao guichê com o mesmo pedido de ajuda.",
+      "jobBridge": "Depois da próxima entrega, sente alguém do público-alvo para cumprir a tarefa real e registre se a necessidade foi atendida, mesmo que a spec e os testes internos tenham passado.",
+      "check": "Este produto atende a necessidade real do interessado, mesmo que a especificação tenha sido seguida?",
+      "quiz": {
+        "prompt": "O totem de prova de vida de Serra Clara cumpre cada item da especificação, mas aposentados não encontram a opção e desistem na fila. Qual juízo está em jogo?",
+        "correct": "A verificação contra a spec pode ter passado; a validação falhou porque o produto não atende a necessidade real",
+        "wrong": [
+          "Se a spec foi seguida, a validação está automaticamente aprovada",
+          "Validação é apenas repetir os testes unitários do fornecedor",
+          "O problema é só de restrição de orçamento, sem relação com necessidade do usuário"
+        ],
+        "explain": "Validação pergunta se construímos o produto certo para a necessidade. Verificação pergunta se construímos conforme a spec. Spec correta nos testes e fila desistindo mostram produto conforme e, ainda assim, inadequado."
+      }
+    },
+    "systems-analysis-requirements-engineering-change-management": {
+      "summary": "Gestão de mudanças de requisitos controla pedidos que alteram o que já foi acordado: registra a solicitação, avalia impacto em escopo, prazo, custo e testes, e só então aprova, adia ou recusa. Sem esse controle, cada conversa reabre o baseline e a equipe perde a referência do que estava construindo. O objetivo é absorver mudança necessária com decisão explícita, e não congelar o produto para sempre.",
+      "learn": [
+        "Registrar um pedido de mudança com o requisito afetado e o motivo",
+        "Avaliar impacto em escopo, prazo, custo e testes antes de alterar o baseline",
+        "Distinguir correção de defeito dentro do combinado de mudança de requisito"
+      ],
+      "example": "O e-commerce da Livraria Farol já tinha o checkout fechado com cartão e boleto. No meio da sprint, o marketing pede PIX. O analista abre um pedido de mudança: o requisito de pagamento muda, o gateway precisa de novo contrato, os testes de conciliação aumentam e a data de campanha fica em risco. O comitê aprova PIX para a sprint seguinte e mantém cartão e boleto na entrega atual.",
+      "jobBridge": "Quando surgir um pedido novo depois do acordo, abra um registro de mudança com impacto em escopo, prazo e teste, e só altere o baseline depois da decisão de quem patrocina.",
+      "check": "Este pedido altera o requisito combinado e qual impacto precisa ser decidido antes de mudar o baseline?",
+      "quiz": {
+        "prompt": "O checkout da Livraria Farol foi fechado com cartão e boleto. No meio da sprint, marketing pede PIX para a campanha. Qual conduta é gestão de mudança de requisitos?",
+        "correct": "Registrar o pedido, avaliar impacto em gateway, testes e data, e só então aprovar, adiar ou recusar a alteração do baseline",
+        "wrong": [
+          "Incluir PIX na hora, porque qualquer pedido novo do marketing entra automaticamente no combinado",
+          "Ignorar o pedido, porque requisito aprovado nunca pode mudar",
+          "Tratar PIX como defeito do boleto e corrigir sem avaliar impacto"
+        ],
+        "explain": "Mudança de requisito reabre o acordo. O caminho é registro, impacto e decisão. Enfiar o pedido sem análise estoura a sprint; congelar tudo impede evolução; chamar de defeito esconde que o combinado mudou."
+      }
+    },
+    "systems-analysis-systems-modeling-entity-relationship-diagrams": {
+      "summary": "O diagrama entidade-relacionamento descreve as coisas de interesse de um domínio e como elas se associam. Entidades classificam o que precisa ser guardado; atributos descrevem cada entidade; relacionamentos e cardinalidades dizem quantas ocorrências de um lado se ligam ao outro. O DER organiza o vocabulário dos dados antes das tabelas físicas e evita cadastro solto sem vínculo.",
+      "learn": [
+        "Identificar entidades, atributos principais e relacionamentos de um domínio",
+        "Marcar a cardinalidade de um relacionamento com um exemplo de ocorrência",
+        "Separar entidade de interesse de processo, tela ou ator de caso de uso"
+      ],
+      "example": "Na clínica veterinária Pata & Cia, o DER traz Tutor, Animal, Consulta e Vacina. Um tutor possui um ou mais animais; cada animal pertence a um tutor. Uma consulta envolve um animal e gera zero ou mais vacinas aplicadas. A recepcionista ainda anota o nome do tutor só na ficha do animal, e o mesmo cão aparece com dois donos diferentes.",
+      "jobBridge": "Escolha um cadastro do sistema em que você trabalha, liste as entidades, ligue-as com cardinalidade e confira com alguém do negócio se a relação 1:N ou N:N está certa.",
+      "check": "Quais entidades este domínio precisa guardar e com qual cardinalidade elas se relacionam?",
+      "quiz": {
+        "prompt": "A Pata & Cia precisa modelar tutores, animais e consultas antes de criar o banco. Qual artefato responde a essa pergunta?",
+        "correct": "Um diagrama entidade-relacionamento com Tutor, Animal e Consulta e as cardinalidades entre eles",
+        "wrong": [
+          "Um diagrama de sequência com as mensagens da recepcionista ao longo do tempo",
+          "Um diagrama de estados com os status da consulta, sem entidades nem cardinalidade",
+          "Um caso de uso “atender animal”, sem modelo dos dados que a clínica guarda"
+        ],
+        "explain": "O DER modela coisas de interesse e vínculos. Sequência, estados e caso de uso descrevem tempo, ciclo de vida e objetivo do ator. Nenhum deles substitui entidades e cardinalidades."
+      }
+    },
+    "systems-analysis-systems-modeling-process-models": {
+      "summary": "O modelo de processo representa atividades, decisões, papéis e eventos que produzem um resultado de negócio ou de sistema. Em análise, ele mostra a ordem do trabalho, os desvios e quem executa cada passo, muitas vezes em notação de processo de negócio. Diferente do DFD, o foco não é o dado que circula; diferente do caso de uso, o foco não é só o diálogo ator-sistema, e sim o fluxo completo com raias e portões.",
+      "learn": [
+        "Modelar um processo com atividades, decisão e papéis responsáveis",
+        "Mostrar um desvio ou evento que altera o caminho feliz do processo",
+        "Distinguir modelo de processo de DFD, caso de uso e diagrama de estados"
+      ],
+      "example": "Na abertura de conta PJ do Banco Horizonte, o pedido do cliente passa pela conferência de documentos na agência, pelo parecer de compliance e pela liberação no core. Se o documento estiver ilegível, o fluxo volta ao cliente; se o compliance recusar, o processo termina com negativa. As raias separam cliente, agência e compliance no mesmo mapa.",
+      "jobBridge": "Mapeie um processo real com início, atividades, um portão de decisão e o papel de cada faixa, e valide o caminho de recusa com quem executa o trabalho.",
+      "check": "Qual é a ordem das atividades, quem executa cada uma e o que acontece no desvio principal?",
+      "quiz": {
+        "prompt": "O Banco Horizonte precisa mostrar a abertura de conta PJ com papéis da agência e do compliance e o retorno quando o documento está ilegível. Qual modelo cabe nesta aula?",
+        "correct": "Um modelo de processo com atividades, raias, portão de decisão e caminho de volta ao cliente",
+        "wrong": [
+          "Um DER com as entidades Conta, Cliente e Documento, sem ordem de trabalho",
+          "Um DFD de nível 0 só com a entidade Banco e o processo Abertura",
+          "Um diagrama de estados da conta, sem atividades nem responsáveis"
+        ],
+        "explain": "Modelo de processo mostra trabalho, decisão e papel ao longo do tempo de negócio. DER, contexto e estados respondem dados, fronteira e ciclo de vida, não o fluxo com raias e retorno."
+      }
+    },
+    "systems-analysis-systems-modeling-state-diagrams": {
+      "summary": "O diagrama de estados descreve as situações estáveis em que um objeto ou processo pode estar e os eventos que disparam a passagem de um estado a outro. Pedidos, chamados, matrículas e contratos têm ciclo de vida: nascem, avançam, pausam, concluem ou cancelam sob regras. O modelo impede transições ilegais, como entregar um pedido que nunca foi pago, e deixa claro o que cada evento pode mudar.",
+      "learn": [
+        "Listar os estados de um objeto de negócio e os eventos que mudam cada estado",
+        "Marcar uma transição proibida e o evento que autoriza a transição seguinte",
+        "Distinguir diagrama de estados de sequência de mensagens e de modelo de processo"
+      ],
+      "example": "O pedido do delivery Sabor da Vila nasce em rascunho. O pagamento confirmado leva a pago; a cozinha inicia o preparo; o entregador retira e o pedido sai para entrega; a confirmação do cliente leva a entregue. Cancelar só é permitido em rascunho ou pago. Ontem um pedido em rascunho apareceu como entregue depois de um toque errado na tela da cozinha.",
+      "jobBridge": "Pegue um objeto com ciclo de vida no seu sistema, liste estados e eventos, e marque pelo menos uma transição que a regra de negócio deve proibir.",
+      "check": "Em quais estados este objeto pode estar e qual evento autoriza cada mudança?",
+      "quiz": {
+        "prompt": "No Sabor da Vila, um pedido em rascunho aparece como entregue depois de um erro de tela. O que o diagrama de estados deve deixar explícito?",
+        "correct": "Os estados rascunho, pago, em preparo, saiu para entrega e entregue, e a proibição de ir a entregue sem os eventos intermediários",
+        "wrong": [
+          "A sequência de chamadas entre aplicativo, gateway e cozinha ao longo do tempo",
+          "As entidades Pedido, Cliente e Entregador com cardinalidade",
+          "O processo de negócio da cozinha em raias, sem ciclo de vida do pedido"
+        ],
+        "explain": "Estados modelam situações estáveis e eventos de transição, inclusive o que é ilegal. Sequência mostra mensagens no tempo; DER mostra dados; processo mostra atividades e papéis."
+      }
+    },
+    "systems-analysis-systems-modeling-sequence-diagrams": {
+      "summary": "O diagrama de sequência mostra interações entre atores, objetos ou sistemas ordenadas no tempo. Cada participante tem uma linha de vida; as setas são mensagens; a leitura de cima para baixo revela a ordem, as respostas e os trechos condicionais. Ele detalha uma colaboração — por exemplo um pagamento — e não substitui o mapa de estados nem o modelo de dados.",
+      "learn": [
+        "Desenhar participantes, mensagens e a ordem temporal de uma colaboração",
+        "Incluir a resposta de uma chamada e um trecho condicional quando o fluxo depende de resultado",
+        "Distinguir sequência de diagrama de estados e de DFD"
+      ],
+      "example": "No checkout da loja Norte Peças, o Cliente confirma o carrinho. O App envia o pedido ao Serviço de Pedidos, que reserva itens no Estoque e solicita autorização ao Gateway. Se o gateway aprovar, o Serviço grava o pedido e devolve o número ao App; se recusar, o Estoque libera a reserva e o App mostra a recusa. Na compra de ontem o cartão foi recusado e a peça voltou a aparecer disponível.",
+      "jobBridge": "Escolha uma operação com mais de dois sistemas e desenhe as mensagens na ordem em que acontecem, incluindo a resposta de sucesso e a de falha.",
+      "check": "Quem envia qual mensagem a quem, e em que ordem, até o sucesso ou a falha?",
+      "quiz": {
+        "prompt": "A Norte Peças precisa mostrar a ordem das chamadas entre App, Pedidos, Estoque e Gateway quando o cartão é recusado. Qual diagrama responde?",
+        "correct": "Um diagrama de sequência com linhas de vida, mensagens no tempo e o ramo de recusa que libera a reserva",
+        "wrong": [
+          "Um diagrama de estados só com os status do pedido, sem mensagens entre sistemas",
+          "Um DER com as entidades Pedido, Item e Pagamento",
+          "Um diagrama de contexto com um único processo Loja"
+        ],
+        "explain": "Sequência existe para colaboração ordenada no tempo, inclusive o ramo de falha. Estados, dados e contexto não mostram quem chamou quem nem a ordem das respostas."
+      }
+    },
+    "systems-analysis-systems-modeling-system-context-models": {
+      "summary": "O modelo de contexto de sistema, na modelagem, trata o sistema como caixa-preta e mostra atores externos e o que atravessa a fronteira: dados, comandos ou eventos. O interior permanece fechado; o acordo é sobre responsabilidade do sistema versus responsabilidade do ambiente. Isso não é o DFD de nível 0 da análise estruturada: aqui a ênfase é o contrato da caixa-preta com atores e sistemas vizinhos, não a notação de processo único com fluxos de DFD.",
+      "learn": [
+        "Representar o sistema como caixa-preta com atores e sistemas externos na fronteira",
+        "Listar o que cruza a fronteira sem abrir módulos, tabelas ou subprocessos",
+        "Distinguir este modelo de contexto do diagrama de contexto em notação de DFD nível 0"
+      ],
+      "example": "O pedágio eletrônico Via Serra é desenhado como uma caixa fechada. Fora dela estão Motorista, Concessionária, Banco liquidante e DETRAN. Na fronteira aparecem a passagem do veículo, a cobrança, a liquidação e a consulta de placa. Na reunião com o banco, ninguém abre a fila interna de conciliação nem a tabela de tarifas.",
+      "jobBridge": "Desenhe o sistema em que você trabalha como caixa-preta, nomeie atores e vizinhos, e liste o que cruza a fronteira, sem abrir o interior nem copiar a notação de DFD.",
+      "check": "Quem está fora da caixa-preta e o que atravessa a fronteira deste sistema?",
+      "quiz": {
+        "prompt": "A Via Serra precisa acordar com banco e DETRAN o que o pedágio eletrônico troca com o ambiente, sem discutir módulos internos. Qual modelo desta aula serve?",
+        "correct": "Um modelo de contexto em caixa-preta com atores e sistemas vizinhos e o que cruza a fronteira",
+        "wrong": [
+          "Um DFD de nível 0 com processo único, entidades externas e fluxos na notação de análise estruturada",
+          "Um DFD de nível 1 abrindo tarifação, conciliação e cadastro de placas",
+          "Um diagrama de sequência das chamadas internas do tarifador"
+        ],
+        "explain": "O modelo de contexto da modelagem é a caixa-preta com atores e trocas de fronteira. O diagrama de contexto da análise é o DFD nível 0, outra técnica e outra notação. Abrir o interior já deixa de ser modelo de contexto."
+      }
+    },
+    "systems-analysis-systems-modeling-interface-models": {
+      "summary": "O modelo de interface descreve a fronteira compartilhada pela qual dois componentes, sistemas ou pessoas trocam informação. Ele especifica o contrato: operações, dados de entrada e saída, protocolo, erros e regras de uso. Enquanto o contexto diz quem conversa com o sistema, a interface diz como essa conversa acontece de forma estável, para que cada lado possa mudar o interior sem quebrar o vizinho.",
+      "learn": [
+        "Especificar operações, campos, protocolo e erros de uma interface entre dois sistemas",
+        "Separar o contrato da interface do desenho interno de cada lado",
+        "Apontar uma mudança interna que não pode alterar o contrato sem acordo"
+      ],
+      "example": "O aplicativo do motorista da Via Serra consulta débitos no pedágio. O contrato combinado é a operação consultarDebitos, com placa e período na entrada, lista de passagens e valor na saída, autenticação por token e erro padronizado quando a placa é inválida. Na troca do banco interno do pedágio, o aplicativo continuou consultando a mesma operação.",
+      "jobBridge": "Escolha uma integração real e escreva o contrato: operação, entrada, saída, autenticação e pelo menos um erro, de modo que o outro time consiga implementar sem ler o seu código.",
+      "check": "Qual contrato esta interface expõe — operações, dados, protocolo e erros — sem revelar o interior?",
+      "quiz": {
+        "prompt": "O app do motorista e o pedágio Via Serra precisam combinar como a consulta de débitos funciona, mesmo que cada lado troque a tecnologia interna. O que o modelo de interface deve fixar?",
+        "correct": "Operação, campos de entrada e saída, autenticação, protocolo e erros padronizados da consulta",
+        "wrong": [
+          "Apenas o nome dos atores no modelo de caixa-preta, sem campos nem erros",
+          "O esquema interno das tabelas do pedágio, para o app ler o banco diretamente",
+          "O layout da tela do aplicativo, sem contrato de dados com o pedágio"
+        ],
+        "explain": "Interface é o contrato da fronteira. Contexto diz quem conversa; o interior e o layout podem mudar. Ler tabela alheia ou omitir erros quebra a troca estável entre os dois lados."
+      }
+    },
+    "systems-analysis-systems-modeling-architecture-views": {
+      "summary": "Visões de arquitetura apresentam o mesmo sistema sob ângulos diferentes, cada um dirigido a um interessado e a uma preocupação. Uma visão lógica mostra responsabilidades; uma visão de processo, concorrência e comunicação; uma visão física, nós e implantação; uma visão de desenvolvimento, módulos e código. Nenhuma vista sozinha descreve a arquitetura: o conjunto evita que operação, negócio e desenvolvimento falem de desenhos incompatíveis.",
+      "learn": [
+        "Associar cada visão de arquitetura à preocupação e ao interessado que ela atende",
+        "Descrever o mesmo sistema em pelo menos duas visões sem misturar os vocabulários",
+        "Apontar um conflito quando uma decisão de implantação contradiz a visão lógica"
+      ],
+      "example": "O sistema de matrícula da Faculdade Horizonte aparece em quatro vistas. A lógica mostra módulos de inscrição, vagas e turmas. A de processo mostra a fila de confirmação no pico da matrícula. A física coloca o portal no datacenter do campus e o censo num lote noturno. A de desenvolvimento organiza repositórios e equipes. A reitoria pediu a lógica; a infraestrutura pediu onde o lote do censo roda.",
+      "jobBridge": "Para o sistema em análise, escreva duas visões com públicos diferentes — por exemplo lógica para o negócio e física para a infraestrutura — e confira se as duas ainda descrevem o mesmo sistema.",
+      "check": "Qual preocupação esta visão responde e para qual interessado ela foi feita?",
+      "quiz": {
+        "prompt": "A infraestrutura da Faculdade Horizonte pergunta em quais máquinas o portal e o lote do censo rodam. A coordenação pergunta quais responsabilidades a matrícula tem. Como as visões de arquitetura ajudam?",
+        "correct": "Usar a visão física para nós e implantação e a visão lógica para responsabilidades, cada uma para o seu interessado",
+        "wrong": [
+          "Entregar um único diagrama genérico que mistura tabelas, servidores e casos de uso",
+          "Mostrar só o DER, porque arquitetura é o modelo de dados",
+          "Substituir todas as visões pelo diagrama de sequência do login"
+        ],
+        "explain": "Cada visão responde a uma preocupação. Infraestrutura precisa de implantação; coordenação precisa de responsabilidades. Um desenho misturado ou um único modelo de dados não cobre os dois públicos."
+      }
+    }
+  }
+}

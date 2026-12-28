@@ -1,0 +1,51 @@
+{
+  "leaves": 298,
+  "attempted": 168,
+  "swapped": 5,
+  "noBetter": 163,
+  "strongKept": 130,
+  "samples": [
+    {
+      "id": "organizational-context-business-fundamentals-competitive-strategy",
+      "title": "Competitive Strategy",
+      "old": "A Plan Is Not a Strategy",
+      "new": "What Is Strategy? It’s a Lot Simpler Than You Think",
+      "oldScore": 7.8,
+      "newScore": 7.8
+    },
+    {
+      "id": "data-management-database-concepts-relational-databases",
+      "title": "Relational Databases",
+      "old": "What Is a Relational Database? | Beginner’s Guide",
+      "new": "Introduction to SQL Databases: Relational Databases Basics",
+      "oldScore": 9.6,
+      "newScore": 15.4
+    },
+    {
+      "id": "security-and-privacy-risk-management-threat-identification",
+      "title": "Threat Identification",
+      "old": "Cybersecurity Threat Hunting Explained",
+      "new": "Case study: Threat identification",
+      "oldScore": 7.8,
+      "newScore": 13.6
+    },
+    {
+      "id": "analytics-and-decision-support-business-intelligence-dashboards",
+      "title": "Dashboards",
+      "old": "Dashboards | monday.com tutorials",
+      "new": "Claude's new DASHBOARDS Are Amazing (Master it in 12 minutes)",
+      "oldScore": 7.8,
+      "newScore": 7.8
+    },
+    {
+      "id": "implementation-and-operations-reliability-engineering-observability",
+      "title": "Observability",
+      "old": "What is Observability ? | Guide for beginners #devops",
+      "new": "Observability vs Monitoring - Whats the difference?",
+      "oldScore": 7.8,
+      "newScore": 7.8
+    }
+  ],
+  "videoQualityVersion": 3,
+  "strongScore": 12.0
+}

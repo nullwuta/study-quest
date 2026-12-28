@@ -1,0 +1,4259 @@
+{
+  "slug": "docker",
+  "title": "Docker Roadmap",
+  "type": "skill",
+  "order": [
+    "Py9nst2FDJ1_hoXeX_qSF",
+    "74JxgfJ_1qmVNZ_QRp9Ne",
+    "i4ijY3T5gLgNz0XqRipXe",
+    "3hatcMVLDbMuz73uTx-9P",
+    "43drPbTwPqJQPyzwYUdBT",
+    "mw-weCutd2ECKlx2DE_ZJ",
+    "uKjB2qntFTpPuYUT9sdxd",
+    "W5kX5jn49hghRgkEw6_S3",
+    "InlMtuaUJ9EXO-OD9x1jj",
+    "XxT9UUjbKW1ARyERSLH_W",
+    "EqYWfBL5l5OOquok_OvOW",
+    "jrH1qE6EnFXL4fTyYU8gR",
+    "BvV8VCX39wRB-g8WvGF1g",
+    "fRl4EfNwlBiidzn3IV34-",
+    "vEUfw_vobshuZI0-q8RZo",
+    "01nDXqxVdMv4SeXc0nYHH",
+    "NCdsPRhJy7UtQFNLo1J1f",
+    "0NKqLUWtJMlXn-m6wpA6f",
+    "kIqx7Inf50mE9W0juwNBz",
+    "uUPYXmwu27SBPqKZx6U_q",
+    "086zZYjtzdCaDHm-MkSqg",
+    "woemCQmWTR-hIoWAci3d5",
+    "wZcCW1ojGzUakHCv2AaI1",
+    "LShK3-1EGGuXnEvdScFR7",
+    "jKSE_wKYf4P9wnSh_LkMi",
+    "YzpB7rgSR4ueQRLa0bRWa",
+    "5OEfBQaYNOCi999x6QUqW",
+    "yGRQcx64S-yBGEoOeMc55",
+    "frshJqVMP8D7o_7tMZMPI",
+    "-8wAzF6_3gruiM3VYMvB0",
+    "3VKPiMfbGBxv9m_SljIQV",
+    "rxVR62_yXIjc-L4GFSV6u",
+    "Vs4WQwgJFhA63U9Gf2ym0",
+    "fh5aERX7c-lY9FPsmftoF",
+    "z2eeBXPzo-diQ67Fcfyhc",
+    "6eu5NRA1sJuaHTlHtNurc",
+    "jjA9E0J8N2frfeJCNtA1m",
+    "mAaEz-bwB5DLaBbOSYGMn",
+    "78YFahP3Fg-c27reLkuK4",
+    "vYug8kcwrMoWf8ft4UDNI",
+    "M5UG-ZcyhBPbksZd0ZdNt",
+    "b-LwyYiegbF0jIrn7HYRv",
+    "3Nsg-F3wMKEzEsXw1MBZv",
+    "jhwe-xfVc-C7qy8YuS5dZ",
+    "eHtVLB6v3h7hatJb-9cZK",
+    "w5QjzvOaciK2rotOkjvjQ",
+    "hHXTth0ZP8O-iMGR9xfu9",
+    "4p5d3rzCHy4vjg2PRX-2k",
+    "LiAV9crrTHhLqeZhD25a2",
+    "Kmyo1_Mor9WHLkRhNShRZ",
+    "oyqw4tr-taZcxt5kREh1g",
+    "qXOGqORi3EdqwsP9Uhi9m",
+    "PP_RRBo_pThe2mgf6xzMP",
+    "RqXpX2XabtHYVjgg1EZR_",
+    "r1eJZDZYouUjnGwAtRbyU",
+    "ks6PFN-0Z9zH7gtWaWgxz",
+    "9NuHwfytnUTpeVmnMpZZC"
+  ],
+  "nodes": {
+    "Py9nst2FDJ1_hoXeX_qSF": {
+      "title": "Introduction",
+      "kind": "topic",
+      "summary": "“Introduction” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Introduction” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Introduction”",
+        "Nomear o risco se “Introduction” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Introduction” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Introduction” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Introduction” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Introduction” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Introduction” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Introduction”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Introduction”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to Docker: Containers, Images & Your First Container (Hands-on)",
+          "url": "https://prepare.sh/tutorial/introduction-to-docker-containers-images-your-first-container",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker",
+          "url": "https://www.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Docs",
+          "url": "https://docs.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Ud7Npgi6x8E",
+          "title": "The intro to Docker I wish I had when I started",
+          "channel": "typecraft",
+          "duration": "~18m",
+          "url": "https://www.youtube.com/watch?v=Ud7Npgi6x8E",
+          "why": "yt-dlp · “Introduction” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "74JxgfJ_1qmVNZ_QRp9Ne": {
+      "title": "What are Containers?",
+      "kind": "subtopic",
+      "summary": "“What are Containers?” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “What are Containers?” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “What are Containers?”",
+        "Nomear o risco se “What are Containers?” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “What are Containers?” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “What are Containers?” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “What are Containers?”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “What are Containers?” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “What are Containers?” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “What are Containers?”"
+        ],
+        "answer": 2,
+        "explain": "“What are Containers?” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “What are Containers?”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “What are Containers?”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Introduction to Containers - AWS Skill Builder",
+          "url": "https://explore.skillbuilder.aws/learn/course/106/introduction-to-containers",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "What is a Container?",
+          "url": "https://www.docker.com/resources/what-container/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "JF9S3MFDNtI",
+          "title": "What Are Containers? Docker Basics Explained for Absolute Beginners | Step-by-Step Tutorial",
+          "channel": "Tiny Technical Tutorials",
+          "duration": "~19m",
+          "url": "https://www.youtube.com/watch?v=JF9S3MFDNtI",
+          "why": "yt-dlp · “What are Containers?” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "i4ijY3T5gLgNz0XqRipXe": {
+      "title": "Why do we need Containers?",
+      "kind": "subtopic",
+      "summary": "“Why do we need Containers?” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Why do we need Containers?” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Why do we need Containers?”",
+        "Nomear o risco se “Why do we need Containers?” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Why do we need Containers?” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Why do we need Containers?” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Why do we need Containers?” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Why do we need Containers?” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Why do we need Containers?” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Why do we need Containers?”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Why do we need Containers?”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Need for Containers",
+          "url": "https://www.redhat.com/en/topics/containers",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "oGPjzCBZGzg",
+          "title": "Docker vs. Kubernetes: The ONLY Video You Need to Finally Understand Containers!",
+          "channel": "The Coding Gopher",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=oGPjzCBZGzg",
+          "why": "bank · “Why do we need Containers?” (score 11.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "3hatcMVLDbMuz73uTx-9P": {
+      "title": "Bare Metal vs VMs vs Containers",
+      "kind": "subtopic",
+      "summary": "“Bare Metal vs VMs vs Containers” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Bare Metal vs VMs vs Containers” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Bare Metal vs VMs vs Containers”",
+        "Nomear o risco se “Bare Metal vs VMs vs Containers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Bare Metal vs VMs vs Containers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Bare Metal vs VMs vs Containers” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Bare Metal vs VMs vs Containers”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Bare Metal vs VMs vs Containers”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Bare Metal vs VMs vs Containers” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Bare Metal vs VMs vs Containers” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Bare Metal vs VMs vs Containers” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Bare Metal vs VMs vs Containers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Bare Metal vs VMs vs Containers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "History of Virtualization",
+          "url": "https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/01-history-and-motivation/03-history-of-virtualization",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Bare Metal Machine",
+          "url": "https://glossary.cncf.io/bare-metal-machine/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "What is a Virtual Machine?",
+          "url": "https://azure.microsoft.com/en-au/resources/cloud-computing-dictionary/what-is-a-virtual-machine",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "cjXI-yxqGTI",
+          "title": "Containers vs VMs: What's the difference?",
+          "channel": "IBM Technology",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=cjXI-yxqGTI",
+          "why": "bank · “Bare Metal vs VMs vs Containers” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "43drPbTwPqJQPyzwYUdBT": {
+      "title": "Docker and OCI",
+      "kind": "subtopic",
+      "summary": "“Docker and OCI” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Docker and OCI” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Docker and OCI”",
+        "Nomear o risco se “Docker and OCI” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Docker and OCI” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Docker and OCI” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Docker and OCI” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Docker and OCI” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Docker and OCI” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Docker and OCI”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Docker and OCI”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Open Container Initiative",
+          "url": "https://opencontainers.org/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "OCI - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Open_Container_Initiative",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "ntbpIfS44Gw",
+          "title": "The least you need to know about Docker!",
+          "channel": "Diolinux",
+          "duration": "~14m",
+          "url": "https://www.youtube.com/watch?v=ntbpIfS44Gw",
+          "why": "yt-dlp · “Docker and OCI” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mw-weCutd2ECKlx2DE_ZJ": {
+      "title": "Package Managers",
+      "kind": "subtopic",
+      "summary": "“Package Managers” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Package Managers” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Package Managers”",
+        "Nomear o risco se “Package Managers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Package Managers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Package Managers” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Package Managers” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Package Managers” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Package Managers” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Package Managers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Package Managers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "APT Package Manager Guide",
+          "url": "https://ubuntu.com/server/docs/package-management",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Alpine Linux Package Management",
+          "url": "https://wiki.alpinelinux.org/wiki/Alpine_Package_Keeper",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "dgKf2R-1_Tg",
+          "title": "Python Package Managers: pip, conda, and uv | Data Science Digest",
+          "channel": "Dr. Data Science",
+          "duration": "~4m",
+          "url": "https://www.youtube.com/watch?v=dgKf2R-1_Tg",
+          "why": "bank · “Package Managers” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uKjB2qntFTpPuYUT9sdxd": {
+      "title": "Users / Groups Permissions",
+      "kind": "subtopic",
+      "summary": "“Users / Groups Permissions” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Users / Groups Permissions” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Users / Groups Permissions”",
+        "Nomear o risco se “Users / Groups Permissions” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Users / Groups Permissions” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Users / Groups Permissions” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Users / Groups Permissions” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Users / Groups Permissions” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Users / Groups Permissions” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Users / Groups Permissions”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Users / Groups Permissions”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Dockerfile USER Instruction",
+          "url": "https://docs.docker.com/reference/dockerfile/#user",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Linux File Permissions Explained",
+          "url": "https://www.redhat.com/en/blog/linux-file-permissions-explained",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Users and Groups in Linux",
+          "url": "https://wiki.archlinux.org/title/Users_and_groups",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Linux and the Command Line",
+          "url": "https://roadmap.sh/courses/linux-and-the-command-line",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "8vUAYkYYaWU",
+          "title": "PostgreSQL Users & Permissions Explained | Roles, pg_hba.conf, GRANT & REVOKE",
+          "channel": "StepUP Tech Academy (SUTA)",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=8vUAYkYYaWU",
+          "why": "bank · “Users / Groups Permissions” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "W5kX5jn49hghRgkEw6_S3": {
+      "title": "Shell Commands",
+      "kind": "subtopic",
+      "summary": "“Shell Commands” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Shell Commands” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Shell Commands”",
+        "Nomear o risco se “Shell Commands” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Shell Commands” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Shell Commands” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Shell Commands” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Shell Commands”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Shell Commands”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap docker, “Shell Commands” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Shell Commands”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Shell Commands”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Linux Command Line Basics",
+          "url": "https://www.freecodecamp.org/news/the-linux-commands-handbook/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Shell Commands Every Developer Should Know",
+          "url": "https://www.codecademy.com/article/command-line-commands",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Linux and the Command Line",
+          "url": "https://roadmap.sh/courses/linux-and-the-command-line",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "ZtqBQ68cfJc",
+          "title": "Linux Commands for Beginners",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=ZtqBQ68cfJc",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "InlMtuaUJ9EXO-OD9x1jj": {
+      "title": "Shell Scripting",
+      "kind": "subtopic",
+      "summary": "“Shell Scripting” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Shell Scripting” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Shell Scripting”",
+        "Nomear o risco se “Shell Scripting” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Shell Scripting” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Shell Scripting” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Shell Scripting” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Shell Scripting” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Shell Scripting” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Shell Scripting”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Shell Scripting”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Shell Scripting Tutorial",
+          "url": "https://www.shellscript.sh/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Bash Scripting Tutorial for Beginners",
+          "url": "https://linuxconfig.org/bash-scripting-tutorial-for-beginners",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Linux and the Command Line",
+          "url": "https://roadmap.sh/courses/linux-and-the-command-line",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "tK9Oc6AEnR4",
+          "title": "Bash Scripting Full Course",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=tK9Oc6AEnR4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "XxT9UUjbKW1ARyERSLH_W": {
+      "title": "Programming Languages",
+      "kind": "subtopic",
+      "summary": "“Programming Languages” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Programming Languages” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Programming Languages”",
+        "Nomear o risco se “Programming Languages” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Programming Languages” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Programming Languages” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Programming Languages” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Programming Languages”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Programming Languages”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Programming Languages” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Programming Languages”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Programming Languages”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Python Roadmap",
+          "url": "https://roadmap.sh/python",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "JavaScript Roadmap",
+          "url": "https://roadmap.sh/javascript",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Java Roadmap",
+          "url": "https://roadmap.sh/java",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "Go Roadmap",
+          "url": "https://roadmap.sh/golang",
+          "type": "roadmap",
+          "source": "roadmap-official",
+          "resourceType": "roadmap"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "naNcmnKskUE",
+          "title": "Top 5 Programming Languages to Learn in 2026 (to Actually Get Hired)",
+          "channel": "Programming with Mosh",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=naNcmnKskUE",
+          "why": "bank · “Programming Languages” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "EqYWfBL5l5OOquok_OvOW": {
+      "title": "Application Architecture",
+      "kind": "subtopic",
+      "summary": "“Application Architecture” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Application Architecture” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Application Architecture”",
+        "Nomear o risco se “Application Architecture” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Application Architecture” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Application Architecture” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Application Architecture” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Application Architecture”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Application Architecture”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap docker, “Application Architecture” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Application Architecture”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Application Architecture”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Application Design Patterns",
+          "url": "https://docs.docker.com/get-started/docker-concepts/building-images/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Microservices Architecture",
+          "url": "https://microservices.io/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Container Design Patterns",
+          "url": "https://kubernetes.io/blog/2016/06/container-design-patterns/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Twelve-Factor App Methodology",
+          "url": "https://12factor.net/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "GBTdnfD6s5Q",
+          "title": "Microservices vs Monolith Architecture",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=GBTdnfD6s5Q",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jrH1qE6EnFXL4fTyYU8gR": {
+      "title": "Underlying Technologies",
+      "kind": "topic",
+      "summary": "“Underlying Technologies” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Underlying Technologies” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Underlying Technologies”",
+        "Nomear o risco se “Underlying Technologies” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Underlying Technologies” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Underlying Technologies” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Underlying Technologies”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Underlying Technologies” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Underlying Technologies”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Underlying Technologies” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Underlying Technologies” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Underlying Technologies”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Underlying Technologies”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Underlying Technologies",
+          "url": "https://www.docker.com/resources/what-container/#underlying-technologies",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Underlying Technologies - Medium",
+          "url": "https://medium.com/@furkan.turkal/how-does-docker-actually-work-the-hard-way-a-technical-deep-diving-c5b8ea2f0422",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "wJdDWc6zO4U",
+          "title": "Containers - Namespaces, Cgroups and Overlay Filesystem",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=wJdDWc6zO4U",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "BvV8VCX39wRB-g8WvGF1g": {
+      "title": "Namespaces",
+      "kind": "subtopic",
+      "summary": "“Namespaces” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Namespaces” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Namespaces”",
+        "Nomear o risco se “Namespaces” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Namespaces” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Namespaces” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Namespaces”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Namespaces” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Namespaces”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Namespaces” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Namespaces” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Namespaces”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Namespaces”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Namespaces",
+          "url": "https://docs.docker.com/engine/security/userns-remap/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Linux Namespaces",
+          "url": "https://man7.org/linux/man-pages/man7/namespaces.7.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "-YnMr1lj4Z8",
+          "title": "How Docker Works - Intro to Namespaces",
+          "channel": "LiveOverflow",
+          "duration": "~13m",
+          "url": "https://www.youtube.com/watch?v=-YnMr1lj4Z8",
+          "why": "yt-dlp · “Namespaces” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "fRl4EfNwlBiidzn3IV34-": {
+      "title": "cgroups",
+      "kind": "subtopic",
+      "summary": "“cgroups” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “cgroups” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “cgroups”",
+        "Nomear o risco se “cgroups” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “cgroups” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “cgroups” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “cgroups” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “cgroups” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “cgroups” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “cgroups”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “cgroups”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Control Groups",
+          "url": "https://www.docker.com/resources/what-container/#control-groups",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Control Groups - Medium",
+          "url": "https://medium.com/@furkan.turkal/how-does-docker-actually-work-the-hard-way-a-technical-deep-diving-c5b8ea2f0422",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "u1LeMndEk70",
+          "title": "An introduction to cgroups, runc & containerD",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=u1LeMndEk70",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vEUfw_vobshuZI0-q8RZo": {
+      "title": "Union Filesystems",
+      "kind": "subtopic",
+      "summary": "“Union Filesystems” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Union Filesystems” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Union Filesystems”",
+        "Nomear o risco se “Union Filesystems” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Union Filesystems” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Union Filesystems” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Union Filesystems”?",
+        "options": [
+          "Marcar Done em “Union Filesystems” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Union Filesystems” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Union Filesystems”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Union Filesystems” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Union Filesystems”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Union Filesystems”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "AUFS (Advanced Multi-Layered Unification Filesystem)",
+          "url": "http://aufs.sourceforge.net/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "OverlayFS (Overlay Filesystem)",
+          "url": "https://www.kernel.org/doc/html/latest/filesystems/overlayfs.html",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Btrfs (B-Tree Filesystem)",
+          "url": "https://btrfs.readthedocs.io/en/stable/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "ZFS (Z File System)",
+          "url": "https://zfsonlinux.org/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "p0Veh941R-U",
+          "title": "Docker:Tips Tricks & Techniques: Leveraging Union File System of Layers-Better Security|packtpub.com",
+          "channel": "Packt ",
+          "duration": "~4m",
+          "url": "https://www.youtube.com/watch?v=p0Veh941R-U",
+          "why": "yt-dlp · “Union Filesystems” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "01nDXqxVdMv4SeXc0nYHH": {
+      "title": "Installation / Setup",
+      "kind": "topic",
+      "summary": "“Installation / Setup” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Installation / Setup” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Installation / Setup”",
+        "Nomear o risco se “Installation / Setup” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Installation / Setup” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Installation / Setup” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Installation / Setup”?",
+        "options": [
+          "Marcar Done em “Installation / Setup” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Installation / Setup” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Installation / Setup”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Installation / Setup” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Installation / Setup”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Installation / Setup”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Desktop website",
+          "url": "https://www.docker.com/products/docker-desktop",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Engine",
+          "url": "https://docs.docker.com/engine/install/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "mzSKrqGPXPE",
+          "title": "Vue Installation and Setup || Introduction to Vue js for Beginners",
+          "channel": "Fortune Dev Academy",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=mzSKrqGPXPE",
+          "why": "bank · “Installation / Setup” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "NCdsPRhJy7UtQFNLo1J1f": {
+      "title": "Docker Desktop (Win/Mac/Linux)",
+      "kind": "subtopic",
+      "summary": "“Docker Desktop (Win/Mac/Linux)” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Docker Desktop (Win/Mac/Linux)” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Docker Desktop (Win/Mac/Linux)”",
+        "Nomear o risco se “Docker Desktop (Win/Mac/Linux)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Docker Desktop (Win/Mac/Linux)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Docker Desktop (Win/Mac/Linux)” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Docker Desktop (Win/Mac/Linux)”?",
+        "options": [
+          "Marcar Done em “Docker Desktop (Win/Mac/Linux)” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Docker Desktop (Win/Mac/Linux)” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Docker Desktop (Win/Mac/Linux)”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições"
+        ],
+        "answer": 1,
+        "explain": "“Docker Desktop (Win/Mac/Linux)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Docker Desktop (Win/Mac/Linux)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Docker Desktop (Win/Mac/Linux)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Desktop Documentation",
+          "url": "https://docs.docker.com/desktop/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Get Started Guide",
+          "url": "https://docs.docker.com/get-started/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Hub",
+          "url": "https://hub.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "xhL5Usvklpo",
+          "title": "Traceroute explained // Featuring Elon Musk // Demo with Windows, Linux, macOS",
+          "channel": "David Bombal",
+          "duration": "~23m",
+          "url": "https://www.youtube.com/watch?v=xhL5Usvklpo",
+          "why": "bank · “Docker Desktop (Win/Mac/Linux)” (score 14.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "0NKqLUWtJMlXn-m6wpA6f": {
+      "title": "Docker Engine ( Linux )",
+      "kind": "subtopic",
+      "summary": "“Docker Engine ( Linux )” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Docker Engine ( Linux )” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Docker Engine ( Linux )”",
+        "Nomear o risco se “Docker Engine ( Linux )” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Docker Engine ( Linux )” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Docker Engine ( Linux )” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Docker Engine ( Linux )” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Docker Engine ( Linux )” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Docker Engine ( Linux )” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Docker Engine ( Linux )”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Docker Engine ( Linux )”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Engine Installation Guide",
+          "url": "https://docs.docker.com/engine/install/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Engine - Docker Documentation",
+          "url": "https://docs.docker.com/engine/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "YeF7ObTnDwc",
+          "title": "Docker Engine for Linux Servers Setup and Tips",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=YeF7ObTnDwc",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "kIqx7Inf50mE9W0juwNBz": {
+      "title": "Basics of Docker",
+      "kind": "topic",
+      "summary": "“Basics of Docker” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Basics of Docker” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Basics of Docker”",
+        "Nomear o risco se “Basics of Docker” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Basics of Docker” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Basics of Docker” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Basics of Docker” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Basics of Docker”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Basics of Docker”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap docker, “Basics of Docker” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Basics of Docker”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Basics of Docker”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "KXtD2UMf8ck",
+          "title": "Docker Basics: Images, Containers, and Compose Explained.",
+          "channel": "The Data and AI Guy",
+          "duration": "~10m",
+          "url": "https://www.youtube.com/watch?v=KXtD2UMf8ck",
+          "why": "bank · “Basics of Docker” (score 11.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "uUPYXmwu27SBPqKZx6U_q": {
+      "title": "Data Persistence",
+      "kind": "topic",
+      "summary": "“Data Persistence” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Data Persistence” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Data Persistence”",
+        "Nomear o risco se “Data Persistence” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Data Persistence” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Data Persistence” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Data Persistence” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Data Persistence”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Data Persistence”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap docker, “Data Persistence” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Data Persistence”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Data Persistence”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Volumes vs Bind Mounts: How to Persist Container Data (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-volumes-vs-bind-mounts-how-to-persist-container-data",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Data Persistence - Docker Documentation",
+          "url": "https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "qlT0xiT0F_U",
+          "title": "Redis persistence explained: RDB snapshots vs AOF, appendfsync and data loss on a crash",
+          "channel": "Prepare-sh",
+          "duration": "~11m",
+          "url": "https://www.youtube.com/watch?v=qlT0xiT0F_U",
+          "why": "bank · “Data Persistence” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "086zZYjtzdCaDHm-MkSqg": {
+      "title": "Ephemeral Container Filesystem",
+      "kind": "subtopic",
+      "summary": "“Ephemeral Container Filesystem” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Ephemeral Container Filesystem” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Ephemeral Container Filesystem”",
+        "Nomear o risco se “Ephemeral Container Filesystem” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Ephemeral Container Filesystem” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Ephemeral Container Filesystem” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Ephemeral Container Filesystem” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Ephemeral Container Filesystem”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Ephemeral Container Filesystem”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap docker, “Ephemeral Container Filesystem” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Ephemeral Container Filesystem”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Ephemeral Container Filesystem”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Data Persistence - Docker Documentation",
+          "url": "https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "10_2BjqB_Ls",
+          "title": "Docker Concepts - Persisting container data",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=10_2BjqB_Ls",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "woemCQmWTR-hIoWAci3d5": {
+      "title": "Volume Mounts",
+      "kind": "subtopic",
+      "summary": "“Volume Mounts” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Volume Mounts” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Volume Mounts”",
+        "Nomear o risco se “Volume Mounts” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Volume Mounts” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Volume Mounts” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Volume Mounts” neste caso?",
+        "options": [
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Volume Mounts” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue"
+        ],
+        "answer": 1,
+        "explain": "Ignorar “Volume Mounts” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Volume Mounts”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Volume Mounts”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Volumes",
+          "url": "https://docs.docker.com/storage/volumes/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Volume Flags",
+          "url": "https://docs.docker.com/storage/bind-mounts/#choose-the--v-or---mount-flag",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "p2PH_YPCsis",
+          "title": "Docker Volumes explained in 6 minutes",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=p2PH_YPCsis",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "wZcCW1ojGzUakHCv2AaI1": {
+      "title": "Bind Mounts",
+      "kind": "subtopic",
+      "summary": "“Bind Mounts” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Bind Mounts” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Bind Mounts”",
+        "Nomear o risco se “Bind Mounts” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Bind Mounts” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Bind Mounts” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Bind Mounts” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Bind Mounts” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “Bind Mounts” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Bind Mounts”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Bind Mounts”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Bind Mounts",
+          "url": "https://docs.docker.com/storage/bind-mounts/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "OS-21kjxGm0",
+          "title": "Docker Storage Explained | Volumes, Bind Mounts, tmpfs & Named Pipes for Beginners\"",
+          "channel": "JSR DevOps ",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=OS-21kjxGm0",
+          "why": "yt-dlp · “Bind Mounts” (score 15.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "LShK3-1EGGuXnEvdScFR7": {
+      "title": "Using 3rd Party Container Images",
+      "kind": "topic",
+      "summary": "“Using 3rd Party Container Images” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Using 3rd Party Container Images” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Using 3rd Party Container Images”",
+        "Nomear o risco se “Using 3rd Party Container Images” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Using 3rd Party Container Images” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Using 3rd Party Container Images” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Using 3rd Party Container Images” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Using 3rd Party Container Images”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Using 3rd Party Container Images”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap docker, “Using 3rd Party Container Images” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Using 3rd Party Container Images”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Using 3rd Party Container Images”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Malicious Base Images: Hands-on Exercise",
+          "url": "https://ransomleak.com/exercises/malicious-base-images/",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Hub Registry",
+          "url": "https://hub.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "X2hpxp3Kq6A",
+          "title": "What is a Container? | What is an Image? | Docker Containers and Images | Geekific",
+          "channel": "Geekific",
+          "duration": "~7m",
+          "url": "https://www.youtube.com/watch?v=X2hpxp3Kq6A",
+          "why": "bank · “Using 3rd Party Container Images” (score 11.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jKSE_wKYf4P9wnSh_LkMi": {
+      "title": "Databases",
+      "kind": "subtopic",
+      "summary": "“Databases” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Databases” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Databases”",
+        "Nomear o risco se “Databases” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Databases” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Databases” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Databases”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Databases” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Databases” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Databases”"
+        ],
+        "answer": 2,
+        "explain": "“Databases” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Databases”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Databases”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "igc2zsOKPJs",
+          "title": "How to Setup MySQL Database with Docker",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=igc2zsOKPJs",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 0,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "YzpB7rgSR4ueQRLa0bRWa": {
+      "title": "Command Line Utilities",
+      "kind": "subtopic",
+      "summary": "“Command Line Utilities” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Command Line Utilities” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Command Line Utilities”",
+        "Nomear o risco se “Command Line Utilities” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Command Line Utilities” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Command Line Utilities” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Command Line Utilities” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Command Line Utilities”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Command Line Utilities”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap docker, “Command Line Utilities” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Command Line Utilities”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Command Line Utilities”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Images",
+          "url": "https://docs.docker.com/engine/reference/commandline/images/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Run",
+          "url": "https://docs.docker.com/reference/cli/docker/container/run/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Pull",
+          "url": "https://docs.docker.com/engine/reference/commandline/pull/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Linux and the Command Line",
+          "url": "https://roadmap.sh/courses/linux-and-the-command-line",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "_0IFtMFYroU",
+          "title": "Two Powerful Command Line Utilities 'cut' And 'tr'",
+          "channel": "DistroTube",
+          "duration": "~15m",
+          "url": "https://www.youtube.com/watch?v=_0IFtMFYroU",
+          "why": "bank · “Command Line Utilities” (score 14.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "5OEfBQaYNOCi999x6QUqW": {
+      "title": "Building Container Images",
+      "kind": "topic",
+      "summary": "“Building Container Images” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Building Container Images” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Building Container Images”",
+        "Nomear o risco se “Building Container Images” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Building Container Images” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Building Container Images” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Building Container Images” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Building Container Images”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Building Container Images”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap docker, “Building Container Images” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Building Container Images”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Building Container Images”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Build Overview",
+          "url": "https://docs.docker.com/build/concepts/overview",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Image Builder",
+          "url": "https://docs.docker.com/reference/cli/docker/buildx/build/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Dockerfile Reference",
+          "url": "https://docs.docker.com/engine/reference/builder/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Dockerfile Examples",
+          "url": "https://github.com/dockersamples",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "aWXflXrWNdo",
+          "title": "*NEW* GAMEBREAKING PG CENTER BUILD in NBA 2K21 - 99 SPEED, CONTACT DUNKS + MORE",
+          "channel": "HeyShowtime",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=aWXflXrWNdo",
+          "why": "bank · “Building Container Images” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "yGRQcx64S-yBGEoOeMc55": {
+      "title": "Dockerfiles",
+      "kind": "subtopic",
+      "summary": "“Dockerfiles” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Dockerfiles” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Dockerfiles”",
+        "Nomear o risco se “Dockerfiles” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Dockerfiles” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Dockerfiles” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Dockerfiles” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Dockerfiles” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Dockerfiles” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Dockerfiles”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Dockerfiles”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "How to Write a Dockerfile: Containerize a Python Flask App (Hands-on)",
+          "url": "https://prepare.sh/tutorial/how-to-write-a-dockerfile-containerize-a-python-flask-app",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Dockerfile Reference",
+          "url": "https://docs.docker.com/engine/reference/builder/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Dockerfile Best Practices",
+          "url": "https://docs.docker.com/develop/develop-images/dockerfile_best-practices/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Dockerfile Examples",
+          "url": "https://github.com/dockersamples",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "DQdB7wFEygo",
+          "title": "The Only Docker Tutorial You Need To Get Started",
+          "channel": "The Coding Sloth",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=DQdB7wFEygo",
+          "why": "yt-dlp · “Dockerfiles” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "frshJqVMP8D7o_7tMZMPI": {
+      "title": "Efficient Layer Caching",
+      "kind": "subtopic",
+      "summary": "“Efficient Layer Caching” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Efficient Layer Caching” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Efficient Layer Caching”",
+        "Nomear o risco se “Efficient Layer Caching” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Efficient Layer Caching” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Efficient Layer Caching” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Efficient Layer Caching”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Efficient Layer Caching” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Efficient Layer Caching” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Efficient Layer Caching”"
+        ],
+        "answer": 2,
+        "explain": "“Efficient Layer Caching” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Efficient Layer Caching”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Efficient Layer Caching”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Fundamentals: Layers, Directives & Port Mapping (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-fundamentals-layers-directives-port-mapping",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Layer Caching",
+          "url": "https://docs.docker.com/build/cache/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "_nMpndIyaBU",
+          "title": "Layer Caching",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=_nMpndIyaBU",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "-8wAzF6_3gruiM3VYMvB0": {
+      "title": "Image Size and Security",
+      "kind": "subtopic",
+      "summary": "“Image Size and Security” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Image Size and Security” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Image Size and Security”",
+        "Nomear o risco se “Image Size and Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Image Size and Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Image Size and Security” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Image Size and Security”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Image Size and Security” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Image Size and Security”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Image Size and Security” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Image Size and Security” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Image Size and Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Image Size and Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Multi-Stage Builds & Image Optimization (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-multi-stage-builds-image-optimization",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Multi-stage builds",
+          "url": "https://docs.docker.com/build/building/multi-stage/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Best Practices",
+          "url": "https://docs.docker.com/develop/develop-images/dockerfile_best-practices/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "GWhystfs-yw",
+          "title": "#13 Use Intervention to resize images and implement Angular Lightbox - SPA Laravel & AngularJS",
+          "channel": "Amitav Roy",
+          "duration": "~19m",
+          "url": "https://www.youtube.com/watch?v=GWhystfs-yw",
+          "why": "bank · “Image Size and Security” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "3VKPiMfbGBxv9m_SljIQV": {
+      "title": "Container Registries",
+      "kind": "topic",
+      "summary": "“Container Registries” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Container Registries” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Container Registries”",
+        "Nomear o risco se “Container Registries” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Container Registries” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Container Registries” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Container Registries” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Container Registries”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Container Registries”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap docker, “Container Registries” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Container Registries”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Container Registries”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Tag, Push & Pull: Push Images to a Registry (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-tag-push-pull-push-images-to-a-registry",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Registry",
+          "url": "https://docs.docker.com/registry/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Hub",
+          "url": "https://hub.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Artifact Registry",
+          "url": "https://cloud.google.com/artifact-registry",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Amazon ECR",
+          "url": "https://aws.amazon.com/ecr/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Azure Container Registry",
+          "url": "https://azure.microsoft.com/en-in/products/container-registry",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Ew8naxcrmtM",
+          "title": "Container Registries & Image Management: Storing, Versioning and Securing Images | Uplatz",
+          "channel": "Uplatz",
+          "duration": "~7m",
+          "url": "https://www.youtube.com/watch?v=Ew8naxcrmtM",
+          "why": "yt-dlp · “Container Registries” (score 14.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 6,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "rxVR62_yXIjc-L4GFSV6u": {
+      "title": "Dockerhub",
+      "kind": "subtopic",
+      "summary": "“Dockerhub” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Dockerhub” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Dockerhub”",
+        "Nomear o risco se “Dockerhub” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Dockerhub” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Dockerhub” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Dockerhub” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Dockerhub”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Dockerhub”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Dockerhub” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Dockerhub”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Dockerhub”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "DockerHub",
+          "url": "https://hub.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "DockerHub Repositories",
+          "url": "https://docs.docker.com/docker-hub/repos/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "DockerHub Webhooks",
+          "url": "https://docs.docker.com/docker-hub/webhooks/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "ua0KQ4eJ7uI",
+          "title": "What Is Docker? A 5-Minute Explainer for Absolute Beginners",
+          "channel": "Ashok Babu Kandula",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=ua0KQ4eJ7uI",
+          "why": "yt-dlp · “Dockerhub” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Vs4WQwgJFhA63U9Gf2ym0": {
+      "title": "Image Tagging Best Practices",
+      "kind": "subtopic",
+      "summary": "“Image Tagging Best Practices” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Image Tagging Best Practices” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Image Tagging Best Practices”",
+        "Nomear o risco se “Image Tagging Best Practices” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Image Tagging Best Practices” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Image Tagging Best Practices” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Image Tagging Best Practices”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Image Tagging Best Practices” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Image Tagging Best Practices”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Image Tagging Best Practices” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Image Tagging Best Practices” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Image Tagging Best Practices”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Image Tagging Best Practices”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Tags",
+          "url": "https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Image Tagging Best Practices",
+          "url": "https://medium.com/@nirmalkushwah08/docker-image-tagging-strategy-4aa886fb4fcc",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "Semantic Versioning",
+          "url": "https://semver.org/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "7nm1pYuKAhY",
+          "title": "Deep Dive into REST API Design and Implementation Best Practices",
+          "channel": "Software Developer Diaries",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=7nm1pYuKAhY",
+          "why": "bank · “Image Tagging Best Practices” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "fh5aERX7c-lY9FPsmftoF": {
+      "title": "Others (ghcr, ecr, gcr, acr, etc)",
+      "kind": "subtopic",
+      "summary": "“Others (ghcr, ecr, gcr, acr, etc)” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Others (ghcr, ecr, gcr, acr, etc)” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Others (ghcr, ecr, gcr, acr, etc)”",
+        "Nomear o risco se “Others (ghcr, ecr, gcr, acr, etc)” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Others (ghcr, ecr, gcr, acr, etc)” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Others (ghcr, ecr, gcr, acr, etc)” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Others (ghcr, ecr, gcr, acr, etc)”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Others (ghcr, ecr, gcr, acr, etc)”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Others (ghcr, ecr, gcr, acr, etc)” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Others (ghcr, ecr, gcr, acr, etc)” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Others (ghcr, ecr, gcr, acr, etc)” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Others (ghcr, ecr, gcr, acr, etc)”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Others (ghcr, ecr, gcr, acr, etc)”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "DockerHub",
+          "url": "https://hub.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Artifact Registry",
+          "url": "https://cloud.google.com/artifact-registry",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Amazon ECR",
+          "url": "https://aws.amazon.com/ecr/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Azure Container Registry",
+          "url": "https://azure.microsoft.com/en-in/products/container-registry",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "GitHub Container Registry",
+          "url": "https://docs.github.com/en/packages/guides/about-github-container-registry",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "J-BaxjzokKI",
+          "title": "SQL Secrets to Six-Figure Job: Advanced SQL Interview Techniques! - Data Science | Leetcode 613",
+          "channel": "Everyday Data Science",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=J-BaxjzokKI",
+          "why": "bank · “Others (ghcr, ecr, gcr, acr, etc)” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 5,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "z2eeBXPzo-diQ67Fcfyhc": {
+      "title": "Running Containers",
+      "kind": "topic",
+      "summary": "“Running Containers” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Running Containers” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Running Containers”",
+        "Nomear o risco se “Running Containers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Running Containers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Running Containers” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Running Containers” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Running Containers” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Running Containers” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Running Containers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Running Containers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Run",
+          "url": "https://docs.docker.com/engine/reference/commandline/run/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Containers",
+          "url": "https://docs.docker.com/engine/reference/commandline/container/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Exec",
+          "url": "https://docs.docker.com/engine/reference/commandline/exec/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Stop",
+          "url": "https://docs.docker.com/engine/reference/commandline/stop/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "nBnrGkg9eGA",
+          "title": "What is Docker? Docker Tutorial for Beginners | Images, Containers & Docker Compose | Takeaways",
+          "channel": "8Bit System Tech",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=nBnrGkg9eGA",
+          "why": "yt-dlp · “Running Containers” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "6eu5NRA1sJuaHTlHtNurc": {
+      "title": "docker run",
+      "kind": "subtopic",
+      "summary": "“docker run” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “docker run” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “docker run”",
+        "Nomear o risco se “docker run” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “docker run” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “docker run” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “docker run” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “docker run”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “docker run”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “docker run” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “docker run”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “docker run”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Run Flags Explained: -p, -e, --name, logs & exec (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-run-flags-explained-p-e-name-logs-exec",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Run",
+          "url": "https://docs.docker.com/engine/reference/commandline/run/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "Hs9Fh1fr5s8",
+          "title": "Run Postgres in a Docker Container (Easiest PostgreSQL Setup)",
+          "channel": "Caleb Curry",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=Hs9Fh1fr5s8",
+          "why": "bank · “docker run” (score 11.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jjA9E0J8N2frfeJCNtA1m": {
+      "title": "docker compose",
+      "kind": "subtopic",
+      "summary": "“docker compose” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “docker compose” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “docker compose”",
+        "Nomear o risco se “docker compose” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “docker compose” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “docker compose” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “docker compose”?",
+        "options": [
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “docker compose” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “docker compose” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “docker compose”"
+        ],
+        "answer": 2,
+        "explain": "“docker compose” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “docker compose”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “docker compose”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Compose: Run an App + Database with One Command (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-compose-run-an-app-database-with-one-command",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Compose documentation",
+          "url": "https://docs.docker.com/compose/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Curated Docker Compose Samples",
+          "url": "https://github.com/docker/awesome-compose?tab=readme-ov-file",
+          "type": "opensource",
+          "source": "roadmap-official",
+          "resourceType": "opensource"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "DM65_JyGxCo",
+          "title": "Docker Compose Tutorial",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=DM65_JyGxCo",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "mAaEz-bwB5DLaBbOSYGMn": {
+      "title": "Runtime Configuration Options",
+      "kind": "subtopic",
+      "summary": "“Runtime Configuration Options” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Runtime Configuration Options” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Runtime Configuration Options”",
+        "Nomear o risco se “Runtime Configuration Options” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Runtime Configuration Options” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Runtime Configuration Options” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Runtime Configuration Options” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Runtime Configuration Options”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Runtime Configuration Options”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap docker, “Runtime Configuration Options” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Runtime Configuration Options”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Runtime Configuration Options”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Documentation",
+          "url": "https://docs.docker.com/engine/reference/run/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Runtime Arguments",
+          "url": "https://galea.medium.com/docker-runtime-arguments-604593479f45",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "lad5vRmeU3A",
+          "title": "Scaling Postgres Episode 99 Ballad of Bloat | Auditing Options | Configuration Options | Need Vacuum",
+          "channel": "Scaling Postgres",
+          "duration": "~15m",
+          "url": "https://www.youtube.com/watch?v=lad5vRmeU3A",
+          "why": "bank · “Runtime Configuration Options” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "78YFahP3Fg-c27reLkuK4": {
+      "title": "Container Security",
+      "kind": "topic",
+      "summary": "“Container Security” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Container Security” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Container Security”",
+        "Nomear o risco se “Container Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Container Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Container Security” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Container Security” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Container Security” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Container Security” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Container Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Container Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Container Security Labs: Privileged Containers, Daemon Exposure, Image Layers",
+          "url": "https://ransomleak.com/catalogue/cloud-security/",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Security",
+          "url": "https://docs.docker.com/engine/security/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Kubernetes Security Best Practices",
+          "url": "https://www.aquasec.com/cloud-native-academy/kubernetes-in-production/kubernetes-security-best-practices-10-steps-to-securing-k8s/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "BwI89OnYm-4",
+          "title": "Container Security Fundamentals - Linux Namespaces (Part 1): The Mount Namespace",
+          "channel": "Datadog",
+          "duration": "~8m",
+          "url": "https://www.youtube.com/watch?v=BwI89OnYm-4",
+          "why": "bank · “Container Security” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "vYug8kcwrMoWf8ft4UDNI": {
+      "title": "Runtime Security",
+      "kind": "subtopic",
+      "summary": "“Runtime Security” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Runtime Security” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Runtime Security”",
+        "Nomear o risco se “Runtime Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Runtime Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Runtime Security” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Runtime Security”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Runtime Security”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Runtime Security” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Runtime Security” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Runtime Security” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Runtime Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Runtime Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Privileged Containers: Hands-on Escape Exercise",
+          "url": "https://ransomleak.com/exercises/privileged-containers/",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Security",
+          "url": "https://docs.docker.com/engine/security/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Security Best Practices",
+          "url": "https://docs.docker.com/build/building/best-practices/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "HtnlUosO3XA",
+          "title": "Agentic Runtime Security Explained: Securing Non‑Human Identities",
+          "channel": "IBM Technology",
+          "duration": "~12m",
+          "url": "https://www.youtube.com/watch?v=HtnlUosO3XA",
+          "why": "yt-dlp · “Runtime Security” (score 14.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "M5UG-ZcyhBPbksZd0ZdNt": {
+      "title": "Image Security",
+      "kind": "subtopic",
+      "summary": "“Image Security” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Image Security” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Image Security”",
+        "Nomear o risco se “Image Security” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Image Security” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Image Security” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Image Security”?",
+        "options": [
+          "Abrir a ferramenta primeiro e só depois pensar em “Image Security”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Image Security” sem exemplo verificável",
+          "Definir critério de pronto e aplicar “Image Security” antes de construir/entregar"
+        ],
+        "answer": 3,
+        "explain": "“Image Security” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Image Security”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Image Security”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Secrets in Image Layers: Hands-on Exercise",
+          "url": "https://ransomleak.com/exercises/secrets-in-image-layers/",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Image Security: Best Practices & CVE Scanning (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-image-security-best-practices-cve-scanning",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Content Trust",
+          "url": "https://docs.docker.com/engine/security/trust/content_trust/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Hub",
+          "url": "https://hub.docker.com/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "TyNGjP3PbLo",
+          "title": "Docker Container Image Security: 13 Best Practices",
+          "channel": "CyberJAR",
+          "duration": "~9m",
+          "url": "https://www.youtube.com/watch?v=TyNGjP3PbLo",
+          "why": "yt-dlp · “Image Security” (score 15.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 4,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "b-LwyYiegbF0jIrn7HYRv": {
+      "title": "Docker CLI",
+      "kind": "topic",
+      "summary": "“Docker CLI” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Docker CLI” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Docker CLI”",
+        "Nomear o risco se “Docker CLI” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Docker CLI” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Docker CLI” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Docker CLI” significa na prática?",
+        "options": [
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Docker CLI”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Docker CLI”"
+        ],
+        "answer": 0,
+        "explain": "No roadmap docker, “Docker CLI” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Docker CLI”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Docker CLI”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker CLI",
+          "url": "https://docs.docker.com/reference/cli/docker/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Compose",
+          "url": "https://docs.docker.com/compose/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "IDDV5j7Pz0A",
+          "title": "Tool Review: Docker CLI Plugin",
+          "channel": "LearnSBOM",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=IDDV5j7Pz0A",
+          "why": "yt-dlp · “Docker CLI” (score 15.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "3Nsg-F3wMKEzEsXw1MBZv": {
+      "title": "Images",
+      "kind": "subtopic",
+      "summary": "“Images” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Images” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Images”",
+        "Nomear o risco se “Images” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Images” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Images” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Images” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Images”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Images”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Images” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Images”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Images”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "What's the Difference Between Docker Images and Containers?",
+          "url": "https://aws.amazon.com/compare/the-difference-between-docker-images-and-containers/",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "NyvT9REqLe4",
+          "title": "What is an image?",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=NyvT9REqLe4",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "jhwe-xfVc-C7qy8YuS5dZ": {
+      "title": "Containers",
+      "kind": "subtopic",
+      "summary": "“Containers” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Containers” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Containers”",
+        "Nomear o risco se “Containers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Containers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Containers” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Containers” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Containers”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Containers”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap docker, “Containers” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Containers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Containers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker CLI Commands",
+          "url": "https://docs.docker.com/engine/reference/commandline/cli/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "eGz9DS-aIeY",
+          "title": "you need to learn Docker RIGHT NOW!! // Docker Containers 101",
+          "channel": "NetworkChuck",
+          "duration": "~23m",
+          "url": "https://www.youtube.com/watch?v=eGz9DS-aIeY",
+          "why": "yt-dlp · “Containers” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "eHtVLB6v3h7hatJb-9cZK": {
+      "title": "Volumes",
+      "kind": "subtopic",
+      "summary": "“Volumes” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Volumes” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Volumes”",
+        "Nomear o risco se “Volumes” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Volumes” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Volumes” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Volumes” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Volumes”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Volumes”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Volumes” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Volumes”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Volumes”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Volumes",
+          "url": "https://docs.docker.com/storage/volumes/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Volume Commands",
+          "url": "https://docs.docker.com/engine/reference/commandline/volume/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "1bMJxQGTG2s",
+          "title": "Docker Volumes for Beginners – Never Lose Data When Removing Containers",
+          "channel": "Sarvin Tabatabaie",
+          "duration": "~14m",
+          "url": "https://www.youtube.com/watch?v=1bMJxQGTG2s",
+          "why": "yt-dlp · “Volumes” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "w5QjzvOaciK2rotOkjvjQ": {
+      "title": "Networks",
+      "kind": "subtopic",
+      "summary": "“Networks” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Networks” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Networks”",
+        "Nomear o risco se “Networks” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Networks” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Networks” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Networks” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Networks”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Networks”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Networks” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Networks”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Networks”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Networking Explained: Connect Containers by Name (Hands-on)",
+          "url": "https://prepare.sh/tutorial/docker-networking-explained-connect-containers-by-name",
+          "type": "course",
+          "source": "roadmap-official",
+          "resourceType": "course"
+        },
+        {
+          "title": "Docker Networks",
+          "url": "https://docs.docker.com/network/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Network Commands",
+          "url": "https://docs.docker.com/engine/reference/commandline/network/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "bKFMS5C4CG0",
+          "title": "Docker Networking",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=bKFMS5C4CG0",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 3,
+        "videos": 1,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "hHXTth0ZP8O-iMGR9xfu9": {
+      "title": "Developer Experience",
+      "kind": "topic",
+      "summary": "“Developer Experience” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Developer Experience” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Developer Experience”",
+        "Nomear o risco se “Developer Experience” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Developer Experience” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Developer Experience” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Developer Experience” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Developer Experience”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Developer Experience”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Developer Experience” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Developer Experience”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Developer Experience”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Developer Experience",
+          "url": "https://www.docker.com/blog/cto-chat-overcoming-the-developer-experience-gap-feat-redmonk-flow-io/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Developer Experience Wishlist - Docker",
+          "url": "https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/11-development-workflow/00-devx-wishlist#key-devx-features",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "igBeWsO9rME",
+          "title": "How to Get Started with Blacksmith Experience | Junior Developer Portfolio Guide",
+          "channel": "Aioniq Technologies",
+          "duration": "~2m",
+          "url": "https://www.youtube.com/watch?v=igBeWsO9rME",
+          "why": "yt-dlp · “Developer Experience” (score 12.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "4p5d3rzCHy4vjg2PRX-2k": {
+      "title": "Hot Reloading",
+      "kind": "subtopic",
+      "summary": "“Hot Reloading” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Hot Reloading” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Hot Reloading”",
+        "Nomear o risco se “Hot Reloading” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Hot Reloading” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Hot Reloading” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Hot Reloading” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Hot Reloading”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Hot Reloading”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap docker, “Hot Reloading” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Hot Reloading”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Hot Reloading”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Hot Reloading - Docker",
+          "url": "https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/11-development-workflow/01-hot-reloading",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "5JQlFK6MdVQ",
+          "title": "How to Speed up Docker Development! 🐳 Hot Reloading, Debuggers, and More!",
+          "channel": "DevOps Directive",
+          "duration": "~14m",
+          "url": "https://www.youtube.com/watch?v=5JQlFK6MdVQ",
+          "why": "yt-dlp · “Hot Reloading” (score 15.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "LiAV9crrTHhLqeZhD25a2": {
+      "title": "Debuggers",
+      "kind": "subtopic",
+      "summary": "“Debuggers” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Debuggers” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Debuggers”",
+        "Nomear o risco se “Debuggers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Debuggers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Debuggers” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Debuggers” significa na prática?",
+        "options": [
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Debuggers”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Debuggers”"
+        ],
+        "answer": 2,
+        "explain": "No roadmap docker, “Debuggers” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Debuggers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Debuggers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Buildx Debug",
+          "url": "https://docs.docker.com/reference/cli/docker/buildx/debug/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Debuggers in Docker",
+          "url": "https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/11-development-workflow/02-debug-and-test",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "tLK9nNFHWH8",
+          "title": "Debugging Docker Containers with docker exec and docker logs || Docker Tutorial 5",
+          "channel": "TechWorld with Nana",
+          "duration": "~10m",
+          "url": "https://www.youtube.com/watch?v=tLK9nNFHWH8",
+          "why": "yt-dlp · “Debuggers” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "Kmyo1_Mor9WHLkRhNShRZ": {
+      "title": "Tests",
+      "kind": "subtopic",
+      "summary": "“Tests” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Tests” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Tests”",
+        "Nomear o risco se “Tests” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Tests” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Tests” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual próxima ação está alinhada com “Tests”?",
+        "options": [
+          "Definir critério de pronto e aplicar “Tests” antes de construir/entregar",
+          "Abrir a ferramenta primeiro e só depois pensar em “Tests”",
+          "Pedir ao agent gerar tudo sem contexto nem restrições",
+          "Marcar Done em “Tests” sem exemplo verificável"
+        ],
+        "answer": 0,
+        "explain": "“Tests” só conta se vira ação com aceite — não checkbox."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Tests”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Tests”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Running Tests - Docker",
+          "url": "https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/11-development-workflow/03-tests",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "vZm0lHciFsQ",
+          "title": "Java Unit Testing with JUnit - Tutorial - How to Create And Use Unit Tests",
+          "channel": "Coding with John",
+          "duration": "~22m",
+          "url": "https://www.youtube.com/watch?v=vZm0lHciFsQ",
+          "why": "yt-dlp · “Tests” (score 8.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "oyqw4tr-taZcxt5kREh1g": {
+      "title": "Continuous Integration",
+      "kind": "subtopic",
+      "summary": "“Continuous Integration” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Continuous Integration” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Continuous Integration”",
+        "Nomear o risco se “Continuous Integration” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Continuous Integration” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Continuous Integration” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Continuous Integration” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Continuous Integration” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Continuous Integration” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Continuous Integration”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Continuous Integration”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Continuous Integration - Docker",
+          "url": "https://courses.devopsdirective.com/docker-beginner-to-pro/lessons/11-development-workflow/04-continuous-integration-github-actions",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "1er2cjUq1UI",
+          "title": "What is Continuous Integration?",
+          "channel": "IBM Technology",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=1er2cjUq1UI",
+          "why": "bank · “Continuous Integration” (score 10.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "qXOGqORi3EdqwsP9Uhi9m": {
+      "title": "Deploying Containers",
+      "kind": "topic",
+      "summary": "“Deploying Containers” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Deploying Containers” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Deploying Containers”",
+        "Nomear o risco se “Deploying Containers” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Deploying Containers” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Deploying Containers” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Deploying Containers” neste caso?",
+        "options": [
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “Deploying Containers” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito"
+        ],
+        "answer": 2,
+        "explain": "Ignorar “Deploying Containers” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Deploying Containers”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Deploying Containers”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Compose",
+          "url": "https://docs.docker.com/compose/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Swarm",
+          "url": "https://docs.docker.com/engine/swarm/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "1_AlV-FFxM8",
+          "title": "Learn Docker & Deploy to AWS - Beginner Tutorial",
+          "channel": "Be A Better Dev",
+          "duration": "~13m",
+          "url": "https://www.youtube.com/watch?v=1_AlV-FFxM8",
+          "why": "yt-dlp · “Deploying Containers” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "PP_RRBo_pThe2mgf6xzMP": {
+      "title": "PaaS Options",
+      "kind": "subtopic",
+      "summary": "“PaaS Options” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “PaaS Options” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “PaaS Options”",
+        "Nomear o risco se “PaaS Options” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “PaaS Options” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “PaaS Options” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “PaaS Options” neste caso?",
+        "options": [
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha",
+          "Entregar/decidir no escuro — falha ligada a “PaaS Options” aparece tarde"
+        ],
+        "answer": 3,
+        "explain": "Ignorar “PaaS Options” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “PaaS Options”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “PaaS Options”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "PaaS Options for Deploying Containers",
+          "url": "https://www.docker.com/resources/what-container/#paas-options",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Azure Container Instances",
+          "url": "https://azure.microsoft.com/en-us/services/container-instances/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Google Cloud Run",
+          "url": "https://cloud.google.com/run",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "IBM Cloud Code Engine",
+          "url": "https://www.ibm.com/cloud/code-engine",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Amazon Elastic Container Service",
+          "url": "https://aws.amazon.com/ecs/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "PUH32qwmvt8",
+          "title": "CLM PaaS Provisioning for Docker - Part 1 - Initial Configurations",
+          "channel": "BMC Community",
+          "duration": "~6m",
+          "url": "https://www.youtube.com/watch?v=PUH32qwmvt8",
+          "why": "yt-dlp · “PaaS Options” (score 9.0)"
+        }
+      ],
+      "officialResources": {
+        "articles": 5,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "RqXpX2XabtHYVjgg1EZR_": {
+      "title": "Kubernetes",
+      "kind": "subtopic",
+      "summary": "“Kubernetes” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Kubernetes” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Kubernetes”",
+        "Nomear o risco se “Kubernetes” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Kubernetes” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Kubernetes” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Kubernetes” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Kubernetes” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Kubernetes” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Kubernetes”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Kubernetes”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Kubernetes",
+          "url": "https://kubernetes.io/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Swarm",
+          "url": "https://docs.docker.com/engine/swarm/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 2,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "r1eJZDZYouUjnGwAtRbyU": {
+      "title": "Nomad",
+      "kind": "subtopic",
+      "summary": "“Nomad” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Nomad” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Nomad”",
+        "Nomear o risco se “Nomad” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Nomad” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Nomad” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Nomad” significa na prática?",
+        "options": [
+          "Só o nome da ferramenta que substitui “Nomad”",
+          "Jargão de slide sem efeito em entrada/processo/saída",
+          "Algo só do gerente — quem constrói pode ignorar “Nomad”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho"
+        ],
+        "answer": 3,
+        "explain": "No roadmap docker, “Nomad” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Nomad”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Nomad”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Nomad Documentation",
+          "url": "https://www.nomadproject.io/docs",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "ks6PFN-0Z9zH7gtWaWgxz": {
+      "title": "Docker Swarm",
+      "kind": "subtopic",
+      "summary": "“Docker Swarm” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Docker Swarm” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Docker Swarm”",
+        "Nomear o risco se “Docker Swarm” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Docker Swarm” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Docker Swarm” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "Qual o risco principal se ignorar “Docker Swarm” neste caso?",
+        "options": [
+          "Entregar/decidir no escuro — falha ligada a “Docker Swarm” aparece tarde",
+          "Nenhum — prazo importa mais que o conceito",
+          "Só estético: a tela fica feia, o processo segue",
+          "Só de documentação; produção se corrige sozinha"
+        ],
+        "answer": 0,
+        "explain": "Ignorar “Docker Swarm” empurra o custo para produção/peer review."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Docker Swarm”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Docker Swarm”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Docker Swarm",
+          "url": "https://docs.docker.com/engine/swarm/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [],
+      "officialResources": {
+        "articles": 1,
+        "videos": 0,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    },
+    "9NuHwfytnUTpeVmnMpZZC": {
+      "title": "Networking",
+      "kind": "topic",
+      "summary": "“Networking” no roadmap Docker Roadmap. No ciclo pedido → proposta → build → feedback: saiba o quê é, um exemplo e o que quebra se ignorar.",
+      "learn": [
+        "Explicar “Networking” em uma frase no contexto de Docker Roadmap",
+        "Dar um exemplo concreto do seu ciclo com “Networking”",
+        "Nomear o risco se “Networking” for ignorado na entrega"
+      ],
+      "check": "Você consegue aplicar “Networking” com critério de pronto antes de considerar a tarefa fechada?",
+      "officialLinks": [
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "quiz": {
+        "scenario": "No trabalho, um pedido envolve “Networking” (roadmap docker). Há prazo e alguém quer pular critério de aceite.",
+        "prompt": "O que “Networking” significa na prática?",
+        "options": [
+          "Algo só do gerente — quem constrói pode ignorar “Networking”",
+          "Uma prática/conceito a aplicar com exemplo e risco claros no ciclo de trabalho",
+          "Só o nome da ferramenta que substitui “Networking”",
+          "Jargão de slide sem efeito em entrada/processo/saída"
+        ],
+        "answer": 1,
+        "explain": "No roadmap docker, “Networking” pede compreensão aplicável."
+      },
+      "example": "Caso: peer/gerente cita algo ligado a “Networking”. Você anota fato, impacto e critério de aceite antes de agir.",
+      "jobBridge": "No seu trabalho: na próxima tarefa envolvendo “Networking”, escreva contexto, objetivo, restrições e aceite em 4 linhas.",
+      "reads": [
+        {
+          "title": "Networking overview",
+          "url": "https://docs.docker.com/engine/network/",
+          "type": "official",
+          "source": "roadmap-official",
+          "resourceType": "official"
+        },
+        {
+          "title": "Docker Networking – Basics, Network Types & Examples",
+          "url": "https://spacelift.io/blog/docker-networking",
+          "type": "article",
+          "source": "roadmap-official",
+          "resourceType": "article"
+        },
+        {
+          "title": "roadmap.sh/docker",
+          "url": "https://roadmap.sh/docker"
+        }
+      ],
+      "videos": [
+        {
+          "videoId": "bKFMS5C4CG0",
+          "title": "Docker networking is CRAZY!! (you NEED to learn it)",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=bKFMS5C4CG0",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        },
+        {
+          "videoId": "5grbXvV_DSk",
+          "title": "Docker Networking Tutorial, ALL Network Types explained!",
+          "channel": "roadmap.sh Free Resources",
+          "duration": "",
+          "url": "https://www.youtube.com/watch?v=5grbXvV_DSk",
+          "why": "Free Resource oficial (@video)",
+          "source": "roadmap-official",
+          "resourceType": "video"
+        }
+      ],
+      "officialResources": {
+        "articles": 2,
+        "videos": 2,
+        "fromRoadmap": true,
+        "amplifiedWith": [
+          "existing-videos",
+          "wikipedia-cache"
+        ]
+      }
+    }
+  },
+  "rich": true,
+  "note": "v6: oficiais + fill YT · cobertura vídeos 95% (+40 nesta rodada, yt=20)",
+  "quizVersion": 2,
+  "deepenVersion": 1,
+  "curateVersion": 6,
+  "videoCurateVersion": 3,
+  "videoQualityVersion": 3,
+  "siLevelCurated": true,
+  "curatedAt": "2026-12-18T03:07:34.979571+00:00",
+  "videoFillAt": "2026-12-20T17:20:59.467668+00:00"
+}
