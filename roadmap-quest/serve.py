@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent
 DEFAULT_PORT = 8765
-ASSET_V = "20261228c"
+ASSET_V = "20261228d"
 sys.path.insert(0, str(ROOT / "sync"))
 
 _BLOCKED_NAMES = {
@@ -855,16 +855,12 @@ def boot_checks() -> None:
     else:
         print("  OK   · si-quizzes.json", flush=True)
 
-    # 4) Stale → auto-fix
+    # 4) Stale → aviso. Aula já gravada não volta ao molde no boot.
     if topics.exists() and curate_py.exists() and _mtime(curate_py) > _mtime(topics) + 1:
-        print("  WARN · si-topics mais velho que curate_lessons.py — recurando em segundo plano…", flush=True)
-
-        def _recurate() -> None:
-            _run_boot_script(curate_py, "curate_lessons.py", timeout=900)
-            if topics.exists() and not quizzes.exists():
-                _run_boot_script(quiz_py, "generate_quizzes.py", timeout=120)
-
-        threading.Thread(target=_recurate, name="recurate-si", daemon=True).start()
+        print(
+            "  WARN · curate_lessons.py mais novo que si-topics.json — boot não recura a SI já gravada",
+            flush=True,
+        )
 
     quiz_gap = False
     if topics.exists() and quizzes.exists():

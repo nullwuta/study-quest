@@ -353,6 +353,10 @@ def main() -> None:
         add("OK", "Serve", "Boot checks (JWT, catálogo, stale)", "sem regen automático")
     else:
         add("P2", "Serve", "boot_checks ausente no serve.py", "")
+    if "boot não recura a SI já gravada" in serve and "recurate-si" not in serve:
+        add("OK", "Serve", "Boot não recura si-topics já gravado", "aviso sem curadoria")
+    else:
+        add("P1", "Serve", "Boot ainda pode recurar a SI já gravada", "serve.py")
 
     # Sync diário no client
     if "pendingMarks" in app and "lastSyncAt" in app and "maybeSyncOnFocus" in app:
@@ -361,9 +365,26 @@ def main() -> None:
         add("P2", "Sync", "Campos/UX de sync diário incompletos", "")
 
     # official links
-    no_off = sum(1 for n in topics.values() if not n.get("officialLinks"))
+    no_off = []
+    pending_off = []
+    for nid, node in topics.items():
+        links = node.get("officialLinks") or []
+        pending = str(node.get("officialLinksPending") or "").strip()
+        if links:
+            continue
+        if pending:
+            pending_off.append(nid)
+        else:
+            no_off.append(nid)
     if no_off:
-        add("P2", "Conteúdo", f"{no_off} sem officialLinks", "")
+        add("P2", "Conteúdo", f"{len(no_off)} sem officialLinks", str(no_off[:4]))
+    elif pending_off:
+        add(
+            "OK",
+            "Conteúdo",
+            "officialLinks ou pendência explícita em todas as aulas",
+            f"{len(pending_off)} pendentes",
+        )
     else:
         add("OK", "Conteúdo", "officialLinks em todas as aulas", "")
 

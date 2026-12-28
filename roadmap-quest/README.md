@@ -17,7 +17,7 @@ cd roadmap-quest
 
 Abra **http://localhost:8765/**. **Ctrl+C** no CMD fecha o servidor e libera a porta.
 
-No start, `serve.py` faz o boot sozinho: cria `config.js` se faltar, instala `yt-dlp` se precisar, atualiza o catálogo quando estiver velho, preserva quiz e desafio já revisados, protege o token fora da pasta HTTP e completa vídeos do catálogo em segundo plano.
+No start, `serve.py` faz o boot sozinho: cria `config.js` se faltar, instala `yt-dlp` se precisar, atualiza o catálogo quando estiver velho, preserva quiz, desafio e aulas já gravados, e protege o token fora da pasta HTTP.
 
 ## Como estudar
 
@@ -64,7 +64,7 @@ Hard refresh: **Ctrl+F5** se a UI parecer antiga.
 
 ## Atualizar conteúdo / vídeos (sem API Google)
 
-O boot não regenera quiz nem desafio já revisado. Para montar um rascunho novo da Trilha 0:
+O boot não regenera quiz nem desafio já revisado. Os comandos abaixo recriam rascunho só quando o arquivo revisado não existe, ou com pedido explícito de `--force`:
 
 ```powershell
 py -3 -m pip install -r requirements.txt
@@ -73,7 +73,7 @@ py -3 sync\generate_quizzes.py
 py -3 sync\build_projects.py
 ```
 
-`curate_lessons.py` não é o caminho para aprofundar a SI: aula sem `textCurated` volta ao molde, e o boot pode recurá-la. A barra de revisão está em `LESSON-QUALITY.md`.
+`curate_lessons.py` não é o caminho para aprofundar a SI: aula sem `textCurated` volta ao molde. O boot avisa se o script estiver mais novo e não recura a SI já gravada. A barra de revisão está em `LESSON-QUALITY.md`.
 
 Sync da árvore roadmap.sh:
 

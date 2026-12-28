@@ -17,6 +17,7 @@ Cada folha tem `summary`, `learn`, `example`, `jobBridge`, `check`, `videos` e `
 - Duração preferida: 3 a 25 minutos. Acima de 45 minutos, curso completo ou aula de várias horas sai. Entre 26 e 45 só fica se for o melhor vídeo livre daquele conceito.
 - Busca de vídeo: a query nomeia o conceito e o uso. Não use só “{título} explained”, “{estudo} tutorial” nem “information systems tutorial”.
 - `reads`: Wikipedia e/ou documentação gratuita que seja o conceito da aula. Página sem relação com o título sai. Não repita a mesma página-base da seção em todas as aulas.
+- `officialLinks`: página oficial do conceito, da lei ou do mapa da trilha. Sem fonte oficial confiável, `officialLinksPending` registra a pendência. Não invente URL.
 - Wikipedia: descarte página ausente, desambiguação e redirecionamento para outro conceito. Se existir página ou seção mais específica, use essa. Âncora de seção vale quando a seção é o conceito (custo de nuvem, modelo de implantação, retrospectiva). Depois de um redirecionamento do mesmo conceito, grave a URL canônica. Se o redirecionamento cai numa seção, guarde o fragmento na URL.
 - A primeira leitura Wikipedia é a página do conceito da aula. Uma página vizinha (ETL numa aula de integração, ERP numa aula de cadeia) pode ficar depois; não abre a aula.
 - O `extract` da fonte é o texto da página confirmada. Não invente URL nem cole um resumo da aula no lugar do extrato. Extrato que só parafraseia a aula, corta a frase no meio ou troca a segunda frase por um comentário da aula volta para o texto da fonte. O extrato fecha numa frase completa, sem reticências de corte, e não leva marcador de seção, See also nem References. Quando a leitura é uma seção, o extrato é o texto dessa seção, sem o marcador do título.
@@ -56,8 +57,8 @@ A aula ensina o conceito. O quiz cobra o uso desse conceito num caso novo. Difí
 - Enunciado = situação nova daquele conceito. Não reutiliza o `example` da aula e não fecha a conclusão.
 - A pergunta cobra aplicação ou distinção. Reconhecer a frase do resumo não basta.
 - 4 opções. A certa não copia o `summary`, o `example` nem o `check`.
-- Distratores plausíveis do mesmo bloco: misturar o conceito vizinho, ficar no rótulo, ou parar no dado sem a decisão. Comprimento parecido com a opção certa.
-- `explain` diz por que a leitura do caso pede aquele conceito.
+- Distratores plausíveis do mesmo `scenario`: misturar o conceito vizinho, ficar no rótulo, ou parar no dado sem a decisão. Comprimento parecido com a opção certa. Distratora de outro caso, outra empresa ou outra aula não passa.
+- `explain` diz o acerto no caso e o erro de cada distratora nesse mesmo caso.
 - Bloco: 3 perguntas novas, diferentes das perguntas das aulas. Pelo menos uma separa dois conceitos vizinhos do bloco. Acertar as 3.
 - Se o sentido das perguntas mudar, subir `version` em `quizzes.json`.
 
@@ -77,20 +78,21 @@ Cidadania e Estudos Socioantropológicos já entram como seções da SI. O texto
 
 ## Como revisar um estudo novo
 
-1. Gerar a base com `python sync/ingest_study.py --url URL`.
+1. Gerar a base com `py -3 sync/ingest_study.py --url URL`, a partir de `roadmap-quest/`.
 2. Ler `LESSON-QUALITY.md`.
 3. Reescrever cada aula. Não marcar o estudo como padrão SI enquanto o texto ainda for molde.
-4. Conferir vídeo, leitura, quiz e desafio. O quiz da aula usa caso novo. O quiz do bloco não repete a pergunta da aula. O desafio não entrega o gabarito no campo.
+4. Conferir vídeo, leitura, `officialLinks` ou `officialLinksPending`, quiz e desafio. O quiz da aula usa caso novo. Opções e `explain` ficam nesse caso. O quiz do bloco não repete a pergunta da aula. O desafio não entrega o gabarito no campo.
 5. Comparar cada `extract` com o texto atual da fonte. Paráfrase, frase cortada e marcador de seção voltam para o texto da página ou da seção.
 6. Conferir se a URL da fonte é a da primeira leitura, com o fragmento da seção, e se o cache guarda essa mesma fonte.
-7. Rodar a auditoria de molde quando existir script de copy.
+7. Validar o JSON do estudo. Rodar `py -3 sync\audit_rules.py` e `py -3 sync\audit_lesson_copy.py`.
 8. Se a revisão achar algo abaixo da barra, corrigir na hora. Repetir a varredura até não restar fonte livre melhor.
 9. Se o estudo for SI, conferir `data/grade-map.json` e `GRADE-SI.md`: cada disciplina só lista aula que cobre aquele conteúdo; o que faltar fica em `gap`.
 10. Se o estudo for outra trilha, mantenha-a separada da SI e da Grade. A trilha nova não entra como aula da faculdade de SI.
+11. Não rode `generate_quizzes.py --force` nem `build_projects.py --force` enquanto o banco estiver `reviewed: true`, salvo pedido explícito de rascunho novo.
 
 A base automática já aplica o filtro de vídeo (`sync/video_quality.py`), recusa página Wikipedia ausente ou de desambiguação e grava query com o conceito da aula. Isso ainda é rascunho. A revisão aula a aula continua obrigatória.
 
-SI (`information-systems`) não é sobrescrita por ingest de outro estudo. Correção da própria SI só acontece quando o pedido é aprofundar a trilha de referência. Não rode `curate_lessons.py` para “melhorar” a SI: o boot pode recurá-la, e aula sem `textCurated` volta ao molde.
+SI (`information-systems`) não é sobrescrita por ingest de outro estudo. Correção da própria SI só acontece quando o pedido é aprofundar a trilha de referência. Não rode `curate_lessons.py` para “melhorar” a SI: aula sem `textCurated` volta ao molde. O boot avisa se o script estiver mais novo e não recura a SI já gravada.
 
 ## Grade e trilha nova
 

@@ -7,19 +7,10 @@ alwaysApply: true
 
 Quando o pedido for criar ou aprofundar um estudo, leia `roadmap-quest/AGENTS.md` e `roadmap-quest/LESSON-QUALITY.md` e siga esse pipeline.
 
-- App: `roadmap-quest/`, servidor local `python serve.py` na porta 8765.
-- Estudos ficam em `roadmap-quest/data/studies.json` e `roadmap-quest/data/studies/{id}/`.
-- SI (`information-systems`) é a trilha de referência e não deve ser sobrescrita.
-- Base automática: `python sync/ingest_study.py --url URL`. Depois revise aulas, vídeos, quizzes e desafios até o padrão SI.
-- Fontes: roadmap.sh público, Wikipedia, documentação gratuita, YouTube via yt-dlp. Sem vídeo repetido ou fora do tópico. Prefira 3 a 25 minutos; curso acima de 45 minutos sai.
-- Query de vídeo nomeia o conceito. Wikipedia ausente, desambiguação ou de outro conceito sai; use a página ou seção mais específica quando existir. Grave a URL canônica, com o fragmento quando o redirecionamento cai numa seção. O extract é o texto da fonte; paráfrase da aula, frase cortada, reticências e marcador de seção voltam para o texto confirmado. Extrato de seção não leva o marcador do título. A URL da fonte é a da primeira leitura, e o cache acompanha essa fonte. Vídeo indisponível sai. Ponte Grok lê a aula do curso gratuito, não a home. Setting Up lê a aula de abrir o codebase.
-- Cada aula: summary, learn, example, jobBridge, check, videos, reads. Texto específico da aula; molde que só troca o título não passa.
-- A base automática (`ingest_study.py`) é rascunho. Revise aula a aula antes de tratar o estudo como padrão SI. Se achar algo abaixo da barra, corrija e varra de novo.
-- Cada bloco: quiz de 3 perguntas novas, diferentes das perguntas das aulas. Cada seção: um desafio com gabarito oculto. O quiz da aula usa caso novo, sem repetir o exemplo e sem fechar a conclusão no enunciado. Distratores plausíveis do mesmo bloco. O desafio não entrega a definição no `hint` nem o exemplo no `placeholder`. Difícil e possível: a aula ensinou o conceito; o gate cobra o uso.
-- Grade da faculdade: só liga aula de SI que cobre a disciplina. Cobertura parcial guarda só essa parte e o campo `gap`. Sem cobertura, marque lacuna. Não empreste aula parecida. A média usa só disciplinas com aulas ligadas. A conferência está em `GRADE-SI.md`.
-- Raciocínio Lógico, Leitura e Produção de Textos e LGPD — texto da lei ficam dentro da SI, nesta ordem, cada um numa seção própria. A Grade liga essas aulas.
-- Trilha nova do roadmap.sh: estudo próprio depois da Trilha 0, com esta mesma barra. Não entra como aula dentro da SI e não entra na Grade. Python, SQL, JavaScript, Git, estruturas de dados, Java, Docker, Kubernetes, MongoDB e AI Engineer preenchem o estudo técnico que a SI não ensina.
-- Antes de dizer que uma lacuna não existe no roadmap.sh, consulte a API oficial. Estatística aparece em `data-analyst`, `bi-analyst`, `ai-data-scientist` e `machine-learning`. Escrita técnica aparece em `technical-writer`. Lógica formal e o texto da LGPD não têm roadmap oficial.
-- Depois da Trilha 0, a próxima trilha segue o contexto do estudo e as lacunas da Grade. A sugestão do catálogo é opcional. Clicar na sugestão ou em outro mapa abre a janela para copiar o pedido e colar no chat. Sem mapa oficial, monte o conteúdo com a mesma barra (`sync/build_local_gap_studies.py`), revise aula a aula e coloque a seção na SI (`sync/merge_local_gaps_into_si.py`).
+- App: `roadmap-quest/`, servidor `py -3 serve.py` na porta 8765.
+- SI (`information-systems`) não é sobrescrita.
+- Base automática: `py -3 sync/ingest_study.py --url URL`, a partir de `roadmap-quest/`. Depois revise até `LESSON-QUALITY.md`.
+- Trilha nova fica em estudo próprio depois da Trilha 0. Não entra na SI nem na Grade.
+- Grade: só cobertura real da SI. Conferência em `GRADE-SI.md`.
 - Não coloque token, cookie ou e-mail em arquivo servido ou na conversa.
 - Não faça commit a menos que o usuário peça.

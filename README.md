@@ -81,9 +81,10 @@ Com a Trilha 0 completa, o **Catálogo** libera os roadmaps oficiais do [roadmap
 
 Uma trilha nova, como Python, SQL, Git ou Docker, nasce da URL do roadmap.sh, passa pela mesma revisão e fica como estudo próprio. Ela não entra como aula dentro da SI e não entra na Grade.
 
-Para montar a base automática:
+Para montar a base automática, a partir de `roadmap-quest/`:
 
 ```powershell
+cd roadmap-quest
 py -3 sync\ingest_study.py --url "https://roadmap.sh/python" --title "Python"
 ```
 

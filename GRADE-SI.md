@@ -694,6 +694,8 @@ Ordem das seções:
 
 Cada disciplina lista as aulas de SI usadas para medir a cobertura. O nome da disciplina é o da grade. As aulas são as da trilha. Se a SI não cobre o conteúdo, a disciplina aparece como lacuna, com o que falta. Trilha futura do roadmap.sh fica registrada, sem aula emprestada.
 
+Data mining e Data Mining são disciplinas distintas, em módulos diferentes. As duas Inteligência Artificial também são disciplinas distintas. O nome se repete; a linha da grade não se une.
+
 ### Arquitetura Tech e Soft Skills
 
 #### Leitura e Produção de Textos
@@ -1645,7 +1647,7 @@ Lacuna: A SI cobre mineração e armazém de dados no nível de conceito. Não c
 
 - Data Lifecycle
 
-### Big Data e Iot
+### Big Data e IoT
 
 #### Fundamentos de Big Data e Internet das Coisas
 

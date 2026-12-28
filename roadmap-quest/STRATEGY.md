@@ -13,7 +13,7 @@ Por isso cada nó do Ciclo 0 tem um bloco **“No seu trabalho”**.
 
 ## Ciclos / seções no app
 
-**Trilha 0** = SI (14 seções obrigatórias) + Grok após Foundations — ponto de partida. Depois de Advanced Topics vêm as seções opcionais da faculdade, na ordem da Grade.  
+**Trilha 0** = SI (14 seções obrigatórias) + Grok após Foundations — ponto de partida. Depois de Advanced Topics vêm as seções opcionais da faculdade, nesta ordem: Cidadania, Estudos Socioantropológicos, Raciocínio Lógico, Leitura e Produção de Textos e LGPD — texto da lei.  
 **Catálogo** = todos os roadmaps oficiais (`data/roadmap-catalog.json`), liberados só após Trilha 0 completa. A sugestão segue as lacunas da Grade, não a ordem genérica de `career-order.json`. Clicar num mapa pede para colar no chat a montagem do estudo.
 
 | Ordem | Foco |
@@ -28,13 +28,13 @@ Por isso cada nó do Ciclo 0 tem um bloco **“No seu trabalho”**.
 - **1 XP = 1 minuto** de aula/estudo  
 - Gastar XP na Loja **não** rebaixa o nível  
 - Meta grande: upgrade de setup (12.000 XP)  
-- Recompensas do dia exigem estudar antes (toggle 30 min)  
+- Com o bloqueio de estudo ligado, qualquer compra pede 30 min no dia. Anime pede 60 min; videogame pede 120 min.  
 
 ## Regras de progressão (Trilha 0)
 
 1. Aula → Concluir → **quiz da aula** (acerto) → próxima aula  
 2. Todas as aulas do módulo → **quiz do bloco** (3/3) → próximo módulo  
-3. Seção validada → **desafio** (se houver) → próxima seção  
+3. Seção validada → **desafio**, com todos os campos certos → próxima seção  
 4. **Pular** não libera a próxima aula  
 5. Catálogo só após Trilha 0 100%. As seções opcionais da faculdade ficam depois de Advanced Topics e abrem em sequência. Lógica, Textos e LGPD entram nessa fila, nesta ordem, e a Grade liga essas aulas.
 

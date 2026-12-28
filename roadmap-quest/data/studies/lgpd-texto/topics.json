@@ -59,7 +59,13 @@
           "Só o CNPJ da clínica seria dado pessoal"
         ],
         "explain": "Dado pessoal inclui informação de pessoa identificável. O cruzamento interno torna 441 identificável."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-dados-pessoais-dados-base-dado-sensivel": {
       "title": "Dado pessoal sensível",
@@ -117,7 +123,13 @@
           "Dado sensível deixa de existir dentro do prontuário"
         ],
         "explain": "Saúde é dado pessoal sensível. A lista de contato não precisa desse campo."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-dados-pessoais-dados-base-titular": {
       "title": "Titular",
@@ -175,7 +187,13 @@
           "O laboratório, porque emitiu o exame"
         ],
         "explain": "Titular é a pessoa a quem o dado se refere. Guardar o arquivo não transfere essa posição."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-dados-pessoais-dados-base-tratamento": {
       "title": "Tratamento",
@@ -233,7 +251,13 @@
           "Troca de titular entre escola e transporte"
         ],
         "explain": "Tratamento cobre o ciclo do dado. Enviar a lista já é operação."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-base-legal": {
       "title": "Base legal",
@@ -291,7 +315,13 @@
           "Vender a lista é a mesma finalidade do atendimento"
         ],
         "explain": "A base acompanha a finalidade. Cuidado e venda de lista não compartilham o mesmo fundamento."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-consentimento": {
       "title": "Consentimento",
@@ -349,7 +379,13 @@
           "Consentimento nunca pode ser recusado"
         ],
         "explain": "Consentimento pede liberdade e finalidade determinada. Amarrar matrícula a oferta quebra isso."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-direitos-titular": {
       "title": "Direitos do titular",
@@ -407,7 +443,13 @@
           "A troca do pedido por um novo cadastro"
         ],
         "explain": "Acesso e informação sobre compartilhamento são direitos do titular. O motivo do pedido não é condição."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-controlador-operador": {
       "title": "Controlador e operador",
@@ -465,7 +507,13 @@
           "Nenhum, porque hospedar já autoriza qualquer uso"
         ],
         "explain": "Operador executa a ordem do controlador. Finalidade nova sem essa ordem sai do papel."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-anpd": {
       "title": "ANPD",
@@ -502,6 +550,12 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
           "source": "planalto",
           "type": "article"
+        },
+        {
+          "title": "ANPD — página oficial",
+          "url": "https://www.gov.br/anpd/pt-br",
+          "source": "official",
+          "type": "article"
         }
       ],
       "queries": [
@@ -523,7 +577,17 @@
           "Operadora da nuvem que guarda o arquivo"
         ],
         "explain": "ANPD é autoridade. Ela não substitui o canal interno nem o papel do titular."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        },
+        {
+          "title": "ANPD — página oficial",
+          "url": "https://www.gov.br/anpd/pt-br"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-incidente": {
       "title": "Incidente de segurança",
@@ -581,7 +645,13 @@
           "Pedir ao grupo que esqueça, sem registro"
         ],
         "explain": "O dado já saiu. Incidente pede registro, contenção e avaliação, não só apagar o aviso."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-relatorio-impacto": {
       "title": "Relatório de impacto",
@@ -639,7 +709,13 @@
           "A lista de senhas dos pacientes"
         ],
         "explain": "O relatório descreve o tratamento real. Texto genérico não mostra risco nem medida."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-necessidade": {
       "title": "Necessidade",
@@ -697,7 +773,13 @@
           "Minimizar dado impede o caixa de funcionar"
         ],
         "explain": "Necessidade limita o dado à finalidade. Lanche do dia não pede CPF nem foto."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     }
   }
 }

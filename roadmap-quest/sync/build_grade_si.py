@@ -140,7 +140,7 @@ def main() -> None:
         "| Desafio | Depois das aulas e quizzes da seção |",
         "| Grade | Módulos da faculdade → disciplinas → aulas de SI ligadas a cada disciplina |",
         "",
-        "Cidadania e Responsabilidade Social, Estudos Socioantropológicos, Raciocínio Lógico, Leitura e Produção de Textos e LGPD — texto da lei são seções opcionais da trilha e cobrem disciplinas da grade.",
+        "Cidadania e Responsabilidade Social, Estudos Socioantropológicos, Raciocínio Lógico, Leitura e Produção de Textos e LGPD — texto da lei são seções opcionais da trilha e cobrem disciplinas da grade. Elas ficam depois de Advanced Topics, nesta ordem, e abrem quando a seção anterior já tem aulas, quizzes e desafio validados. Elas não entram na conta da Trilha 0 nem no anel de progresso.",
         "",
         "## Trilha de estudo",
         "",
@@ -171,6 +171,8 @@ def main() -> None:
             "## Grade da faculdade",
             "",
             "Cada disciplina lista as aulas de SI usadas para medir a cobertura. O nome da disciplina é o da grade. As aulas são as da trilha. Se a SI não cobre o conteúdo, a disciplina aparece como lacuna, com o que falta. Trilha futura do roadmap.sh fica registrada, sem aula emprestada.",
+            "",
+            "Data mining e Data Mining são disciplinas distintas, em módulos diferentes. As duas Inteligência Artificial também são disciplinas distintas. O nome se repete; a linha da grade não se une.",
             "",
         ]
     )

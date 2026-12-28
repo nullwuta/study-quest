@@ -636,21 +636,36 @@ def main() -> None:
                     reads.append(r)
             reads = reads[:5]
 
+        local_sections = {
+            "cidadania-responsabilidade",
+            "estudos-socioantropologicos",
+            "raciocinio-logico",
+            "leitura-producao-textos",
+            "lgpd-texto",
+        }
+        if prev.get("officialLinks"):
+            official = prev.get("officialLinks")
+            report["keptOfficial"] += 1
+        elif leaf["sectionId"] in local_sections:
+            official = []
+        elif nid.startswith("grok-bridge"):
+            official = [{"title": "Abrir no roadmap.sh", "url": "https://roadmap.sh/grok-build"}]
+        else:
+            official = [{"title": "Abrir no roadmap.sh", "url": ROADMAP_URL}]
+
         node = {
             **prev,
             **block,
             "sectionId": leaf["sectionId"],
             "topicId": leaf["topicId"],
             "videos": vids,
-            "officialLinks": [
-                {"title": "Abrir no roadmap.sh", "url": ROADMAP_URL},
-            ],
+            "officialLinks": official,
             "reads": reads,
             "curated": True,
             "curateHints": hints,
         }
-        if prev.get("officialLinks"):
-            report["keptOfficial"] += 1
+        if prev.get("officialLinksPending") and not official:
+            node["officialLinksPending"] = prev.get("officialLinksPending")
         nodes[nid] = node
         report["curated"] += 1
         report["videosAssigned"] += len(vids)

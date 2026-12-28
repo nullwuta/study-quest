@@ -4,7 +4,7 @@
   "xpPerCorrect": 15,
   "xpPerfectBonus": 40,
   "xpTopicPass": 45,
-  "note": "v13: quiz da aula usa caso novo; bloco tem perguntas próprias.",
+  "note": "v13: quiz da aula usa caso novo; bloco tem perguntas próprias. Revisão pontual de casos e explicações, sem regenerar o banco.",
   "questions": {
     "foundations-core-concepts-data": {
       "scenario": "Na planilha da manutenção do edifício Ipiranga, o turno da manhã registra o código da peça e a quantidade vista no armário: EL-204 — 3; EL-118 — 11; EL-077 — 0. O zelador pergunta se o elevador 2 pode sair da manutenção ainda hoje.",
@@ -427,16 +427,16 @@
       "explain": "BPM trata o processo como ativo com dono, versão, medida e ciclo. Mapa isolado ou software de desenho não comunicam a regra nova nem mostram o efeito no prazo."
     },
     "organizational-context-requirements-discovery-stakeholder-interviews": {
-      "scenario": "A analista conversa 40 minutos só com o conferente do centro de distribuição da rede MercadoNorte. Ele conta que, quando o coletor trava, anota o código do palete no verso da ordem de carga e que ignora o campo lote porque a lista do sistema não traz o código do fornecedor. Nada disso está no chamado da TI. O motorista e o faturamento não entram nessa conversa.",
-      "prompt": "O que essa conversa consegue revelar, e o que ela ainda não resolve sozinha?",
+      "scenario": "A analista passou uma hora só com a costureira da facção Linha Clara. A costureira mostrou que, quando a máquina de overloque para, ela anota o lote num caderno e ignora o campo de defeito porque a lista do sistema não tem o termo do chão de fábrica. O chamado da manutenção não citava o caderno. O cortador e a expedição não estavam nessa conversa.",
+      "prompt": "O que a conversa com a costureira revela, e o que ela ainda não fecha sozinha?",
       "options": [
-        "A frequência do coletor travado em toda a rede, porque um roteiro individual já mede o grupo amplo.",
-        "A sequência real no cais, porque escutar o conferente equivale a acompanhar o turno no local.",
-        "A exceção e o atalho de uma pessoa; o conflito com motorista e faturamento e o padrão de todos os centros pedem outro método.",
-        "O acordo entre conferente, motorista e faturamento, porque ouvir uma pessoa já confronta as três visões."
+        "O atalho e a exceção de uma pessoa; o conflito com cortador e expedição pede outro método",
+        "O acordo de todas as áreas, porque uma hora com a costureira já confronta o grupo inteiro",
+        "A medida da proporção de facções com o mesmo caderno, que só a entrevista individual produz",
+        "A prática vista no posto, embora a analista tenha só ouvido o relato e não acompanhado o turno"
       ],
-      "answer": 2,
-      "explain": "Entrevista aprofunda o ponto de vista de quem vive o trabalho, inclusive o que não cabe no chamado. Workshop confronta o grupo; pesquisa mede amplitude; observação vê a prática no posto."
+      "answer": 0,
+      "explain": "O caderno e o campo ignorado são conhecimento de quem costura, ausente do chamado. A entrevista aprofunda essa pessoa. Confronto de áreas, medida de amplitude e observação do turno pedem outros métodos."
     },
     "organizational-context-requirements-discovery-workshops": {
       "scenario": "Na escola municipal Monte Azul, secretaria, coordenação pedagógica, direção e TI sentam três horas sobre a matrícula online. A secretaria quer ordem de inscrição; a coordenação quer vaga reservada para irmão e para aluno com laudo. Sem pauta, a reunião vira lista de reclamações. A analista já ouviu cada pessoa em separado na semana anterior.",
@@ -655,16 +655,16 @@
       "explain": "Transação trata a venda como unidade: ou estoque e pagamento valem juntos, ou o banco volta ao estado anterior. Índice e normalização não desfazem baixa órfã."
     },
     "data-management-database-concepts-indexes": {
-      "scenario": "No sistema da vara cível, a busca pelo número do processo entre 800 mil feitos leva 6 segundos no balcão. A consulta do dia a dia filtra esse número. Alguém sugere indexar também o campo livre da sentença, quase nunca usado em filtro, para deixar o banco mais rápido.",
-      "prompt": "Qual decisão acompanha a pergunta real do balcão, e qual só encarece a inclusão de novos feitos?",
+      "scenario": "No arquivo do cartório, a busca pela matrícula do imóvel entre 1,2 milhão de fichas leva 9 segundos no guichê. O atendimento do dia filtra esse número. O escrevente sugeriu criar também um índice no texto livre da averbação, quase nunca usado na busca, para o banco ficar mais rápido.",
+      "prompt": "Qual índice serve a busca do guichê, e qual só deixa mais lenta a inclusão de novas averbações?",
       "options": [
-        "Indexar só o campo livre da sentença, porque texto longo é sempre o filtro mais usado no balcão.",
-        "Indexar o número do processo, usado no filtro frequente, e recusar o índice na sentença, que quase não entra em busca.",
-        "Indexar todas as colunas da tabela, sem olhar a consulta do balcão nem o volume de novos processos.",
-        "Trocar a chave da linha pelo índice da sentença, porque índice substitui a identificação do feito."
+        "Indexar a matrícula, usada no filtro do guichê, e recusar o índice no texto livre da averbação",
+        "Indexar só o texto da averbação, porque campo longo é o filtro mais comum do guichê",
+        "Indexar todas as colunas da ficha, sem olhar a consulta nem o volume de novas averbações",
+        "Trocar a chave da ficha pelo índice da averbação, porque índice substitui a identificação do imóvel"
       ],
-      "answer": 1,
-      "explain": "Índice acelera filtro e junção nas colunas consultadas, ao custo de escrita e espaço. Indexar coluna raramente filtrada cobra o custo sem servir o balcão."
+      "answer": 0,
+      "explain": "O guichê espera 9 segundos filtrando a matrícula. Índice nessa coluna acelera essa busca. Indexar o texto que quase não entra em filtro cobra escrita e espaço sem servir o atendimento."
     },
     "data-management-database-concepts-query-languages": {
       "scenario": "O almoxarifado da rede pergunta quais itens do depósito 2 estão abaixo do ponto de reposição nesta semana. Hoje a equipe exporta a planilha de saldo, a de cadastro e a de movimento, e cruza código a código até o fim da tarde.",
@@ -739,16 +739,16 @@
       "explain": "Pipeline encadeia extração, validação, transformação e publicação, com falha visível. Se a validação quebra, o consumidor não recebe número pela metade."
     },
     "data-management-data-architecture-data-governance": {
-      "scenario": "No banco comunitário Vale Forte, a política diz que dado de associado só sai com base legal, que a diretoria de crédito é dona, que o CPF tem qualidade mínima e que incidente se reporta em 24 horas. Antes, cada agência mandava planilha para e-mail pessoal do correspondente só para adiantar a proposta.",
-      "prompt": "O que essa política muda no envio da planilha, mesmo sem trocar o sistema de crédito?",
+      "scenario": "Na cooperativa Serra Azul, o caixa da agência exporta a base de associados para o notebook pessoal sempre que o convênio atrasa. Não há dono nomeado do CPF, a lista sai com telefone em branco e o incidente de sexta só apareceu no grupo do WhatsApp. O fornecedor ofereceu trocar o banco de dados.",
+      "prompt": "A exportação do caixa segue sem dono, sem qualidade mínima e sem rastro. O que a cooperativa precisa decidir, mesmo mantendo o banco atual?",
       "options": [
-        "Só o índice no CPF do associado, porque desempenho da consulta substitui regra de compartilhamento.",
-        "Quem pode autorizar o uso, com qual qualidade e com qual rastro; o direito de decisão deixa de ser o improviso da agência.",
-        "Só o desenho do processo de proposta, porque o fluxograma já autoriza a exportação ao correspondente.",
-        "Apenas o bloqueio da rede da agência, porque regra de dado se resume a impedir o e-mail pessoal."
+        "Quem autoriza o uso do dado, qual qualidade mínima vale e como o incidente fica registrado",
+        "Só o índice novo no CPF, para a consulta do caixa voltar em milissegundos",
+        "Só o fluxograma da proposta, sem dizer quem pode mandar a planilha para fora",
+        "Só a troca do fornecedor do banco, porque a ferramenta já define o direito de decisão"
       ],
-      "answer": 1,
-      "explain": "Governança define políticas, papéis e direito de decisão sobre uso e compartilhamento. Ferramenta, fluxograma ou índice não respondem quem pode exportar nem o que ocorre se a regra for quebrada."
+      "answer": 0,
+      "explain": "A planilha no notebook mostra uso sem dono, qualidade e rastro. Governança decide esses três pontos. Índice, desenho de processo e troca de banco não dizem quem pode exportar."
     },
     "data-management-data-architecture-data-catalogs": {
       "scenario": "A analista da controladoria da indústria busca custo padrão do produto. Encontra três tabelas com nome parecido em pastas diferentes. Uma vem do ERP, tem dono no custos industriais, atualiza às 5h e registra a regra de rateio. As outras duas são cópias de uma fábrica, sem data confiável. Sem inventário, a reunião discute três custos.",
@@ -943,16 +943,16 @@
       "explain": "O DER organiza o que o domínio guarda e como as coisas se associam. Nome solto na ficha da muda perde o vínculo. Processo, estado e sequência descrevem trabalho, ciclo de vida e mensagens, sem substituir entidades e cardinalidade."
     },
     "systems-analysis-systems-modeling-process-models": {
-      "scenario": "Na liberação de alvará da prefeitura de Capinzal, o pedido do requerente passa pela conferência na recepção, pelo parecer da vigilância e pela assinatura do secretário. Se o documento estiver ilegível, o pedido volta ao requerente; se a vigilância recusar, o processo termina com negativa. Recepção, vigilância e gabinete ainda aparecem misturados numa lista sem dono de cada passo.",
-      "prompt": "A lista mistura os passos do alvará sem dizer quem faz cada um. O que o mapa do trabalho precisa deixar explícito?",
+      "scenario": "Na renovação de carteira da autoescola Horizonte, o pedido passa pela conferência de documento na recepção, pelo exame médico e pela emissão no Detran. Se a foto estiver ilegível, o pedido volta ao aluno. Se o médico recusar, o processo termina sem renovação. Hoje os passos estão numa lista única, sem dizer se quem age é o aluno, a recepção, o médico ou o Detran.",
+      "prompt": "A lista mistura os passos da renovação sem dizer quem faz cada um. O que o mapa do trabalho precisa deixar explícito?",
       "options": [
-        "Só os estados do alvará — protocolado, em análise, deferido — sem a ordem do trabalho e as raias.",
-        "A ordem das atividades, a raia de cada papel e o desvio quando o documento falha ou a vigilância recusa.",
-        "Só o dado que circula entre processos e depósitos, como num diagrama de fluxo de dados.",
-        "Só o diálogo do requerente com o sistema até emitir o alvará ou receber a recusa justificada."
+        "A ordem das atividades, quem faz cada passo e o desvio quando a foto falha ou o médico recusa",
+        "Só os estados da carteira — em análise, apta, emitida — sem a ordem e sem o responsável",
+        "Só o dado que circula entre a recepção e o arquivo, como num fluxo de dados",
+        "Só o diálogo do aluno com o sistema até receber a carteira ou a recusa"
       ],
-      "answer": 1,
-      "explain": "Modelo de processo mostra atividades, decisões, papéis e desvios. DFD segue o dado; caso de uso segue o diálogo ator-sistema; diagrama de estados segue as situações estáveis do alvará. A lista sem dono esconde quem age em cada passo."
+      "answer": 0,
+      "explain": "A lista esconde a ordem, o responsável e os dois desvios da renovação. O modelo de processo mostra atividades, papéis e decisões. Estados, fluxo de dados e caso de uso respondem outras perguntas."
     },
     "systems-analysis-systems-modeling-state-diagrams": {
       "scenario": "O chamado de manutenção do condomínio Alto da Serra nasce como aberto. O síndico atribui e o chamado passa a em atendimento; o técnico conclui e fica aguardando aceite; o morador confirma e o chamado fecha. Cancelar só vale enquanto estiver aberto. Ontem um chamado ainda aberto apareceu como fechado depois de um toque na tela do síndico.",
@@ -1003,16 +1003,16 @@
       "explain": "Interface especifica como a conversa acontece de forma estável. O contexto diz quem conversa; o processo mostra o trabalho; a vista física mostra nós. Trocar o nome da operação sem acordo quebra o vizinho, mesmo que o interior novo funcione."
     },
     "systems-analysis-systems-modeling-architecture-views": {
-      "scenario": "O portal de bolsas da Universidade Rio Doce aparece em recortes diferentes. Um recorte mostra módulos de inscrição, análise e pagamento. Outro mostra a fila de análise no pico da inscrição. Outro coloca o portal no datacenter do campus e o pagamento num lote noturno. Outro organiza repositórios e equipes. A pró-reitoria pediu o recorte de responsabilidades; a operação de TI pediu onde o lote do pagamento roda. Ontem alguém entregou à pró-reitoria o desenho dos servidores.",
-      "prompt": "A pró-reitoria pediu responsabilidades e recebeu o desenho dos servidores. Qual recorte responde a cada pedido?",
+      "scenario": "O sistema de agendamento da clínica Bem Viver tem um desenho dos módulos de marcação, encaixe e prontuário. Outro desenho mostra a fila da recepção às 7h. Outro coloca o aplicativo no servidor da clínica e o backup das gravações numa fita noturna. Outro separa os repositórios de cada equipe. A diretoria pediu quem é dono da regra de encaixe. A infraestrutura pediu em qual máquina a gravação da ligação fica. Ontem entregaram à diretoria a foto do rack.",
+      "prompt": "A diretoria pediu o dono da regra de encaixe e recebeu a foto do rack. Qual recorte responde a cada pedido?",
       "options": [
-        "A mesma vista física para os dois, porque servidor e módulo descrevem a mesma preocupação.",
-        "Só o modelo de contexto em caixa-preta, porque qualquer interessado usa o mesmo desenho de fronteira.",
-        "O diagrama de estados da bolsa, porque o ciclo de vida já cobre implantação e organização de código.",
-        "A visão lógica para a pró-reitoria; a visão física para a operação que quer saber onde o lote roda."
+        "O desenho de módulos para a diretoria; o desenho de máquinas para a infraestrutura que guarda a gravação",
+        "A foto do rack para os dois, porque servidor e regra de encaixe descrevem a mesma preocupação",
+        "Só o desenho da fronteira do sistema, porque diretoria e infraestrutura usam a mesma caixa-preta",
+        "Só os estados da consulta — marcada, encaixada, realizada — porque o ciclo já mostra o rack"
       ],
-      "answer": 3,
-      "explain": "Cada visão responde a um interessado e a uma preocupação. Lógica mostra responsabilidades; física mostra nós e onde o lote roda. Entregar servidores a quem pediu módulos mistura vocabulários. Contexto e estados não substituem o conjunto de vistas."
+      "answer": 0,
+      "explain": "A foto do rack não diz quem é dono do encaixe. Módulos respondem à diretoria; máquinas e fita respondem à infraestrutura. Fronteira e estados são outros recortes."
     },
     "system-design-design-principles-modularity": {
       "scenario": "O faturamento da gráfica Papel & Cia hoje é um único programa: cadastra cliente, calcula imposto, monta a nota e gera o arquivo da prefeitura. Quando muda a alíquota do ISS, o time retesta o cadastro e o arquivo municipal. A nota já carrega totais fechados, mas o código ainda mistura os quatro trabalhos no mesmo bloco. A mudança da semana passada quebrou a geração do arquivo sem ter mexido na regra da prefeitura.",
@@ -1039,16 +1039,16 @@
       "explain": "Abstração entrega o contrato — o que se pede e o que se recebe — e esconde o mecanismo. Se a tela monta o payload, a troca do adquirente vaza para o consumidor. Coesão, capacidade e detalhe interno são outros juízos."
     },
     "system-design-design-principles-cohesion": {
-      "scenario": "No sistema da transportadora Carga Fácil, a classe FechamentoMensal calcula frete, autentica o motorista e dispara SMS de rastreio. Quando o financeiro pede um novo agrupamento do frete, o login e o SMS entram no mesmo pacote de teste. Os três trabalhos não mudam juntos: o frete muda com a tabela de rotas, o login com a política de senha, o SMS com o provedor.",
-      "prompt": "Um novo agrupamento do frete arrasta login e SMS no mesmo teste. O que essa classe junta sem parentesco?",
+      "scenario": "No sistema da clínica Odonto Vale, a classe FechamentoCaixa calcula o repasse do dentista, valida a senha da recepção e envia o SMS de retorno. Quando o financeiro pede outro agrupamento do repasse, o teste também precisa refazer login e SMS. O repasse muda com a tabela de convênio, a senha muda com a política de acesso, e o SMS muda com o provedor.",
+      "prompt": "Um novo agrupamento do repasse arrasta senha e SMS no mesmo teste. O que essa classe junta sem parentesco?",
       "options": [
-        "A fronteira que permitiria substituir o provedor de SMS sem reescrever o fechamento inteiro.",
-        "O contrato cobrar com valor e meio, que esconderia o provedor de SMS atrás da operação.",
-        "Cálculo de frete, autenticação do motorista e envio de SMS, que servem a propósitos diferentes.",
-        "A leitura que o fechamento faz da tabela interna do módulo de rotas, dependência entre vizinhos."
+        "Cálculo do repasse, validação de senha e envio de SMS, que mudam por motivos diferentes",
+        "A fronteira que deixaria trocar o provedor de SMS sem reescrever o fechamento inteiro",
+        "O contrato enviar com telefone e texto, que esconderia o provedor atrás da operação",
+        "A leitura que o fechamento faz da tabela interna do módulo de agenda"
       ],
-      "answer": 2,
-      "explain": "Coesão olha para dentro do módulo: dados e operações do mesmo propósito. Frete, login e SMS não mudam juntos. Leitura de tabela vizinha é acoplamento; fronteira e contrato são modularidade e abstração."
+      "answer": 0,
+      "explain": "Repasse, senha e SMS não mudam juntos, e mesmo assim o teste do repasse arrasta os três. Coesão olha esse mistura dentro da classe. Fronteira, contrato e leitura de tabela vizinha são outros princípios."
     },
     "system-design-design-principles-coupling": {
       "scenario": "No sistema da rede de clínicas Bem Viver, o módulo Agenda lê direto a tabela interna do módulo Prontuário, inclusive colunas de anexo e sigilo. Quando o prontuário renomeou a coluna de anexo, o agendamento parou na segunda. A agenda precisa da disponibilidade do horário e do nome do paciente. O esquema clínico ainda está aberto para o vizinho.",
@@ -1111,16 +1111,16 @@
       "explain": "Cliente-servidor reparte papéis: quem pede e quem fornece o serviço compartilhado. Camadas, microsserviços e eventos descrevem outros recortes. Três balanças no mesmo servidor concentram preço e registro fora da estação."
     },
     "system-design-architecture-patterns-layered-architecture": {
-      "scenario": "O aplicativo da biblioteca de Itabira mostra o empréstimo na tela. A regra multa em aberto bloqueia novo empréstimo fica no serviço do servidor, e o histórico fica no banco. Na terça o totem da entrada consultou a tabela de empréstimos direto e liberou um livro com multa em aberto. O relatório da noite, que passa pela mesma regra, recusou o mesmo pedido. A biblioteca já é cliente-servidor; o atalho da tela ainda existe.",
-      "prompt": "O totem liberou o livro consultando a tabela de empréstimos direto. Onde está o atalho neste desenho?",
+      "scenario": "No posto da Serra, o aplicativo do frentista envia o abastecimento ao servidor, e o servidor grava o cupom. Na sexta, o relatório de fechamento passou a ler a tabela de abastecimentos com SQL colado no próprio relatório e somou um litro que a regra de desconto do convênio teria recusado. A tela do frentista, que chama o serviço, ainda aplica o desconto.",
+      "prompt": "O fechamento somou um litro que a regra do convênio recusaria. Onde o relatório saiu das camadas?",
       "options": [
-        "O totem perdeu a rede na terça, então o problema é só o papel de quem pede e quem fornece.",
-        "O serviço de leitor não foi publicado para outros sistemas da prefeitura, o que seria integração corporativa.",
-        "O empréstimo não anunciou um fato, então estoque de exemplares e aviso por SMS não puderam reagir.",
-        "A apresentação pulou a regra de negócio e foi ao banco; o relatório, que passa pelo meio, recusou o pedido."
+        "O relatório foi direto à tabela e pulou a regra de desconto que a tela do frentista ainda usa",
+        "O posto perdeu o link na sexta, então o problema é só quem pede e quem fornece na rede",
+        "O serviço de abastecimento não foi publicado para a bandeira, o que seria integração entre empresas",
+        "O abastecimento não anunciou um fato, então o estoque do tanque e o aviso ao gerente não puderam reagir"
       ],
-      "answer": 3,
-      "explain": "Camadas empilham apresentação, regra e dados; cada nível usa o de baixo. O totem que lê a tabela pula a regra que o relatório ainda respeita. Cliente-servidor só diz papéis na rede. SOA e eventos não explicam esse atalho interno."
+      "answer": 0,
+      "explain": "A tela do frentista passa pelo serviço e respeita o desconto. O relatório leu a tabela por conta própria e pulou essa regra. Queda de link, publicação de serviço e evento não descrevem esse atalho."
     },
     "system-design-architecture-patterns-service-oriented-architecture": {
       "scenario": "A rede de laboratórios BioNorte tem coleta, resultado e faturamento de fornecedores diferentes. O cadastro do paciente ainda é copiado em planilha na madrugada. A rede quer uma capacidade única de identificação e convênio, consumida pelos três sistemas, com contrato formal. Alguém propôs serviços finos só do produto de coleta, sem reuso nos outros sistemas da rede.",
@@ -1207,16 +1207,16 @@
       "explain": "Persona é recorte pesquisado: objetivo, contexto e restrição de um segmento. Média, organograma e teste de usabilidade respondem outras perguntas. O login longo ignora quem precisa renovar na fila com o celular do neto."
     },
     "system-design-user-experience-information-architecture": {
-      "scenario": "O portal do servidor da prefeitura de Barbacena mistura Holerite, Contracheque, Financeiro e RH no mesmo menu para professor, merendeira e diretor. A merendeira procura o valor do mês e abre chamado no RH. Os nomes atuais são os da área interna. A reorganização dos agrupamentos e dos rótulos ainda não foi feita, e o chamado sobre o valor do mês se repetiu na segunda.",
-      "prompt": "A merendeira não acha o valor do mês e abre chamado no RH. O que está misturado neste portal?",
+      "scenario": "O aplicativo do plano Saúde Clara mistura Resultado, Laudo, Exames e Laboratório no mesmo menu para paciente, médico e recepção. A paciente procura o resultado da glicemia e liga para a central. Os nomes são os do setor interno. O agrupamento e os rótulos ainda não foram refeitos, e a ligação sobre o resultado se repetiu na terça.",
+      "prompt": "A paciente não acha o resultado da glicemia e liga para a central. O que está misturado nesse aplicativo?",
       "options": [
-        "Públicos e sinônimos no mesmo menu, com rótulos da área interna no lugar da tarefa de quem busca.",
-        "O retorno do botão de baixar, que não confirma se o arquivo do mês foi salvo no aparelho.",
-        "O contraste do texto do valor, que impede quem enxerga mal de ler os números do mês.",
-        "A falta de entrevista, embora o chamado já mostre onde a pessoa se perde na estrutura do menu."
+        "Públicos e nomes do setor no mesmo menu, no lugar da tarefa de quem busca o resultado",
+        "O retorno do botão de baixar, que não diz se o arquivo do exame foi salvo",
+        "O contraste do número da glicemia, que impede ler o valor com pouca luz",
+        "A falta de entrevista, embora a ligação já mostre onde a paciente se perde no menu"
       ],
       "answer": 0,
-      "explain": "Arquitetura da informação organiza, rotula e navega o conteúdo para a pessoa achar a tarefa. Sinônimos e públicos misturados escondem o valor do mês. Retorno do botão e contraste são interação e acessibilidade; a pesquisa já teria alimentado o agrupamento."
+      "explain": "A paciente não acha o resultado porque sinônimos e públicos dividem o mesmo menu, com rótulo do laboratório. Retorno do botão e contraste são outros problemas. A ligação já aponta a falha de agrupamento."
     },
     "system-design-user-experience-interaction-design": {
       "scenario": "No app da cooperativa de crédito CrediCampo, pedir um extrato exige quatro telas e, no fim, um ok que não diz se o PDF foi gerado. Se a rede falha, a tela volta ao início sem mensagem. O associado não sabe se o pedido saiu, se pode tentar de novo ou se deve ir à agência. O menu já está agrupado. O diálogo da tarefa ainda não responde o que o sistema fez.",
@@ -1231,16 +1231,16 @@
       "explain": "Interação é o comportamento do diálogo: ação, retorno, estado e recuperação. Ok mudo e falha sem mensagem deixam o associado sem saber o que fazer. Menu e rótulo de campo são outras disciplinas do mesmo bloco."
     },
     "system-design-user-experience-accessibility": {
-      "scenario": "No cadastro de bolsista da Universidade Vale Verde, o campo de matrícula é só uma caixa cinza sem rótulo, e o botão de enviar só responde ao mouse. A estudante que usa leitor de tela ouve edição em branco e não conclui o pedido. O contraste do cinza sobre o fundo também some à luz da sala. A tarefa existe no sistema para quem usa mouse e enxerga a caixa.",
-      "prompt": "A estudante ouve edição em branco e não consegue enviar sem o mouse. O que impede a tarefa de existir para ela?",
+      "scenario": "No pedido de segunda via da conta de luz da Energisa local, o campo de instalação é uma caixa sem nome, e o botão de emitir só responde ao toque na tela. Quem usa leitor de tela ouve “edição” e não conclui o pedido. O cinza do campo também some no sol da calçada. Quem enxerga e usa o dedo consegue emitir.",
+      "prompt": "A pessoa ouve só “edição” e não consegue emitir sem tocar o botão. O que impede essa tarefa?",
       "options": [
-        "O botão não confirmar a data do depósito, que é o retorno do diálogo depois do envio.",
-        "Cinco colegas tentarem o cadastro, sem observar onde a estudante trava no leitor de tela.",
-        "Campo sem rótulo, envio só com o mouse e contraste que apaga a caixa cinza sobre o fundo da tela.",
-        "O menu misturar Bolsa e Auxílio para públicos diferentes, que é só o agrupamento do conteúdo."
+        "Campo sem nome, emissão só pelo toque e contraste que apaga o campo no sol",
+        "O botão não dizer se a segunda via foi gerada, que é o retorno depois do envio",
+        "Cinco atendentes testarem o pedido no balcão, sem observar quem usa leitor de tela",
+        "O menu misturar segunda via e religação, que é só o agrupamento das tarefas"
       ],
-      "answer": 2,
-      "explain": "Acessibilidade exige perceber, operar e compreender a interface. Sem rótulo, sem teclado e sem contraste, a tarefa some para parte do público. Menu, retorno do botão e teste com colegas não corrigem esses bloqueios."
+      "answer": 0,
+      "explain": "Sem nome no campo, sem alternativa ao toque e sem contraste, a segunda via não existe para essa pessoa. Retorno do botão, teste no balcão e agrupamento do menu são outros problemas."
     },
     "system-design-user-experience-prototyping": {
       "scenario": "A UBS de Mariana ia encomendar totens de check-in com tela colorida. Ainda não há pedido de compra. A equipe quer saber se a pessoa idosa distingue consulta, vacina e pegar remédio antes de gastar. Um cartaz na parede e cartões numerados ainda não foram usados. O risco de leitura só apareceria depois da instalação do totem na recepção.",
@@ -1255,16 +1255,16 @@
       "explain": "Protótipo é experimento barato sobre o fluxo, antes da construção cara. Papel basta para a dúvida de leitura. Sistema final, persona e teste conduzido depois da compra chegam tarde ou não testam a escolha."
     },
     "system-design-user-experience-usability-testing": {
-      "scenario": "Cinco associados da cooperativa CrediCampo tentaram emitir a segunda via do extrato no app. Três não acharam o item, escondido em Mais, e um emitiu o extrato do mês errado porque o período não estava visível. O time ainda quer demonstrar o app explicando o caminho durante a tarefa. A opinião interna é que o visual está moderno. Ninguém registrou hesitação, erro ou desistência como achado.",
-      "prompt": "Três associados não acharam o extrato e um pegou o mês errado. O que esse uso observado revela sobre o desenho?",
+      "scenario": "Quatro entregadores da frota Rota Clara tentaram marcar a coleta da tarde no aplicativo. Dois não acharam o horário, escondido atrás do ícone de perfil, e um marcou a janela da manhã porque o turno não aparecia na tela. A supervisora filmou a tarefa sem apontar o caminho. No escritório, alguém disse que o azul do app ficou bonito.",
+      "prompt": "Dois entregadores não acharam o horário e um marcou o turno errado. O que a observação da tarefa mostra?",
       "options": [
-        "Um perfil semifictício do associado, montado para o time decidir com alguém concreto em mente.",
-        "O item escondido em Mais e o período invisível travaram a tarefa; o visual moderno não substitui esse achado.",
-        "A necessidade ainda não vista do plantão, que seria escuta exploratória antes de existir qualquer fluxo.",
-        "O agrupamento teórico do menu, sem pedir a ninguém para executar a segunda via até o PDF sair."
+        "O horário escondido e o turno invisível travaram a coleta; o visual novo não mede esse uso",
+        "A opinião de que o azul ficou bonito já prova que o caminho da coleta está claro",
+        "A demonstração em que a supervisora aponta o ícone substitui a tarefa feita sem ajuda",
+        "A pesquisa de satisfação da semana passada já registrou onde o entregador hesitou"
       ],
-      "answer": 1,
-      "explain": "Teste de usabilidade observa pessoas do público executando a tarefa, sem a equipe explicar o caminho. Menu escondido e mês invisível são o achado. Pesquisa prévia, análise de estrutura e persona não medem essa execução."
+      "answer": 0,
+      "explain": "Os entregadores falharam numa tarefa real, sem a equipe guiar o caminho. O achado é o horário e o turno. Elogio ao visual, demonstração conduzida e pesquisa prévia não observam essa execução."
     },
     "software-development-development-lifecycle-planning": {
       "scenario": "A prefeitura quer o app de ouvidoria no ar até 15 de março. O jurídico só libera o texto do termo na semana 6, o call center só treina em janeiro e o gerente hoje ainda desenha a tela de protocolo.",
@@ -1294,13 +1294,13 @@
       "scenario": "O posto de saúde quer controlar vacina, lote e validade. As regras já estão listadas. O time ainda precisa decidir como recusar lote vencido, o que o cartão da paciente mostra e qual dado liga dose a lote.",
       "prompt": "As regras da vacina já existem no papel. O que o design do posto precisa deixar explícito a partir daqui?",
       "options": [
-        "A publicação de quinta com fumaça em três pacientes fictícios e o backup da quarta",
+        "Publicar o controle de vacina na quinta, com fumaça em lote fictício e backup da véspera",
         "Identificador de lote, estados do estoque e o que a tela faz quando a validade falha",
-        "Nova rodada de entrevista para descobrir se o pedido original era só uma tela mais rápida",
-        "O handler de baixa de estoque escrito e a flag ligada só no ambiente de teste"
+        "Nova entrevista no posto para saber se o pedido era só uma tela mais rápida",
+        "Escrever o handler de baixa do lote e ligar a flag só no ambiente de teste"
       ],
       "answer": 1,
-      "explain": "Design traduz requisito em proposta de solução: dado que atravessa a fronteira, estado e falha. Listar a regra ainda não diz como o sistema se encaixa."
+      "explain": "Design do posto traduz a regra da vacina em identificador de lote, estado do estoque e falha da validade. Publicação, nova entrevista e código no ambiente de teste são outros passos do mesmo ciclo."
     },
     "software-development-development-lifecycle-implementation": {
       "scenario": "O design do cartório pede integração com o selo digital e uma chave de configuração para o município piloto. A regra da taxa já foi aceita. O QA ainda não consegue emitir um selo de teste no ambiente combinado.",
@@ -1318,13 +1318,13 @@
       "scenario": "A farmácia de manipulação exige receita com CRM válido, quantidade nunca acima do teto e liberação com farmacêutico e conferente. A versão nova aceita CRM em branco, recusa quantidade acima do teto e ainda libera com um só nome. A tela de consulta abriu.",
       "prompt": "A tela de consulta abriu. O que o teste precisa registrar para o aceite da farmácia de manipulação?",
       "options": [
-        "Que a troca de sábado no museu tem validação de cinco QR e a cópia no cofre",
+        "Que a troca de sábado na farmácia validou cinco receitas fictícias e guardou a cópia",
         "Que CRM em branco e liberação com um só nome ainda furam critério crítico e seguram a versão",
         "Que o diagrama deixou claros os estados da receita e o identificador do lote manipulado",
         "Que o handler do selo digital já está no ambiente de teste com a chave do município"
       ],
       "answer": 1,
-      "explain": "Teste confronta o sistema com critérios de aceite, inclusive limites e falhas. Tela que abre não cobre CRM em branco nem liberação com um só nome."
+      "explain": "Teste confronta a farmácia com os critérios de aceite. Tela que abre não cobre CRM em branco nem liberação com um só nome. Diagrama, handler e ensaio de sábado são outros recortes do mesmo ciclo."
     },
     "software-development-development-lifecycle-deployment": {
       "scenario": "O museu troca o emissor de ingressos no sábado, antes da abertura. A equipe pretende validar cinco QR de cortesia no totem da bilheteria e comparar o lote com o caixa. A cópia da versão atual está no cofre. Ainda não há responsável nomeado para abortar a troca.",
@@ -1367,60 +1367,60 @@
       "prompt": "O estilo do código está limpo. O que a revisão precisa apontar nesse pull request antes do merge?",
       "options": [
         "O token no log e a falta de teste de acesso, com pedido de correção acionável",
-        "O conflito de merge no arquivo de horários entre dois ramos do repositório",
-        "O import quebrado que deixou o build da linha principal vermelho às 10h",
-        "O clique da coordenadora para promover o pacote já ensaiado até a loja"
+        "O conflito de merge no arquivo de plantões da telemedicina entre dois ramos",
+        "O import quebrado que deixou o build da API de telemedicina vermelho às 10h",
+        "O clique da coordenadora para promover o pacote já ensaiado da telemedicina"
       ],
       "answer": 0,
-      "explain": "Revisão lê o diff contra o objetivo da tarefa. Estilo limpo não trata token em log nem ausência de teste de permissão."
+      "explain": "Revisão lê o diff da telemedicina contra o objetivo da tarefa. Estilo limpo não trata token no log nem ausência de teste de permissão. Conflito de merge, build vermelho e promoção do pacote são outros controles."
     },
     "software-development-development-practices-continuous-integration": {
       "scenario": "No time do caixa da feira, duas pessoas enviam alteração na mesma manhã. Às 11h20 a suíte de troco falha no repositório comum. Ninguém combinou juntar o trabalho só no fim do mês, na véspera da feira seguinte.",
       "prompt": "A suíte de troco falhou às 11h20 no repositório comum. O que a integração contínua está respondendo nesse horário?",
       "options": [
-        "Se os conferentes preferem a ordem das ruas ao painel no fim dos dez dias de teste",
+        "Se a equipe da feira prefere juntar o caixa só na véspera, sem olhar a suíte de troco",
         "Se o código já combinado ainda monta e passa nos testes, agora, sem esperar a véspera da feira",
         "Se outra pessoa já leu o diff e recusou a senha do caixa gravada no arquivo de log",
         "Se o instalador numerado já passou na loja de ensaio e está pronto para as filiais"
       ],
       "answer": 1,
-      "explain": "CI junta mudanças com frequência e verifica se o conjunto ainda está são. Esperar a véspera da feira esconderia a suíte de troco quebrada o dia inteiro."
+      "explain": "CI junta mudanças com frequência e verifica se o caixa ainda monta e passa nos testes. Esperar a véspera da feira esconderia a suíte de troco quebrada o dia inteiro."
     },
     "software-development-development-practices-continuous-delivery": {
       "scenario": "O instalador do caixa da padaria Horizonte sai numerado a cada versão aprovada. A mesma numeração já passou no fluxo de venda da loja de ensaio. O gerente ainda não deu o ok para as filiais. Um técnico oferece gerar outro instalador no PC da padaria matriz na hora da visita.",
       "prompt": "A loja de ensaio já rodou a versão numerada do caixa. Como levar essa versão às filiais sem montar outro instalador na visita?",
       "options": [
-        "Mudar a ordem da sprint porque o padeiro pediu fila de encomenda antes do relatório",
+        "Mudar a ordem da visita porque o gerente pediu o relatório de encomendas antes do caixa",
         "Levar o mesmo instalador ensaiado, com a ida às filiais como passo autorizado e repetível",
         "Só conferir se o código junta e os testes passam, sem guardar um instalador numerado",
-        "Pedir nova revisão só porque o estilo do botão de desconto ficou diferente do restante"
+        "Pedir nova revisão só porque o estilo do botão de desconto da padaria ficou diferente"
       ],
       "answer": 1,
-      "explain": "Entrega contínua deixa o software pronto para sair. O artefato já empacotado e ensaiado é o que sobe; remontar no notebook desfaz essa garantia."
+      "explain": "Entrega contínua deixa o caixa pronto para sair. O instalador já empacotado e ensaiado é o que sobe às filiais; remontar na visita, mudar a ordem do pedido ou reabrir revisão de estilo desfaz essa garantia."
     },
     "software-development-development-practices-agile-methods": {
       "scenario": "O depósito da rede Farol testa, em dez dias, um coletor de separação. Os conferentes usam a tela de bipagem e pedem para corrigir a ordem das ruas antes de qualquer painel de produtividade. O painel já estava no plano da quinzena seguinte.",
       "prompt": "Os conferentes usaram a bipagem e pediram a ordem das ruas. O que o time faz com esse retorno ao fechar os dez dias?",
       "options": [
-        "Tratar o alerta da esteira de madrugada como chamado de outro setor, longe de quem publicou",
-        "Reescrever o manual de cadastro de 2016 para o plantão da fila de etiquetas",
+        "Tratar o pedido da ordem das ruas como chamado de outro setor, longe de quem separa",
+        "Reescrever o manual antigo do coletor, sem levar a ordem das ruas ao ciclo seguinte",
         "Colocar a ordem das ruas no ciclo seguinte e empurrar o painel, com o aceite de quem separa pedido",
         "Manter o plano da quinzena fechado e recusar mudança até o fim do projeto do coletor"
       ],
       "answer": 2,
-      "explain": "Método ágil replaneja com evidência de uso. O feedback dos motoristas reordena o que ainda não foi feito; o gráfico espera o aceite de quem opera a escala."
+      "explain": "Método ágil replaneja com evidência de uso. O retorno dos conferentes reordena a ordem das ruas e empurra o painel; manual antigo e chamado afastado não usam esse aceite."
     },
     "software-development-development-practices-devops-practices": {
       "scenario": "O time do laudo de imagem publica o visualizador e descreve o cluster em arquivo. O plantão noturno é de um fornecedor que não recebe o registro da última publicação. Às 1h40 o envio de exames para o arquivo morto empilha.",
       "prompt": "O envio de exames empilhou às 1h40, e o plantão não viu a última publicação. O que DevOps pede nesse caso?",
       "options": [
-        "Que o guia de 50 páginas de 2015 descreva a tela antiga de cadastro de paciente",
+        "Que o guia de 50 páginas de 2015 descreva a tela antiga do laudo de imagem",
         "Que quem publica o visualizador acompanhe métrica e log e atenda o empilhamento da madrugada",
-        "Que o revisor recuse a alteração só porque o nome da variável ficou fora do padrão visual",
+        "Que o revisor recuse a publicação só porque o nome da variável do visualizador ficou fora do padrão",
         "Que os testes unitários rodem no envio, sem ninguém olhar a fila depois que o visualizador sobe"
       ],
       "answer": 1,
-      "explain": "DevOps junta construir, entregar e manter no ar. Pipeline sem o time do serviço no plantão deixa o alerta atravessar setores até alguém achar o log."
+      "explain": "DevOps junta construir, entregar e manter o visualizador no ar. Guia antigo, revisão só de estilo e teste sem olhar a fila da madrugada deixam o plantão sem a última publicação."
     },
     "software-development-development-practices-documentation": {
       "scenario": "Às 5h10 o plantão da distribuidora vê o certificado do gateway de boletos vencido. O guia de usuário de 2016 ensina a tela de login antiga. Existe uma folha com renovar o certificado, reiniciar o gateway e avisar o banco, ainda sem a troca de autoridade certificadora do mês passado.",
@@ -1428,23 +1428,23 @@
       "options": [
         "O histórico de commits que mostra quem alterou o emissor de boletos na semana anterior",
         "O parecer da revisão que recusou a senha do gateway gravada no arquivo de configuração",
-        "O instalador numerado do caixa já ensaiado no fluxo de venda da loja de teste da padaria",
+        "O instalador numerado do gateway, remontado no PC do plantão na hora da falha",
         "A folha curta da renovação, atualizada após a troca de autoridade; o guia de 2016 não opera o gateway"
       ],
       "answer": 3,
-      "explain": "Documentação útil responde à tarefa no momento em que ela acontece. Runbook desatualizado e manual de cadastro antigo não destravam a fila de GPS."
+      "explain": "Documentação útil responde à renovação do certificado às 5h10. Guia de 2016, histórico de commit e instalador remontado na hora não destravam o gateway de boletos."
     },
     "software-development-application-integration-application-programming-interfaces": {
       "scenario": "O portal do condomínio consulta a segunda via do boleto com GET /boletos?unidade=12B. O banco devolve JSON com valor e linha digitável. Quando a chamada falha, alguém ainda propõe ler a tabela de boletos direto no banco do banco.",
       "prompt": "A operação publicada já devolve o JSON da segunda via. Como o portal deve tratar sucesso e falha dessa consulta?",
       "options": [
-        "Converter o retorno CNAB em JSON, preservando o nosso número de cada título",
+        "Converter o JSON do boleto noutro formato, preservando a unidade 12B",
         "Usar a operação publicada, mostrar o JSON de sucesso e tratar o erro sem acessar o banco alheio",
         "Publicar boleto-gerado numa fila e deixar o e-mail consumir o aviso depois da tela",
         "Ler o histórico de eventos de boleto desde sexta para reconstruir a vitrine do síndico"
       ],
       "answer": 1,
-      "explain": "API é o contrato da chamada. O consumidor usa operação, parâmetro e erro combinados; ler o banco do provedor fura esse acordo."
+      "explain": "API é o contrato da segunda via. O portal usa a operação publicada, mostra o JSON e trata o erro; ler o banco do banco, publicar fila ou reler histórico fura esse acordo."
     },
     "software-development-application-integration-message-queues": {
       "scenario": "No app de ingressos, o pagamento aprovado ainda chama na mesma requisição o e-mail, o estoque de lugares e a nota. Na quinta o serviço de nota trava, e o comprador permanece na tela de aguarde.",
@@ -1452,23 +1452,23 @@
       "options": [
         "O pagamento publica o trabalho; a nota espera na fila; o comprador não depende do emissor na mesma hora",
         "O app chama GET /notas e, se vier erro, inventa o número da nota na tela do comprador",
-        "Três consumidores leem o mesmo histórico de ingresso-pago e retomam o deslocamento na segunda",
-        "O token do diretório fecha o acesso do funcionário desligado em todos os apps da casa"
+        "Três consumidores releem o histórico de pagamento-aprovado e retomam o deslocamento na segunda",
+        "O token do diretório fecha o acesso do operador desligado no app de ingressos"
       ],
       "answer": 0,
-      "explain": "Fila guarda o trabalho para produtor e consumidor andarem em ritmos diferentes. Se a nota cai, a mensagem espera em vez de prender o pagamento na mesma requisição."
+      "explain": "Fila guarda o trabalho da nota para o checkout não prender o comprador. Inventar o número, reler o histórico de eventos ou fechar identidade resolvem outras falhas do mesmo app."
     },
     "software-development-application-integration-event-streams": {
       "scenario": "A catraca do metrô publica embarque-registrado a cada passagem. A conciliação bancária parou no domingo. Na terça ela precisa dos fatos de domingo e segunda. Alguém sugere pedir um CSV extra às estações.",
       "prompt": "A conciliação atrasou o fim de semana e precisa dos fatos de domingo e segunda. Como o fluxo de eventos evita o CSV extra das estações?",
       "options": [
         "Lendo de novo o histórico de embarque-registrado a partir do deslocamento de domingo",
-        "Consumindo uma mensagem de trabalho que some depois que um único dono confirma o e-mail",
-        "Chamando GET /embarques com tempo limite e inventando o valor se a API não responder",
-        "Mapeando o arquivo CNAB 240 para JSON e recusando título sem o nosso número"
+        "Consumindo uma mensagem de trabalho que some depois que a conciliação confirma o lote de domingo",
+        "Chamando GET /embarques com tempo limite e inventando o valor se a API da catraca não responder",
+        "Mapeando o arquivo de embarques para CSV e recusando passagem sem o código da estação"
       ],
       "answer": 0,
-      "explain": "Fluxo de eventos guarda o histórico em sequência. O consumidor atrasado retoma o próprio deslocamento; não precisa de arquivo extra da origem."
+      "explain": "Fluxo de eventos guarda o histórico de embarque-registrado. A conciliação atrasada retoma o deslocamento de domingo; fila que some, GET inventado e CSV extra não devolvem os fatos de domingo e segunda."
     },
     "software-development-application-integration-data-exchange-formats": {
       "scenario": "O hospital recebe laudos em XML do equipamento. O prontuário interno só importa JSON. O conversor ainda descarta o número do exame quando o XML vem com namespace diferente e grava laudo sem chave.",
@@ -1492,19 +1492,19 @@
         "Tirar a senha local, confiar no token do provedor e recusar o acesso quando o diretório fechar a conta"
       ],
       "answer": 3,
-      "explain": "Identidade federada governa o acesso no centro. Senha local isolada deixa o desligado entrar no app depois que o diretório já fechou a conta."
+      "explain": "Identidade federada governa o acesso do app de ponto. Fila, contrato de POST e webhook não fecham a conta do operador desligado que ainda bateu ponto à tarde."
     },
     "software-development-application-integration-service-contracts": {
       "scenario": "O dono da API de estoque publicou GET /saldos com sku e quantidade. O PDV passou a mandar lojaId no cabeçalho, sem o campo existir no acordo. A próxima publicação do provedor ignora cabeçalho desconhecido. Ainda não há versão nova documentada.",
       "prompt": "O PDV já envia lojaId fora do acordo publicado. O que o dono da API de estoque precisa combinar antes da próxima publicação?",
       "options": [
-        "O percentual de disponibilidade mensal e o crédito se a hospedagem do saldo cair",
+        "O percentual de disponibilidade mensal da API de saldos e o crédito se a consulta cair",
         "A profundidade da fila de e-mail quando o consumidor de saldo ficar duas horas fora",
-        "O mapeamento do CNAB para JSON, preservando a chave de cada título baixado",
+        "O mapeamento do saldo para outro formato, preservando o sku de cada item",
         "Operação, payload, erros e versão nova documentada, com o rito para mudar campo sem surpresa"
       ],
       "answer": 3,
-      "explain": "Contrato de serviço é o acordo de interface: campo, erro, versão e dono. Cabeçalho inventado em produção quebra o cliente quando o provedor publica de novo."
+      "explain": "Contrato de serviço é o acordo de GET /saldos: campo, erro, versão e dono. Disponibilidade, fila e conversão de formato não autorizam o PDV a mandar lojaId fora do acordo."
     },
     "software-development-application-integration-integration-testing": {
       "scenario": "A irrigação da estufa lê o sensor de umidade, autoriza a válvula e só então lança o consumo na conta da safra. Cada peça passa no teste da própria função. Ninguém ainda ligou sensor, válvula e conta no mesmo ensaio, com a válvula abrindo antes da autorização.",
@@ -1536,11 +1536,11 @@
       "options": [
         "O de aplicação atende os conferentes; o de arquivos guarda as fotos e reiniciou sozinho",
         "O sistema do PC do conferente, que deixou de gerenciar o disco local da estação",
-        "A VM do RIP, que teria perdido o Windows de 2012 depois de ir para o hipervisor",
-        "O nó do pátio, que deveria decidir a cancela em dezenas de milissegundos"
+        "A VM da sala técnica, que teria perdido o sistema depois de ir para o hipervisor",
+        "O computador dos conferentes, que deveria guardar as fotos no disco local da estação"
       ],
       "answer": 0,
-      "explain": "Cliente-servidor separa papéis. A estação pede; o servidor de aplicação responde a tela; o de arquivos entrega o PDF. A queda de um papel não é o PC da recepção."
+      "explain": "Cliente-servidor separa papéis. A lista do romaneio abre no servidor de aplicação; a foto some porque o servidor de arquivos reiniciou. Disco local do conferente e troca de hipervisor não explicam essa queda."
     },
     "infrastructure-computing-platforms-virtual-machines": {
       "scenario": "A gráfica Central consolidou o RIP antigo, que só homologa um Windows de 2012, e o fluxo novo de PDF em Linux no mesmo equipamento. Cada carga recebeu disco e correção próprios. O fluxo de PDF não monta o volume do RIP.",
@@ -1583,24 +1583,24 @@
       "prompt": "O rastreio da Lume já roda na capacidade do provedor. O que a transportadora ainda precisa cuidar?",
       "options": [
         "O ciclo de correção de cada coletor, como se o rastreio rodasse no sistema da guarita",
-        "A decisão da cancela em dezenas de milissegundos, no gravador local do pátio",
+        "A decisão local do coletor, em dezenas de milissegundos, sem passar pela região do provedor",
         "Chaves de integração, endereço de destinatário e configuração do rastreio; o provedor opera a base",
         "Só a cor do mapa, porque a nuvem já fecha chave, endereço e backup sem a empresa"
       ],
       "answer": 2,
-      "explain": "Nuvem é pool elástico com responsabilidade compartilhada. O provedor opera a base; a organização ainda configura e protege conta, dado e aplicativo."
+      "explain": "Nuvem é pool elástico com responsabilidade compartilhada. O provedor opera a base do rastreio; a Lume ainda cuida de chave, endereço e configuração. Ciclo do coletor e decisão local em milissegundos são outros papéis."
     },
     "infrastructure-computing-platforms-edge-computing": {
       "scenario": "Na linha de envase, o sensor precisa desviar o frasco sem tampa em 15 ms. A região de nuvem responde em 70 ms. O total de desvios do turno pode ir depois ao datacenter. O enlace com a nuvem cai em algumas madrugadas.",
       "prompt": "O desvio do frasco tem 15 ms e a região responde em 70 ms. O que fica no nó da linha, e o que pode ir depois?",
       "options": [
-        "Subir o histórico de frascos numa VM Windows no mesmo hipervisor do escritório fabril",
-        "Trocar o gravador das 48 horas das câmeras pela fita no próprio dia da busca de placa",
+        "Subir o histórico de frascos numa VM no hipervisor do escritório da fábrica",
+        "Trocar o gravador da linha pela fita no próprio dia da busca do frasco sem tampa",
         "Desviar o frasco no local; enviar depois o total do turno; prever a linha com o enlace caído",
         "Mandar cada leitura à região e só então desviar, porque a nuvem substitui o nó da linha"
       ],
       "answer": 2,
-      "explain": "Borda processa perto da origem quando a decisão não espera a ida e volta. A nuvem central ainda consolida histórico; não decide a cancela a tempo."
+      "explain": "Borda desvia o frasco em 15 ms no nó da linha. Histórico do turno pode ir depois ao datacenter. VM do escritório, troca de gravador e esperar os 70 ms da região não cumprem esse prazo."
     },
     "infrastructure-networks-network-models": {
       "scenario": "No centro de convenções, o totem de credenciamento alcança o IP do sistema de inscrição. O cabo e o endereço estão bons, e o nome inscricao.evento.local resolve. A tela, porém, recebe erro 500 do aplicativo. Alguém já sugeriu trocar o switch do hall.",
@@ -1648,43 +1648,43 @@
         "O histórico de uso do enlace da fábrica no horário de pico da expedição da tarde"
       ],
       "answer": 0,
-      "explain": "Wi-Fi exige cobertura e capacidade no local de uso. Sinal cheio no posto não atravessa parede de chumbo nem resolve canal repetido na ala."
+      "explain": "Wi-Fi exige cobertura e capacidade no local de uso. Barras cheias na sala do supervisor não atravessam o container da doca 4 nem resolvem o canal repetido dos coletores."
     },
     "infrastructure-networks-network-services": {
       "scenario": "Os terminais novos do entreposto recebem endereço e abrem o portal público da transportadora. O coletor, porém, recusa o login do turno. O relógio dos registros da catraca está adiantado em dezoito minutos. Cabo e IP estão bons. Ainda não conferiram o diretório nem a hora da rede.",
       "prompt": "O portal público abre e o login do coletor falha, com a catraca fora de hora. O que conferir na rede do entreposto?",
       "options": [
-        "Só o rádio de reserva da escola nova, porque a fibra de 8 km ainda estaria de pé",
+        "Só o rádio de reserva do entreposto, porque o portal público ainda abriria",
         "O diretório que autentica o turno e a sincronia de hora da catraca, com endereço já entregue",
         "Só o cabo do terminal, como se o sintoma fosse o enlace e não o login do turno",
-        "Só o segmento da sala de professores, porque a lista não deveria ir à impressora de outro setor"
+        "Só o segmento do terminal, porque o portal não deveria abrir noutro setor"
       ],
       "answer": 1,
-      "explain": "Serviço de rede é o encanamento que a aplicação assume. Com IP e site público ok, nome interno e hora errada apontam DNS e NTP, não a tela da pauta."
+      "explain": "Serviço de rede é o encanamento que o coletor assume. Portal público e IP já respondem; o login do turno e a catraca dezoito minutos adiantada pedem diretório e hora da rede, não outro enlace."
     },
     "infrastructure-networks-network-monitoring": {
       "scenario": "À 1h10 o gráfico do enlace da câmara municipal mostra perda só nas noites de backup completo. O alerta chegou à 1h05, com destinatário no plantão. Ninguém ainda cruzou a série com a janela do backup. Já surgiu a ideia de trocar o roteador da sala.",
       "prompt": "A perda aparece de madrugada e o alerta chegou antes do chamado. O que usar antes de trocar o roteador?",
       "options": [
-        "A resolução do nome interno da inscrição, depois que cabo e endereço já responderam",
-        "A tabela de próximo salto até o cadastro que mora em outra rede da matriz",
-        "O mapa de cobertura do Wi-Fi dos coletores atrás do container da doca 4",
+        "A resolução do nome interno da câmara, depois que cabo e endereço já responderam",
+        "A tabela de próximo salto até o cadastro que mora em outra rede da prefeitura",
+        "O mapa de cobertura do Wi-Fi da sala, medido só no horário do expediente",
         "A série histórica e o limiar, para ver se a perda das noites de backup se repete"
       ],
       "answer": 3,
-      "explain": "Monitoramento útil tem medida, limiar, destinatário e histórico. Pico repetido no horário da coleta pede capacidade, não troca reflexa de equipamento."
+      "explain": "Monitoramento útil tem medida, limiar, destinatário e histórico. A perda das noites de backup na câmara pede a série e o limiar, não nome, rota ou cobertura de outro horário."
     },
     "infrastructure-networks-connectivity-planning": {
       "scenario": "A escola nova fica a 8 km da secretaria. A chamada online do primeiro horário pede enlace estável. Há proposta de uma única fibra, sem rádio de reserva. Ainda não está escrito se o backup segura só a chamada ou também a aula em vídeo, nem a cobertura das 14 salas.",
       "prompt": "A escola fica a 8 km e tem 14 salas. O que o plano de ligação precisa dimensionar, além de contratar internet?",
       "options": [
-        "Só o gráfico de perda do enlace da câmara nas noites em que o backup completo roda",
+        "Só o gráfico de perda do enlace da escola nas noites em que o backup completo roda",
         "Banda da chamada, meio de reserva, cobertura das salas e o que degrada se a fibra cair",
-        "Só a camada em que o aplicativo de inscrição devolveu erro 500 com nome já resolvido",
-        "Só o endereço físico da impressora na porta já aprendida pelo switch da sala"
+        "Só a camada em que a chamada online devolveu erro depois que o nome já resolveu",
+        "Só o endereço físico da impressora na porta já aprendida pelo switch da secretaria"
       ],
       "answer": 1,
-      "explain": "Planejamento de conectividade dimensiona alcance, folga e sobrevivência da ligação. Um rádio único no telhado não cobre galpão, pico e queda do meio principal."
+      "explain": "Planejamento de conectividade dimensiona banda da chamada, meio de reserva, cobertura das 14 salas e o que degrada se a fibra de 8 km cair. Gráfico, erro de aplicação e porta do switch não fecham esse plano."
     },
     "infrastructure-cloud-services-infrastructure-services": {
       "scenario": "O estúdio Frame aluga máquinas com placa gráfica para render. Quando um host falha, o provedor troca o equipamento. O estúdio escolhe a imagem do sistema, instala o driver da placa e agenda a cópia dos projetos. O software de render não é um produto pronto no navegador.",
@@ -1708,19 +1708,19 @@
         "Pacote, conexão e teto de escala; o provedor opera sistema, runtime e o banco gerenciado"
       ],
       "answer": 3,
-      "explain": "PaaS oferece o ambiente para publicar a aplicação. O time entrega código e configuração; patch de sistema e motor ficam com o provedor, diferente de IaaS e de SaaS."
+      "explain": "A API sobe sem sessão remota no sistema, e o time ainda envia pacote, conexão e teto de instâncias. O provedor fica com o ambiente; isso não é só usar um produto pronto."
     },
     "infrastructure-cloud-services-software-services": {
       "scenario": "A agência Litoral dispara campanhas num produto de e-mail aberto no navegador. A equipe monta lista, modelo e horário de envio. O fornecedor mantém os servidores de disparo e a fila de entrega. Ninguém na agência publica o motor de envio.",
       "prompt": "A Litoral monta lista e modelo no navegador. O que ainda fica com a agência nesse produto de e-mail?",
       "options": [
-        "A criação de vinte instâncias na véspera da venda de ingressos do teatro",
+        "A criação de vinte disparadores na véspera da campanha, com a fila ainda na agência",
         "Quem acessa a conta, quais listas entram e o que se exporta; o disparo fica com o fornecedor",
-        "A versão do sistema e o driver da placa nas máquinas alugadas para render do estúdio",
-        "O runtime e a correção do banco gerenciado da API de alvará da prefeitura"
+        "A versão do sistema e o driver do servidor de disparo nas máquinas da Litoral",
+        "O runtime e a correção do banco que guarda a fila de entrega da campanha"
       ],
       "answer": 1,
-      "explain": "SaaS entrega o aplicativo pronto. O cliente configura regra e dado; não administra servidor nem publica o próprio binário."
+      "explain": "SaaS entrega o produto de e-mail pronto. A Litoral configura acesso, lista e exportação; não cria a frota de disparo, não instala driver e não corrige o runtime do fornecedor."
     },
     "infrastructure-cloud-services-cloud-deployment-models": {
       "scenario": "A indústria guarda o chão de fábrica numa nuvem só dela. Na simulação anual, manda o lote de cálculo para um provedor aberto a vários clientes, por enlace dedicado. Doze prefeituras vizinhas compartilham o cadastro territorial numa nuvem só desse grupo. A conversa mistura tipo de serviço e quem pode entrar.",
@@ -1750,25 +1750,25 @@
       "scenario": "O laboratório de ensaio deixou um balanceador e um endereço público ligados no feriado, sem campanha no ar. A API de pedidos da loja precisa continuar. A fatura de quarta mostrou a linha nova. Ninguém etiquetou o dono desses recursos.",
       "prompt": "A fatura de quarta mostrou o balanceador ocioso. O que cortar sem derrubar a API de pedidos da loja?",
       "options": [
-        "Publicar a API de alvará na plataforma gerenciada sem cuidar do runtime",
-        "Medir a meta de disponibilidade e o prazo de restauração escritos no contrato",
+        "Publicar a API de pedidos na plataforma gerenciada sem cuidar do runtime",
+        "Medir só a meta de disponibilidade e o prazo de restauração escritos no contrato da loja",
         "Desligar o balanceador ocioso, redimensionar o ensaio, reservar a API e etiquetar o dono",
-        "Subir vinte instâncias na véspera da venda do teatro e deixá-las o ano inteiro"
+        "Subir vinte instâncias do ensaio na véspera e deixá-las ligadas o ano inteiro"
       ],
       "answer": 2,
-      "explain": "Gestão de custo liga gasto a carga e a dono. Recurso ocioso no feriado se desliga; o serviço que fica no ar se reserva, sem cortar o painel diário."
+      "explain": "Gestão de custo liga o balanceador ocioso do feriado a carga e a dono. Recurso parado se desliga; a API de pedidos se reserva. Trocar plataforma, olhar só o SLA ou inflar o ensaio não corta essa linha da fatura."
     },
     "infrastructure-cloud-services-service-level-agreements": {
       "scenario": "O contrato do sistema de laudos cobre dias úteis das 7h às 19h, com volta em até 2 horas. Na terça o sistema caiu às 18h e voltou às 21h. Um chamado pede correção de um campo obrigatório omitido no envio do pedido. Ainda não se separou o que entra na conta do mês.",
       "prompt": "O laudo caiu às 18h e voltou às 21h, e há um campo omitido no envio. O que confrontar com o acordo de laudos?",
       "options": [
         "Tratar o campo omitido como estouro de disponibilidade, igual à queda das 18h às 21h",
-        "Resolver a queda desligando o balanceador que ficou ocioso no feriado do laboratório",
+        "Resolver a queda do laudo desligando um balanceador ocioso de outro serviço",
         "Trocar o aluguel de host pelo produto pronto para o acordo de laudos deixar de valer",
         "Quanto da queda caiu na janela coberta e se a volta respeitou as 2 horas; o campo omitido é outro assunto"
       ],
       "answer": 3,
-      "explain": "SLA mede o serviço contratado: disponibilidade, janela e restauração. Incidente de 5 horas confronta prazo e meta; defeito de campo na API é outro acordo."
+      "explain": "SLA mede a janela e as 2 horas do sistema de laudos. Queda das 18h às 21h confronta esse acordo; campo omitido, corte de outro recurso e troca do tipo de serviço são outros assuntos."
     },
     "security-and-privacy-security-fundamentals-confidentiality": {
       "scenario": "No plantão da emergência do hospital São Bento, a enfermeira Carla pediu à secretaria o resultado de HIV de um colega de plantão, dizendo que precisava decidir se trabalharia ao lado dele. Carla está autenticada no prontuário. O colega não autorizou o exame e a escala do plantão não pede esse laudo.",
@@ -1867,28 +1867,28 @@
       "explain": "Identificar ameaça descreve o cenário de dano e quem ou o que o dispara. Ranquear fraqueza, decidir tratamento ou responder a um evento já ocorrido vêm em etapas seguintes."
     },
     "security-and-privacy-risk-management-vulnerability-assessment": {
-      "scenario": "A clínica Odontovida pediu um exame do sistema de imagens. O relatório chegou com três itens em ordem: estação de laudo ainda em sistema sem suporte na rede interna, recepção com permissão de exportar o acervo completo e ausência de revisão semestral das contas de prestador. Cada item veio com gravidade, ativo afetado e prazo sugerido.",
-      "prompt": "O relatório da Odontovida ordenou sistema sem suporte, exportação ampla e contas sem revisão, com gravidade e prazo. O que essa entrega descreve?",
+      "scenario": "A escola técnica Porto Seguro pediu um exame do portal de notas. O relatório trouxe, em ordem de gravidade, três achados: o servidor de boletim ainda roda sistema sem atualização, a secretaria consegue baixar a turma inteira com um clique, e as contas de professor substituto não são revistas desde a formatura. Cada achado veio com o ativo, a gravidade e um prazo.",
+      "prompt": "O relatório ordenou sistema sem atualização, download amplo da turma e contas sem revisão. O que essa entrega descreve?",
       "options": [
-        "A lista dos eventos de dano, como troca de laudo entre pacientes ou queda do PACS na tempestade",
-        "A escolha de seguro, cifra ou encerramento do uso de imagem fora da clínica nesta semana",
-        "O nível mínimo de atendimento presencial se a clínica ficar três dias sem o sistema de imagens",
-        "Um inventário priorizado de fraquezas, com critério de gravidade para o dono decidir o tratamento"
+        "Fraquezas encontradas no portal, com gravidade, ativo afetado e prazo de correção",
+        "A política nova de senha, já publicada, sem dizer qual fraqueza ela fecha",
+        "O plano de continuidade da escola, com o tempo máximo para voltar a lançar nota",
+        "A lista de controles que a escola aceitou não corrigir neste semestre"
       ],
-      "answer": 3,
-      "explain": "Avaliação de vulnerabilidade identifica e ranqueia fraquezas. Listar o que pode dar errado é identificação de ameaça. Seguro e nível mínimo de serviço pertencem a tratamento e continuidade."
+      "answer": 0,
+      "explain": "O exame listou fraquezas concretas do portal, com gravidade e prazo. Política, continuidade e aceitação de risco são decisões seguintes, não o conteúdo desse relatório."
     },
     "security-and-privacy-risk-management-risk-analysis": {
-      "scenario": "A seguradora Horizonte Azul comparou dois cenários da semana. Indisponibilidade do canal de aviso de sinistro: probabilidade baixa, impacto alto, um dia sem abertura digital. Senha do ajuste colada no monitor da regulação: probabilidade alta, impacto médio, um regulador a mais no painel. A diretoria vinha gastando só no gerador do prédio.",
-      "prompt": "A Horizonte Azul mediu o canal de sinistro como raro e grave, e a senha no monitor como frequente e média. Qual papel essa comparação cumpre na decisão da semana?",
+      "scenario": "A clínica de imagem Norte Clara comparou dois problemas da semana. Queda do link da operadora no sábado: chance baixa, um dia sem enviar laudo. Senha do PACS escrita no monitor da recepção: chance alta, um acompanhante vendo exame de outro paciente. A diretoria vinha gastando só na nobreak da sala de laudo.",
+      "prompt": "A clínica mediu o link como raro e grave, e a senha no monitor como frequente e de dano médio. Para que serve essa comparação na decisão da semana?",
       "options": [
-        "Apontar firmware atrasado e permissão larga, sem cruzar esses achados com o valor do ativo",
-        "Declarar o residual da senha no monitor como aceito, com dono e revisão em seis meses",
-        "Ordenar os dois cenários pelos eixos de probabilidade e impacto para escolher o que tratar primeiro",
-        "Listar o que pode dar errado no aviso de sinistro, sem estimar chance nem tamanho do dano"
+        "Ordenar os dois problemas por chance e dano, para tratar primeiro o que a semana pede",
+        "Apontar o firmware atrasado do PACS, sem cruzar esse achado com o dano ao paciente",
+        "Declarar a senha no monitor como risco aceito, com dono e revisão daqui a seis meses",
+        "Listar o que pode falhar no envio do laudo, sem estimar chance nem tamanho do dano"
       ],
-      "answer": 2,
-      "explain": "Análise de risco cruza probabilidade, impacto e valor do ativo para priorizar. Listar ameaça, inventariar fraqueza ou registrar aceitação são etapas vizinhas, cada uma com outro produto."
+      "answer": 0,
+      "explain": "Os dois problemas têm chance e dano diferentes, e o gasto atual olha só o nobreak. A análise cruza esses eixos para priorizar. Inventário de fraqueza, aceitação e lista de ameaça são etapas vizinhas."
     },
     "security-and-privacy-risk-management-risk-treatment": {
       "scenario": "A rede de postos Via Norte tinha risco alto de tablet de pista com cadastro de frota saindo do pátio. A diretoria mudou o uso da madrugada, tratou os aparelhos que ainda circulam, contratou cobertura para perda de mídia e deixou um residual interno com prazo e nome responsável.",
@@ -1903,16 +1903,16 @@
       "explain": "Tratamento decide o destino do risco depois da análise e deixa o residual escrito. Inventário, lista de ameaça e contenção de incidente respondem outras etapas do ciclo."
     },
     "security-and-privacy-risk-management-security-controls": {
-      "scenario": "No centro logístico Porto Seco, o risco era retirada de carga refrigerada fora da janela. A operação colocou leitor de crachá na câmara, câmera com alerta quando a porta abre depois das 23h e conferência do lacre na manhã seguinte. O cadeado antigo da doca continuava no lugar e cobria só o horário comercial.",
-      "prompt": "O Porto Seco colocou crachá na câmara, alerta de porta após 23h e conferência do lacre na manhã seguinte. Como classificar a conferência do lacre?",
+      "scenario": "Na farmácia hospitalar do Instituto Leme, sumia ampola do armário refrigerado no fim de semana. A farmácia passou a exigir digital na porta do armário, um alarme se a porta abre entre 20h e 6h, e a conferência do livro de saída na segunda de manhã. A tranca antiga do corredor continuava e só valia no horário da equipe.",
+      "prompt": "A conferência do livro de saída acontece na segunda, depois do fim de semana. Como classificar essa conferência?",
       "options": [
-        "Controle preventivo: o lacre sozinho impede fisicamente a porta da câmara de abrir às 23h",
-        "Aceitação do risco: a conferência registra que a empresa convive com a retirada noturna",
-        "Identificação de ameaça: a conferência apenas nomeia o evento de retirada fora da janela",
-        "Controle corretivo: reconstrói o que ocorreu e dispara o acerto depois da abertura fora da janela"
+        "Controle corretivo: reconstrói a saída e dispara o acerto depois que a porta já abriu",
+        "Controle preventivo: a conferência de segunda impede a porta de abrir no domingo",
+        "Aceitação do risco: o livro registra que o instituto convive com o sumiço da ampola",
+        "Identificação de ameaça: a conferência só dá nome ao evento, sem olhar o que saiu"
       ],
-      "answer": 3,
-      "explain": "A conferência do lacre age depois do fato, corrige o rastro e sustenta a apuração. O crachá tenta impedir. O alerta avisa. Aceitação e lista de ameaça não descrevem essa conferência."
+      "answer": 0,
+      "explain": "A conferência de segunda age depois do fim de semana, recompõe o que saiu e permite acertar o estoque. A digital tenta impedir; o alarme avisa. Aceitar ou só nomear o risco não descreve essa conferência."
     },
     "security-and-privacy-risk-management-incident-response": {
       "scenario": "Às 1h40 o monitoramento do banco digital Rio Azul viu regra de encaminhamento criada na caixa de um analista de crédito, com cópia de 1.200 propostas para um endereço externo. O plantão ainda não tinha cortado a sessão. O fechamento do lote de crédito começava às 6h.",
@@ -1963,16 +1963,16 @@
       "explain": "Proteção de dados combina salvaguarda técnica e regra organizacional no ciclo do dado pessoal. Minimizar outro cadastro, pedir marketing ou apagar cedo demais deixam a tela, a exportação, o backup e o operador descobertos."
     },
     "security-and-privacy-privacy-and-compliance-consent-management": {
-      "scenario": "O clube Cartão Verde enviava oferta de parceiros de crédito porque o cadastro de pontos vinha com a caixa já marcada. O resgate de pontos e a segunda via do cartão seguiam sem depender desse envio. A cliente pediu para parar as ofertas e o clube ainda não tinha o horário do clique nem a versão do texto.",
-      "prompt": "O Cartão Verde envia oferta de parceiros com caixa pré-marcada, e o resgate de pontos segue sem esse envio. Qual registro o clube precisa ter para esse uso de dado?",
+      "scenario": "A academia Corpo Leve mandava oferta de suplemento porque o contrato de matrícula já vinha com o aceite de parceiros marcado. A catraca e a segunda via do boleto funcionavam sem esse envio. Uma aluna pediu para parar as ofertas, e a academia não tinha a versão do texto nem o horário em que o aceite foi dado.",
+      "prompt": "A oferta de suplemento saía com aceite já marcado, e a catraca seguia sem esse envio. Qual registro a academia precisa para esse uso?",
       "options": [
-        "A assinatura do termo de exame, porque qualquer autorização de dado pessoal segue o rito clínico",
-        "Opt-in separado para a oferta, com versão do texto, horário do clique e corte imediato na revogação",
-        "O aceite do resgate de pontos, porque um único clique no cadastro cobre qualquer uso posterior",
-        "A cifra da lista de e-mails em trânsito, porque a proteção do canal substitui o pedido específico"
+        "Autorização separada para a oferta, com versão do texto, horário do aceite e corte quando a aluna revoga",
+        "A mesma marca do contrato de matrícula, porque um aceite geral cobre catraca e oferta de parceiro",
+        "A cifra do e-mail da aluna, porque proteger o canal substitui o pedido específico da oferta",
+        "O termo clínico de avaliação física, porque qualquer aceite de saúde autoriza o marketing"
       ],
-      "answer": 1,
-      "explain": "Consentimento de privacidade autoriza um uso declarado de dado pessoal e precisa de prova e revogação. O resgate de pontos tem outra base. Cifra e rito clínico tratam outros deveres."
+      "answer": 0,
+      "explain": "A oferta é um uso de dado que a catraca não exige. Aceite pré-marcado, sem versão e sem horário, não prova autorização nem revogação. Cifra e termo clínico tratam outros deveres."
     },
     "security-and-privacy-privacy-and-compliance-records-retention": {
       "scenario": "A secretaria da universidade Campus Norte guardava inscrição de vestibular com RG e nota em pasta compartilhada sem prazo. A proposta de tabela ainda não tinha dono. A caixa de entrada da coordenadora continuava sendo o arquivo de fato, com cópias de 2018 até a semana passada.",
@@ -2023,16 +2023,16 @@
       "explain": "Uso ético olha justiça, transparência e dano, mesmo quando o campo é legal no cadastro. Cifra, cookie e o recorte de dado sensível deixam o critério oculto e o efeito injusto no lugar."
     },
     "enterprise-systems-enterprise-applications-enterprise-resource-planning": {
-      "scenario": "Na padaria industrial Central, o pedido 772 da rede de cafés baixou 40 kg de farinha no estoque, gerou a ordem da fornada e lançou o título a receber no mesmo lançamento. No ciclo anterior, o comercial fechava o pedido em planilha e o depósito descobria a falta de farinha só na expedição da madrugada.",
-      "prompt": "Na Central, o pedido 772 baixou farinha, abriu a fornada e gerou o título a receber no mesmo ato. Qual sistema está no centro desse fluxo interno?",
+      "scenario": "Na cooperativa Laticínio Serra, o pedido 640 da padaria baixou 80 litros no estoque e gerou a ordem de envase. O financeiro, porém, lançou o título a receber numa planilha paralela, porque o cadastro do cliente na planilha usa outro código. No dia seguinte, o estoque e a cobrança discordaram sobre o mesmo pedido.",
+      "prompt": "Estoque e envase leram o pedido 640, e o título ficou numa planilha com outro código de cliente. O que furou o fluxo integrado?",
       "options": [
-        "O HRMS, que atualiza o turno do forneiro e o adicional noturno da fornada",
-        "O sistema da Central em que o pedido 772 move farinha, fornada e título no mesmo ato",
-        "O CRM, que guarda a conversa com o café comprador e o histórico da última reclamação",
-        "O CMS, que publica a ficha técnica do pão no site institucional da padaria"
+        "O cadastro paralelo do cliente, que tirou o financeiro do mesmo lançamento de estoque e produção",
+        "A página do catálogo de queijos no site, que não publica o preço da cooperativa",
+        "A ata da reunião de implantação, espalhada no grupo de mensagens da expedição",
+        "A ficha de admissão do operador de envase, ainda sem o crachá do turno da noite"
       ],
-      "answer": 1,
-      "explain": "ERP integra o processo interno de ponta a ponta, com dado operacional comum. CRM, CMS e HRMS cobrem relacionamento, conteúdo publicado e ciclo da pessoa."
+      "answer": 0,
+      "explain": "O pedido andou no estoque e no envase, mas o título saiu por um código de cliente que o lançamento comum não reconhece. ERP depende desse dado operacional único. Site, ata e admissão não explicam a divergência da cobrança."
     },
     "enterprise-systems-enterprise-applications-customer-relationship-management": {
       "scenario": "O gerente de contas da operadora Onda abriu a ficha da empresa Atlas Log antes de renovar o contrato de links. A tela mostrou quatro chamados de queda no mês, um desconto prometido e ainda não aplicado, e o último contato do suporte há 11 dias. Ele ligou para tratar a queda e o desconto antes de falar de renovação.",
@@ -2071,28 +2071,28 @@
       "explain": "Sistema de RH concentra o ciclo da pessoa na organização. Planilha paralela de salário ou férias quebra o registro oficial. Cliente, comunicado e reposição de lente pertencem a outros sistemas."
     },
     "enterprise-systems-enterprise-applications-content-management-systems": {
-      "scenario": "O marketing do banco municipal rascunhou a página da nova tarifa de TED no CMS. O jurídico pediu ajuste na vigência. A página ainda não estava no ar. No ciclo anterior, um PDF de tarifa antiga continuou no site porque alguém subiu o arquivo direto no servidor, fora do fluxo de aprovação.",
-      "prompt": "A tarifa nova do banco municipal espera ajuste jurídico, e o PDF antigo ainda pode voltar ao site por upload solto. Qual ciclo o banco precisa usar para essa página?",
+      "scenario": "A prefeitura de Lagoa rascunhou no sistema editorial o comunicado do mutirão de vacina. A saúde pediu para trocar o horário do posto. O texto ainda não estava no site. Na semana anterior, um aviso antigo voltou ao ar porque o estagiário colou o HTML direto no servidor, sem passar pela revisão.",
+      "prompt": "O comunicado do mutirão espera ajuste da saúde, e o aviso velho pode voltar por publicação solta. Qual ciclo a prefeitura precisa para essa página?",
       "options": [
-        "Abertura de incidente no ITSM, com SLA de duas horas para a página antiga sair do ar",
-        "Rascunho, revisão, versão e publicação no CMS, com a data em que o texto entrou no ar",
-        "Baixa da tarifa no financeiro e lançamento do título no ERP no mesmo ato da publicação",
-        "Registro da oportunidade de conta no CRM, com o histórico da última ligação ao cliente"
+        "Rascunho, revisão da saúde, versão e publicação, com a data em que o texto entrou no ar",
+        "Lançar o mutirão como pedido no sistema de estoque da farmácia do posto",
+        "Abrir um chamado de senha, porque o HTML colado no servidor já é o fluxo editorial",
+        "Guardar só o PDF no e-mail da secretaria, sem versão nem data do que está publicado"
       ],
-      "answer": 1,
-      "explain": "CMS gere o ciclo editorial do conteúdo publicado: quem rascunha, quem aprova, o que está vigente. Lançamento financeiro, funil comercial e chamado de TI tratam outros objetos."
+      "answer": 0,
+      "explain": "O comunicado ainda não pode ir ao ar e o aviso antigo escapou do fluxo. O ciclo editorial controla quem rascunha, quem aprova e o que está publicado. Estoque, chamado e e-mail não gerem essa página."
     },
     "enterprise-systems-enterprise-applications-collaboration-platforms": {
-      "scenario": "A troca do PDV da editora Página Viva tinha ata, quadro de pendências e desenho do caixa espalhados em três fios de e-mail. O fornecedor comentou a mudança da gaveta só para o gerente. A operação montou a gaveta no desenho da semana anterior. O time ainda não tinha um espaço único com a versão vigente.",
-      "prompt": "A Página Viva montou a gaveta no desenho velho, com atas e comentários espalhados no e-mail. Onde a decisão da gaveta precisa ficar para o time trabalhar junto?",
+      "scenario": "Na troca do sistema de ponto da rede escolar Horizonte, a ata da reunião, a lista de pendências e o desenho do relógio circularam em três conversas de WhatsApp. O fornecedor avisou a mudança do leitor só ao diretor. A portaria instalou o leitor no lugar marcado no desenho da semana anterior.",
+      "prompt": "A portaria instalou o leitor no desenho velho, com ata e aviso espalhados no WhatsApp. Onde a decisão do leitor precisa ficar?",
       "options": [
-        "No HRMS, como registro da promoção do encarregado do caixa da loja",
-        "No espaço único da Página Viva, com o desenho novo da gaveta e o comentário do fornecedor",
-        "No ERP, como lançamento da nota de compra da gaveta no estoque da editora",
-        "No CMS, como página pública da nova política de troca no site da editora"
+        "No espaço comum da implantação, com o desenho novo do leitor e o comentário do fornecedor",
+        "No cadastro de pessoas, como registro da promoção do porteiro da unidade",
+        "No sistema financeiro, como lançamento da compra do leitor no estoque",
+        "No site da rede, como página pública do novo horário de entrada"
       ],
-      "answer": 1,
-      "explain": "Plataforma de colaboração guarda a versão de trabalho e a decisão no mesmo lugar em que o grupo discute a tarefa. Compra, página pública e promoção pertencem a sistemas transacionais ou editoriais."
+      "answer": 0,
+      "explain": "A portaria trabalhou com o desenho velho porque a decisão ficou numa conversa fechada. O espaço comum guarda a versão vigente e o comentário junto da tarefa. Cadastro, financeiro e site público tratam outros objetos."
     },
     "enterprise-systems-enterprise-applications-service-management-systems": {
       "scenario": "Na software house Nuvem Sul, o leitor de ponto da portaria parou às 7h. No mesmo dia, a troca da regra de backup do ambiente de homologação foi pedida para a madrugada. As duas demandas chegaram ao mesmo grupo de mensagens da TI, sem tipo, sem prazo e sem dono do serviço combinado com as áreas.",
@@ -2107,16 +2107,16 @@
       "explain": "ITSM classifica a demanda, lê o nível de serviço e controla mudança em produção. CRM, ERP e CMS não dão catálogo, SLA nem dono do serviço de TI."
     },
     "enterprise-systems-enterprise-architecture-business-architecture": {
-      "scenario": "A distribuidora Luz do Vale mapeou o pedido de religação. O cliente via um único chamado. Por dentro, o aviso passava por central, despacho de campo, equipe da rua e faturamento. A capacidade autorizar religação estava partida entre comercial e operação, e o prazo estourava na troca de mãos. Ninguém tinha falado ainda de software.",
-      "prompt": "A Luz do Vale viu a religação como um pedido único do cliente e um fluxo partido entre central, campo e faturamento. Qual vista ainda falta fechar antes de escolher sistema?",
+      "scenario": "A cooperativa de crédito Vale Verde acompanhou a abertura de conta. O associado via um único pedido no aplicativo. Por dentro, a proposta passava por cadastro, análise de risco, conferência de documento e liberação do limite. Autorizar o limite estava partido entre duas gerências, e a conta parava na passagem de uma para a outra. Ninguém tinha escolhido software.",
+      "prompt": "O associado vê um pedido só, e a conta trava na troca entre cadastro, risco e limite. O que ainda falta descrever antes de comprar sistema?",
       "options": [
-        "O padrão de cluster, rede e região em que o sistema de religação deve rodar",
-        "O modelo canônico de unidade consumidora, com identificador e regra de qualidade",
-        "O catálogo de aplicações, com o dono do portal, do OMS e do app de campo",
-        "A vista da religação da Luz do Vale, com as passagens que cortam o prazo do cliente"
+        "O que a cooperativa faz e como o valor da conta atravessa as áreas, antes do servidor e da tela",
+        "A lista de servidores que vão hospedar a abertura de conta no fim de semana",
+        "O modelo físico das tabelas de limite, já com índice e tablespace",
+        "O contrato da API entre o aplicativo e o birô de crédito"
       ],
-      "answer": 3,
-      "explain": "Arquitetura de negócio descreve o que a empresa faz e como o valor atravessa as áreas. Tecnologia, dado e aplicação respondem perguntas seguintes, depois dessa vista."
+      "answer": 0,
+      "explain": "O pedido único esconde um fluxo partido entre áreas. A arquitetura de negócio descreve esse valor antes de servidor, tabela ou API."
     },
     "enterprise-systems-enterprise-architecture-data-architecture": {
       "scenario": "Na rede hospitalar Santa Cruz, o paciente existia com um código no prontuário, outro no faturamento e outro no laboratório. Atendimento ativo significava coisas diferentes em cada sistema. Os sistemas continuariam separados no próximo ano. A proposta em mesa falava só de um identificador único e da regra de CPF válido.",
@@ -2143,16 +2143,16 @@
       "explain": "Arquitetura de aplicação descreve responsabilidades, fronteiras e encaixe dos sistemas. Capacidade, princípio e plataforma respondem outras vistas do mesmo pedido."
     },
     "enterprise-systems-enterprise-architecture-technology-architecture": {
-      "scenario": "A indústria de papel Celulose Norte recusou um servidor isolado no laboratório de qualidade para o novo LIMS. O fornecedor queria uma máquina Windows sem dono na sala do técnico. A TI já operava cluster, rede de laboratório segmentada e réplica em outra região. A reunião ainda não tinha discutido o fluxo da amostra nem o cadastro de ensaio.",
-      "prompt": "A Celulose Norte recusou a máquina isolada do laboratório e manteve o LIMS no ambiente operado pela TI. Qual decisão essa recusa registra?",
+      "scenario": "A rede de laboratórios BioNorte ia instalar o visualizador de lâminas num PC da recepção, sem backup e fora da rede da TI. O padrão já pedia a carga no ambiente operado, com rede separada do atendimento e cópia em outra cidade. A reunião daquele dia ainda não tinha falado do fluxo da amostra nem do cadastro do exame.",
+      "prompt": "A BioNorte tirou o visualizador do PC da recepção e colocou no ambiente da TI. Qual decisão essa mudança registra?",
       "options": [
-        "O fluxo de valor da amostra, com as áreas que atravessam o pedido até o laudo",
-        "O modelo canônico de ensaio, com identificador único e regra de unidade de medida",
-        "A fronteira entre LIMS e ERP, com o dono de cada aplicação do laboratório",
-        "O padrão de plataforma: onde a carga roda, com qual rede e com qual réplica operada"
+        "O padrão de plataforma: onde a carga roda, em qual rede e com qual cópia operada",
+        "O fluxo de valor da amostra, do cadastro do exame até a entrega do laudo",
+        "O modelo canônico do cadastro do paciente, independente de onde o programa roda",
+        "A fronteira do aplicativo de lâminas com o sistema de agenda da recepção"
       ],
-      "answer": 3,
-      "explain": "Arquitetura de tecnologia define infraestrutura, ambiente e padrão de plataforma. Fluxo de valor, modelo de dado e fronteira de aplicação são outras decisões."
+      "answer": 0,
+      "explain": "O PC da recepção quebrava o ambiente, a rede e a cópia. Isso é padrão de plataforma. Fluxo da amostra, cadastro e fronteira de aplicativo respondem outras perguntas."
     },
     "enterprise-systems-enterprise-architecture-architecture-principles": {
       "scenario": "A seguradora Âncora tinha escrito a regra comprar antes de construir, com a implicação de que processo comum usa pacote de mercado. A área de sinistro pediu um CMS feito em casa para o portal do corretor, com prazo da campanha do mês. O texto da regra já estava no repositório. A campanha ainda não tinha sido recusada.",
@@ -2167,16 +2167,16 @@
       "explain": "Princípio de arquitetura é regra duradoura com efeito no projeto. Organograma, dicionário e lista de marca mudam em outro ritmo e não substituem a implicação escrita."
     },
     "enterprise-systems-enterprise-architecture-capability-mapping": {
-      "scenario": "A rede de academias Movimento montou um quadro com o que precisa saber fazer: matricular aluno, cobrar mensalidade e rastrear acesso à unidade. Rastrear acesso apareceu fraco: ninguém era dono de ponta a ponta e o bloqueio de inadimplente dependia de ligação para a recepção. O quadro ainda não listava o nome do sistema de catraca.",
-      "prompt": "A Movimento marcou rastrear acesso como fraco, sem citar o sistema de catraca. O que esse quadro registra?",
+      "scenario": "A rede de farmácias Bem Dose listou o que precisa saber fazer: receber receita, separar o medicamento e avisar o paciente quando o pedido atrasa. Avisar o atraso apareceu fraco: ninguém respondia de ponta a ponta, e o paciente só sabia ligando para a loja. O quadro não citava o nome do aplicativo de mensagem.",
+      "prompt": "A Bem Dose marcou avisar o atraso como fraco, sem citar o aplicativo. O que esse quadro registra?",
       "options": [
-        "O quadro do que a Movimento precisa conseguir fazer, com rastrear acesso ainda fraco",
-        "A lista de servidores e versões de banco que sustentam a catraca da unidade",
-        "O ranking de falhas do portal do aluno, com gravidade e prazo de correção",
-        "O organograma da diretoria de operações, com o nome de cada gerente de unidade"
+        "O que a rede precisa conseguir fazer, com o aviso de atraso ainda sem dono",
+        "A lista de servidores e versões que sustentam a mensagem ao paciente",
+        "O ranking de falhas do aplicativo, com gravidade e prazo de correção",
+        "O organograma da diretoria, com o nome de cada gerente de loja"
       ],
       "answer": 0,
-      "explain": "Mapa de capacidades nomeia o que a organização precisa conseguir fazer, independente de cargo e de software. Infraestrutura, vulnerabilidade e organograma descrevem outros recortes."
+      "explain": "O quadro nomeia uma capacidade fraca sem apontar software. Mapa de capacidades descreve o que a organização precisa conseguir fazer. Servidor, ranking de falha e organograma são outros recortes."
     },
     "enterprise-systems-enterprise-architecture-architecture-governance": {
       "scenario": "O marketing da cooperativa agrícola Terra Boa quis um site paralelo de pedidos da safra, com cadastro próprio de produtor, para a feira do mês. O princípio de reusar o cadastro oficial já estava escrito. Ainda não havia fórum marcado, prazo de exceção nem dono da revisão depois da feira.",
@@ -2431,16 +2431,16 @@
       "explain": "O sistema especialista infere a partir de fatos e regras capturados e explica a conclusão. Peso sem explicação, aprendizado opaco e encaminhamento indevido furam o domínio estreito da pré-análise."
     },
     "analytics-and-decision-support-decision-support-decision-governance": {
-      "scenario": "Na financeira CrediLar, desconto de juros acima de 2 pontos só o comitê comercial aprova. O dossiê pede score atualizado, comprovante de renda e histórico de 12 meses. O critério escrito é perda esperada abaixo de 3%. A analista da loja pode conceder até 1 ponto; acima disso ela monta o dossiê. Chegou um pedido de 3 pontos.",
-      "prompt": "Chegou um pedido de 3 pontos de desconto na loja da CrediLar. O que a governança de decisão exige da analista?",
+      "scenario": "No hospital Santa Inês, internar acima de 5 dias na UTI só o comitê clínico autoriza. O pedido pede exames do dia, parecer do plantonista e leito disponível. A médica da porta pode liberar até 2 dias de observação; acima disso ela monta o pedido. Chegou um caso pedindo 6 dias de UTI.",
+      "prompt": "O caso pede 6 dias de UTI e a médica da porta pode liberar só 2 dias de observação. O que ela deve fazer?",
       "options": [
-        "Aplicar a regra SE-ENTÃO de desconto, sem nomear quem decide nem o rastro do critério.",
-        "Montar a árvore de valor esperado do desconto, sem dossiê, alçada nem responsável pela decisão.",
-        "Encaminhar ao comitê com score, renda e histórico, sem decidir sozinha fora da alçada de 1 ponto.",
-        "Aprovar na loja, porque a analista conhece o cliente e a alçada é só um detalhe."
+        "Montar o pedido com exames, parecer e leito e encaminhar ao comitê, sem decidir os 6 dias sozinha",
+        "Liberar os 6 dias com base na experiência do plantão, sem o dossiê pedido pelo comitê",
+        "Aplicar uma regra sem dono, porque o tempo de UTI não precisa de alçada escrita",
+        "Desenhar a árvore de decisão e internar, mesmo sem exames do dia nem parecer do plantonista"
       ],
-      "answer": 2,
-      "explain": "Governança de decisão fixa quem decide, com qual dado, critério e alçada, e deixa rastro. Conhecimento pessoal, regra sem dono e árvore sem dossiê não autorizam os 3 pontos na loja."
+      "answer": 0,
+      "explain": "Os 6 dias passam da alçada da porta. A governança exige dossiê, critério e quem pode decidir. Experiência, regra sem dono e árvore sem evidência não autorizam essa internação."
     },
     "analytics-and-decision-support-artificial-intelligence-machine-learning": {
       "scenario": "A rede de academias CorpoEmDia tem 24 meses de cancelamentos, frequência semanal, atraso de mensalidade e reclamações. O time quer marcar quem tende a cancelar nos próximos 21 dias. Ainda não há lista. No último trimestre a academia mudou a grade de horários e o uso dos alunos mudou junto.",
@@ -2635,16 +2635,16 @@
       "explain": "Kanban visualiza o fluxo, limita WIP e equilibra demanda com capacidade. Sprint obrigatória, começar sem teto e esconder a coluna não atacam o gargalo da costura."
     },
     "project-and-service-management-agile-delivery-iteration-planning": {
-      "scenario": "Na planning do FilaZero, o ciclo tem 10 dias úteis e uma pessoa de férias em quatro desses dias. A meta é liberar o agendamento com comprovante. Há três itens refinados e um relatório da diretoria sem critério de aceite. A secretaria pede para incluir o relatório mesmo assim. O timebox continua em duas semanas.",
-      "prompt": "A capacidade caiu por férias e chegou um item sem aceite. O que o planejamento da iteração decide?",
+      "scenario": "Na planning do plantão digital da clínica Aurora, o ciclo tem 8 dias úteis e o desenvolvedor de plantão falta em dois desses dias. A meta é liberar a confirmação por SMS. Há dois itens com critério de pronto e um painel da diretoria ainda sem aceite escrito. A diretoria pede para esticar o ciclo até o painel caber.",
+      "prompt": "A capacidade caiu e chegou um item sem critério de pronto. O que o planejamento deste ciclo decide?",
       "options": [
-        "Ordenar o backlog inteiro do produto, sem recortar o que cabe neste timebox.",
-        "Manter o timebox, escolher só itens prontos que cabem na capacidade e deixar de fora o relatório sem critério de pronto.",
-        "Esticar o ciclo sempre que um pedido extra chegar, sem revisar a capacidade real do time.",
-        "Aceitar o relatório sem critério de aceite para não dizer não à secretaria."
+        "Manter o timebox, comprometer só o que cabe nos 8 dias e deixar o painel sem aceite de fora",
+        "Esticar o ciclo até o painel da diretoria caber, mesmo sem critério de pronto",
+        "Colocar o painel na frente, porque o pedido da diretoria dispensa o aceite",
+        "Só reordenar a lista inteira, sem escolher o que o time realmente entrega nestes 8 dias"
       ],
-      "answer": 1,
-      "explain": "O planejamento da iteração cabe trabalho pronto na capacidade do timebox. Esticar o ciclo, aceitar item sem critério e só ordenar o backlog não definem o compromisso destas duas semanas."
+      "answer": 0,
+      "explain": "Férias e item sem aceite mudam o que cabe no timebox. O plano deste ciclo escolhe trabalho pronto dentro da capacidade. Esticar o prazo ou só ordenar a lista não fecha o compromisso."
     },
     "project-and-service-management-agile-delivery-backlog-management": {
       "scenario": "O backlog do app ConsultaJá lista: lembrete de vacina por SMS, reagendar pela UBS, relatório de faltas e integração com o laboratório. A falta às consultas está em 19%. No meio da lista há álbum de fotos da festa junina, que não é função deste produto. A lista pessoal de pendências da desenvolvedora também foi colada no mesmo quadro.",
@@ -2995,16 +2995,16 @@
       "explain": "A sala alagou. A volta depende de tempo, perda aceitável, sítio alternativo e ensaio; disco local e percentual mensal não reconstroem o IPTU."
     },
     "implementation-and-operations-reliability-engineering-observability": {
-      "scenario": "A entrega de trabalho no ambiente virtual da universidade parou de confirmar às 22h. O ping do servidor está verde e a CPU baixa. O aluno relata 'deu erro'. Ninguém abriu o caminho da requisição entre o portal, a fila e o armazenamento.",
-      "prompt": "O ambiente virtual está lento para gravar trabalho, com ping verde e CPU baixa. Como a equipe descobre onde a requisição emperra?",
+      "scenario": "O caixa do mercado Bom Preço ficou 4 minutos sem fechar venda às 18h. O monitor da loja mostra o servidor ligado e o uso de processador baixo. O operador diz só que “travou”. Ninguém abriu o caminho da venda entre o caixa, a autorização do cartão e o estoque.",
+      "prompt": "A venda travou, com servidor ligado e processador baixo. Como a equipe acha onde o pedido parou?",
       "options": [
-        "Pedir ao aluno que descreva a tela de novo, sem olhar o que o ambiente emitiu",
-        "Medir o tempo no ar do mês e encerrar a busca quando o percentual estiver verde",
-        "Seguir o envio do aluno pelo portal, pela fila e pelo armazenamento até o ponto do erro",
-        "Aumentar o limiar do aviso de ping e considerar o interior do envio já explicado"
+        "Seguir a venda pelo caixa, pela autorização do cartão e pelo estoque até o ponto da falha",
+        "Pedir ao operador que descreva a tela de novo, sem olhar o que o caixa registrou",
+        "Medir o tempo no ar do mês e encerrar a busca quando o percentual estiver alto",
+        "Aumentar o limite do aviso de servidor ligado e tratar o interior da venda como explicado"
       ],
-      "answer": 2,
-      "explain": "Ping verde não mostra o interior do envio. Fila, registro e caminho da requisição mostram onde o trabalho parou."
+      "answer": 0,
+      "explain": "Servidor ligado e processador baixo não mostram onde a venda parou. O caminho entre caixa, cartão e estoque mostra o ponto da falha. Relato, disponibilidade do mês e limiar de aviso não abrem esse interior."
     },
     "implementation-and-operations-reliability-engineering-service-level-objectives": {
       "scenario": "O protocolo da prefeitura de Niterói promete ao cidadão primeira resposta em até 2 dias úteis. O time opera com alvo interno de 95% das aberturas respondidas em 8 horas. Na terceira semana o indicador interno caiu para 91%. O acordo com o cidadão ainda não foi furado.",
@@ -3163,16 +3163,16 @@
       "explain": "Ideia sem dono, teto e critério não vira teste. Sem dado de inadimplência, ninguém decide se escala ou encerra."
     },
     "governance-and-strategy-digital-strategy-investment-planning": {
-      "scenario": "A rede de escolas Saber Mais avalia um ERP acadêmico de R$ 1,1 milhão. A proposta compara só a licença com a mensalidade atual. Implantação, treino, risco de travar a matrícula e o custo de manter o sistema de hoje por três anos ficaram de fora.",
-      "prompt": "A Saber Mais decide o ERP só pelo preço da licença contra a mensalidade atual. O que a conta ainda precisa incluir?",
+      "scenario": "A transportadora Rota Firme compara um sistema de roteirização de R$ 480 mil só com a mensalidade do rastreador atual. Ficaram de fora a instalação nos caminhões, o treino dos motoristas, o risco de parar a expedição na virada e o custo de seguir três anos com o rastreador de hoje.",
+      "prompt": "A conta da Rota Firme olha só o preço do sistema novo contra a mensalidade atual. O que ainda precisa entrar nessa decisão?",
       "options": [
-        "O menor valor da fatura deste mês, mesmo com a matrícula das escolas em risco",
-        "O relato de chamados do mês, como se isso medisse o retorno do ERP acadêmico",
-        "A lista de funções desejadas no ERP, sem custo de implantação nem horizonte de três anos",
-        "Implantação, treino, risco da matrícula e o gasto de permanecer no sistema de hoje por três anos"
+        "Instalação, treino, risco da virada e o gasto de permanecer três anos no rastreador atual",
+        "Só a menor parcela deste mês, mesmo que a expedição pare na troca",
+        "Só a quantidade de chamados do rastreador, como se isso medisse o retorno da roteirização",
+        "Só a lista de telas desejadas, sem instalação e sem o horizonte de três anos"
       ],
-      "answer": 3,
-      "explain": "Licença contra mensalidade deixa de fora implantar, treinar, travar matrícula e a opção de ficar no sistema atual."
+      "answer": 0,
+      "explain": "Preço contra mensalidade deixa de fora instalar, treinar, parar a expedição e o custo de não trocar. Esses itens mudam a decisão de investimento."
     },
     "governance-and-strategy-digital-strategy-benefits-realization": {
       "scenario": "O WMS do centro de distribuição da Aurora Embalagens entrou no ar há oito meses, no prazo e no orçamento. Ninguém mediu se o tempo de separação caiu. O conferente ainda fecha o turno numa planilha paralela.",
@@ -3688,7 +3688,7 @@
         "Guardar o comprovante de residência e considerar cumprido o vínculo com a unidade"
       ],
       "answer": 0,
-      "explain": "Participação é agir na decisão: ir, propor e registrar. Comentário na padaria deixa a regra ser escrita por quem aparece."
+      "explain": "O cartaz chegou ao bairro e o prazo fechou sem proposta protocolada. Comentário na padaria não entra na decisão do horário; comparecer ou registrar a proposta, sim."
     },
     "direitos-humanos": {
       "scenario": "O hospital da cidade recusa atendimento a quem chega sem plano de saúde. A triagem interna reserva a sala só para conveniados. A pessoa espera na recepção com dor e ouve que a regra da casa já foi cumprida.",
@@ -3712,19 +3712,19 @@
         "Tempo, nome e uma explicação que ela consiga compreender, guardar e questionar"
       ],
       "answer": 3,
-      "explain": "Dignidade é valor da pessoa, não elogio nem eficiência do painel. Processo que trata Lúcia como número fere esse valor mesmo quando “funciona”."
+      "explain": "O painel marcou o atendimento de Lúcia como concluído, mas ela saiu sem nome, sem motivo e sem o que contestar. Tratar a pessoa como senha fere a dignidade mesmo com o processo rápido."
     },
     "igualdade": {
       "scenario": "O concurso marca o mesmo horário e a mesma folha para todas as salas. Candidatos com deficiência auditiva recebem o comando só em voz alta, sem intérprete e sem tempo extra. A regra escrita é idêntica.",
       "prompt": "O edital aplica a mesma folha e o mesmo relógio a todas as salas. Por que essa igualdade de regra ainda pode gerar resultado injusto?",
       "options": [
         "A largada não é a mesma, e a regra idêntica preserva a vantagem de quem ouve o comando",
-        "Falta apenas um cartaz de inclusão na porta, porque o convite já resolveria a sala",
-        "O problema é só o tom do fiscal, que trata o candidato como número da inscrição",
-        "Basta impedir a entrada de quem não trouxe documento com foto no dia da prova"
+        "A folha igual já basta, porque o mesmo enunciado corrige a falta de intérprete e de tempo extra",
+        "O problema é só o fiscal falar baixo; o comando em voz alta já iguala todas as salas",
+        "Impedir quem chegou sem documento resolve a diferença entre quem ouve e quem não ouve o comando"
       ],
       "answer": 0,
-      "explain": "Igualdade pede a mesma regra. Equidade ajusta o meio quando o ponto de partida difere. Folha idêntica sem intérprete mantém a vantagem de quem já ouvia."
+      "explain": "A folha e o relógio são iguais, mas quem não ouve o comando larga atrás. Folha idêntica, tom do fiscal e exigência de documento não ajustam o meio para quem precisa de intérprete e tempo extra."
     },
     "inclusao": {
       "scenario": "A biblioteca municipal instala um totem de empréstimo e anuncia acesso para todos. O aparelho fica alto, sem áudio, sem contraste e sem uso sentado. Quem usa cadeira ou não alcança a tela sai sem livro.",
@@ -3742,13 +3742,13 @@
       "scenario": "A farmácia pode incluir uma taxa no balcão sem destacar o valor no cupom. O regulamento local ainda não trata desse detalhe. O cliente paga, leva o remédio e só soma o total em casa, quando já não há como recusar.",
       "prompt": "A taxa ainda não está proibida por escrito. Qual pergunta ética permanece depois que o caixa fechou a venda?",
       "options": [
-        "Se a prefeitura publicou orçamento e resultado da política municipal de medicamentos",
-        "Se a foto da doação da rede já saiu no jornal, cobrindo o descarte do estoque vencido",
+        "A taxa pode ficar escondida, porque o regulamento local ainda não proíbe esse detalhe do cupom",
+        "A foto da doação no jornal já mostra que o preço completo do balcão foi dito ao cliente",
         "Se o cliente decide pior porque o preço completo só aparece depois, com a compra já fechada",
-        "Se a associação do bairro já mostrou o destino do dinheiro da campanha de cestas"
+        "Publicar o orçamento da rede depois da venda corrige o total que o cliente só somou em casa"
       ],
       "answer": 2,
-      "explain": "Ética julga o efeito sobre o outro mesmo quando a regra ainda não proibiu. Legalidade é o mínimo; esconder o preço transfere o custo ao cliente."
+      "explain": "O cliente pagou sem ver a taxa e só somou o total quando já não podia recusar. A falta de proibição escrita, a foto da doação e o orçamento publicado depois não desfazem essa decisão prejudicada."
     },
     "responsabilidade-social": {
       "scenario": "A mineradora planta mudas na praça e divulga o mutirão. Na mesma semana, o rejeito escorre para o córrego usado pelas casas. O relatório do mês destaca só as fotos do plantio e o número de mudas.",
@@ -3790,25 +3790,25 @@
       "scenario": "O call center deposita o salário no dia combinado. A meta só fecha se o atendente ficar depois do turno, sem registro no ponto e sem pausa para refeição. Quem recusa a extensão perde o adicional.",
       "prompt": "O salário cai na conta no dia certo. O que ainda falta nessa rotina para o emprego não se reduzir a ter ocupação?",
       "options": [
-        "Lançar uma campanha de cuidado ao cliente na semana promocional da empresa",
-        "Explicar no painel por que o projeto da área atrasou, depois que o dado já saiu",
+        "O salário no dia combinado já fecha o emprego, mesmo com a hora extra fora do ponto",
+        "A campanha de cuidado ao cliente substitui pausa, registro da hora e direito de recusar a meta",
         "Descanso, hora registrada e voz para recusar a meta sem punição no adicional",
-        "Publicar a planilha de custos da operação, mesmo sem nome de coluna legível"
+        "Publicar a planilha de custos torna aceitável cortar a refeição e punir quem recusa a extensão"
       ],
       "answer": 2,
-      "explain": "Trabalho decente pede renda, segurança, direito e voz. Salário em dia com hora invisível e descanso cortado não fecha essa conta."
+      "explain": "O salário cai no dia, e a meta ainda exige hora sem registro, sem pausa e com perda do adicional para quem recusa. Campanha e planilha de custos não devolvem descanso, registro nem voz."
     },
     "rse": {
       "scenario": "A fábrica lança o selo de empresa amiga da comunidade e patrocina a festa do bairro. No chão de fábrica, a água da lavagem segue sem tratamento para o córrego vizinho. O selo aparece no site e no crachá.",
       "prompt": "O selo e a festa estão visíveis. O que a empresa ainda precisa mudar para responder pelo efeito do próprio negócio?",
       "options": [
-        "Publicar os números da fábrica sem legenda, para o volume parecer abertura",
-        "Explicar o atraso da meta interna depois que o painel já mostrou o desvio",
+        "O selo e a festa bastam, porque a campanha do bairro já responde pela água da lavagem",
+        "Publicar os números da fábrica sem legenda repara o efluente que segue para o córrego",
         "Tratar o efluente da operação, porque campanha e festa não reparam o dano ao entorno",
-        "Garantir só que o salário do turno caia no dia, mesmo com hora extra sem registro"
+        "Pagar o salário do turno no dia encerra o dever da fábrica, mesmo com a lavagem sem tratamento"
       ],
       "answer": 2,
-      "explain": "Responsabilidade social empresarial olha trabalhador, cliente, comunidade e ambiente. Selo de marketing não substitui mudança da operação."
+      "explain": "O selo e a festa estão visíveis, e a água da lavagem segue sem tratamento para o córrego. Campanha, planilha e salário em dia não substituem a mudança da operação que causa o dano."
     },
     "transparencia": {
       "scenario": "A câmara publica o balancete mensal em PDF digitalizado, torto, sem índice e com valores cortados na margem. Qualquer munícipe baixa o arquivo no portal. Ninguém consegue somar as rubricas nem comparar meses.",
@@ -3832,7 +3832,7 @@
         "Lançar uma campanha de cuidado ao paciente sem mexer na escala da cirurgia"
       ],
       "answer": 1,
-      "explain": "Prestação de contas explica a decisão, mostra o resultado e aceita consequência. O mural transparente ainda não responde pelo que foi feito com o dado."
+      "explain": "O mural já mostrou a fila subir de 40 para 90. Ainda falta o diretor dizer a causa, o prazo novo e o que acontece se a meta continuar falhando."
     },
     "impacto-tecnologia": {
       "scenario": "A prefeitura troca o cartão de ponto físico por reconhecimento facial na portaria. A fila da entrada some. Os servidores passam a ser medidos a cada saída ao banheiro, e quem a câmera não reconhece espera na chuva.",
@@ -3844,7 +3844,7 @@
         "Se o totem de registro funciona para quem navega só com teclado ou leitor de tela"
       ],
       "answer": 1,
-      "explain": "Impacto social é o efeito sobre quem usa, quem trabalha e quem fica fora. Ferramenta sem essa medida não é neutra só porque a fila sumiu."
+      "explain": "A fila da portaria sumiu, e o mesmo ponto passou a medir cada saída e a deixar na chuva quem a câmera não reconhece. O ganho da entrada não mede esse efeito sobre as pessoas."
     },
     "privacidade": {
       "scenario": "O aplicativo da clínica pede acesso à agenda, à galeria e à localização para marcar um retorno. A marcação só precisa de nome, horário e um telefone de recado. Sem aceitar os três acessos, o retorno não grava.",
@@ -3856,7 +3856,7 @@
         "O gasto de energia do servidor a cada retorno confirmado no aplicativo"
       ],
       "answer": 0,
-      "explain": "Privacidade é controle sobre a própria informação. Coletar agenda, galeria e localização porque o sistema permite ainda viola esse controle."
+      "explain": "Marcar o retorno cabe em nome, horário e telefone. Pedir agenda, galeria e localização, e travar a gravação sem esses acessos, tira da pessoa o controle do que a consulta não precisa."
     },
     "acessibilidade": {
       "scenario": "O portal da universidade usa cinza claro sobre branco e menus que só abrem com o cursor parado em cima. João amplia a tela, navega pelo teclado e chega à página da inscrição. O botão de enviar não recebe foco.",
@@ -3928,19 +3928,19 @@
         "Decidiu sozinho, fora da língua e dos papéis que a padaria oferece a ele"
       ],
       "answer": 2,
-      "explain": "Socialização é aprender regras, papéis e valores do grupo. Família e trabalho ensinam o que depois parece natural, mesmo sem cartaz no balcão."
+      "explain": "O código do balcão não está escrito. O menino aprendeu quando falar observando o pai e o olhar que corrige, e por isso a regra parece natural."
     },
     "cultura-conceito": {
       "scenario": "No time de vendas, um “ok” no grupo significa acordo e libera o pedido. No time de suporte, o mesmo “ok” só encerra a conversa, e a decisão ainda vai por escrito. Quem muda de time erra o combinado na primeira semana.",
       "prompt": "Os dois times usam a mesma palavra curta. Por que o sentido do “ok” precisa ser lido como prática de grupo?",
       "options": [
-        "O analista mediu o outro time só com a régua do setor em que ele mesmo trabalha",
-        "Entender o uso alheio obrigaria a aceitar qualquer dano feito em nome do hábito",
-        "O cadastro reduziu a pessoa a uma única etiqueta de cargo e apagou o vínculo",
+        "O suporte deve abandonar o próprio uso, porque só o ok do time de vendas é o sentido certo",
+        "Entender o ok do outro time obriga a aceitar qualquer erro de pedido feito com essa palavra",
+        "O crachá de quem mudou de time já fixa o sentido do ok, independente da equipe atual",
         "Cada equipe aprendeu um uso e um valor para a mesma resposta, e isso orienta a ação"
       ],
       "answer": 3,
-      "explain": "Cultura é prática, sentido e valor aprendidos, não só arte. O jeito de concordar e de usar o tempo no trabalho também é cultura."
+      "explain": "O mesmo ok libera o pedido num time e só encerra a conversa no outro. Cultura é esse sentido aprendido no grupo. Impor a régua de um time, aceitar qualquer dano ou reduzir a pessoa ao crachá não explica o erro da primeira semana."
     },
     "etnocentrismo": {
       "scenario": "A consultora visita a cooperativa e diz que a assembleia atrasa tudo, porque na empresa dela a decisão cabe em vinte minutos. Ela não pergunta por que a cooperativa espera a fala de cada associado.",
@@ -3964,7 +3964,7 @@
         "Tratar o jeito de dividir tarefa como prática e valor aprendidos no grupo"
       ],
       "answer": 1,
-      "explain": "Relativismo pede compreender antes de julgar. Compreender o rito não obriga a aceitar violência nem a usar “é cultural” para esconder o silenciamento."
+      "explain": "O pesquisador já entendeu a divisão por idade. Isso não autoriza usar o costume para impedir a jovem de falar na hora da decisão."
     },
     "identidade": {
       "scenario": "No crachá do hospital, João aparece só como “leito 14”. A equipe da noite o conhece como o pedreiro que organiza o mutirão da igreja e que os vizinhos procuram quando falta material. O prontuário não registra isso.",
@@ -3976,19 +3976,19 @@
         "A compreensão do rito, mesmo quando o costume impede alguém de falar"
       ],
       "answer": 1,
-      "explain": "Identidade é reconhecimento: pertencimento, história, trabalho, território. Reduzir João a leito 14 apaga a relação e trata a pessoa como etiqueta fixa."
+      "explain": "O crachá resolve o leito 14. O reconhecimento de João ainda pede o trabalho, a história e o vínculo que o número apagou."
     },
     "diversidade-cultural": {
       "scenario": "O posto de vacina oferece ficha só em português escrito e horário só comercial. Famílias que falam outra língua e trabalham por turno ficam na porta. O cartaz da campanha celebra a diversidade da cidade.",
       "prompt": "O cartaz já fala em diversidade. O que o desenho da ficha e do horário ainda não contou na prática do serviço?",
       "options": [
-        "A seleção que corta candidato pela aparência, sem critério escrito de função",
-        "O material que só cita saberes afro-brasileiros numa data e some no resto do ano",
-        "O mapa que trata o território indígena como ponto de foto, sem dizer quem decide",
+        "O cartaz de diversidade já conta a diferença, mesmo com a ficha só em português e o horário comercial",
+        "Citar a diferença numa data do calendário substitui ficha em outra língua e horário de turno",
+        "A porta aberta basta, porque quem não lê a ficha ou trabalha por turno pode voltar noutro dia",
         "Língua e jornada diferentes, que mudam o uso real da vacina mesmo com a porta aberta"
       ],
       "answer": 3,
-      "explain": "Diversidade cultural pede contar com modos de vida diferentes no desenho da regra. Cartaz que celebra e ficha que exclui não reconhecem a diferença."
+      "explain": "O cartaz celebra a diversidade, e a ficha só em português com horário comercial deixa famílias na porta. Cartaz, data comemorativa e porta aberta não mudam o uso real do serviço."
     },
     "relacoes-etnico-raciais": {
       "scenario": "Na portaria do prédio comercial, visitantes brancos entram com um cumprimento. Visitantes negros são parados, pedem documento extra e esperam o supervisor. A portaria diz que não há ofensa e que só olhou a segurança.",
@@ -4006,25 +4006,25 @@
       "scenario": "O livro didático da rede narra a economia colonial e descreve o Brasil atual sem capoeira, sem terreiro e sem as palavras de origem africana no português. A capa fala em história nacional completa.",
       "prompt": "O livro já conta a economia colonial. O que a ausência desses saberes ainda tira da formação que o texto promete?",
       "options": [
-        "A diversidade de nomes e horários no cadastro de um serviço público da rede",
-        "A desigualdade de abordagem na portaria, mesmo sem ofensa declarada",
-        "A aldeia tratada como paisagem, sem dizer quem autoriza a visita ou a foto",
+        "A capa de história completa já inclui esses saberes, mesmo sem capoeira, terreiro e palavras africanas no texto",
+        "Tratar capoeira e terreiro como tema de uma data do calendário completa a história que a capa promete",
+        "A economia colonial sozinha basta, porque capoeira e palavras de origem africana ficam fora da história nacional",
         "Os saberes e as palavras que o livro tirou da história que a capa chama de completa"
       ],
       "answer": 3,
-      "explain": "Cultura afro-brasileira é saberes, religiões, artes e línguas da presença africana no Brasil. Tratá-la como folclore ou silêncio reduz a história nacional."
+      "explain": "O livro narra a economia colonial e omite capoeira, terreiro e as palavras de origem africana. Capa, data isolada e recorte só colonial não devolvem esses saberes à formação."
     },
     "povos-indigenas": {
       "scenario": "O documentário da prefeitura mostra a festa, chama todos de “os índios da região” e não nomeia povo, língua nem quem autorizou a filmagem. O texto de apoio fala em tradição antiga e ponto turístico.",
       "prompt": "A festa aparece na tela. O que o documentário ainda apaga ao tratar quem filmou como um só grupo do passado?",
       "options": [
-        "A portaria que pede documento extra a visitantes negros, sem regra de função",
-        "O cartaz de diversidade que não muda o horário nem a língua da vacina",
+        "Chamar todos de os índios da região já nomeia povo, língua e quem autorizou a filmagem",
+        "Falar em tradição antiga e ponto turístico substitui território e decisão sobre a própria imagem",
         "Povo, língua, território e quem decide sobre a própria imagem e a visita",
-        "O livro que esquece a cultura afro-brasileira fora de uma data do calendário"
+        "Mostrar a festa basta, porque o grupo filmado não precisa aparecer como sujeito da visita"
       ],
       "answer": 2,
-      "explain": "Povos indígenas têm línguas, territórios e organizações próprias. Não são um grupo único nem imagem do passado; autodeterminação entra na conversa."
+      "explain": "O documentário mostra a festa e apaga povo, língua e autorização. Rótulo único, tradição antiga e ponto turístico tratam quem foi filmado como paisagem, não como sujeito."
     },
     "desigualdade-social": {
       "scenario": "O edital de estágio pede notebook próprio e entrevista presencial no centro às 8h. Quem mora longe paga duas conduções e nem sempre tem o aparelho. A lista de aprovados mostra só a nota da entrevista.",
@@ -4036,19 +4036,19 @@
         "O abaixo-assinado continuado que pede a linha de ônibus até o centro"
       ],
       "answer": 0,
-      "explain": "Desigualdade aparece no resultado e no ponto de partida. Mérito da entrevista não explica quem teve menos chance de chegar com notebook e no horário."
+      "explain": "O edital é igual no papel, mas notebook, duas conduções e o horário das 8h já cortam quem consegue chegar à entrevista. A nota sozinha não mostra essa largada."
     },
     "trabalho": {
       "scenario": "Na creche comunitária, a planilha conta as horas da professora e deixa de fora o tempo da cozinheira que também acolhe criança no colo quando a mãe atrasa. A coordenação diz que só a sala de aula é trabalho.",
       "prompt": "A professora já aparece na planilha. Qual atividade a conta da creche ainda trata como se não produzisse serviço?",
       "options": [
-        "A nota da entrevista, que esconde quem chegou sem notebook e sem condução",
-        "A troca de tênis da equipe, feita para parecer atualizada no grupo",
-        "A reunião mensal dos pais, se ainda não tiver pauta continuada nem conflito",
+        "Só a sala de aula conta, porque o colo da cozinheira não produz serviço para a creche",
+        "A planilha de horas da professora já cobre o acolhimento feito quando a mãe atrasa",
+        "O cuidado da cozinheira só existe como trabalho se ela tiver o mesmo cargo formal da professora",
         "O cuidado da cozinheira, que organiza o tempo da creche e sustenta a rotina"
       ],
       "answer": 3,
-      "explain": "Trabalho produz bem, serviço ou cuidado, e nem tudo aparece como emprego formal. O colo e o acolhimento da cozinheira também são trabalho."
+      "explain": "A planilha conta a professora e deixa de fora a cozinheira que acolhe a criança. Esse cuidado organiza a rotina da creche. Cargo formal e hora de sala não esgotam o que produz o serviço."
     },
     "consumo": {
       "scenario": "Na formatura, a turma combina o mesmo modelo de beca de marca. Quem usa a beca alugada da escola é alvo de comentário no grupo, mesmo com o ritual igual e a beca da escola limpa e no tamanho certo.",
@@ -4066,13 +4066,13 @@
       "scenario": "Trabalhadoras de aplicativo se reúnem toda semana há quatro meses, levam a mesma pauta de taxa e cobram a empresa e a prefeitura. Um grupo de mensagens guarda as atas. Um desabafo isolado no ponto não entra nessas atas.",
       "prompt": "Houve conversa, ata e cobrança repetida. O que sustenta ler isso como ação coletiva, e não como queixa de um dia?",
       "options": [
-        "A largada desigual de quem chega à entrevista sem notebook e sem condução",
-        "O cuidado da creche que a planilha de horas da professora não conta",
-        "A beca de marca usada para sinalizar quem pertence à turma da formatura",
+        "O desabafo isolado no ponto já é ação coletiva, mesmo sem reunião semanal nem ata",
+        "Uma conversa de um dia, sem pauta repetida, já sustenta a cobrança à empresa e à prefeitura",
+        "O grupo de mensagens, sozinho e sem conflito continuado, já substitui a ação das trabalhadoras",
         "Grupo estável, pauta repetida e conflito com quem mantém a regra da taxa"
       ],
       "answer": 3,
-      "explain": "Movimento social é ação coletiva continuada para mudar ou defender uma situação. Pauta, grupo e conflito distinguem isso de um desabafo solto."
+      "explain": "As trabalhadoras se reúnem há quatro meses, repetem a pauta da taxa e guardam ata. Desabafo de um dia, conversa solta e grupo sem cobrança continuada não formam essa ação coletiva."
     },
     "alteridade": {
       "scenario": "A equipe de produto testa o caixa do mercado com colegas que usam o sistema desde o piloto. A pessoa idosa na loja não acha o botão de cancelar, chama a gerente e desiste da compra. O time considera o fluxo óbvio.",
@@ -4084,7 +4084,7 @@
         "A sequência real de tarefas sob a pressão da fila, diferente do manual"
       ],
       "answer": 1,
-      "explain": "Alteridade reconhece o outro como outro, com experiência própria. Sem isso, o sistema é desenhado para o próprio time e chamado de padrão."
+      "explain": "O caixa passou com colegas do piloto. A pessoa idosa não achou o cancelar e desistiu. O teste ainda não trouxe a experiência de quem não desenhou o sistema."
     },
     "observacao": {
       "scenario": "A gerência pergunta ao estoquista se ele confere o lote na entrada. Ele diz que sim e descreve o roteiro. No corredor, a caixa entra, vai para a prateleira, e o código só é lançado no fim do dia.",
@@ -4096,7 +4096,7 @@
         "Acompanhar a entrada no lugar e anotar o que ele faz, separado do que declara"
       ],
       "answer": 3,
-      "explain": "Observação acompanha a prática no lugar onde ela acontece. Entrevista mostra o que a pessoa diz; ver o corredor evita inventar o fluxo."
+      "explain": "O estoquista disse que confere o lote, e no corredor o código só entra no fim do dia. Para saber o fluxo da entrada, é preciso ver a prática, não só o relato."
     },
     "processo-trabalho": {
       "scenario": "O protocolo da clínica pede triagem, ficha e senha, nessa ordem. Na prática, a recepcionista atende primeiro quem chega com criança febril e preenche a ficha depois, para a sala não parar. O cartaz da parede segue intacto.",
@@ -4108,7 +4108,7 @@
         "Exigir que o pedido continue só no portal, mesmo sem letramento de quem pede"
       ],
       "answer": 0,
-      "explain": "Processo de trabalho é a sequência real, com quem faz, ferramenta e pressão. O desenho oficial e o caminho inventado para dar conta podem divergir."
+      "explain": "O cartaz manda triagem, ficha e senha. Na fila com criança febril, a recepção atende primeiro e preenche depois. O caminho real diverge do protocolo da parede."
     },
     "exclusao-digital": {
       "scenario": "O benefício social só pode ser pedido no portal. Dona Rita recebe o tablet emprestado da neta, mas o prazo acaba enquanto ela tenta achar o campo de anexar o laudo e o botão de confirmar. O aparelho permanece ligado.",
@@ -4120,7 +4120,7 @@
         "O estoquista dizer que confere o lote, sem alguém ver a caixa ir à prateleira"
       ],
       "answer": 1,
-      "explain": "Exclusão digital é ficar sem acesso, habilidade ou condição de usar a tecnologia que virou porta do serviço. Aparelho na mão não basta."
+      "explain": "O tablet está ligado na mão de Dona Rita, e o prazo acaba enquanto ela procura o anexo e o botão. Aparelho disponível não basta quando faltam habilidade e um portal claro."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-proposicao": {
       "scenario": "No caderno do plantão da cooperativa Serra Azul, Marta escreveu: “a câmara fria falhou ontem”. A linha seguinte diz: “troque o sensor agora”. O gerente quer arquivar as duas linhas como fatos conferidos do turno.",
@@ -4438,13 +4438,13 @@
       "scenario": "Caio pede à escola Monte Claro a ficha com as notas e as faltas dele. A secretaria responde que o boletim pertence à escola, porque o arquivo fica no armário da coordenação e foi produzido pelos professores no bimestre.",
       "prompt": "Caio pede a ficha de notas e a secretaria diz que o arquivo é da escola. A quem os dados se referem nesse pedido?",
       "options": [
-        "Ao motorista do ônibus, porque ele também vê a lista da turma no embarque da manhã",
+        "Ao colega de turma, porque ele também vê as notas no mural da sala",
         "Ao laboratório de informática, porque o boletim também fica numa pasta do sistema",
         "A Caio; a escola guarda a ficha, e o pedido de acesso parte da pessoa a quem as notas se referem",
         "À escola, porque ela produz o boletim e arquiva a ficha no armário da coordenação"
       ],
       "answer": 2,
-      "explain": "Titular é a pessoa natural a quem os dados se referem. Guardar ou produzir o arquivo não transfere essa posição para a escola."
+      "explain": "Titular é Caio, a pessoa a quem as notas e as faltas se referem. Colega, laboratório e escola podem ver ou guardar a ficha sem virar o titular do pedido."
     },
     "lgpd-texto-dados-pessoais-dados-base-tratamento": {
       "scenario": "A recepção do hotel Maré Alta fotografa o documento do hóspede, salva a foto na pasta da estadia e, no dia seguinte, encaminha a mesma foto ao estacionamento terceirizado para liberar a cancela da garagem.",
@@ -6500,13 +6500,13 @@
           "scenario": "O escritório pode omitir do cliente um risco já conhecido até a assinatura, porque o contrato-padrão não cita esse dever. O sócio diz que, se ninguém proibiu, a omissão está resolvida. O cliente assina sem o dado.",
           "prompt": "A omissão ainda cabe no contrato-padrão. Qual critério continua aberto depois que a legalidade foi conferida?",
           "options": [
-            "Se a fundação parceira já mostrou o destino da doação recebida no mesmo mês",
+            "Se o contrato-padrão do escritório já foi revisado neste mês, sem olhar o risco omitido",
             "Se o cliente decide pior por falta da informação, mesmo sem artigo que proíba a omissão",
-            "Se a prefeitura mediu o resultado da política de atendimento ao consumidor",
+            "Se o cliente mediu o atendimento do escritório depois de assinar, sem o risco ter sido dito",
             "Se a foto da ação social do escritório já compensou o risco omitido na assinatura"
           ],
           "answer": 1,
-          "explain": "Ética pergunta o efeito sobre o outro quando ninguém está olhando e quando a regra ainda não proibiu. Contrato omisso não fecha o caso."
+          "explain": "Ética pergunta se o cliente decide pior sem o risco conhecido, mesmo com o contrato omisso. Revisão de modelo, pesquisa posterior e foto da ação social não fecham essa omissão."
         },
         {
           "id": "responsabilidade-bloco::c1",
@@ -6821,13 +6821,13 @@
           "scenario": "A supervisora pergunta à recepcionista se ela confere o documento na entrada. A resposta é sim. No posto, a pessoa entra, senta e o documento só é olhado na hora do exame. O manual da clínica manda conferir antes da sala. A recepcionista, pressionada pela fila, criou outra ordem e lança o visto depois.",
           "prompt": "A entrevista e o manual já estão registrados. Qual leitura descreve o caminho real, e não só o que foi dito ou escrito?",
           "options": [
-            "Desenhar o totem só com quem já conhece o piloto da farmácia",
-            "Trocar o portal por cartaz, sem olhar quem trava no campo de anexo",
+            "Desenhar a tela da clínica só com quem já conhece o piloto do posto",
+            "Trocar o manual da clínica por cartaz, sem olhar a conferência na fila",
             "Anotar a entrada no posto, a sala e o visto lançado depois, sob a pressão da fila",
             "Parar na resposta sim da entrevista, porque o relato já descreve o processo"
           ],
           "answer": 2,
-          "explain": "Processo de trabalho é a sequência real, com ferramenta e pressão. Observação alimenta essa leitura; o manual e a entrevista sozinhos deixam o desvio de fora."
+          "explain": "Processo de trabalho é a sequência real no posto: entrada, sala e visto lançado depois, sob a pressão da fila. Tela do piloto, cartaz novo, manual e o sim da entrevista não mostram esse caminho."
         },
         {
           "id": "pessoas-sistemas-bloco::c2",

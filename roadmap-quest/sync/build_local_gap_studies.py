@@ -253,6 +253,24 @@ def build_study(study: dict, used_videos: set[str]) -> dict:
             "reads": reads,
             "queries": [lesson["query"]],
             "textCurated": True,
+            **(
+                {
+                    "officialLinks": [
+                        {"title": "Lei 13.709/2018 — LGPD", "url": study["lawUrl"]},
+                        *(
+                            [{"title": "ANPD — página oficial", "url": "https://www.gov.br/anpd/pt-br"}]
+                            if lesson.get("id") == "anpd" or lid.endswith("-anpd")
+                            else []
+                        ),
+                    ]
+                }
+                if study.get("lawUrl")
+                else {
+                    "officialLinksPending": (
+                        "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
+                    )
+                }
+            ),
             "source": {
                 "kind": "wikipedia",
                 "wikiTitle": wiki.get("wikiTitle"),

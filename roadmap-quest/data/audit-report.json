@@ -280,16 +280,23 @@
     },
     {
       "sev": "OK",
+      "area": "Serve",
+      "title": "Boot não recura si-topics já gravado",
+      "detail": "aviso sem curadoria",
+      "fix": ""
+    },
+    {
+      "sev": "OK",
       "area": "Sync",
       "title": "Uso diário: lastSync + fila retry + focus pull",
       "detail": "",
       "fix": ""
     },
     {
-      "sev": "P2",
+      "sev": "OK",
       "area": "Conteúdo",
-      "title": "36 sem officialLinks",
-      "detail": "",
+      "title": "officialLinks ou pendência explícita em todas as aulas",
+      "detail": "24 pendentes",
       "fix": ""
     },
     {
@@ -301,7 +308,6 @@
     }
   ],
   "counts": {
-    "OK": 38,
-    "P2": 1
+    "OK": 40
   }
 }

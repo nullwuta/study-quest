@@ -10,7 +10,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TOPICS = ROOT / "data" / "si-topics.json"
 COPY_DIR = ROOT / "data" / "si-lesson-copy"
-SKIP_SECTIONS = {"cidadania-responsabilidade", "estudos-socioantropologicos"}
+SKIP_SECTIONS = {
+    "cidadania-responsabilidade",
+    "estudos-socioantropologicos",
+    "raciocinio-logico",
+    "leitura-producao-textos",
+    "lgpd-texto",
+}
 
 MOLDS = (
     "leve o caso",

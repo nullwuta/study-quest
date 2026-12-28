@@ -23523,7 +23523,8 @@
           "Espalhar o recado no grupo da rua e considerar o comentário como participação na regra"
         ],
         "explain": "Cidadania junta direito de ser ouvida e dever de usar o canal que protege o conjunto. Documento sozinho não cobra o serviço nem registra a posição de Marina."
-      }
+      },
+      "textCurated": true
     },
     "democracia": {
       "title": "Democracia",
@@ -23585,7 +23586,8 @@
           "A pauta do cardápio ainda precisa de uma associação externa para existir na escola"
         ],
         "explain": "Democracia pede poder cobrável: urna sem ata, sem oposição e sem regra para quem governa deixa a diretoria acima da escolha."
-      }
+      },
+      "textCurated": true
     },
     "direitos-deveres": {
       "title": "Direitos e deveres",
@@ -23647,7 +23649,8 @@
           "Levar o caso à assembleia e, até lá, deixar a vaga sem qualquer limite de uso"
         ],
         "explain": "O direito de estacionar não apaga o dever de respeitar a vaga do outro. Direito e dever andam juntos no pátio."
-      }
+      },
+      "textCurated": true
     },
     "participacao": {
       "title": "Participação",
@@ -23715,7 +23718,8 @@
           "Guardar o comprovante de residência e considerar cumprido o vínculo com a unidade"
         ],
         "explain": "Participação é agir na decisão: ir, propor e registrar. Comentário na padaria deixa a regra ser escrita por quem aparece."
-      }
+      },
+      "textCurated": true
     },
     "direitos-humanos": {
       "title": "Direitos humanos",
@@ -23777,7 +23781,8 @@
           "O cartaz de boas-vindas na porta, mesmo com a sala ainda fechada para parte do público"
         ],
         "explain": "Direitos humanos valem pelo fato de ser pessoa. Regra da casa e convênio não colocam a vida e a igualdade abaixo do protocolo."
-      }
+      },
+      "textCurated": true
     },
     "dignidade": {
       "title": "Dignidade",
@@ -23839,7 +23844,8 @@
           "O reconhecimento de que o indeferimento segue um direito humano, sem falar com ela"
         ],
         "explain": "Dignidade é valor da pessoa, não elogio nem eficiência do painel. Processo que trata Lúcia como número fere esse valor mesmo quando “funciona”."
-      }
+      },
+      "textCurated": true
     },
     "igualdade": {
       "title": "Igualdade e equidade",
@@ -23907,7 +23913,8 @@
           "Basta impedir a entrada de quem não trouxe documento com foto no dia da prova"
         ],
         "explain": "Igualdade pede a mesma regra. Equidade ajusta o meio quando o ponto de partida difere. Folha idêntica sem intérprete mantém a vantagem de quem já ouvia."
-      }
+      },
+      "textCurated": true
     },
     "inclusao": {
       "title": "Inclusão",
@@ -23963,7 +23970,8 @@
           "Recusar o livro a quem não apresenta título de eleitor junto com a carteirinha"
         ],
         "explain": "Inclusão remove a barreira. Convite e anúncio sem acesso ao totem mantêm a exclusão, mesmo com a porta da biblioteca aberta."
-      }
+      },
+      "textCurated": true
     },
     "etica": {
       "title": "Ética",
@@ -24019,7 +24027,8 @@
           "Se a foto da doação da rede já saiu no jornal, cobrindo o descarte do estoque vencido"
         ],
         "explain": "Ética julga o efeito sobre o outro mesmo quando a regra ainda não proibiu. Legalidade é o mínimo; esconder o preço transfere o custo ao cliente."
-      }
+      },
+      "textCurated": true
     },
     "responsabilidade-social": {
       "title": "Responsabilidade social",
@@ -24075,7 +24084,8 @@
           "O município ainda não criou a política de coleta, então o rejeito fica sem dono"
         ],
         "explain": "Responsabilidade social assume o efeito da própria atividade. Doação e foto não cobrem o dano que a operação segue produzindo no córrego."
-      }
+      },
+      "textCurated": true
     },
     "terceiro-setor": {
       "title": "Terceiro setor",
@@ -24131,7 +24141,8 @@
           "Substituir a merenda da rede e tratar foto da cesta como prestação já cumprida"
         ],
         "explain": "Terceiro setor é sociedade civil sem fim de lucro, e causa boa não dispensa contas. Foto da entrega não mostra o uso do recurso."
-      }
+      },
+      "textCurated": true
     },
     "politicas-publicas": {
       "title": "Políticas públicas",
@@ -24187,7 +24198,8 @@
           "Um juízo ético sobre a educação, mesmo sem regra, verba e público definidos"
         ],
         "explain": "Política pública é ação do Estado com público, regra, orçamento e resultado. Sem medida e sem cobrança, o passe fica no papel."
-      }
+      },
+      "textCurated": true
     },
     "trabalho-decente": {
       "title": "Trabalho decente",
@@ -24249,7 +24261,8 @@
           "Explicar no painel por que o projeto da área atrasou, depois que o dado já saiu"
         ],
         "explain": "Trabalho decente pede renda, segurança, direito e voz. Salário em dia com hora invisível e descanso cortado não fecha essa conta."
-      }
+      },
+      "textCurated": true
     },
     "rse": {
       "title": "Responsabilidade social empresarial",
@@ -24305,7 +24318,8 @@
           "Explicar o atraso da meta interna depois que o painel já mostrou o desvio"
         ],
         "explain": "Responsabilidade social empresarial olha trabalhador, cliente, comunidade e ambiente. Selo de marketing não substitui mudança da operação."
-      }
+      },
+      "textCurated": true
     },
     "transparencia": {
       "title": "Transparência",
@@ -24373,7 +24387,8 @@
           "A causa do atraso da obra, mesmo antes de o gasto aparecer de forma usável"
         ],
         "explain": "Transparência é informação usável. Arquivo público, torto e sem legenda esconde o gasto no volume, mesmo estando no portal."
-      }
+      },
+      "textCurated": true
     },
     "prestacao-contas": {
       "title": "Prestação de contas",
@@ -24441,7 +24456,8 @@
           "Pagar o plantão extra e tratar a fila maior como prova de equipe ocupada"
         ],
         "explain": "Prestação de contas explica a decisão, mostra o resultado e aceita consequência. O mural transparente ainda não responde pelo que foi feito com o dado."
-      }
+      },
+      "textCurated": true
     },
     "impacto-tecnologia": {
       "title": "Impacto social da tecnologia",
@@ -24503,7 +24519,8 @@
           "Se a troca esgota contrato e equipamento sem plano para o mês seguinte"
         ],
         "explain": "Impacto social é o efeito sobre quem usa, quem trabalha e quem fica fora. Ferramenta sem essa medida não é neutra só porque a fila sumiu."
-      }
+      },
+      "textCurated": true
     },
     "privacidade": {
       "title": "Privacidade",
@@ -24565,7 +24582,8 @@
           "O gasto de energia do servidor a cada retorno confirmado no aplicativo"
         ],
         "explain": "Privacidade é controle sobre a própria informação. Coletar agenda, galeria e localização porque o sistema permite ainda viola esse controle."
-      }
+      },
+      "textCurated": true
     },
     "acessibilidade": {
       "title": "Acessibilidade digital",
@@ -24627,7 +24645,8 @@
           "A universidade troca o portal todo semestre e perde o histórico do código"
         ],
         "explain": "Acessibilidade digital é uso real com diferentes corpos, sentidos e formas de navegar. Portal que João abre e não consegue enviar ainda falhou."
-      }
+      },
+      "textCurated": true
     },
     "sustentabilidade": {
       "title": "Sustentabilidade",
@@ -24683,7 +24702,8 @@
           "O menu do sistema que só abre com o cursor parado sobre o ícone da amostra"
         ],
         "explain": "Sustentabilidade mantém a atividade sem esgotar a base que a torna possível. Entregar esta semana e deixar o descarte e o retrabalho para depois não se sustenta."
-      }
+      },
+      "textCurated": true
     },
     "sociologia": {
       "title": "Sociologia",
@@ -24739,7 +24759,8 @@
           "Observar só como o novato aprende o tom do rádio e os papéis do depósito"
         ],
         "explain": "A sociologia pergunta como o contexto empurra a ação. Escala, luz e meta explicam o padrão do turno melhor do que gosto ou descuido isolado."
-      }
+      },
+      "textCurated": true
     },
     "antropologia": {
       "title": "Antropologia",
@@ -24795,7 +24816,8 @@
           "Descrever como a criança aprende a pechinchar observando a família na barraca"
         ],
         "explain": "A antropologia estranha o óbvio e leva a sério o sentido que o grupo dá à prática. Julgar a prova de fora distorce o costume da feira."
-      }
+      },
+      "textCurated": true
     },
     "individuo-sociedade": {
       "title": "Indivíduo e sociedade",
@@ -24851,7 +24873,8 @@
           "A desigualdade de notas, quando a largada da prova online não foi a mesma"
         ],
         "explain": "Indivíduo e sociedade se formam juntos. A escolha de Clara é dela, e regra do condomínio e internet do prédio também decidem o que cabe no dia."
-      }
+      },
+      "textCurated": true
     },
     "socializacao": {
       "title": "Socialização",
@@ -24907,7 +24930,8 @@
           "Explicou o atraso do pão pelo contexto de forno, turno e fila da manhã"
         ],
         "explain": "Socialização é aprender regras, papéis e valores do grupo. Família e trabalho ensinam o que depois parece natural, mesmo sem cartaz no balcão."
-      }
+      },
+      "textCurated": true
     },
     "cultura-conceito": {
       "title": "Cultura",
@@ -24963,7 +24987,8 @@
           "O cadastro reduziu a pessoa a uma única etiqueta de cargo e apagou o vínculo"
         ],
         "explain": "Cultura é prática, sentido e valor aprendidos, não só arte. O jeito de concordar e de usar o tempo no trabalho também é cultura."
-      }
+      },
+      "textCurated": true
     },
     "etnocentrismo": {
       "title": "Etnocentrismo",
@@ -25019,7 +25044,8 @@
           "Ela reconhece a cooperada para além do rótulo de cliente no cadastro da visita"
         ],
         "explain": "Etnocentrismo julga o outro grupo só com a própria medida. O hábito da assembleia parece erro porque não é o ritmo da empresa da consultora."
-      }
+      },
+      "textCurated": true
     },
     "relativismo": {
       "title": "Relativismo cultural",
@@ -25075,7 +25101,8 @@
           "Recusar o rótulo único que apaga a jovem como pessoa do mutirão"
         ],
         "explain": "Relativismo pede compreender antes de julgar. Compreender o rito não obriga a aceitar violência nem a usar “é cultural” para esconder o silenciamento."
-      }
+      },
+      "textCurated": true
     },
     "identidade": {
       "title": "Identidade",
@@ -25131,7 +25158,8 @@
           "A prática aprendida de cumprimentar de um jeito específico dentro do hospital"
         ],
         "explain": "Identidade é reconhecimento: pertencimento, história, trabalho, território. Reduzir João a leito 14 apaga a relação e trata a pessoa como etiqueta fixa."
-      }
+      },
+      "textCurated": true
     },
     "diversidade-cultural": {
       "title": "Diversidade cultural",
@@ -25187,7 +25215,8 @@
           "O mapa que trata o território indígena como ponto de foto, sem dizer quem decide"
         ],
         "explain": "Diversidade cultural pede contar com modos de vida diferentes no desenho da regra. Cartaz que celebra e ficha que exclui não reconhecem a diferença."
-      }
+      },
+      "textCurated": true
     },
     "relacoes-etnico-raciais": {
       "title": "Relações étnico-raciais",
@@ -25249,7 +25278,8 @@
           "O povo indígena descrito só como figura antiga no folheto da prefeitura"
         ],
         "explain": "Relações étnico-raciais incluem desigualdade de acesso e de abordagem, mesmo quando ninguém declara preconceito. Falta de intenção não apaga o efeito."
-      }
+      },
+      "textCurated": true
     },
     "cultura-afro": {
       "title": "Cultura afro-brasileira",
@@ -25311,7 +25341,8 @@
           "A aldeia tratada como paisagem, sem dizer quem autoriza a visita ou a foto"
         ],
         "explain": "Cultura afro-brasileira é saberes, religiões, artes e línguas da presença africana no Brasil. Tratá-la como folclore ou silêncio reduz a história nacional."
-      }
+      },
+      "textCurated": true
     },
     "povos-indigenas": {
       "title": "Povos indígenas",
@@ -25373,7 +25404,8 @@
           "O cartaz de diversidade que não muda o horário nem a língua da vacina"
         ],
         "explain": "Povos indígenas têm línguas, territórios e organizações próprias. Não são um grupo único nem imagem do passado; autodeterminação entra na conversa."
-      }
+      },
+      "textCurated": true
     },
     "desigualdade-social": {
       "title": "Desigualdade social",
@@ -25429,7 +25461,8 @@
           "O abaixo-assinado continuado que pede a linha de ônibus até o centro"
         ],
         "explain": "Desigualdade aparece no resultado e no ponto de partida. Mérito da entrevista não explica quem teve menos chance de chegar com notebook e no horário."
-      }
+      },
+      "textCurated": true
     },
     "trabalho": {
       "title": "Trabalho",
@@ -25485,7 +25518,8 @@
           "A reunião mensal dos pais, se ainda não tiver pauta continuada nem conflito"
         ],
         "explain": "Trabalho produz bem, serviço ou cuidado, e nem tudo aparece como emprego formal. O colo e o acolhimento da cozinheira também são trabalho."
-      }
+      },
+      "textCurated": true
     },
     "consumo": {
       "title": "Consumo",
@@ -25541,7 +25575,8 @@
           "Transformando um desabafo isolado em ação coletiva com pauta e grupo"
         ],
         "explain": "Consumo também marca pertencimento e status. Vestir a marca combinada sinaliza quem está dentro, mesmo quando a função da beca já estava coberta."
-      }
+      },
+      "textCurated": true
     },
     "movimentos-sociais": {
       "title": "Movimentos sociais",
@@ -25597,7 +25632,8 @@
           "A beca de marca usada para sinalizar quem pertence à turma da formatura"
         ],
         "explain": "Movimento social é ação coletiva continuada para mudar ou defender uma situação. Pauta, grupo e conflito distinguem isso de um desabafo solto."
-      }
+      },
+      "textCurated": true
     },
     "alteridade": {
       "title": "Alteridade",
@@ -25653,7 +25689,8 @@
           "A falta de letramento de quem tem o aparelho e não conclui o formulário"
         ],
         "explain": "Alteridade reconhece o outro como outro, com experiência própria. Sem isso, o sistema é desenhado para o próprio time e chamado de padrão."
-      }
+      },
+      "textCurated": true
     },
     "observacao": {
       "title": "Observação",
@@ -25709,7 +25746,8 @@
           "Trocar o portal do benefício por um cartaz, sem olhar quem trava no anexo"
         ],
         "explain": "Observação acompanha a prática no lugar onde ela acontece. Entrevista mostra o que a pessoa diz; ver o corredor evita inventar o fluxo."
-      }
+      },
+      "textCurated": true
     },
     "processo-trabalho": {
       "title": "Processo de trabalho",
@@ -25765,7 +25803,8 @@
           "Exigir que o pedido continue só no portal, mesmo sem letramento de quem pede"
         ],
         "explain": "Processo de trabalho é a sequência real, com quem faz, ferramenta e pressão. O desenho oficial e o caminho inventado para dar conta podem divergir."
-      }
+      },
+      "textCurated": true
     },
     "exclusao-digital": {
       "title": "Exclusão digital",
@@ -25827,7 +25866,8 @@
           "A recepcionista atender a criança febril fora da ordem escrita no cartaz"
         ],
         "explain": "Exclusão digital é ficar sem acesso, habilidade ou condição de usar a tecnologia que virou porta do serviço. Aparelho na mão não basta."
-      }
+      },
+      "textCurated": true
     },
     "raciocinio-logico-proposicoes-proposicoes-base-proposicao": {
       "title": "Proposição",
@@ -25880,7 +25920,8 @@
           "As duas linhas entram na tabela só depois de listar as quatro combinações de porta e gelo"
         ],
         "explain": "Proposição admite verdadeiro ou falso. Ordem pede ação e não entra nesse teste. Sem recorte, o plantão discute as duas frases como se fossem o mesmo tipo de registro."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-conectivos": {
       "title": "Conectivos lógicos",
@@ -25933,7 +25974,8 @@
           "A negação útil é que nenhum aluno da biblioteca pode ter atraso em aberto no sistema"
         ],
         "explain": "Com e, as duas partes precisam valer. Uma condição verdadeira não segura o conjunto. Tratar cadastro e quitação como se uma salvasse a outra troca o conectivo da regra."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-negacao": {
       "title": "Negação",
@@ -25986,7 +26028,8 @@
           "A bandeja 4 só libera se a centrífuga e a etiqueta do tubo valerem juntas nesta manhã"
         ],
         "explain": "Negar “todos” pede um contraexemplo do mesmo recorte. “Nenhum” é outra afirmação, mais forte, e o tubo no rack ainda não a sustenta."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade": {
       "title": "Tabela-verdade",
@@ -26039,7 +26082,8 @@
           "A linha em que o nome está na lista, mesmo com crachá vencido, porque um lado salva o conjunto"
         ],
         "explain": "A tabela lista cada combinação. Com e, a frase composta cai quando qualquer lado falha, inclusive quando o outro lado está verdadeiro."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao": {
       "title": "Premissa e conclusão",
@@ -26092,7 +26136,8 @@
           "Que “se o pneu furou, o vulcanizador falhou” só cai com pneu furado e vulcanizador em ordem"
         ],
         "explain": "A conclusão culpa o vulcanizador e pula as etapas da montagem. Sem essas premissas, o furo ainda não sustenta o que o quadro afirma."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-validade": {
       "title": "Validade",
@@ -26145,7 +26190,8 @@
           "A condicional já tinha caído quando o lacre rompeu e a carga ainda seguia na estrada"
         ],
         "explain": "Validade olha se a conclusão segue das premissas aceitas. Protocolo não aprovado é premissa falsa; isso não apaga o encaixe lógico do argumento."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-falacia": {
       "title": "Falácia",
@@ -26198,7 +26244,8 @@
           "Marcou o único caso que derruba “se vacina nova, então febre” na rotina da Porto Feliz"
         ],
         "explain": "Acontecer depois não demonstra causa. A falácia está no salto da sequência para a vacina, sem olhar lote antigo e calor da sala."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-condicional": {
       "title": "Condicional",
@@ -26251,7 +26298,8 @@
           "Se o ponto não saiu, a organização pode inverter e tratar a falta do ponto como causa da taxa em aberto"
         ],
         "explain": "“Se P, então Q” só quebra quando P vale e Q falha. Taxa ainda não paga não dispara a promessa do ponto, e inverter a frase cria outra regra."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-predicado": {
       "title": "Predicado",
@@ -26304,7 +26352,8 @@
           "Falta o passo que aplica uma regra aceita da creche à ficha da criança 7"
         ],
         "explain": "Predicado se aplica a um objeto. Sem o nome ou o número da criança, a mesma frase mistura ficha completa e ficha em branco."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal": {
       "title": "Quantificador universal",
@@ -26357,7 +26406,8 @@
           "Autoriza inferir que o próximo lote vencido também pode ficar, se a maioria saiu da prateleira"
         ],
         "explain": "O universal fala de cada objeto do recorte. Um lote vencido ainda exposto contradiz o “todo”, mesmo que os outros lotes tenham saído."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial": {
       "title": "Quantificador existencial",
@@ -26410,7 +26460,8 @@
           "O predicado “sem etiqueta” só fecha depois de um “todo” sobre as bandejas do hotel"
         ],
         "explain": "O existencial se prova com um objeto do recorte. Um caso fecha o “existe” e não autoriza falar de todas as bandejas da manhã."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-inferencia": {
       "title": "Inferência",
@@ -26463,7 +26514,8 @@
           "Dizer só que existe algum ingresso com meia-entrada, sem ligar isso ao ingresso de Dora"
         ],
         "explain": "Inferir é mostrar por que a conclusão segue do que já foi aceito. A regra e o ingresso de Dora sustentam o passo; palpite sobre a noite inteira não."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-leitura-leitura-base-ideia-principal": {
       "title": "Ideia principal",
@@ -26516,7 +26568,8 @@
           "O recado registra uma decisão já tomada, então as famílias devem lê-lo como ata da escola"
         ],
         "explain": "O recado organiza a saída da visita. Interdição e outros avisos ficam de apoio; copiar o detalhe mais chamativo responde outra pergunta."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-leitura-leitura-base-inferencia-leitura": {
       "title": "Inferência na leitura",
@@ -26569,7 +26622,8 @@
           "O aviso pede uma ação da família, portanto deve ser lido como bilhete de autorização"
         ],
         "explain": "A inferência liga a falta de energia às senhas sem atendimento. Estoque de doses não aparece no aviso e não pode ser acrescentado."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-leitura-leitura-base-genero-textual": {
       "title": "Gênero textual",
@@ -26622,7 +26676,8 @@
           "Inferindo que o portão já foi trocado, porque o papel pede a assinatura da moradora"
         ],
         "explain": "Gênero segue o propósito. Pedido de assinatura pede ação; a lista da assembleia registra decisão. Ler os dois do mesmo jeito faz procurar debate onde há um pedido."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-leitura-leitura-base-publico-proposito": {
       "title": "Público e propósito",
@@ -26675,7 +26730,8 @@
           "A inferência de que a moto já foi entregue, já que o texto usa linguagem de oficina"
         ],
         "explain": "Público e propósito mudam o texto. O cliente decide prazo e valor; o mecânico usa torque e código. Um recado só acumula detalhe que o cliente não usa."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-producao-producao-base-tese": {
       "title": "Tese",
@@ -26728,7 +26784,8 @@
           "A conferência de duas afirmações que se contradizem no conjunto do rascunho da voluntária"
         ],
         "explain": "Tese diz posição e recorte. Nomear o tema deixa cada parágrafo puxar para um lado, sem eixo que os seguintes precisem defender."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-producao-producao-base-paragrafo": {
       "title": "Parágrafo",
@@ -26781,7 +26838,8 @@
           "Apagar uma contradição, porque o texto diz que há leite e depois que o leite acabou"
         ],
         "explain": "Parágrafo desenvolve uma ideia. Dois assuntos no mesmo bloco obrigam o leitor a separar o que o texto não separou."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-producao-producao-base-coesao": {
       "title": "Coesão",
@@ -26834,7 +26892,8 @@
           "Escrever a tese de que o cardápio de terça piorou, para o e-mail ganhar posição no mural"
         ],
         "explain": "Coesão pede referente recuperável e conectivo fiel à relação entre as frases. Sem isso, o leitor adivinha o sujeito e aceita uma causa que o texto não trouxe."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-producao-producao-base-coerencia": {
       "title": "Coerência",
@@ -26887,7 +26946,8 @@
           "Uma tese ausente, porque o comunicado só nomeia o feriado e não toma posição"
         ],
         "explain": "Coerência olha o sentido do conjunto. Frases amarradas ainda se contradizem quando uma diz lotação e a outra oferece suíte imediata."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resumo": {
       "title": "Resumo",
@@ -26940,7 +27000,8 @@
           "Os fatos, a origem de cada número e o limite do que a assembleia chegou a conferir na ata"
         ],
         "explain": "Resumo reapresenta o eixo do original, sem opinião nova. Julgamento, juízo de resenha e o recorte de relatório saem desse texto curto."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-textos-trabalho-textos-trabalho-base-resenha": {
       "title": "Resenha",
@@ -26993,7 +27054,8 @@
           "A correção da grafia da frase sobre a capa azul, para o texto poder ser afixado no mural"
         ],
         "explain": "Resenha apresenta a obra e só então julga, com critério. Opinião solta e resumo sem juízo não fecham esse gênero."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-textos-trabalho-textos-trabalho-base-relatorio": {
       "title": "Relatório",
@@ -27046,7 +27108,8 @@
           "A apresentação da vistoria e o juízo sobre se o cartório cuida bem do arquivo no dia a dia"
         ],
         "explain": "Relatório registra fato observado, fonte e limite. Juízo sobre a pessoa não é observação; resumo e resenha pedem outro recorte."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "leitura-producao-textos-textos-trabalho-textos-trabalho-base-revisao-texto": {
       "title": "Revisão de texto",
@@ -27099,7 +27162,8 @@
           "O acréscimo de opinião sobre a feira, para o aviso ganhar posição junto aos feirantes"
         ],
         "explain": "Revisão começa pelo eixo, pelo público e pelo fato. Grafia limpa não corrige o horário errado que os feirantes vão seguir."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "lgpd-texto-dados-pessoais-dados-base-dado-pessoal": {
       "title": "Dado pessoal",
@@ -27158,7 +27222,13 @@
           "É dado só da empresa, no mesmo campo do CNPJ e do endereço comercial da Porto Feliz"
         ],
         "explain": "Dado pessoal inclui informação de pessoa identificável. O número interno entra nesse campo quando o cruzamento com o cadastro chega à tutora."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-dados-pessoais-dados-base-dado-sensivel": {
       "title": "Dado pessoal sensível",
@@ -27217,7 +27287,13 @@
           "Enviar a lista ao motorista ainda não é operação com dado, porque o ônibus não guarda arquivo"
         ],
         "explain": "Saúde é dado pessoal sensível. Nome e turma podem bastar ao embarque; o laudo não deve circular no mesmo fluxo da conferência da porta."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-dados-pessoais-dados-base-titular": {
       "title": "Titular",
@@ -27276,7 +27352,13 @@
           "Ao laboratório de informática, porque o boletim também fica numa pasta do sistema"
         ],
         "explain": "Titular é a pessoa natural a quem os dados se referem. Guardar ou produzir o arquivo não transfere essa posição para a escola."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-dados-pessoais-dados-base-tratamento": {
       "title": "Tratamento",
@@ -27335,7 +27417,13 @@
           "O documento vira dado da empresa no momento em que a foto entra na pasta da estadia"
         ],
         "explain": "Tratamento cobre coletar, guardar e compartilhar. Cada operação pede finalidade; o envio à cancela não se justifica por campanha ou outro uso."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-base-legal": {
       "title": "Base legal",
@@ -27394,7 +27482,13 @@
           "Se o envio da campanha ainda não é operação com dado, por se tratar só de mensagem"
         ],
         "explain": "A base acompanha a finalidade real. Obrigação fiscal pode sustentar a nota; a campanha de emagrecedor pede outro fundamento, que o caso não traz."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-consentimento": {
       "title": "Consentimento",
@@ -27453,7 +27547,13 @@
           "Decisão de quem define a finalidade do cadastro, distinta de quem só hospeda o site"
         ],
         "explain": "Consentimento pede liberdade, informação e finalidade determinada. Caixa pré-marcada e perda da carteirinha quebram a recusa do uso opcional."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-direitos-titular": {
       "title": "Direitos do titular",
@@ -27512,7 +27612,13 @@
           "Entregar a ficha à empresa que hospeda o cadastro, para ela decidir o que corrigir e o que informar"
         ],
         "explain": "Correção e informação sobre compartilhamento são direitos do titular. Exigir justificativa extra deixa Marta sem o caminho que a lei nomeia."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-bases-direitos-bases-base-controlador-operador": {
       "title": "Controlador e operador",
@@ -27571,7 +27677,13 @@
           "O aceite de ofertas no site, que já cobriria qualquer uso posterior da lista de notas"
         ],
         "explain": "Controlador decide o tratamento. Operador executa a ordem e não cria finalidade nova, mesmo quando guarda ou imprime a lista."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-anpd": {
       "title": "ANPD",
@@ -27608,6 +27720,12 @@
           "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
           "source": "planalto",
           "type": "article"
+        },
+        {
+          "title": "ANPD — página oficial",
+          "url": "https://www.gov.br/anpd/pt-br",
+          "source": "official",
+          "type": "article"
         }
       ],
       "queries": [
@@ -27630,7 +27748,17 @@
           "Cortar campos do formulário de matrícula, o que substituiria a resposta ao pedido de Caio"
         ],
         "explain": "A ANPD é autoridade, não o canal interno nem o suporte. O pedido do titular precisa de registro antes de qualquer escalonamento."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        },
+        {
+          "title": "ANPD — página oficial",
+          "url": "https://www.gov.br/anpd/pt-br"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-incidente": {
       "title": "Incidente de segurança",
@@ -27689,7 +27817,13 @@
           "Cortar o CPF do próximo cadastro da loja, o que encerraria o sumiço do equipamento"
         ],
         "explain": "O dado já saiu do balcão. Incidente pede registro, contenção e avaliação; trocar a senha do Wi-Fi não desfaz o que estava no notebook."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-relatorio-impacto": {
       "title": "Relatório de impacto",
@@ -27748,7 +27882,13 @@
           "A lista completa de documentos das famílias, para mostrar que a creche pede dado a mais"
         ],
         "explain": "O relatório descreve o tratamento real, o risco ao titular e a medida. Frase genérica sobre privacidade não mostra o fluxo da porta."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     },
     "lgpd-texto-deveres-deveres-base-necessidade": {
       "title": "Necessidade",
@@ -27807,7 +27947,13 @@
           "Enviar o formulário inteiro à autoridade nacional antes de entregar o primeiro ingresso"
         ],
         "explain": "Necessidade pede o mínimo para a finalidade. Campo pedido por hábito, sem uso na retirada, aumenta risco e sai do formulário."
-      }
+      },
+      "officialLinks": [
+        {
+          "title": "Lei 13.709/2018 — LGPD",
+          "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+        }
+      ]
     }
   },
   "videoQualityVersion": 9,

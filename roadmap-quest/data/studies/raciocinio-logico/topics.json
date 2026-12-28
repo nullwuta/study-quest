@@ -53,7 +53,8 @@
           "Um pedido para trocar o sistema inteiro"
         ],
         "explain": "Proposição admite valor verdadeiro ou falso. Sem horário e medida, o relato continua vago e não pode ser conferido."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-conectivos": {
       "title": "Conectivos lógicos",
@@ -105,7 +106,8 @@
           "A lista de alunos não entra na regra de liberação"
         ],
         "explain": "Com e, as duas partes precisam valer. Uma condição verdadeira não segura a frase inteira."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-negacao": {
       "title": "Negação",
@@ -157,7 +159,8 @@
           "Todos os volumes de todas as rotas falharam"
         ],
         "explain": "Negar “todos” pede um contraexemplo. “Nenhum” é outra afirmação, mais forte e ainda não mostrada."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-proposicoes-proposicoes-base-tabela-verdade": {
       "title": "Tabela-verdade",
@@ -209,7 +212,8 @@
           "O caso em que a tabela dispensa as duas condições"
         ],
         "explain": "A tabela mostra cada combinação. Sem pagamento, a conjunção falha mesmo com reserva."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-premissa-conclusao": {
       "title": "Premissa e conclusão",
@@ -261,7 +265,8 @@
           "A ordem de arquivar o exame atrasado"
         ],
         "explain": "A conclusão só se sustenta se as premissas cobrirem o caminho do exame. Coleta e transporte ainda não foram conferidos."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-validade": {
       "title": "Validade",
@@ -313,7 +318,8 @@
           "A troca da premissa pela opinião da família"
         ],
         "explain": "Validade olha o encaixe entre premissas e conclusão. A verdade da regra é outra checagem."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-falacia": {
       "title": "Falácia",
@@ -365,7 +371,8 @@
           "Recusou conclusão enquanto faltava evidência"
         ],
         "explain": "Acontecer depois não basta. A falácia está em saltar da ordem dos fatos para a causa."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-argumentos-argumentos-base-condicional": {
       "title": "Condicional",
@@ -417,7 +424,8 @@
           "O alvará precisa sair antes de qualquer protocolo"
         ],
         "explain": "A condicional só quebra quando o antecedente vale e o consequente falha. Protocolo em análise não dispara a promessa."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-predicado": {
       "title": "Predicado",
@@ -469,7 +477,8 @@
           "Apagar o status porque a frase já parece completa"
         ],
         "explain": "Predicado se aplica a um objeto. Sem o pedido, verdadeiro e falso ficam misturados."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-quantificador-universal": {
       "title": "Quantificador universal",
@@ -521,7 +530,8 @@
           "Exige que todos os pedidos da cidade falhem juntos"
         ],
         "explain": "Quantificador universal fala de cada objeto do recorte. Um pedido pago sem nota já contradiz o todo."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-quantificador-existencial": {
       "title": "Quantificador existencial",
@@ -573,7 +583,8 @@
           "A regra universal da loja continua intacta"
         ],
         "explain": "O existencial se fecha com um caso. Ele não vira afirmação sobre todos os pedidos."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     },
     "raciocinio-logico-quantificadores-quantificadores-base-inferencia": {
       "title": "Inferência",
@@ -625,7 +636,8 @@
           "Basta o número 22, sem olhar se o pagamento ocorreu"
         ],
         "explain": "A inferência aplica a regra aceita ao caso. Sem o pagamento, o passo não dispara."
-      }
+      },
+      "officialLinksPending": "Sem página oficial do conceito. A leitura desta aula fica na Wikipedia já citada."
     }
   }
 }

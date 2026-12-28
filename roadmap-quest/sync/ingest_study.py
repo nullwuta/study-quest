@@ -423,6 +423,12 @@ def lesson_from_leaf(leaf: dict, study_title: str, fact: dict | None) -> dict:
         "queries": study_video_queries(title, study_title, section, leaf.get("topicTitle") or ""),
         "sectionTitle": section,
         "reads": reads,
+        "officialLinks": [
+            {
+                "title": f"roadmap.sh — {study_title}",
+                "url": leaf.get("sourceUrl") or "https://roadmap.sh",
+            }
+        ],
         "source": {
             "wikiTitle": (fact or {}).get("wikiTitle"),
             "url": (fact or {}).get("url") or "",

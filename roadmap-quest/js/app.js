@@ -870,7 +870,7 @@
         return `<div class="res-row${resourceChecked(id, key) ? " checked" : ""}">
           ${checkBtn(key)}
           <a class="read-card" href="${escapeAttr(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">
-            ${resBadge("roadmap")}
+            ${resBadge(/roadmap\.sh/i.test(r.url || "") ? "roadmap" : "official")}
             <div class="read-meta"><strong>${escapeHtml(r.title || "roadmap.sh")}</strong></div>
             <span class="btn open">Abrir</span>
           </a>
